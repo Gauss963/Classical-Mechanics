@@ -1,0 +1,20 @@
+% Pendulum energy levels. On each libration orbit sin(theta/2)=k sin(t).
+\begin{tikzpicture}[x=1.10cm,y=1.31cm,font=\small]
+\draw[thick] (-3.55,0)--(6.5,0) node[below]{$\theta$} (0,-2.92)--(0,3.48) node[left]{$p_\theta$};
+\begin{scope}
+ \clip (-3.34,-2.84) rectangle (6.2832,2.84);
+ \foreach \shiftx in {0,6.283185}{
+  \foreach \k in {.41,.79}{
+   \draw[curve] plot[samples=157,domain=0:360] ({\shiftx+2*rad(asin(\k*sin(\x)))},{1.82*\k*cos(\x)});
+  }}
+ \foreach \s in {-1,1}{
+  \draw[curve,draw=Spin] plot[samples=161,domain=-3.34:6.284] (\x,{\s*1.82*cos(deg(.5*\x))});
+  \draw[curve,draw=Field] plot[samples=155,domain=-3.14:6.284] (\x,{\s*sqrt(1.81*1.81+3.3124*cos(deg(.5*\x))^2)});
+ }
+\end{scope}
+\node[Orbit] at (1.64,1.00){$1$};
+\node[Spin] at (1.89,1.54){$2$};
+\node[Spin] at (2.47,-1.13){$2'$};
+\node[Field] at (2.12,2.38){$3$};
+\node[below=3pt] at (pi,0){$\pi$};
+\end{tikzpicture}

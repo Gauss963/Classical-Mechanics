@@ -1,0 +1,8 @@
+\begin{tikzpicture}[font=\small]
+\foreach \x/\letter/\betaangle/\betatext in {0/a/0/0,5/b/90/{\frac{\pi}{2}},10/c/45/{\frac{\pi}{4}}}{
+ \begin{scope}[xshift=\x cm]
+ \draw[thick] (-1.9,0)--(1.9,0) node[below]{$x$} (0,-1.9)--(0,1.9) node[left]{$y$};
+ \draw[curve] plot[domain=0:360,samples=161] ({1.44*cos(\x)},{1.44*cos(\x+\betaangle)});
+ \node at (0,-2.5) {(\letter) $\beta=\displaystyle\betatext$};
+ \end{scope}}
+\end{tikzpicture}
