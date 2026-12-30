@@ -1,0 +1,17 @@
+\begin{tikzpicture}[font=\small,x=.48pt,y=-.48pt,line width=.8pt]
+\draw (71,34) node[left]{$P_i$}--(71,398) (38,365)--(435,365) node[below]{$q_i$};
+\draw[curve,fill=Shade] (88,273) .. controls (82,223) and (124,155) .. (174,197)
+ .. controls (225,245) and (275,188) .. (292,230)
+ .. controls (309,280) and (268,309) .. (224,296)
+ .. controls (175,282) and (160,331) .. (114,309)
+ .. controls (100,302) and (91,292) .. cycle;
+\draw[curve,dashed,draw=Field,fill=Field!8] (225,130)
+ .. controls (230,85) and (280,96) .. (305,82)
+ .. controls (333,62) and (344,35) .. (396,45)
+ .. controls (446,55) and (449,138) .. (391,134)
+ .. controls (323,131) and (394,215) .. (327,202)
+ .. controls (298,198) and (290,164) .. (265,162)
+ .. controls (242,158) and (224,155) .. cycle;
+\draw[vector,shorten >=2pt] (175,248) node[below]{$q(t_1),p(t_1)$}--(334,108);
+\fill[Spin] (334,108) circle[radius=2pt] node[above right=-1pt,xshift=-9pt,text=black]{$q(t_2),p(t_2)$};
+\end{tikzpicture}

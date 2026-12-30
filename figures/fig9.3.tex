@@ -1,0 +1,9 @@
+\begin{tikzpicture}[font=\small,line width=.8pt]
+\draw (0,3.78)--(0,0)--(4.28,0) (0,0)--(-.92,-.92);
+\node[align=right,left] at (-.02,2.55){Phase\\space};
+\coordinate (a) at (1.67,1.53);
+\coordinate (b) at (3,2.95);
+\draw[vector,shorten >=2pt] (a)--(b);
+\fill[Orbit] (a) circle(2.25pt) node[above left=-1pt]{$\mathcal A$} node[right=2pt]{$(q,p)$};
+\fill[Field] (b) circle(2.25pt) node[above left=-1pt]{$\mathcal B$} node[right=2pt]{$(Q,P)$};
+\end{tikzpicture}

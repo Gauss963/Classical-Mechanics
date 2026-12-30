@@ -1,0 +1,6 @@
+set -e
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+Q=tmp/pdfs
+$P $Q/c$1.py
+$P tools/chapter.py $1 >$Q/test$1.log 2>&1 || { tail -20 $Q/test$1.log; exit 1; }
+head -20 $Q/test$1.log
