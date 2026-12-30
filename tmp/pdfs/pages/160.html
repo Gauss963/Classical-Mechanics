@@ -1,0 +1,23 @@
+<div data-bbox="294 61 474 80" data-label="Page-Header">4.4 The Euler Angles</div>
+<div data-bbox="914 61 954 80" data-label="Page-Header">151</div>
+<div data-bbox="292 98 591 116" data-label="Text">
+<p>In matrix notation, this has the form</p>
+</div>
+<div data-bbox="392 132 856 192" data-label="Equation-Block">
+<math display="block">\begin{bmatrix} -1 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix} \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; -1 \end{bmatrix} = \begin{bmatrix} -1 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 \\ 0 &amp; 0 &amp; -1 \end{bmatrix},</math>
+</div>
+<div data-bbox="292 208 863 228" data-label="Text">
+<p>where the <math>180^\circ</math> rotation is obtained by setting <math>\phi = 180^\circ</math> in Eq. (4.17).</p>
+</div>
+<div data-bbox="290 227 956 504" data-label="Text">
+<p>From the nature of this operation, it is clear that an inversion of a right-handed system into a left-handed one cannot be accomplished by any <i>rigid</i> change in the orientation of the coordinate axes. An inversion therefore never corresponds to a physical displacement of a rigid body. What is true for the inversion <math>S</math> is equally valid for any matrix whose determinant is <math>-1</math>, for any such matrix can be written as the product of <math>S</math> with a matrix whose determinant is <math>+1</math>, and thus includes the inversion operation. Consequently, it cannot describe a rigid change in orientation. Therefore, the transformations representing rigid body motion must be restricted to matrices having the determinant <math>+1</math>. Another method of reaching this conclusion starts from the fact that the matrix of transformation must evolve continuously from the unit matrix, which of course has the determinant <math>+1</math>. It would be incompatible with the continuity of the motion to have the matrix determinant suddenly change from its initial value <math>+1</math> to <math>-1</math> at some given time. Orthogonal transformations with determinant <math>+1</math> are said to be <i>proper</i>, and those with the determinant <math>-1</math> are called <i>improper</i>.</p>
+</div>
+<div data-bbox="290 504 954 689" data-label="Text">
+<p>In order to describe the motion of rigid bodies in the Lagrangian formulation of mechanics, it will therefore be necessary to seek three independent parameters that specify the orientation of a rigid body in such a manner that the corresponding orthogonal matrix of transformation has the determinant <math>+1</math>. Only when such generalized coordinates have been found can we write a Lagrangian for the system and obtain the Lagrangian equations of motion. A number of such sets of parameters have been described in the literature, but the most common and useful are the <i>Euler</i> or <i>Eulerian angles</i>. We shall therefore define these angles at this point, and show how the elements of the orthogonal transformation matrix can be expressed in terms of them.</p>
+</div>
+<div data-bbox="290 689 953 819" data-label="Text">
+<p>We can carry out the transformation from a given Cartesian coordinate system to another by means of three successive rotations performed in a specific sequence. The Euler angles are then defined as the three successive angles of rotation. Within limits, the choice of rotation angles is arbitrary. The main convention that will be followed here is used widely in celestial mechanics, applied mechanics, and frequently in molecular and solid-state physics. Other conventions will be described below and in Appendix A.</p>
+</div>
+<div data-bbox="288 818 953 930" data-label="Text">
+<p>The sequence employed here is started by rotating the initial system of axes, <math>xyz</math>, by an angle <math>\phi</math> counterclockwise about the <math>z</math> axis, and the resultant coordinate system is labeled the <math>\xi\eta\zeta</math> axes. In the second stage, the intermediate axes, <math>\xi\eta\zeta</math>, are rotated about the <math>\xi</math> axis counterclockwise by an angle <math>\theta</math> to produce another intermediate set, the <math>\xi'\eta'\zeta'</math> axes. The <math>\xi'</math> axis is at the intersection of the <math>xy</math> and <math>\xi'\eta'</math> planes and is known as the <i>line of nodes</i>. Finally, the <math>\xi'\eta'\zeta'</math> axes are rotated coun-</p>
+</div>

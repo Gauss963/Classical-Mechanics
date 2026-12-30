@@ -1,0 +1,59 @@
+<div data-bbox="38 61 77 78" data-label="Page-Header">144</div>
+<div data-bbox="291 61 684 81" data-label="Page-Header">Chapter 4 The Kinematics of Rigid Body Motion</div>
+<div data-bbox="291 99 954 134" data-label="Text">
+<p>miliar with matrix algebra may however omit the section and proceed directly to Section 4.4.</p>
+</div>
+<div data-bbox="226 176 839 193" data-label="Section-Header">
+<h3>4.3 ■ FORMAL PROPERTIES OF THE TRANSFORMATION MATRIX</h3>
+</div>
+<div data-bbox="291 213 954 269" data-label="Text">
+<p>Let us consider what happens when two successive transformations are made—corresponding to two successive displacements of the rigid body. Let the first transformation from <math>\mathbf{r}</math> to <math>\mathbf{r}'</math> be denoted by <math>\mathbf{B}</math>:</p>
+</div>
+<div data-bbox="566 284 953 306" data-label="Equation-Block">
+<math display="block">x'_k = b_{ij}x_j, \quad (4.20)</math>
+</div>
+<div data-bbox="291 319 907 340" data-label="Text">
+<p>and the succeeding transformation from <math>\mathbf{r}'</math> to a third coordinate set <math>\mathbf{r}''</math> by <math>\mathbf{A}</math>:</p>
+</div>
+<div data-bbox="566 354 953 376" data-label="Equation-Block">
+<math display="block">x''_i = a_{ik}x'_k. \quad (4.21)</math>
+</div>
+<div data-bbox="291 390 951 428" data-label="Text">
+<p>The relation between <math>x''_i</math> and <math>x_j</math> can then be obtained by combining the two Eqs. (4.20) and (4.21):</p>
+</div>
+<div data-bbox="554 444 683 466" data-label="Equation-Block">
+<math display="block">x''_i = a_{ik}b_{kj}x_j.</math>
+</div>
+<div data-bbox="291 480 517 500" data-label="Text">
+<p>This may also be written as</p>
+</div>
+<div data-bbox="566 515 951 536" data-label="Equation-Block">
+<math display="block">x''_i = c_{ij}x_j, \quad (4.22)</math>
+</div>
+<div data-bbox="291 552 344 568" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="562 588 951 607" data-label="Equation-Block">
+<math display="block">c_{ij} = a_{ik}b_{kj}. \quad (4.23)</math>
+</div>
+<div data-bbox="289 621 951 715" data-label="Text">
+<p>The successive application of two orthogonal transformations <math>\mathbf{A}</math>, <math>\mathbf{B}</math> is thus equivalent to a third linear transformation <math>\mathbf{C}</math>. It can be shown that <math>\mathbf{C}</math> is also an orthogonal transformation in consequence of the orthogonality of <math>\mathbf{A}</math> and <math>\mathbf{B}</math>. The detailed proof will be left for the exercises. Symbolically, the resultant operator <math>\mathbf{C}</math> can be considered as the product of the two operators <math>\mathbf{A}</math> and <math>\mathbf{B}</math>:</p>
+</div>
+<div data-bbox="578 731 656 749" data-label="Equation-Block">
+<math display="block">\mathbf{C} = \mathbf{AB},</math>
+</div>
+<div data-bbox="289 766 951 804" data-label="Text">
+<p>and the matrix elements <math>c_{ij}</math> are by definition the elements of the square matrix obtained by multiplying the two square matrices <math>\mathbf{A}</math> and <math>\mathbf{B}</math>.</p>
+</div>
+<div data-bbox="312 804 880 822" data-label="Text">
+<p>Note that this “matrix” or operator multiplication is not commutative,</p>
+</div>
+<div data-bbox="572 838 662 857" data-label="Equation-Block">
+<math display="block">\mathbf{BA} \neq \mathbf{AB},</math>
+</div>
+<div data-bbox="289 873 820 892" data-label="Text">
+<p>for, by definition, the elements of the transformation <math>\mathbf{D} = \mathbf{BA}</math> are</p>
+</div>
+<div data-bbox="561 909 951 929" data-label="Equation-Block">
+<math display="block">d_{ij} = b_{ik}a_{kj}, \quad (4.24)</math>
+</div>

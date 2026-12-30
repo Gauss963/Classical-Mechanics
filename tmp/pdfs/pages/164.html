@@ -1,0 +1,41 @@
+<div data-bbox="297 63 710 82" data-label="Page-Header">4.6 Euler's Theorem on the Motion of a Rigid Body</div>
+<div data-bbox="915 63 959 80" data-label="Page-Header">155</div>
+<div data-bbox="291 101 960 138" data-label="Text">
+<p>rotations or rotational symmetry are involved. It therefore seems worthwhile to briefly describe these parameters, leaving the details to Appendix A.</p>
+</div>
+<div data-bbox="291 138 960 193" data-label="Text">
+<p>The four <i>Cayley–Klein parameters</i> are complex numbers denoted by <math>\alpha</math>, <math>\beta</math>, <math>\gamma</math>, and <math>\delta</math> with the constraints that <math>\beta = \gamma^*</math> and <math>\delta = \alpha^*</math>. In terms of these numbers, the transformation matrix of a rotated body is given by</p>
+</div>
+<div data-bbox="308 206 939 302" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \begin{bmatrix} \frac{1}{2}(\alpha^2 - \gamma^2 + \delta^2 - \beta^2) &amp; \frac{i}{2}(\gamma^2 - \alpha^2 + \delta^2 - \beta^2) &amp; \gamma\delta - \alpha\beta \\ \frac{i}{2}(\alpha^2 + \gamma^2 - \beta^2 - \delta^2) &amp; \frac{1}{2}(\alpha^2 + \gamma^2 + \beta^2 + \delta^2) &amp; -i(\alpha\beta + \gamma\delta) \\ \beta\delta - \alpha\gamma &amp; i(\alpha\gamma + \beta\delta) &amp; \alpha\delta + \beta\gamma \end{bmatrix}.</math>
+</div>
+<div data-bbox="315 315 903 334" data-label="Text">
+<p>The matrix <math>\mathbf{A}</math> is real in spite of its appearance, as we can see by writing</p>
+</div>
+<div data-bbox="560 352 674 369" data-label="Equation-Block">
+<math display="block">\alpha = e_0 + ie_3</math>
+</div>
+<div data-bbox="560 378 679 396" data-label="Equation-Block">
+<math display="block">\beta = e_2 + ie_1,</math>
+</div>
+<div data-bbox="291 412 960 468" data-label="Text">
+<p>where the four real quantities <math>e_0</math>, <math>e_1</math>, <math>e_2</math>, and <math>e_3</math> are often referred to as the Cayley–Klein parameters but should be called the <i>Euler parameters</i> to be correct. They satisfy the relation</p>
+</div>
+<div data-bbox="522 481 718 503" data-label="Equation-Block">
+<math display="block">e_0^2 + e_1^2 + e_2^2 + e_3^2 = 1.</math>
+</div>
+<div data-bbox="291 519 960 556" data-label="Text">
+<p>A bit of algebraic manipulation then shows that the matrix <math>\mathbf{A}</math> can be written in terms of the four real parameters in the form</p>
+</div>
+<div data-bbox="306 569 960 637" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \begin{bmatrix} e_0^2 + e_1^2 - e_2^2 - e_3^2 &amp; 2(e_1e_2 + e_0e_3) &amp; 2(e_1e_3 - e_0e_2) \\ 2(e_1e_2 - e_0e_3) &amp; e_0^2 - e_1^2 + e_2^2 - e_3^2 &amp; 2(e_2e_3 + e_0e_1) \\ 2(e_1e_3 + e_0e_2) &amp; 2(e_2e_3 - e_0e_1) &amp; e_0^2 - e_1^2 - e_2^2 + e_3^2 \end{bmatrix}. \quad (4.47')</math>
+</div>
+<div data-bbox="291 650 960 761" data-label="Text">
+<p>The reality of the matrix elements is now manifest. It can also be easily demonstrated that the matrix <math>\mathbf{A}</math> in terms of these parameters cannot be put in the form of the inversion transformation <math>\mathbf{S}</math>. An examination of the off-diagonal elements and their transposes shows that they all vanish only if at least three of the parameters are zero. We cannot then choose the remaining nonzero parameter such that all three of the diagonal elements (or only one of them) are <math>-1</math>.</p>
+</div>
+<div data-bbox="228 799 820 817" data-label="Section-Header">
+<h4>4.6 ■ EULER'S THEOREM ON THE MOTION OF A RIGID BODY</h4>
+</div>
+<div data-bbox="291 836 960 928" data-label="Text">
+<p>The discussions of the previous sections provide a complete mathematical technique for describing the motions of a rigid body. At any instant, the orientation of the body can be specified by an orthogonal transformation, the elements of which may be expressed in terms of some suitable set of parameters. As time progresses, the orientation will change, and hence the matrix of transformation will be a func-</p>
+</div>

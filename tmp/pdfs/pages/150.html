@@ -1,0 +1,37 @@
+<div data-bbox="300 61 570 80" data-label="Page-Header">
+<p>4.2 Orthogonal Transformations</p>
+</div>
+<div data-bbox="918 63 957 80" data-label="Page-Header">
+<p>141</p>
+</div>
+<div data-bbox="295 99 704 116" data-label="Text">
+<p>and the transformation matrix reduces to the form</p>
+</div>
+<div data-bbox="547 132 708 191" data-label="Equation-Block">
+<math display="block">\begin{bmatrix} a_{11} &amp; a_{12} &amp; 0 \\ a_{21} &amp; a_{22} &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix}.</math>
+</div>
+<div data-bbox="295 207 943 228" data-label="Text">
+<p>The four matrix elements, <math>a_{ij}</math>, are connected by three orthogonality conditions:</p>
+</div>
+<div data-bbox="498 247 750 267" data-label="Equation-Block">
+<math display="block">a_{ij}a_{ik} = \delta_{jk}, \quad j, k = 1, 2,</math>
+</div>
+<div data-bbox="293 284 957 395" data-label="Text">
+<p>and therefore only one independent parameter is needed to specify the transformation. But this conclusion is not surprising. A two-dimensional transformation from one Cartesian coordinate system to another corresponds to a rotation of the axes in the plane (cf. Fig. 4.4), and such a rotation can be specified completely by only one quantity, the rotation angle <math>\phi</math>. Expressed in terms of this single parameter, the transformation equations become</p>
+</div>
+<div data-bbox="512 414 734 491" data-label="Equation-Block">
+<math display="block">\begin{aligned} x'_1 &amp;= x_1 \cos \phi + x_2 \sin \phi \\ x'_2 &amp;= -x_1 \sin \phi + x_2 \cos \phi \\ x'_3 &amp;= x_3. \end{aligned}</math>
+</div>
+<div data-bbox="292 508 572 526" data-label="Text">
+<p>The matrix elements are therefore</p>
+</div>
+<div data-bbox="430 545 954 600" data-label="Equation-Block">
+<math display="block">\begin{aligned} a_{11} &amp;= \cos \phi &amp; a_{12} &amp;= \sin \phi &amp; a_{13} &amp;= 0 \\ a_{21} &amp;= -\sin \phi &amp; a_{22} &amp;= \cos \phi &amp; a_{23} &amp;= 0 \\ a_{31} &amp;= 0 &amp; a_{32} &amp;= 0 &amp; a_{33} &amp;= 1, \end{aligned} \quad (4.17)</math>
+</div>
+<div data-bbox="292 617 577 635" data-label="Text">
+<p>so that the matrix <b>A</b> can be written</p>
+</div>
+<div data-bbox="465 681 775 888" data-label="Figure"><img/></div>
+<div data-bbox="289 895 951 930" data-label="Caption">
+<p><b>FIGURE 4.4</b> Rotation of the coordinate axes, as equivalent to two-dimensional orthogonal transformation.</p>
+</div>

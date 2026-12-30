@@ -1,0 +1,63 @@
+<div data-bbox="294 62 474 81" data-label="Page-Header">
+<p>4.4 The Euler Angles</p>
+</div>
+<div data-bbox="911 62 950 80" data-label="Page-Header">
+<p>153</p>
+</div>
+<div data-bbox="576 98 657 118" data-label="Equation-Block">
+<math display="block">\xi' = \mathbf{C}\xi,</math>
+</div>
+<div data-bbox="288 130 647 149" data-label="Text">
+<p>and the last rotation to <math>x'y'z'</math> by a matrix <math>\mathbf{B}</math>,</p>
+</div>
+<div data-bbox="575 160 659 179" data-label="Equation-Block">
+<math display="block">\mathbf{x}' = \mathbf{B}\xi'.</math>
+</div>
+<div data-bbox="288 191 697 210" data-label="Text">
+<p>Hence, the matrix of the complete transformation,</p>
+</div>
+<div data-bbox="577 222 656 240" data-label="Equation-Block">
+<math display="block">\mathbf{x}' = \mathbf{A}\mathbf{x},</math>
+</div>
+<div data-bbox="288 253 623 272" data-label="Text">
+<p>is the product of the successive matrices,</p>
+</div>
+<div data-bbox="570 284 663 301" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \mathbf{B}\mathbf{C}\mathbf{D}.</math>
+</div>
+<div data-bbox="288 313 950 352" data-label="Text">
+<p>Now the <math>\mathbf{D}</math> transformation is a rotation about <math>z</math>, and hence has a matrix of the form (cf. Eq. (4.17))</p>
+</div>
+<div data-bbox="492 361 950 420" data-label="Equation-Block">
+<math display="block">\mathbf{D} = \begin{bmatrix} \cos \phi &amp; \sin \phi &amp; 0 \\ -\sin \phi &amp; \cos \phi &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix}. \quad (4.43)</math>
+</div>
+<div data-bbox="288 430 873 450" data-label="Text">
+<p>The <math>\mathbf{C}</math> transformation corresponds to a rotation about <math>\xi</math>, with the matrix</p>
+</div>
+<div data-bbox="494 459 950 517" data-label="Equation-Block">
+<math display="block">\mathbf{C} = \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; \cos \theta &amp; \sin \theta \\ 0 &amp; -\sin \theta &amp; \cos \theta \end{bmatrix}, \quad (4.44)</math>
+</div>
+<div data-bbox="288 528 882 548" data-label="Text">
+<p>and finally <math>\mathbf{B}</math> is a rotation about <math>\zeta'</math> and therefore has the same form as <math>\mathbf{D}</math>:</p>
+</div>
+<div data-bbox="490 558 950 615" data-label="Equation-Block">
+<math display="block">\mathbf{B} = \begin{bmatrix} \cos \psi &amp; \sin \psi &amp; 0 \\ -\sin \psi &amp; \cos \psi &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix}. \quad (4.45)</math>
+</div>
+<div data-bbox="288 625 661 644" data-label="Text">
+<p>The product matrix <math>\mathbf{A} = \mathbf{B}\mathbf{C}\mathbf{D}</math> then follows as</p>
+</div>
+<div data-bbox="296 653 950 729" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \begin{bmatrix} \cos \psi \cos \phi - \cos \theta \sin \phi \sin \psi &amp; \cos \psi \sin \phi + \cos \theta \cos \phi \sin \psi &amp; \sin \psi \sin \theta \\ -\sin \psi \cos \phi - \cos \theta \sin \phi \cos \psi &amp; -\sin \psi \sin \phi + \cos \theta \cos \phi \cos \psi &amp; \cos \psi \sin \theta \\ \sin \theta \sin \phi &amp; -\sin \theta \cos \phi &amp; \cos \theta \end{bmatrix}. \quad (4.46)</math>
+</div>
+<div data-bbox="288 741 808 760" data-label="Text">
+<p>The inverse transformation from body coordinates to space axes</p>
+</div>
+<div data-bbox="568 770 661 789" data-label="Equation-Block">
+<math display="block">\mathbf{x} = \mathbf{A}^{-1}\mathbf{x}'</math>
+</div>
+<div data-bbox="288 801 728 821" data-label="Text">
+<p>is then given immediately by the transposed matrix <math>\tilde{\mathbf{A}}</math>:</p>
+</div>
+<div data-bbox="296 830 950 930" data-label="Equation-Block">
+<math display="block">\mathbf{A}^{-1} = \begin{bmatrix} \cos \psi \cos \phi - \cos \theta \sin \phi \sin \psi &amp; -\sin \psi \cos \phi - \cos \theta \sin \phi \cos \psi &amp; \sin \theta \sin \phi \\ \cos \psi \sin \phi + \cos \theta \cos \phi \sin \psi &amp; -\sin \psi \sin \phi + \cos \theta \cos \phi \cos \psi &amp; -\sin \theta \cos \phi \\ \sin \theta \sin \psi &amp; \sin \theta \cos \psi &amp; \cos \theta \end{bmatrix}. \quad (4.47)</math>
+</div>

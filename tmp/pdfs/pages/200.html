@@ -1,0 +1,53 @@
+<div data-bbox="291 61 690 78" data-label="Page-Header">5.3 The Inertia Tensor and the Moment of Inertia</div>
+<div data-bbox="908 61 947 78" data-label="Page-Header">191</div>
+<div data-bbox="286 98 900 117" data-label="Text">
+<p>and the dot product on the left with a vector <math>\mathbf{F}</math> is defined as the vector <math>\mathbf{E}</math> by</p>
+</div>
+<div data-bbox="408 134 823 183" data-label="Equation-Block">
+<math display="block">\mathbf{E} = \mathbf{F} \cdot \mathbf{T} \quad \text{where} \quad E_i = \sum_{j=1}^3 F_j T_{ji} = F_j T_{ji}.</math>
+</div>
+<div data-bbox="286 200 730 219" data-label="Text">
+<p>A scalar <math>S</math> can be constructed by a double dot product</p>
+</div>
+<div data-bbox="378 235 853 284" data-label="Equation-Block">
+<math display="block">S = \mathbf{F} \cdot \mathbf{T} \cdot \mathbf{C} \quad \text{where} \quad S = \sum_{i=1}^3 \sum_{j=1}^3 F_i T_{ij} C_j = F_i T_{ij} C_j.</math>
+</div>
+<div data-bbox="286 301 947 339" data-label="Text">
+<p>These processes are termed contraction. If the tensor <math>\mathbf{T}</math> is constructed of two vectors <math>\mathbf{A}</math> and <math>\mathbf{B}</math> as in Eq. (5.14), then</p>
+</div>
+<div data-bbox="311 355 923 375" data-label="Equation-Block">
+<math display="block">\mathbf{T} \cdot \mathbf{C} = \mathbf{A}(\mathbf{B} \cdot \mathbf{C}) = (\mathbf{B} \cdot \mathbf{C})\mathbf{A}, \quad \text{and} \quad \mathbf{F} \cdot \mathbf{T} = (\mathbf{F} \cdot \mathbf{A})\mathbf{B} = (\mathbf{A} \cdot \mathbf{F})\mathbf{B}.</math>
+</div>
+<div data-bbox="221 416 796 434" data-label="Section-Header">
+<h3>5.3 ■ THE INERTIA TENSOR AND THE MOMENT OF INERTIA</h3>
+</div>
+<div data-bbox="286 454 947 527" data-label="Text">
+<p>Considered as a linear operator that transforms <math>\boldsymbol{\omega}</math> into <math>L</math>, the matrix <math>\mathbf{I}</math> has elements that behave as the elements of a second-rank tensor. The quantity <math>\mathbf{I}</math> is therefore identified as a second-rank tensor and is usually called the <i>moment of inertia tensor</i> or briefly the <i>inertia tensor</i>.</p>
+</div>
+<div data-bbox="311 527 681 547" data-label="Text">
+<p>The kinetic energy of motion about a point is</p>
+</div>
+<div data-bbox="560 561 669 585" data-label="Equation-Block">
+<math display="block">T = \frac{1}{2}m_i v_i^2,</math>
+</div>
+<div data-bbox="286 600 947 637" data-label="Text">
+<p>where <math>\mathbf{v}</math>, is the velocity of the <math>i</math>th particle relative to the fixed point as measured in the space axes. By Eq. (5.2), <math>T</math> may also be written as</p>
+</div>
+<div data-bbox="517 652 712 676" data-label="Equation-Block">
+<math display="block">T = \frac{1}{2}m_i \mathbf{v}_i \cdot (\boldsymbol{\omega} \times \mathbf{r}_i),</math>
+</div>
+<div data-bbox="286 691 850 711" data-label="Text">
+<p>which, upon permuting the vectors in the triple dot product, becomes</p>
+</div>
+<div data-bbox="520 725 708 758" data-label="Equation-Block">
+<math display="block">T = \frac{\boldsymbol{\omega}}{2} \cdot m_i (\mathbf{r}_i \times \mathbf{v}_i).</math>
+</div>
+<div data-bbox="286 772 947 827" data-label="Text">
+<p>The quantity summed over <math>i</math> will be recognized as the angular momentum of the body about the origin, and in consequence the kinetic energy can be written in the form</p>
+</div>
+<div data-bbox="510 840 947 876" data-label="Equation-Block">
+<math display="block">T = \frac{\boldsymbol{\omega} \cdot \mathbf{L}}{2} = \frac{\boldsymbol{\omega} \cdot \mathbf{I} \cdot \boldsymbol{\omega}}{2}. \quad (5.16)</math>
+</div>
+<div data-bbox="286 890 947 928" data-label="Text">
+<p>Let <math>\mathbf{n}</math> be a unit vector in the direction of <math>\boldsymbol{\omega}</math> so that <math>\boldsymbol{\omega} = \omega \mathbf{n}</math>. Then an alternative form for the kinetic energy is</p>
+</div>

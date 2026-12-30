@@ -1,0 +1,57 @@
+<div data-bbox="292 61 697 80" data-label="Page-Header">4.1 The Independent Coordinates of a Rigid Body</div>
+<div data-bbox="907 61 947 78" data-label="Page-Header">137</div>
+<div data-bbox="473 97 947 200" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ \cos \theta_{11} &amp;= \cos(\mathbf{i}' \cdot \mathbf{i}) = \mathbf{i}' \cdot \mathbf{i} = \mathbf{i} \cdot \mathbf{i}' \\
+ \cos \theta_{12} &amp;= \cos(\mathbf{i}' \cdot \mathbf{j}) = \mathbf{i}' \cdot \mathbf{j} = \mathbf{j} \cdot \mathbf{i}' \\
+ \cos \theta_{21} &amp;= \cos(\mathbf{j}' \cdot \mathbf{i}) = \mathbf{j}' \cdot \mathbf{i} = \mathbf{i} \cdot \mathbf{j}' \\
+ \cos \theta_{22} &amp;= \cos(\mathbf{j}' \cdot \mathbf{j}) = \mathbf{j}' \cdot \mathbf{j} = \mathbf{j} \cdot \mathbf{j}'
+ \end{aligned} \tag{4.2}
+ </math>
+</div>
+<div data-bbox="286 215 949 289" data-label="Text">
+<p>and similarly for <math>\cos \theta_{13}</math>, <math>\cos \theta_{31}</math>, etc. Note that the angle <math>\theta_{ij}</math> is defined so that the first index refers to the primed system and the second index to the unprimed system. These direction cosines can also be used to express the unit vector in the primed system in terms of the unit vectors of the unprimed system giving</p>
+</div>
+<div data-bbox="469 303 947 379" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ \mathbf{i}' &amp;= \cos \theta_{11}\mathbf{i} + \cos \theta_{12}\mathbf{j} + \cos \theta_{13}\mathbf{k} \\
+ \mathbf{j}' &amp;= \cos \theta_{21}\mathbf{i} + \cos \theta_{22}\mathbf{j} + \cos \theta_{23}\mathbf{k} \\
+ \mathbf{k}' &amp;= \cos \theta_{31}\mathbf{i} + \cos \theta_{32}\mathbf{j} + \cos \theta_{33}\mathbf{k}.
+ \end{aligned} \tag{4.3}
+ </math>
+</div>
+<div data-bbox="286 393 947 468" data-label="Text">
+<p>These sets of nine directions cosines then completely specify the orientation of the <math>x'</math>, <math>y'</math>, <math>z'</math> axes relative to the <math>x</math>, <math>y</math>, <math>z</math> set. We can equally well invert the process, and use the direction cosines to express the <math>\mathbf{i}</math>, <math>\mathbf{j}</math>, <math>\mathbf{k}</math> unit vectors in terms of their components along the primed axes. Thus, we can write</p>
+</div>
+<div data-bbox="461 481 947 501" data-label="Equation-Block">
+<math display="block">\mathbf{r} = x\mathbf{i} + y\mathbf{j} + z\mathbf{k} = x'\mathbf{i}' + y'\mathbf{j}' + z'\mathbf{k}' \tag{4.4}</math>
+</div>
+<div data-bbox="286 517 314 535" data-label="Text">
+<p>by</p>
+</div>
+<div data-bbox="426 549 947 624" data-label="Equation-Block">
+<math display="block">
+ \begin{aligned}
+ x' &amp;= (\mathbf{r} \cdot \mathbf{i}') = \cos \theta_{11}x + \cos \theta_{12}y + \cos \theta_{13}z \\
+ y' &amp;= (\mathbf{r} \cdot \mathbf{j}') = \cos \theta_{21}x + \cos \theta_{22}y + \cos \theta_{23}z \\
+ z' &amp;= (\mathbf{r} \cdot \mathbf{k}') = \cos \theta_{31}x + \cos \theta_{32}y + \cos \theta_{33}z
+ \end{aligned} \tag{4.5}
+ </math>
+</div>
+<div data-bbox="286 639 610 657" data-label="Text">
+<p>with analogous equations for <math>\mathbf{i}</math>, <math>\mathbf{j}</math> and <math>\mathbf{k}</math>.</p>
+</div>
+<div data-bbox="286 657 949 806" data-label="Text">
+<p>The direction cosines also furnish directly the relations between the coordinates of a given point in one system and the coordinates in the other system. Thus, the coordinates of a point in a given reference frame are the components of the position vector, <math>\mathbf{r}</math>, along the primed and unprimed axes of the system, respectively. The primed coordinates are then given in terms of <math>x</math>, <math>y</math>, and <math>z</math>, as shown in Eq. (4.5). What has been done here for the components of the <math>\mathbf{r}</math> vector can obviously be done for any arbitrary vector. If <math>\mathbf{G}</math> is some vector, then the component of <math>\mathbf{G}</math> along the <math>x'</math> axis will be related to its <math>x</math>-, <math>y</math>-, <math>z</math>-components by</p>
+</div>
+<div data-bbox="401 818 947 839" data-label="Equation-Block">
+<math display="block">G_{x'} = \mathbf{G} \cdot \mathbf{i}' = \cos \theta_{11}G_x + \cos \theta_{12}G_y + \cos \theta_{13}G_z, \tag{4.6}</math>
+</div>
+<div data-bbox="286 853 947 890" data-label="Text">
+<p>and so on. The set of nine direction cosines thus completely spells out the transformation between the two coordinate systems.</p>
+</div>
+<div data-bbox="286 890 947 928" data-label="Text">
+<p>If the primed axes are taken as fixed in the body, then the nine direction cosines will be functions of time as the body changes its orientation in the course of the</p>
+</div>

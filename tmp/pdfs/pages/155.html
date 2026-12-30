@@ -1,0 +1,59 @@
+<div data-bbox="39 61 78 78" data-label="Page-Header">146</div>
+<div data-bbox="292 61 684 80" data-label="Page-Header">Chapter 4 The Kinematics of Rigid Body Motion</div>
+<div data-bbox="292 97 954 154" data-label="Text">
+<p>Since the components of <math>\mathbf{r}'</math> are independent, Eq. (4.29) is correct only if the summation reduces identically to <math>x'_k</math>. The coefficient of <math>x'_j</math> must therefore be 1 for <math>j = k</math> and 0 for <math>j \neq k</math>; in symbols,</p>
+</div>
+<div data-bbox="564 169 953 190" data-label="Equation-Block">
+<math display="block">a_{kl}a'_{ij} = \delta_{kj}. \quad (4.30)</math>
+</div>
+<div data-bbox="292 204 953 259" data-label="Text">
+<p>The left-hand side of Eq. (4.30) is easily recognized as the matrix element for the product <math>\mathbf{A}\mathbf{A}^{-1}</math>, while the right-hand side is the element of the matrix known as the unit matrix 1:</p>
+</div>
+<div data-bbox="538 270 953 329" data-label="Equation-Block">
+<math display="block">\mathbf{1} = \begin{bmatrix} 1 &amp; 0 &amp; 0 \\ 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix}. \quad (4.31)</math>
+</div>
+<div data-bbox="292 343 643 362" data-label="Text">
+<p>Equation (4.30) can therefore be written as</p>
+</div>
+<div data-bbox="571 376 953 395" data-label="Equation-Block">
+<math display="block">\mathbf{A}\mathbf{A}^{-1} = \mathbf{1}, \quad (4.32)</math>
+</div>
+<div data-bbox="292 410 953 469" data-label="Text">
+<p>which indicates the reason for the designation of the inverse matrix by <math>\mathbf{A}^{-1}</math>. The transformation corresponding to <math>\mathbf{1}</math> is known as the <i>identity transformation</i>, producing no change in the coordinate system:</p>
+</div>
+<div data-bbox="585 486 654 502" data-label="Equation-Block">
+<math display="block">\mathbf{x} = \mathbf{1}\mathbf{x}.</math>
+</div>
+<div data-bbox="292 519 904 539" data-label="Text">
+<p>Similarly multiplying any matrix <math>\mathbf{A}</math> by <math>\mathbf{1}</math>, in any order, leaves <math>\mathbf{A}</math> unaffected:</p>
+</div>
+<div data-bbox="558 555 684 572" data-label="Equation-Block">
+<math display="block">\mathbf{1}\mathbf{A} = \mathbf{A}\mathbf{1} = \mathbf{A}.</math>
+</div>
+<div data-bbox="292 589 953 663" data-label="Text">
+<p>By slightly changing the order of the proof of Eq. (4.28), it can be shown that <math>\mathbf{A}</math> and <math>\mathbf{A}^{-1}</math> commute. Instead of substituting <math>x_i</math> in Eq. (4.29) in terms of <math>x'</math>, we could equally as well demand consistency by eliminating <math>x'</math> from the two equations, leading in analogous fashion to</p>
+</div>
+<div data-bbox="564 679 677 700" data-label="Equation-Block">
+<math display="block">a'_{ij}a_{jk} = \delta_{ik}.</math>
+</div>
+<div data-bbox="292 715 530 732" data-label="Text">
+<p>In matrix notation, this reads</p>
+</div>
+<div data-bbox="571 746 953 767" data-label="Equation-Block">
+<math display="block">\mathbf{A}^{-1}\mathbf{A} = \mathbf{1}, \quad (4.33)</math>
+</div>
+<div data-bbox="292 784 522 802" data-label="Text">
+<p>which proves the statement.</p>
+</div>
+<div data-bbox="316 803 611 820" data-label="Text">
+<p>Now let us consider the double sum</p>
+</div>
+<div data-bbox="578 836 661 857" data-label="Equation-Block">
+<math display="block">a_{kl}a_{kl}a'_{ij},</math>
+</div>
+<div data-bbox="292 871 540 888" data-label="Text">
+<p>which can be written either as</p>
+</div>
+<div data-bbox="507 904 734 928" data-label="Equation-Block">
+<math display="block">c_{ll}a'_{ij} \quad \text{with } c_{ll} = a_{kl}a_{kl}</math>
+</div>

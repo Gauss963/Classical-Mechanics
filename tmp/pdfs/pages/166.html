@@ -1,0 +1,38 @@
+<div data-bbox="298 61 713 80" data-label="Page-Header">4.6 Euler's Theorem on the Motion of a Rigid Body</div>
+<div data-bbox="914 61 954 79" data-label="Page-Header">157</div>
+<div data-bbox="292 98 954 154" data-label="Text">
+<p>the matrix. Since equations of the form of (4.49) are of general interest and will be used in Chapter 6, we shall examine Eq. (4.49) and then specialize the discussion to Eq. (4.48).</p>
+</div>
+<div data-bbox="292 154 954 228" data-label="Text">
+<p>The problem of finding vectors that satisfy Eq. (4.49) is therefore called the <i>eigenvalue problem</i> for the given matrix, and Eq. (4.49) itself is referred to as the <i>eigenvalue equation</i>. Correspondingly, the vector solutions are the <i>eigenvectors</i> of <b>A</b>. Euler's theorem can now be restated in the following language:</p>
+</div>
+<div data-bbox="343 238 904 277" data-label="Text">
+<p style="text-align: center;"><i>The real orthogonal matrix specifying the physical motion of a rigid body with one point fixed always has the eigenvalue +1.</i></p>
+</div>
+<div data-bbox="316 287 708 307" data-label="Text">
+<p>The eigenvalue equations (4.49) may be written</p>
+</div>
+<div data-bbox="554 318 953 338" data-label="Equation-Block">
+<math display="block">(\mathbf{A} - \lambda \mathbf{1})\mathbf{R} = \mathbf{0}, \quad (4.50)</math>
+</div>
+<div data-bbox="292 351 471 370" data-label="Text">
+<p>or, in expanded form,</p>
+</div>
+<div data-bbox="486 383 953 457" data-label="Equation-Block">
+<math display="block">\begin{aligned} (a_{11} - \lambda)X + a_{12}Y - a_{13}Z &amp;= 0 \\ a_{21}X + (a_{22} - \lambda)Y - a_{23}Z &amp;= 0 \\ a_{31}X + a_{32}Y + (a_{33} - \lambda)Z &amp;= 0. \end{aligned} \quad (4.51)</math>
+</div>
+<div data-bbox="290 470 954 615" data-label="Text">
+<p>Equations (4.51) comprise a set of three homogeneous simultaneous equations for the components <math>X</math>, <math>Y</math>, <math>Z</math> of the eigenvector <math>\mathbf{R}</math>. As such, they can never furnish definite values for the three components, but only ratios of components. Physically, this corresponds to the circumstance that only the <i>direction</i> of the eigenvector can be fixed; the magnitude remains undetermined. The product of a constant with an eigenvector is also an eigenvector. In any case, being homogeneous, Eqs. (4.51) can have a nontrivial solution only when the determinant of the coefficients vanishes.</p>
+</div>
+<div data-bbox="421 624 953 685" data-label="Equation-Block">
+<math display="block">|\mathbf{A} - \lambda \mathbf{1}| = \begin{vmatrix} a_{11} - \lambda &amp; a_{12} &amp; a_{13} \\ a_{21} &amp; a_{22} - \lambda &amp; a_{23} \\ a_{31} &amp; a_{32} &amp; a_{33} - \lambda \end{vmatrix} = \mathbf{0}. \quad (4.52)</math>
+</div>
+<div data-bbox="290 694 953 768" data-label="Text">
+<p>Equation (4.52) is known as the <i>characteristic</i> or <i>secular</i> equation of the matrix, and the values of <math>\lambda</math> for which the equation is satisfied are the desired eigenvalues. Euler's theorem reduces to the statement that, for the real orthogonal matrices under consideration, the secular equation must have the root <math>\lambda = +1</math>.</p>
+</div>
+<div data-bbox="290 768 953 879" data-label="Text">
+<p>In general, the secular equation will have three roots with three corresponding eigenvectors. For convenience, the notation <math>X_1</math>, <math>X_2</math>, <math>X_3</math> will often be used instead of <math>X</math>, <math>Y</math>, <math>Z</math>. In such a notation, the components of the eigenvectors might be labeled as <math>X_{tk}</math>, the first subscript indicating the particular component, the second denoting which of the three eigenvectors is involved. A typical member of the group of Eqs. (4.51) would then be written (with explicit summation) as</p>
+</div>
+<div data-bbox="533 887 705 926" data-label="Equation-Block">
+<math display="block">\sum_J a_{iJ} X_{jk} = \lambda_k X_{ik}</math>
+</div>

@@ -1,0 +1,50 @@
+<div data-bbox="297 61 710 79" data-label="Page-Header">4.3 Formal Properties of the Transformation Matrix</div>
+<div data-bbox="912 61 953 77" data-label="Page-Header">145</div>
+<div data-bbox="291 98 954 190" data-label="Text">
+<p>which generally do not agree with the matrix elements of <math>\mathbf{C}</math>, Eq. (4.23). Thus, the final coordinate system depends upon the order of application of the operators <math>\mathbf{A}</math> and <math>\mathbf{B}</math>, i.e., whether first <math>\mathbf{A}</math> then <math>\mathbf{B}</math>, or first <math>\mathbf{B}</math> and then <math>\mathbf{A}</math>. However, matrix multiplication is associative; in a product of three or more matrices the order of the <i>multiplications</i> is unimportant:</p>
+</div>
+<div data-bbox="548 206 953 224" data-label="Equation-Block">
+<math display="block">(\mathbf{AB})\mathbf{C} = \mathbf{A}(\mathbf{BC}). \quad (4.25)</math>
+</div>
+<div data-bbox="291 240 953 350" data-label="Text">
+<p>In Eq. (4.19) the juxtaposition of <math>\mathbf{A}</math> and <math>\mathbf{r}</math>, to indicate the operation of <math>\mathbf{A}</math> on the coordinate system (or on the vector), was said to be merely symbolic. But, by extending our concept of matrices, it may also be taken as indicating an actual matrix multiplication. Thus far, the matrices used have been square, i.e., with equal number of rows and columns. However, we may also have one-column matrices, such as <math>\mathbf{x}</math> and <math>\mathbf{x}'</math> defined by</p>
+</div>
+<div data-bbox="482 363 953 422" data-label="Equation-Block">
+<math display="block">\mathbf{x} = \begin{bmatrix} x_1 \\ x_2 \\ x_3 \end{bmatrix}, \quad \mathbf{x}' = \begin{bmatrix} x'_1 \\ x'_2 \\ x'_3 \end{bmatrix}. \quad (4.26)</math>
+</div>
+<div data-bbox="291 436 953 471" data-label="Text">
+<p>The product <math>\mathbf{Ax}</math>, by definition, shall be taken as a one-column matrix, with the elements</p>
+</div>
+<div data-bbox="536 487 706 507" data-label="Equation-Block">
+<math display="block">(\mathbf{Ax})_i = a_{ij}x_j = x'_i.</math>
+</div>
+<div data-bbox="291 521 782 541" data-label="Text">
+<p>Hence, Eq. (4.19) can also be written as the matrix equation</p>
+</div>
+<div data-bbox="582 557 658 574" data-label="Equation-Block">
+<math display="block">\mathbf{x}' = \mathbf{Ax}.</math>
+</div>
+<div data-bbox="291 591 953 645" data-label="Text">
+<p>The <i>addition</i> of two matrices, while not as important a concept as multiplication, is a frequently used operation. The sum <math>\mathbf{A} + \mathbf{B}</math> is a matrix <math>\mathbf{C}</math> whose elements are the sum of the corresponding elements of <math>\mathbf{A}</math> and <math>\mathbf{B}</math>:</p>
+</div>
+<div data-bbox="554 662 687 681" data-label="Equation-Block">
+<math display="block">c_{ij} = a_{ij} + b_{ij}.</math>
+</div>
+<div data-bbox="291 695 953 754" data-label="Text">
+<p>Of greater importance is the transformation inverse to <math>\mathbf{A}</math>, the operation that changes <math>r'</math> back to <math>r</math>. This <i>transformation</i> will be called <math>\mathbf{A}^{-1}</math> and its matrix elements designated by <math>a'_{ij}</math>. We then have the set of equations</p>
+</div>
+<div data-bbox="569 769 953 791" data-label="Equation-Block">
+<math display="block">x_i = a'_{ij}x'_j, \quad (4.27)</math>
+</div>
+<div data-bbox="291 804 542 821" data-label="Text">
+<p>which must be consistent with</p>
+</div>
+<div data-bbox="571 836 953 857" data-label="Equation-Block">
+<math display="block">x'_k = a_{ki}x_i. \quad (4.28)</math>
+</div>
+<div data-bbox="291 871 682 890" data-label="Text">
+<p>Substituting <math>x_i</math> from (4.27), Eq. (4.28) becomes</p>
+</div>
+<div data-bbox="558 903 953 926" data-label="Equation-Block">
+<math display="block">x'_k = a_{ki}a'_{ij}x'_j. \quad (4.29)</math>
+</div>

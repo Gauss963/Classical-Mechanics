@@ -1,0 +1,50 @@
+<div data-bbox="38 61 77 78" data-label="Page-Header">186</div>
+<div data-bbox="291 61 673 80" data-label="Page-Header">Chapter 5 The Rigid Body Equations of Motion</div>
+<div data-bbox="291 98 953 135" data-label="Text">
+<p>If the origin of the second set of axes is considered as a point defined relative to the first, then the time derivative of <math>\mathbf{R}_2</math> relative to the space axes is given by</p>
+</div>
+<div data-bbox="386 147 856 188" data-label="Equation-Block">
+<math display="block">\left( \frac{d\mathbf{R}_2}{dt} \right)_s - \left( \frac{d\mathbf{R}_1}{dt} \right)_s + \left( \frac{d\mathbf{R}}{dt} \right)_s - \left( \frac{d\mathbf{R}_1}{dt} \right)_s + \omega_1 \times \mathbf{R}.</math>
+</div>
+<div data-bbox="291 199 953 311" data-label="Text">
+<p>The last step follows from Eq. (4.86), recalling that the derivatives of <math>\mathbf{R}</math> relative to any rigid body axes must vanish, and with <math>\omega_1</math> as being the angular velocity vector appropriate to the first coordinate system. Alternatively, the origin of the first coordinate system can be considered as fixed in the second system with the position vector <math>-\mathbf{R}</math>. In the same manner, then, the derivative of the position vector <math>\mathbf{R}_1</math> to this origin relative to the fixed-space axes can be written as</p>
+</div>
+<div data-bbox="386 322 856 364" data-label="Equation-Block">
+<math display="block">\left( \frac{d\mathbf{R}_1}{dt} \right)_s = \left( \frac{d\mathbf{R}_2}{dt} \right)_s - \left( \frac{d\mathbf{R}}{dt} \right)_s = \left( \frac{d\mathbf{R}_2}{dt} \right)_s - \omega_2 \times \mathbf{R}.</math>
+</div>
+<div data-bbox="291 375 953 468" data-label="Text">
+<p>A comparison of these two expressions shows <math>(\omega_1 - \omega_2) \times \mathbf{R} = 0</math>. Any difference in the angular velocity vectors at two arbitrary points must lie along the line joining the two points. Assuming the <math>\omega</math> vector field is continuous, the only possible solution for all pairs of points is that the two angular velocity vectors must be equal:</p>
+</div>
+<div data-bbox="572 483 668 500" data-label="Equation-Block">
+<math display="block">\omega_1 - \omega_2.^*</math>
+</div>
+<div data-bbox="291 515 953 553" data-label="Text">
+<p>The angular velocity vector is the same for all coordinate systems fixed in the rigid body.</p>
+</div>
+<div data-bbox="291 553 953 590" data-label="Text">
+<p>When a rigid body moves with one point stationary, the total angular momentum about that point is</p>
+</div>
+<div data-bbox="546 603 953 622" data-label="Equation-Block">
+<math display="block">\mathbf{L} = m_i(\mathbf{r}_i \times \mathbf{v}_i), \quad (5.1)</math>
+</div>
+<div data-bbox="291 637 953 730" data-label="Text">
+<p>(employing the summation convention) where <math>\mathbf{r}_i</math> and <math>\mathbf{v}_i</math> are the radius vector and velocity, respectively, of the <math>i</math>th particle relative to the given point. Since <math>\mathbf{r}_i</math> is a fixed vector relative to the body, the velocity <math>\mathbf{v}_i</math> with respect to the space set of axes arises solely from the rotational motion of the rigid body about the fixed point. From Eq. (4.86), <math>\mathbf{v}_i</math> is then</p>
+</div>
+<div data-bbox="563 744 953 762" data-label="Equation-Block">
+<math display="block">\mathbf{v}_i = \omega \times \mathbf{r}_i. \quad (5.2)</math>
+</div>
+<div data-bbox="291 777 572 796" data-label="Text">
+<p>Hence, Eq. (5.1) can be written as</p>
+</div>
+<div data-bbox="516 810 723 828" data-label="Equation-Block">
+<math display="block">\mathbf{I} = m_i [\mathbf{r}_i \times (\omega \times \mathbf{r}_i)],</math>
+</div>
+<div data-bbox="291 843 603 861" data-label="Text">
+<p>or, expanding the triple cross product,</p>
+</div>
+<div data-bbox="500 873 953 903" data-label="Equation-Block">
+<math display="block">\mathbf{L} = m_i [\omega \mathbf{r}_i^2 - \mathbf{r}_i(\mathbf{r}_i \cdot \omega)]. \quad (5.3)</math>
+</div>
+<div data-bbox="291 914 711 932" data-label="Footnote">
+<p>*See also N. A. Lemos, <i>Am. Jr. Phys.</i>, 68(7) 2000, pp. 668–669.</p>
+</div>

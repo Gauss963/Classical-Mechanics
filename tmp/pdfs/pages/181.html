@@ -1,0 +1,47 @@
+<div data-bbox="38 62 77 79" data-label="Page-Header">172</div>
+<div data-bbox="289 62 682 81" data-label="Page-Header">Chapter 4 The Kinematics of Rigid Body Motion</div>
+<div data-bbox="289 99 956 175" data-label="Text">
+<p>i.e., relative to body axes. The only contribution to <math>(d\mathbf{G})_{\text{space}}</math> is then the effect of the rotation of the body. But since the vector is fixed in the body system, it rotates with it <i>counterclockwise</i>, and the change in the vector as observed in space is that given by Eq. (4.75'), and hence <math>(d\mathbf{G})_{\text{rot}}</math> is given by</p>
+</div>
+<div data-bbox="534 189 703 208" data-label="Equation-Block">
+<math display="block">(d\mathbf{G})_{\text{rot}} = d\mathbf{\Omega} \times \mathbf{G}.</math>
+</div>
+<div data-bbox="289 224 954 259" data-label="Text">
+<p>For an arbitrary vector, the change relative to the space axes is the sum of the two effects:</p>
+</div>
+<div data-bbox="477 277 954 296" data-label="Equation-Block">
+<math display="block">(d\mathbf{G})_{\text{space}} = (d\mathbf{G})_{\text{body}} + d\mathbf{\Omega} \times \mathbf{G}. \quad (4.81)</math>
+</div>
+<div data-bbox="289 311 954 366" data-label="Text">
+<p>The time <i>rate of change</i> of the vector <math>\mathbf{G}</math> as seen by the two observers is then obtained by dividing the terms in Eq. (4.81) by the differential time element <math>dt</math> under consideration;</p>
+</div>
+<div data-bbox="466 379 954 422" data-label="Equation-Block">
+<math display="block">\left(\frac{d\mathbf{G}}{dt}\right)_{\text{space}} = \left(\frac{d\mathbf{G}}{dt}\right)_{\text{body}} + \boldsymbol{\omega} \times \mathbf{G}. \quad (4.82)</math>
+</div>
+<div data-bbox="289 436 954 456" data-label="Text">
+<p>Here <math>\boldsymbol{\omega}</math> is the instantaneous <i>angular velocity</i> of the body defined by the relation*</p>
+</div>
+<div data-bbox="564 472 954 489" data-label="Equation-Block">
+<math display="block">\boldsymbol{\omega} dt = d\mathbf{\Omega}. \quad (4.83)</math>
+</div>
+<div data-bbox="289 505 954 561" data-label="Text">
+<p>The vector <math>\boldsymbol{\omega}</math> lies along the axis of the infinitesimal rotation occurring between <math>t</math> and <math>t + dt</math>, a direction known as the <i>instantaneous axis of rotation</i>. In magnitude, <math>\boldsymbol{\omega}</math> measures the instantaneous rate of rotation of the body.</p>
+</div>
+<div data-bbox="289 561 954 633" data-label="Text">
+<p>A more formal derivation of the basic Eq. (4.82) can be given in terms of the orthogonal matrix of transformation between the space and body coordinates. The component of <math>\mathbf{G}</math> along the <math>i</math>th space axis is related to the components along the body axes:</p>
+</div>
+<div data-bbox="522 648 710 672" data-label="Equation-Block">
+<math display="block">G_i = \tilde{a}_{ij} G'_j = a_{ji} G'_j.</math>
+</div>
+<div data-bbox="289 686 954 740" data-label="Text">
+<p>As the body moves in time, the components <math>G'_j</math> will change as will the elements <math>a_{ij}</math> of the transformation matrix. Hence, the change in <math>G_i</math> in a differential time element <math>dt</math> is</p>
+</div>
+<div data-bbox="504 757 954 779" data-label="Equation-Block">
+<math display="block">dG_i = a_{ji} dG'_j + da_{ji} G'_j. \quad (4.84)</math>
+</div>
+<div data-bbox="289 792 954 902" data-label="Text">
+<p>It is no loss of generality to take the space and body axes as instantaneously coincident at the time <math>t</math>. Components in the two systems will then be the same instantaneously, but differentials will <i>not</i> be the same, since the two systems are moving relative to each other. Thus, <math>G'_j = G_j</math> but <math>a_{ji} dG'_j = dG'_i</math>, the prime emphasizing the differential is measured in the body axis system. The change in the matrix <math>\tilde{\mathbf{A}}</math> in the time <math>dt</math> is thus a change from the unit matrix and therefore</p>
+</div>
+<div data-bbox="289 914 600 931" data-label="Footnote">
+<p>*Note that <math>\boldsymbol{\omega}</math> is <i>not</i> the derivative of any vector.</p>
+</div>

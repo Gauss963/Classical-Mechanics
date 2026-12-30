@@ -1,0 +1,36 @@
+<div data-bbox="41 63 80 80" data-label="Page-Header">170</div>
+<div data-bbox="292 64 685 83" data-label="Page-Header">Chapter 4 The Kinematics of Rigid Body Motion</div>
+<div data-bbox="404 102 832 296" data-label="Image"><img/></div>
+<div data-bbox="289 299 962 419" data-label="Caption">
+<p><b>FIGURE 4.12</b> (a) Transformation from the coordinate system <math>(x, y, z)</math> to a new coordinate system <math>(\mathbf{x}', \mathbf{y}', \mathbf{z}')</math>. By convention, this transformation is considered positive in the clockwise sense. We refer to this as a passive transformation. (b) The rotation of a body through an angle <math>\Phi'</math>. By convention, the rotation is positive in a counterclockwise sense. Before the rotation, the coordinates of points of the body were given by <math>(x, y, z)</math>; after the rotation, they are given by <math>(\mathbf{x}', \mathbf{y}', \mathbf{z}')</math>. This is called an active transformation because the physical body moves.</p>
+</div>
+<div data-bbox="288 453 962 547" data-label="Text">
+<p>been pointed out (cf. Section 2.6). In such applications it is necessary to consider the consequences of rotation of vectors in the usual counterclockwise sense. For reference purposes, a number of rotation formulae given above will be listed here, but for counterclockwise rotation of vectors. <i>All equations and statements from here to the end of this section apply only for such counterclockwise rotations.</i></p>
+</div>
+<div data-bbox="311 546 659 565" data-label="Text">
+<p>The rotation formula, Eq. (4.62), becomes</p>
+</div>
+<div data-bbox="403 577 959 598" data-label="Equation-Block">
+<math display="block">\mathbf{r}' = \mathbf{r} \cos \Phi + \mathbf{n}(\mathbf{n} \cdot \mathbf{r})(1 - \cos \Phi) + (\mathbf{n} \times \mathbf{r}) \sin \Phi, \quad (4.62')</math>
+</div>
+<div data-bbox="288 609 834 630" data-label="Text">
+<p>and the corresponding infinitesimal rotation, Eq. (4.75), appears as</p>
+</div>
+<div data-bbox="429 642 959 662" data-label="Equation-Block">
+<math display="block">d\mathbf{r}' = d\Omega \times \mathbf{r} = (\mathbf{n} \times \mathbf{r})d\Phi = -(\mathbf{r} \times \mathbf{n})d\Phi. \quad (4.75')</math>
+</div>
+<div data-bbox="287 675 909 695" data-label="Text">
+<p>The antisymmetric matrix of the infinitesimal rotation, Eq. (4.69), becomes</p>
+</div>
+<div data-bbox="325 704 959 764" data-label="Equation-Block">
+<math display="block">\boldsymbol{\epsilon} = \begin{bmatrix} 0 &amp; -d\Omega_3 &amp; d\Omega_7 \\ d\Omega_3 &amp; 0 &amp; -d\Omega_1 \\ -d\Omega_2 &amp; d\Omega_1 &amp; 0 \end{bmatrix} = \begin{bmatrix} 0 &amp; -n_3 &amp; n_2 \\ n_3 &amp; 0 &amp; -n_1 \\ -n_2 &amp; n_1 &amp; 0 \end{bmatrix} d\Phi, \quad (4.69')</math>
+</div>
+<div data-bbox="286 775 959 833" data-label="Text">
+<p>where <math>n_i</math> are the components of the unit vector <math>\hat{\mathbf{n}}</math> along the axis of rotation. Letting <math>d\mathbf{r}</math> stand for the infinitesimal change <math>\mathbf{r}' - \mathbf{r}</math>, Eq. (4.66) can then take the form of a matrix differential equation with respect to the rotation angle:</p>
+</div>
+<div data-bbox="558 843 959 879" data-label="Equation-Block">
+<math display="block">\frac{d\mathbf{r}}{d\Phi} = -\mathbf{N}\mathbf{r}. \quad (4.78)</math>
+</div>
+<div data-bbox="285 890 956 928" data-label="Text">
+<p>where <math>\mathbf{N}</math> is the transpose of the matrix on right in Eq. (4.69') with elements <math>N_{ij} = \epsilon_{ijknk}</math>.</p>
+</div>

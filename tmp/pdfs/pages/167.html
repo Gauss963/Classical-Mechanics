@@ -1,0 +1,47 @@
+<div data-bbox="39 61 78 78" data-label="Page-Header">158</div>
+<div data-bbox="293 61 687 80" data-label="Page-Header">Chapter 4 The Kinematics of Rigid Body Motion</div>
+<div data-bbox="293 99 452 117" data-label="Text">
+<p>or, alternatively, as</p>
+</div>
+<div data-bbox="505 130 954 170" data-label="Equation-Block">
+<math display="block">\sum_j a_{ij} X_{jk} = \sum_j X_{ij} \delta_{jk} \lambda_k. \quad (4.53)</math>
+</div>
+<div data-bbox="293 186 954 278" data-label="Text">
+<p>Both sides of Eq. (4.53) then have the form of a matrix product element; the left side as the product of <math>\mathbf{A}</math> with a matrix <math>\mathbf{X}</math> having the elements <math>X_{jk}</math>, the right side as the product of <math>\mathbf{X}</math> with a matrix whose <math>j</math>th element is <math>\delta_{jk} \lambda_k</math>. The last matrix is diagonal, and its diagonal elements are the eigenvalues of <math>\mathbf{A}</math>. We shall therefore designate the matrix by <math>\lambda</math>:</p>
+</div>
+<div data-bbox="523 292 954 352" data-label="Equation-Block">
+<math display="block">\lambda = \begin{bmatrix} \lambda_1 &amp; 0 &amp; 0 \\ 0 &amp; \lambda_2 &amp; 0 \\ 0 &amp; 0 &amp; \lambda_3 \end{bmatrix}. \quad (4.54)</math>
+</div>
+<div data-bbox="293 366 693 386" data-label="Text">
+<p>Equation (4.53) thus implies the matrix equation</p>
+</div>
+<div data-bbox="577 402 667 420" data-label="Equation-Block">
+<math display="block">\mathbf{A}\mathbf{X} = \mathbf{X}\lambda,</math>
+</div>
+<div data-bbox="293 436 595 457" data-label="Text">
+<p>or, multiplying from the left by <math>\mathbf{X}^{-1}</math>,</p>
+</div>
+<div data-bbox="566 473 954 493" data-label="Equation-Block">
+<math display="block">\mathbf{X}^{-1}\mathbf{A}\mathbf{X} = \lambda. \quad (4.55)</math>
+</div>
+<div data-bbox="293 509 954 639" data-label="Text">
+<p>Now, the left side is in the form of a similarity transformation operating on <math>\mathbf{A}</math>. (We have only to denote <math>\mathbf{X}^{-1}</math> by the symbol <math>\mathbf{Y}</math> to reduce it to the form Eq. (4.41).) Thus, Eq. (4.55) provides the following alternative approach to the eigenvalue problem: We seek to diagonalize <math>\mathbf{A}</math> by a similarity transformation. Each column of the matrix used to carry out the similarity transformation consists of the components of an eigenvector. The elements of the diagonalized form of <math>\mathbf{A}</math> are the corresponding eigenvalues.</p>
+</div>
+<div data-bbox="293 639 954 676" data-label="Text">
+<p>Euler's theorem can be proven directly by using the orthogonality property of <math>\tilde{\mathbf{A}}</math>. Consider the expression</p>
+</div>
+<div data-bbox="540 691 706 712" data-label="Equation-Block">
+<math display="block">(\mathbf{A} - \mathbf{1})\tilde{\mathbf{A}} = \mathbf{1} - \tilde{\mathbf{A}}.</math>
+</div>
+<div data-bbox="293 728 954 766" data-label="Text">
+<p>If we take the determinant of the matrices forming both sides (cf. Eq. (4.41')), we can write the equality</p>
+</div>
+<div data-bbox="531 780 954 803" data-label="Equation-Block">
+<math display="block">|\mathbf{A} - \mathbf{1}|\tilde{\mathbf{A}} = |\mathbf{1} - \tilde{\mathbf{A}}|. \quad (4.56)</math>
+</div>
+<div data-bbox="293 819 954 893" data-label="Text">
+<p>To describe the motion of a rigid body, the matrix <math>\mathbf{A}(t)</math> must correspond to a proper rotation; therefore the determinant of <math>\mathbf{A}</math>, and of its transpose, must be <math>+1</math>. Further, since in general the determinant of the transpose of a matrix is the same as that of the matrix, the transpose signs in Eq. (4.56) can be removed:</p>
+</div>
+<div data-bbox="543 910 954 930" data-label="Equation-Block">
+<math display="block">|\mathbf{A} - \mathbf{1}| = |\mathbf{1} - \mathbf{A}|. \quad (4.57)</math>
+</div>

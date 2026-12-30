@@ -1,0 +1,49 @@
+<div data-bbox="42 61 81 78" data-label="Page-Header">160</div>
+<div data-bbox="296 61 689 79" data-label="Page-Header">Chapter 4 The Kinematics of Rigid Body Motion</div>
+<div data-bbox="296 98 880 116" data-label="Text">
+<p>which leads to the conclusion that <i>all eigenvalues have unit magnitude</i>:</p>
+</div>
+<div data-bbox="585 130 957 148" data-label="Equation-Block">
+<math display="block">\lambda\lambda^* = 1. \quad (4.60)</math>
+</div>
+<div data-bbox="296 163 957 217" data-label="Text">
+<p>From these properties it may be concluded that there are three possible distributions of eigenvalues. If all of the eigenvalues are real, then only two situations are possible:</p>
+</div>
+<div data-bbox="321 237 957 350" data-label="List-Group">
+<ol>
+<li>1. All eigenvalues are <math>+1</math>. The transformation matrix is then just <math>\mathbf{1}</math>, a case we may justly call trivial.</li>
+<li>2. One eigenvalue is <math>+1</math> and the other two are both <math>-1</math>. Such a transformation may be characterized as an inversion in two coordinate axes with the third unchanged. Equally it is a rotation through the angle <math>\pi</math> about the direction of the unchanged axis.</li>
+</ol>
+</div>
+<div data-bbox="321 370 938 388" data-label="Text">
+<p>If not all of the eigenvalues are real, there is only one additional possibility:</p>
+</div>
+<div data-bbox="321 407 957 443" data-label="List-Group">
+<ol>
+<li>3. One eigenvalue is <math>+1</math>, and the other two are complex conjugates of each other of the form <math>e^{i\Phi}</math> and <math>e^{-i\Phi}</math>.</li>
+</ol>
+</div>
+<div data-bbox="296 465 957 501" data-label="Text">
+<p>A more complete statement of Euler's theorem thus is that any nontrivial real orthogonal matrix has one, <i>and only one</i>, eigenvalue <math>+1</math>.</p>
+</div>
+<div data-bbox="296 501 957 629" data-label="Text">
+<p>The direction cosines of the axis of rotation can then be obtained by setting <math>\lambda = 1</math> in the eigenvalue equations (4.51) and solving for <math>X</math>, <math>Y</math>, and <math>Z</math>.* The angle of rotation can likewise be obtained without difficulty. By means of some similarity transformation, it is always possible to transform the matrix <math>\mathbf{A}</math> to a system of coordinates where the <math>z</math> axis lies along the axis of rotation. In such a system of coordinates, <math>\mathbf{A}'</math> represents a rotation about the <math>z</math> axis through an angle <math>\Phi</math>, and therefore has the form</p>
+</div>
+<div data-bbox="493 640 756 699" data-label="Equation-Block">
+<math display="block">\mathbf{A}' = \begin{bmatrix} \cos \Phi &amp; \sin \Phi &amp; 0 \\ -\sin \Phi &amp; \cos \Phi &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{bmatrix}.</math>
+</div>
+<div data-bbox="321 712 526 730" data-label="Text">
+<p>The trace of <math>\mathbf{A}'</math> is simply</p>
+</div>
+<div data-bbox="573 744 678 760" data-label="Equation-Block">
+<math display="block">1 + 2 \cos \Phi.</math>
+</div>
+<div data-bbox="296 775 957 812" data-label="Text">
+<p>Since the trace is always invariant under a similarity transformation, the trace of <math>\mathbf{A}</math> with respect to any initial coordinate system must have the same form,</p>
+</div>
+<div data-bbox="518 825 957 843" data-label="Equation-Block">
+<math display="block">\text{Tr}\mathbf{A} = a_{11} = 1 + 2 \cos \Phi, \quad (4.61)</math>
+</div>
+<div data-bbox="296 853 957 930" data-label="Footnote">
+<p>*If there are multiple roots to the secular equation, then the corresponding eigenvectors cannot be found as simply (cf Sections 5.4 and 6.2). Indeed, it is not always possible to completely diagonalize a general matrix if the eigenvalues are not all distinct. These exceptions are of no importance for the present considerations. As Euler's theorem shows that for all nontrivial orthogonal matrices <math>+1</math> is a single root.</p>
+</div>

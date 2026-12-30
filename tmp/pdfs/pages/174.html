@@ -1,0 +1,50 @@
+<div data-bbox="297 63 520 80" data-label="Page-Header">4.8 Infinitesimal Rotations</div>
+<div data-bbox="918 63 960 80" data-label="Page-Header">165</div>
+<div data-bbox="290 101 962 156" data-label="Text">
+<p>Equation (4.66) states that the typical form for the matrix of an infinitesimal transformation is <math>\mathbf{1} + \boldsymbol{\epsilon}</math>; i.e., it is almost the identity transformation, differing at most by an infinitesimal operator.</p>
+</div>
+<div data-bbox="290 157 962 212" data-label="Text">
+<p>It can now be seen that the sequence of operations is unimportant for infinitesimal transformations; in other words, they <i>commute</i>. If <math>\mathbf{1} + \boldsymbol{\epsilon}_1</math> and <math>\mathbf{1} + \boldsymbol{\epsilon}_2</math> are two infinitesimal transformations, then one of the possible products is</p>
+</div>
+<div data-bbox="439 225 960 273" data-label="Equation-Block">
+<math display="block">\begin{aligned} (\mathbf{1} + \boldsymbol{\epsilon}_1)(\mathbf{1} + \boldsymbol{\epsilon}_2) &amp;= \mathbf{1}^2 + \boldsymbol{\epsilon}_1\mathbf{1} + \mathbf{1}\boldsymbol{\epsilon}_2 + \boldsymbol{\epsilon}_1\boldsymbol{\epsilon}_2 \\ &amp;= \mathbf{1} + \boldsymbol{\epsilon}_1 + \boldsymbol{\epsilon}_2, \end{aligned} \quad (4.67)</math>
+</div>
+<div data-bbox="290 288 962 381" data-label="Text">
+<p>neglecting higher-order infinitesimals. The product in reverse order merely interchanges <math>\boldsymbol{\epsilon}_1</math> and <math>\boldsymbol{\epsilon}_2</math>; this has no effect on the result, as matrix addition is always commutative. The commutative property of infinitesimal transformations overcomes the objection to their representation by vectors. For example, the rotation matrix (4.46) for infinitesimal Euler rotation angles is given by</p>
+</div>
+<div data-bbox="444 393 799 452" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \begin{bmatrix} 1 &amp; (d\phi + d\psi) &amp; 0 \\ -(d\phi + d\psi) &amp; 1 &amp; d\theta \\ 0 &amp; -d\theta &amp; 1 \end{bmatrix}</math>
+</div>
+<div data-bbox="290 465 327 481" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="504 498 734 516" data-label="Equation-Block">
+<math display="block">d\Omega = i d\theta + \mathbf{k}(d\phi + d\psi),</math>
+</div>
+<div data-bbox="290 532 890 551" data-label="Text">
+<p>where <math>i</math> and <math>\mathbf{k}</math> are the unit vectors in the <math>x</math>- and <math>z</math>-directions, respectively.</p>
+</div>
+<div data-bbox="290 551 962 587" data-label="Text">
+<p>The inverse matrix for an infinitesimal transformation is readily obtained. If <math>\mathbf{A} = \mathbf{1} + \boldsymbol{\epsilon}</math> is the matrix of the transformation, then the inverse is</p>
+</div>
+<div data-bbox="560 600 960 619" data-label="Equation-Block">
+<math display="block">\mathbf{A}^{-1} = \mathbf{I} - \boldsymbol{\epsilon}. \quad (4.68)</math>
+</div>
+<div data-bbox="290 633 814 654" data-label="Text">
+<p>As proof, note that the product <math>\mathbf{A}\mathbf{A}^{-1}</math> reduces to the unit matrix,</p>
+</div>
+<div data-bbox="495 667 744 687" data-label="Equation-Block">
+<math display="block">\mathbf{A}\mathbf{A}^{-1} = (\mathbf{1} + \boldsymbol{\epsilon})(\mathbf{1} - \boldsymbol{\epsilon}) = \mathbf{1},</math>
+</div>
+<div data-bbox="290 703 962 758" data-label="Text">
+<p>in agreement with the definition for the inverse matrix, Eq (4.32). Further, the orthogonality of <math>\mathbf{A}</math> implies that <math>\tilde{\mathbf{A}} \equiv (\mathbf{1} + \tilde{\boldsymbol{\epsilon}})</math> must be equal to <math>\mathbf{A}^{-1}</math> as given by Eq. (4.68). Hence, the infinitesimal matrix is antisymmetric* (cf. Eq. (4.39)):</p>
+</div>
+<div data-bbox="582 773 657 790" data-label="Equation-Block">
+<math display="block">\tilde{\boldsymbol{\epsilon}} = -\boldsymbol{\epsilon}.</math>
+</div>
+<div data-bbox="290 807 962 843" data-label="Text">
+<p>Since the diagonal elements of an antisymmetric matrix are necessarily zero, there can be only three distinct elements in any <math>3 \times 3</math> antisymmetric matrix. Hence,</p>
+</div>
+<div data-bbox="290 853 962 932" data-label="Footnote">
+<p>*In this section we have assumed implicitly that an infinitesimal orthogonal transformation corresponds to a rotation. In a sense this assumption is obvious; an "infinitesimal inversion" is a contradiction in terms. Formally, the statement follows from the antisymmetry of <math>\boldsymbol{\epsilon}</math>. All the diagonal elements of <math>\mathbf{1} + \boldsymbol{\epsilon}</math> are then unity, and to first order in small quantities, the determinant of the transformation is always <math>+1</math>, which is the mark of a proper rotation.</p>
+</div>

@@ -1,0 +1,47 @@
+<div data-bbox="41 63 80 80" data-label="Page-Header">190</div>
+<div data-bbox="293 63 676 83" data-label="Page-Header">Chapter 5 The Rigid Body Equations of Motion</div>
+<div data-bbox="293 103 317 118" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="554 140 962 162" data-label="Equation-Block">
+<math display="block">T'_{ij} = a_{ik} T_{kl} a_{jl}. \quad (5.13)</math>
+</div>
+<div data-bbox="291 179 964 327" data-label="Text">
+<p>Comparison with Eq. (5.11) thus shows that the matrix components transform identically, under an orthogonal transformation, with the components of a tensor of the second rank. All the terminology and operations of matrix algebra, such as “transpose” and “antisymmetrical” can be applied to tensors without change. The equivalence between the tensor and the matrix is not restricted to tensors of the second rank. For example, we already know that the components of a vector, which is a tensor of the first rank, form a column or row matrix and vector manipulation may be treated completely in terms of these associated matrices.</p>
+</div>
+<div data-bbox="291 326 962 364" data-label="Text">
+<p>Two vectors can be used to construct a second-rank tensor, <math>\mathbf{T}</math>. Let <math>\mathbf{A}</math> and <math>\mathbf{B}</math> be vectors with components <math>A_i</math> and <math>B_i</math> and construct the tensor <math>\mathbf{T}</math>, by</p>
+</div>
+<div data-bbox="565 385 962 403" data-label="Equation-Block">
+<math display="block">\mathbf{T}_{ij} = A_i B_j. \quad (5.14)</math>
+</div>
+<div data-bbox="291 422 741 441" data-label="Text">
+<p>For example, if <math>\mathbf{A}</math> and <math>\mathbf{B}</math> are two-dimensional vectors,*</p>
+</div>
+<div data-bbox="454 459 787 500" data-label="Equation-Block">
+<math display="block">\mathbf{T} = \begin{pmatrix} T_{xx} &amp; T_{xy} \\ T_{yx} &amp; T_{yy} \end{pmatrix} = \begin{pmatrix} A_x B_x &amp; A_x B_y \\ A_y B_x &amp; A_y B_y \end{pmatrix}.</math>
+</div>
+<div data-bbox="291 516 960 555" data-label="Text">
+<p>Since each individual vector transforms as a vector under a Cartesian transformation, each component of <math>\mathbf{T}</math> will transform as required by Eq. (5.10). For example,</p>
+</div>
+<div data-bbox="354 572 887 620" data-label="Equation-Block">
+<math display="block">\mathbf{T}'_{xy} = \sum_{i=1}^3 \sum_{j=1}^3 a_{xi} a_{yj} T_{ij} = a_{xi} a_{yj} A_i B_j = a_{ai} A_i a_{yj} B_j = A'_x B'_y,</math>
+</div>
+<div data-bbox="289 641 420 658" data-label="Text">
+<p>so <math>\mathbf{T}</math> is a tensor.</p>
+</div>
+<div data-bbox="289 659 960 697" data-label="Text">
+<p>The types of operations performed with vectors can be combined with tensors in an obvious way. There is a unit tensor, <math>\mathbf{1}</math>, whose components are</p>
+</div>
+<div data-bbox="578 718 960 736" data-label="Equation-Block">
+<math display="block">\mathbf{1}_{ij} = \delta_{ij} \quad (5.15)</math>
+</div>
+<div data-bbox="289 754 960 810" data-label="Text">
+<p>where <math>\delta_{ij}</math> is the delta function (also called the Kronecker delta), <math>\delta_{ij} = 1</math> if <math>i = j</math>, and zero otherwise. The dot product on the right of a tensor <math>\mathbf{T}</math> with a vector <math>\mathbf{C}</math> is defined as the vector <math>\mathbf{D}</math> by</p>
+</div>
+<div data-bbox="408 829 827 878" data-label="Equation-Block">
+<math display="block">\mathbf{D} = \mathbf{T} \cdot \mathbf{C} \quad \text{where } D_i = \sum_{j=1}^3 T_{ij} C_j = T_{ij} C_j,</math>
+</div>
+<div data-bbox="289 899 960 932" data-label="Footnote">
+<p>*To distinguish between matrices which are transformations and tensors which are physical quantities we use [ ] for matrices and ( ) for tensors.</p>
+</div>

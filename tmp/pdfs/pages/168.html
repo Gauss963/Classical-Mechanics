@@ -1,0 +1,41 @@
+<div data-bbox="289 61 706 80" data-label="Page-Header">4.6 Euler's Theorem on the Motion of a Rigid Body</div>
+<div data-bbox="906 61 947 78" data-label="Page-Header">159</div>
+<div data-bbox="283 98 947 154" data-label="Text">
+<p>Equation (4.57) says that the determinant of a particular matrix is the same as the determinant of the negative of the matrix. Suppose <math>\mathbf{B}</math> is some <math>n \times n</math> matrix. Then it is a well-known property of determinants that</p>
+</div>
+<div data-bbox="534 174 696 192" data-label="Equation-Block">
+<math display="block">| - \mathbf{B} | = (-1)^n | \mathbf{B} |.</math>
+</div>
+<div data-bbox="283 213 947 251" data-label="Text">
+<p>Since we are working in a three-dimensional space (<math>n = 3</math>), it is clear that Eq. (4.57) can hold for any arbitrary proper rotation only if</p>
+</div>
+<div data-bbox="561 270 947 289" data-label="Equation-Block">
+<math display="block">| \mathbf{A} - \mathbf{1} | = 0. \quad (4.58)</math>
+</div>
+<div data-bbox="283 310 947 364" data-label="Text">
+<p>Comparing Eq. (4.58) with the secular equation (4.52), we can see that one of the eigenvalues satisfying Eq. (4.52) must always be <math>\lambda = +1</math>, which is the desired result of Euler's theorem.</p>
+</div>
+<div data-bbox="283 365 947 476" data-label="Text">
+<p>Note how the proof of Euler's theorem emphasizes the importance of the number of dimensions in the space considered. In spaces with an even number of dimensions, Eq. (4.57) is an identity for all matrices and Euler's theorem doesn't hold. Thus, for two dimensions there is no vector <i>in the space</i> that is left unaltered by a rotation—the axis of rotation is perpendicular to the plane and therefore out of the space.</p>
+</div>
+<div data-bbox="283 477 947 551" data-label="Text">
+<p>It is now a simple matter to determine the properties of the other eigenvalues in three dimensions. Designate the <math>+1</math> eigenvalue as <math>\lambda_3</math>. The determinant of any matrix is unaffected by a similarity transformation (cf. Section 4.3). Hence, by Eqs. (4.54) and (4.55) and the properties of <math>\mathbf{A}</math> as a proper rotation,</p>
+</div>
+<div data-bbox="503 571 947 590" data-label="Equation-Block">
+<math display="block">| \mathbf{A} | = \lambda_1 \lambda_2 \lambda_3 = \lambda_1 \lambda_2 = 1. \quad (4.59)</math>
+</div>
+<div data-bbox="283 608 947 646" data-label="Text">
+<p>Further, since <math>\mathbf{A}</math> is a real matrix, then if <math>\lambda</math> is a solution of the secular equation (4.52), the complex conjugate <math>\lambda^*</math> must also be a solution.</p>
+</div>
+<div data-bbox="283 646 947 793" data-label="Text">
+<p>If a given eigenvalue <math>\lambda_i</math> is complex, then the corresponding eigenvector, <math>\mathbf{R}_i</math>, that satisfies Eq. (4.59) will in general also be complex. We have not previously dealt with the properties of complex vectors under (real) orthogonal transformations, and these are some modifications to previous definitions. The square of the length or magnitude of a complex vector <math>\mathbf{R}</math> is <math>\mathbf{R} \cdot \mathbf{R}^*</math>, or in matrix notation <math>\tilde{\mathbf{R}} \mathbf{R}^*</math>, where the transpose sign on the left-hand vector indicates it is represented by a row matrix. Under a real orthogonal transformation, the square of the magnitude is invariant</p>
+</div>
+<div data-bbox="463 811 769 832" data-label="Equation-Block">
+<math display="block">\tilde{\mathbf{R}}' \mathbf{R}'^* = (\tilde{\mathbf{A}} \tilde{\mathbf{R}}) \mathbf{A} \mathbf{R}^* = \tilde{\mathbf{R}} \tilde{\mathbf{A}} \mathbf{R}^* = \tilde{\mathbf{R}} \tilde{\mathbf{R}}^*.</math>
+</div>
+<div data-bbox="283 853 947 890" data-label="Text">
+<p>Suppose now that <math>\mathbf{R}</math> is a complex eigenvector corresponding to a complex eigenvalue <math>\lambda</math>. Hence, by Eq. (4.49), we have</p>
+</div>
+<div data-bbox="542 907 688 928" data-label="Equation-Block">
+<math display="block">\tilde{\mathbf{R}}' \mathbf{R}'^* = \lambda \lambda^* \tilde{\mathbf{R}} \mathbf{R}^*,</math>
+</div>

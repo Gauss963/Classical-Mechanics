@@ -1,0 +1,41 @@
+<div data-bbox="41 63 80 80" data-label="Page-Header">166</div>
+<div data-bbox="293 63 687 82" data-label="Page-Header">Chapter 4 The Kinematics of Rigid Body Motion</div>
+<div data-bbox="293 101 723 119" data-label="Text">
+<p>there is no loss of generality in writing <math>\epsilon</math> in the form</p>
+</div>
+<div data-bbox="478 135 963 193" data-label="Equation-Block">
+<math display="block">\epsilon = \begin{bmatrix} 0 &amp; d\Omega_3 &amp; -d\Omega_2 \\ -d\Omega_3 &amp; 0 &amp; d\Omega_1 \\ d\Omega_2 &amp; -d\Omega_1 &amp; 0 \end{bmatrix} \quad (4.69)</math>
+</div>
+<div data-bbox="293 208 963 300" data-label="Text">
+<p>The three quantities <math>d\Omega_1</math>, <math>d\Omega_2</math>, <math>d\Omega_3</math> are clearly to be identified with the three independent parameters specifying the rotation. We will now show that these three quantities also form the components of a particular kind of vector. By Eq. (4.66) the <i>change</i> in the components of a vector under the infinitesimal transformation of the coordinate system can be expressed by the matrix equation</p>
+</div>
+<div data-bbox="541 316 963 336" data-label="Equation-Block">
+<math display="block">\mathbf{r}' - \mathbf{r} \equiv d\mathbf{r}' = \epsilon\mathbf{r}, \quad (4.70)</math>
+</div>
+<div data-bbox="293 353 767 373" data-label="Text">
+<p>which in expanded form, with <math>\epsilon</math> given by (4.69), becomes</p>
+</div>
+<div data-bbox="516 390 963 463" data-label="Equation-Block">
+<math display="block">\begin{aligned} dx_1 &amp;= x_2 d\Omega_3 - x_3 d\Omega_2 \\ dx_2 &amp;= x_3 d\Omega_1 - x_1 d\Omega_3 \\ dx_3 &amp;= x_1 d\Omega_2 - x_2 d\Omega_1. \end{aligned} \quad (4.71)</math>
+</div>
+<div data-bbox="293 480 963 553" data-label="Text">
+<p>The right-hand side of each of Eqs. (4.71) is in the form of a component of the cross product of two vectors, namely, the cross product of <math>\mathbf{r}</math> with a vector <math>d\Omega</math> having components* <math>d\Omega_1</math>, <math>d\Omega_2</math>, <math>d\Omega_3</math>. We can therefore write Eq. (4.71) equivalently as</p>
+</div>
+<div data-bbox="560 572 963 590" data-label="Equation-Block">
+<math display="block">d\mathbf{r} = \mathbf{r} \times d\Omega. \quad (4.72)</math>
+</div>
+<div data-bbox="293 606 963 644" data-label="Text">
+<p>The vector <math>\mathbf{r}</math> transforms under an orthogonal matrix <math>\mathbf{B}</math> according to the relations (cf. Eq. (4.20))</p>
+</div>
+<div data-bbox="570 660 963 681" data-label="Equation-Block">
+<math display="block">x'_i = b_{ij}x_j. \quad (4.73)</math>
+</div>
+<div data-bbox="293 697 963 807" data-label="Text">
+<p>If <math>d\Omega</math> is to be a vector in the same sense as <math>\mathbf{r}</math>, it must transform under <math>\mathbf{B}</math> in the same way. As we shall see, <math>d\Omega</math> passes most of this test for a vector, although in one respect it fails to make the grade. One way of examining the transformation properties of <math>d\Omega</math> is to find how the matrix <math>\epsilon</math> transforms under a coordinate transformation. As was shown in Section 4.3, the transformed matrix <math>\epsilon'</math> is obtained by a similarity transformation:</p>
+</div>
+<div data-bbox="565 821 676 841" data-label="Equation-Block">
+<math display="block">\epsilon' = \mathbf{B}\epsilon\mathbf{B}^{-1}.</math>
+</div>
+<div data-bbox="293 854 963 932" data-label="Footnote">
+<p>*It cannot be emphasized too strongly that <math>d\Omega</math> is <i>not</i> the differential of a vector. The combination <math>d\Omega</math> stands for a differential vector, that is, a vector of differential magnitude. Unfortunately, notational convention results in having the vector characteristic applied only to <math>\Omega</math>, but it should be clear to the reader there is no vector of which <math>d\Omega</math> represents a differential. As we have seen, a finite rotation <i>cannot</i> be represented by a single vector</p>
+</div>
