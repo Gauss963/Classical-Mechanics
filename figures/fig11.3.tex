@@ -1,0 +1,38 @@
+\begin{tikzpicture}[font=\small,scale=.98]
+\draw (-2,1.8)--(-2,-1.5) (-2.15,-1.2)--(1.8,-1.2) node[below]{$x$};
+\begin{scope}[shift={(-.5,.4)}]
+\draw[curve,mid arrow=.25,mid arrow=.82] (0:1) arc (0:-360:1);
+\draw[Field,thick] plot[smooth,domain=0:1,samples=125]
+ ({(.03+.97*\x^2)*cos(720-698*\x)},{(.03+.97*\x^2)*sin(720-698*\x)});
+\draw[Spin,thick] plot[smooth,domain=0:1,samples=80]
+ ({(1+.5*(1-\x)^2)*cos(153-260*\x)},{(1+.5*(1-\x)^2)*sin(153-260*\x)});
+\node[Spin] at (1.35,1.44){$x^2>1$};
+\node[Field,inner sep=1pt,fill=white] at (0,.58){$x^2<1$};
+\end{scope}
+\begin{scope}[shift={(5.05,0)}]
+\draw (-2.15,0)--(2.1,0) node[below]{$x$} (0,-2.45)--(0,2.48) node[left]{$\dot x$};
+\draw[curve,mid arrow=.21,mid arrow=.78] (1.45,0)
+ ..controls (1.43,-.65) and (.65,-.26)..(-.27,-1.39)
+ ..controls (-1.01,-2.28) and (-1.45,-.81)..(-1.45,0)
+ ..controls (-1.43,.65) and (-.65,.26)..(.27,1.39)
+ ..controls (1.01,2.28) and (1.45,.81)..cycle;
+\draw[Spin,mid arrow=.22,thick] (-1.6,2.47)..controls (-1.42,.56) and (-.64,1.41)..(.26,1.92)
+ ..controls (1.4,2.57) and (2.15,-.38)..(1.23,-.35);
+\draw[Spin,mid arrow=.18,thick] (1.6,-2.47)..controls (1.42,-.56) and (.64,-1.41)..(-.26,-1.92)
+ ..controls (-1.4,-2.57) and (-2.15,.38)..(-1.23,.35);
+\draw[Field,thick,mid arrow=.19] (-.32,-.34)..controls (-1.53,-1.23) and (-.53,.92)..(.34,.53)
+ ..controls (1.58,-.04) and (-.17,-1.73)..(-.65,-1.45)
+ ..controls (-1.28,-1.13) and (-1.71,.28)..(-1.12,.43);
+\node[Spin] at (1.82,2.15){$x^2>1$};
+\node[Field] at (.62,.84){$x^2<1$};
+\end{scope}
+\begin{scope}[shift={(8.19,0)}]
+\draw (0,-1.35) rectangle (3.84,1.35) (0,0) node[left]{$x$}--(3.84,0);
+\node at (1.83,-1.65){time};
+\draw[curve] (0,-.87) ..controls (.4,-.6) and (.42,-.42)..(.48,.56)
+ \foreach \i in {1,...,7}{
+ ..controls ({.48*\i+.16},.5) and ({.48*\i+.21},.24)..({.48*\i+.24},-.56)
+ ..controls ({.48*\i+.4},-.5) and ({.48*\i+.44},-.24)..({.48*\i+.48},.56)};
+\end{scope}
+\foreach \x/\a in {0/a,5.05/b,10.02/c} \node at (\x,-2.85){(\a)};
+\end{tikzpicture}
