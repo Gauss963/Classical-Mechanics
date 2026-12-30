@@ -217,8 +217,8 @@
 \hypersetup{pageanchor=true}
 \input{publication}
 \setcounter{page}{5}
-\makeatletter\renewcommand*\@mkboth[2]{\markboth{Contents}{Contents}}\makeatother
-\tableofcontents
+\begingroup\makeatletter\renewcommand*\@mkboth[2]{\markboth{Contents}{Contents}}\makeatother
+\tableofcontents\clearpage\endgroup
 \input{preface}
 \clearpage
 \ifodd\value{page}\else\thispagestyle{empty}\null\clearpage\fi
@@ -231,7 +231,7 @@
 \input{chapter4}
 \input{chapter5}
 \input{chapter6}
-% \input{chapter7}
+\input{chapter7}
 % \input{chapter8}
 % \input{chapter9}
 % \input{chapter10}

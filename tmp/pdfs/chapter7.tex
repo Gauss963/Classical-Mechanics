@@ -426,3 +426,1162 @@ and
 u_\alpha v_\beta g^{\alpha\beta} = (a)(c)(1) + (b)(d)(-1) = ac - bd.
 \end{equation*}
 It may help to consider the relationship between a vector and a 1-form from a more general point of view using the Minkowski two-dimensional space as an
+% Source PDF 301
+\origpage{292}%
+example. A vector $V$ in two-dimensional space with basis vectors $e_1$ and $e_2$ can be written as
+\begin{equation*}
+V = V^1 e_1 + V^2 e_2
+\end{equation*}
+In general, it is not necessary that any of the basis vectors be normalized ($e_1 \cdot e_1 \neq 1$, $e_2 \cdot e_2 \neq 1$) or that they be orthogonal ($e_1 \cdot e_2 \neq 0$). This means that the magnitude of the scalar product is not conveniently obtained from a simple sum of squares
+\begin{equation*}
+\begin{aligned} V \cdot V &= \sum_{i,j=1}^2 V^i V^j = (V^1)^2 e_1 \cdot e_1 + V^1 V^2 (e_1 \cdot e_2 + e_2 \cdot e_1) + (V^2)^2 e_2 \cdot e_2 \\ &\neq \sum_{i=1}^2 V^i V^i, \end{aligned}
+\end{equation*}
+and it does not have the value $\sqrt{(V^1)^2 + (V^2)^2}$. One way to obtain the magnitude of the vector is to define the \textbf{dual space} with basis vectors $\omega^1$ and $\omega^2$ (cf.~Eq.~\er{7.43}), which have the properties
+\begin{equation*}
+e_1 \cdot \omega^1 = \omega^1 \cdot e_1 = e_2 \cdot \omega^2 = \omega^2 \cdot e_2 = 1
+\end{equation*}
+and
+\begin{equation*}
+e_1 \cdot \omega^2 = \omega^2 \cdot e_1 = e_2 \cdot \omega^1 = \omega^1 \cdot e_2 = 0.
+\end{equation*}
+We say that the vector basis, $e_i$, is orthonormal to the 1-form basis $\omega^i$. The 1-form, $v$, corresponding to the vector $V$ may be written as
+\begin{equation*}
+v = v_1 \omega^1 + v_2 \omega^2.
+\end{equation*}
+This vector has a (magnitude)\textsuperscript{2} of
+\begin{equation*}
+(\text{magnitude})^2 = v \cdot V = V \cdot v = V^1 v_1 + V^2 v_2.
+\end{equation*}
+When we want to require an object to be expressed in terms of its coordinate basis vectors we will write with a Roman letter (e.g., $u$) and use Greek letters when it is to be expressed in terms of the basis 1-forms (e.g., $\eta$). This same approach provides the scalar product of two vectors $V$ and $U$ in terms of their associated 1-forms $v$ and $u$ as
+\begin{equation*}
+\text{scalar product} = V \cdot u = v \cdot U = u \cdot V = U \cdot v = V^1 u_1 + V^2 u_2 = v_1 U^1 + v_2 U^2.
+\end{equation*}
+These results are easily generalized to more dimensions, to spaces that have an indefinite metric, and even to more general spaces, such as those discussed in Section~\sr{7.11}. For example, in a four-dimensional Minkowski space, the 1-form, $v$, associated with the vector $V$, is $v_0 = V^0$, $v_1 = -V^1$, $v_2 = -V^2$, $v_3 = -V^3$, so the squared length of the vector $V$ is
+\begin{equation*}
+V^0 v_0 + V^1 v_1 + V^2 v_2 + V^3 v_3 = V^0 V^0 - V^1 V^1 - V^2 V^2 - V^3 V^3.
+\end{equation*}
+% Source PDF 302
+\origpage{293}%
+The Lorentz transformations can be expressed in terms of the basis vectors. If we let $x^0, x^1, x^2, x^3$ be the coordinates in a frame $S$ and $x^{\alpha'} = x^{\alpha'}(x^0, x^1, x^2, x^3)$ be the transformed coordinates in the frame $S'$, then the Lorentz transformation can be written as
+\begin{equation}
+x^{\alpha'} = \vect{L}^{\alpha'} {}_{\beta} x^{\beta} \quad \text{and} \quad x^{\alpha} = \vect{L}^{\alpha} {}_{\beta'} x^{\beta'}, \eqn{7.50}
+\end{equation}
+where $\vect{L}^{\alpha} {}_{\beta'}$ is the inverse transformation of $\vect{L}^{\alpha'} {}_{\beta}$. The basis vectors transform as
+\begin{equation}
+\vect{e}_{\alpha'} = \vect{L}^{\beta} {}_{\alpha'} \vect{e}_{\beta} \quad \text{and} \quad \vect{e}_{\alpha} = \vect{L}^{\beta'} {}_{\alpha} \vect{e}_{\beta'}. \eqn{7.51}
+\end{equation}
+Any vector transforms as $v = v^{\alpha} \vect{e}_{\alpha} = v^{\beta'} \vect{e}_{\beta'}$, so $\langle \eta, v \rangle = \eta_{\alpha} v^{\alpha} = \eta_{\alpha'} v^{\alpha'}$. This means that 1-forms transform as $\eta = \eta_{\alpha} \omega^{\alpha} = \eta_{\alpha'} \omega^{\alpha'}$, and it follows that
+\begin{equation}
+\omega^{\alpha'} = \vect{L}^{\alpha'} {}_{\beta} \omega^{\beta} \quad \text{and} \quad \omega^{\alpha} = \vect{L}^{\alpha} {}_{\beta'} \omega^{\beta'}, \eqn{7.52}
+\end{equation}
+so
+\begin{equation}
+v^{\alpha'} = \vect{L}^{\alpha'} {}_{\beta} v^{\beta} \quad \text{and} \quad v^{\alpha} = \vect{L}^{\alpha} {}_{\beta'} v^{\beta'}, \eqn{7.53}
+\end{equation}
+and
+\begin{equation}
+\eta_{\alpha'} = \vect{L}^{\beta} {}_{\alpha'} \eta_{\beta} \quad \text{and} \quad \eta_{\alpha} = \vect{L}^{\beta'} {}_{\alpha} \eta_{\beta'}. \eqn{7.54}
+\end{equation}
+To convert vectors, sum on the second (lowered) index of the transformation matrix. To convert 1-forms, sum on the first (raised) index. In tensor notation, vectors are columns. while 1-forms are rows.
+
+Scalars, vectors and 1-forms are simple examples of geometric objects called \emph{tensors}. A tensor is a functional into which we insert $p$ vectors and $n$ 1-forms to produce a mapping onto a scalar. We describe a tensor by saying that it has a rank given by the numbers $n$ and $p$, where $n$ is the number of 1-forms insertions possible and $p$ is the number of possible vector insertions. A tensor, $Q$, with $n$ 1-form slots and $p$ vector slots is written as $Q$ of rank $\binom{n}{p}$. A tensor $H$ of rank $\binom{n}{p}$ is a functional into which we can insert $n$ 1-forms $\sigma, \lambda, \dots, \beta$ and $p$ vectors $u, v, \dots, w$ to produce a scalar. For example, the energy momentum vector $(\vect{E}/c, \vect{p})$ is a tensor of rank $\binom{1}{0}$, since contracting it with a 1-form produces a scalar. An example of an ordinary second-rank tensor is the quadrupole tensor of rank $\binom{2}{0}$.
+
+Although the components of 1-forms are written with their indices down, the number of 1-form slots is written as the upper of the two numbers used to give the rank of a tensor. This is because in component notation the object generated will have that number of indices to be contracted with 1-forms. For example, if $S$ is a tensor of rank $\binom{2}{1}$,
+\begin{equation}
+S(\sigma_{\alpha} \omega^{\alpha}, \lambda_{\beta} \omega^{\beta}, v^{\gamma} e_{\gamma}) = \sigma_{\alpha} \lambda_{\beta} v^{\gamma} S(\omega^{\alpha}, \omega^{\beta}, e_{\gamma}) = S^{\alpha\beta} {}_{\gamma} \sigma_{\alpha} \lambda_{\beta} v^{\gamma}, \eqn{7.55}
+\end{equation}
+% Source PDF 303
+\origpage{294}%
+where the $S^{\alpha\beta}_\gamma$ are called the components of the tensor $S$ in the chosen coordinate frame. The output of $S$ is a scalar (see Eq.~\er{7.55}), so if we repeat this calculation in another Lorentz frame, we obtain the transformation law for the tensor components under a coordinate transformation,
+\begin{equation}
+S^{\alpha'\beta'}_{\gamma'} = S^{\alpha\beta}_\gamma L^{\alpha'}_\alpha L^{\beta'}_\beta L^\gamma_{\gamma'}. \eqn{7.56}
+\end{equation}
+The metric tensor can be used to convert indices from vector to 1-form or 1-form to vector; for example,
+\begin{equation}
+S^\alpha_{\beta\gamma} = g_{\beta\sigma} S^{\alpha\sigma}_\gamma. \eqn{7.57}
+\end{equation}
+Hence, any tensor of rank $\binom{n}{p}$ can be converted by the metric tensor, without loss of information, to any arrangement of tensor and 1-form indices desired as long as the total number of indices $(n + p)$ is conserved. All of these objects are different coordinate forms of the same geometric object (tensor).
+
+Consider our two-dimensional example with a vector, $u$, whose components are $(a, b)$ and a 1-form, $\sigma$, with components $(c, d)$. If we examine a tensor $W$ of rank $\binom{1}{1}$, then, from Eq.~\er{7.55},
+\begin{equation*}
+W(\sigma, u) = W^\alpha_\beta \sigma_\alpha u^\beta = W^0_0 ca + W^0_1 cb + W^1_0 \dd a + W^1_1 \dd b.
+\end{equation*}
+Physically, by using sets of vectors, $u$'s, and 1-forms, $\sigma$'s, and measuring the value of the scalar field $W(\sigma, u)$, the values of the components of $W^\alpha_\beta$ can be determined in one frame. And from Eq.~\er{7.56}, specialized to the number and type of components, the values in all inertial frames are known. In a Minkowski space with pseudo-Cartesian coordinates, the components of the tensor $W$ of rank $\binom{1}{1}$ can be converted to a corresponding tensor of rank $\binom{0}{2}$ using the metric tensor in Eq.~\er{7.33} $\{g_{00} = 1, g_{11} = g_{22} = g_{33} = -1\}$ and the expression in Eq.~\er{7.57} to give the following relations:
+\begin{equation*}
+\begin{aligned} W_{00} &= g_{00} W^0_0 = W^0_0, & W_{01} &= g_{00} W^0_1 = W^0_1, \\ W_{10} &= g_{11} W^1_0 = -W^1_0, & \text{and} & W_{11} = g_{11} W^1_1 = -W^1_1. \end{aligned}
+\end{equation*}
+Given any two vectors, we can construct a second-rank tensor by the operation called \emph{tensor product}, $T = u \otimes v$. The tensor product is a machine whose output is a number when the two vectors and the two 1-forms are inserted
+\begin{equation}
+(\vect{u} \otimes \vect{v})(\sigma, \lambda) = \langle \sigma, \vect{u} \rangle \langle \lambda, \vect{v} \rangle. \eqn{7.58}
+\end{equation}
+The components of the tensor product are
+\begin{equation}
+T^{\alpha\beta} = u^\alpha v^\beta. \eqn{7.59}
+\end{equation}
+In our two-dimensional example of vector $u$ with components $(a, b)$ and vector $v$ with components $(c, d)$, Eq.~\er{7.59} becomes written in tensor form
+% Source PDF 304
+\origpage{295}%
+\begin{equation*}
+(T^{\alpha\beta}) = \begin{pmatrix} ac & ad \\ bc & bd \end{pmatrix}.
+\end{equation*}
+This process can be continued and could include 1-forms as well as vectors; for example, two vectors $(\vect{u}, \vect{v})$ and a 1-form $(\bvec{\sigma})$ would be written as $\vect{u} \otimes \vect{v} \otimes \bvec{\sigma}$.
+
+Other useful operations include the \emph{gradient}, \emph{contraction}, the \emph{divergence}, and the \emph{wedge product}. First, let us consider the gradient operation. We used $\vect{d}$ for the gradient operation on scalars. For a higher-rank tensor, the gradient is often denoted by $\nabla$. In three-dimensional Cartesian space, $\nabla$ is the operator
+\begin{equation*}
+\nabla = i \frac{\partial}{\partial x} + j \frac{\partial}{\partial y} + k \frac{\partial}{\partial z},
+\end{equation*}
+which may also be written as
+\begin{equation*}
+\partial_r = e_1 \frac{\partial}{\partial x^1} + e_2 \frac{\partial}{\partial x^2} + e_3 \frac{\partial}{\partial x^3}.
+\end{equation*}
+Returning to 4-dimensions, an example of a more general case, let $\vect{S}$ be a $\binom{0}{3}$ rank tensor, then by definition, $\nabla \vect{S}(\vect{u}, \vect{v}, \vect{w}, \bvec{\xi}) = \partial_{\bvec{\xi}} \vect{S}(\vect{u}, \vect{v}, \vect{w})$ with the vectors $\vect{u}, \vect{v}, \vect{w}$ held fixed, and
+\begin{equation}
+\nabla \vect{S}(\vect{u}, \vect{v}, \vect{w}, \bvec{\xi}) = \partial_{\bvec{\xi}} (S_{\alpha\beta\gamma} u^\alpha v^\beta w^\gamma) = \frac{\partial S_{\alpha\beta\gamma}}{\partial x^\delta} \xi^\delta u^\alpha v^\beta w^\gamma = S_{\alpha\beta\gamma} \xi^\delta u^\alpha v^\beta w^\gamma. \eqn{7.60}
+\end{equation}
+That is, the gradient operates only on the coefficients in the definition of the tensor, not on the included vector fields. Since the vectors and 1-forms in Eq.~\er{7.60} are arbitrary and constant, we can rewrite the preceding as
+\begin{equation}
+\partial_{\bvec{\xi}} (S_{\alpha\beta\gamma}) = \frac{\partial S_{\alpha\beta\gamma}}{\partial x^\delta} \xi^\delta = S_{\alpha\beta\gamma} \xi^\delta, \eqn{7.60'}
+\end{equation}
+where the $\xi^\delta$ define the direction of the gradient, and the last equality shows clearly that the derivative does not operate on the vector given by $\xi^\delta$.
+
+In Minkowski spacetime, contracting the energy momentum vector $(\vect{E}/c, \vect{p})$ with the charge-current 1-form $(\vect{p}c, -\vect{J})$ produces the scalar $(E\rho - \vect{p} \cdot \vect{J})$. This idea can be extended to reduce the rank of a tensor by a process called contraction. The contraction operation can be performed on any tensor whose total rank (sum of vector and 1-form indices) is equal to or greater than 2. To do this, enter a basis vector in one slot and the corresponding 1-form basis in another slot and sum over the basis, thereby producing a lower-rank tensor. For example, consider the 4-index tensor whose components are $R_{\alpha\mu}{}^\beta{}_v$. We can form a two-index tensor by the inserting a basis 1-form into the first slot of the tensor definition, and the related basis vector in the third slot, and summing over the basis set. Formally,
+\begin{equation}
+R(\vect{e}_\alpha, \vect{u}, \vect{w}^\alpha, \vect{v}) = M(\vect{u}, \vect{v}), \eqn{7.61}
+\end{equation}
+% Source PDF 305
+\origpage{296}%
+or in component form
+\begin{equation}
+M_{\mu\nu}u^\mu v^\nu = R_{\alpha\mu}{}^\alpha{}_\nu u^\mu v^\nu, \eqn{7.62}
+\end{equation}
+which can be written as
+\begin{equation}
+M_{\mu\nu} = R_{\alpha\mu}{}^\alpha{}_\nu. \eqn{7.62'}
+\end{equation}
+In three-dimensional Cartesian space, the divergence of a vector $\vect{V}$ is the scalar quantity $\nabla \cdot \vect{V} = \frac{\partial V_x}{\partial x} + \frac{\partial V_y}{\partial y} + \frac{\partial V_z}{\partial z}$, while in 4-dimensional space the 4-divergence is $\frac{\partial V^\mu}{\partial x^\mu}$. In Minkowski spacetime the 4-divergence operator is often denoted by the same symbol, $\nabla$, in italics, or by $\square$ whose components are
+\begin{equation*}
+\square_\mu = \nabla_\mu = \omega_\mu^\alpha \frac{1}{\partial_{x^\alpha}},
+\end{equation*}
+with $\omega_\mu^\alpha$ the 1-form basic components. For example, the continuity equation in electromagnetic theory is
+\begin{equation*}
+\frac{\partial j^\mu}{\partial x^\mu} = \square \cdot J = \nabla \cdot J = \frac{\partial(\rho c)}{\partial ct} + \nabla \cdot \vect{j} = \frac{\partial \rho}{\partial t} + \nabla \cdot \vect{j} = 0.
+\end{equation*}
+The operator $\nabla^2$ (sometimes written as $\square^2$) is called the d'Alembertian and is
+\begin{equation*}
+\square^2 = \nabla^2 = \nabla \cdot \nabla = g^{\mu\nu} \frac{\partial}{\partial x^\mu} \frac{\partial}{\partial x^\nu} = \frac{1}{c^2} \frac{\partial^2}{\partial t^2} - \left( \frac{\partial^2}{\partial x^2} + \frac{\partial^2}{\partial y^2} + \frac{\partial^2}{\partial z^2} \right)
+\end{equation*}
+where the last equality is the expression in Minkowski space with Cartesian coordinates. The 4-divergence operator on tensors reduces the rank of the tensor by 1. For spacetime tensors, the divergence is written as $\nabla \cdot S$ and, considering as an example a tensor $S$ with a slot for a 1-form and three vector slots,
+\begin{equation}
+\square \cdot S(u, v) = \nabla \cdot S(u, v) = \nabla \cdot S(\omega^\alpha, u, v, \vect{e}_\alpha) = S^\alpha{}_{\beta\gamma,\alpha} u^\beta v^\gamma. \eqn{7.63}
+\end{equation}
+That is, the gradient of Eq.~\er{7.60} is taken along a basis direction, and then a contraction is formed between this direction and one of the 1-form slots in the tensor. In component form, this reduces to
+\begin{equation}
+\nabla_\alpha S^\alpha{}_{\beta\gamma} = S^\alpha{}_{\beta\gamma,\alpha}. \eqn{7.63'}
+\end{equation}
+The final tensor operator we need is the \emph{wedge product}, also called the \emph{bivector} or \emph{biform}, which is
+\begin{equation}
+u \wedge v = u \otimes v - v \otimes u, \eqn{7.64}
+\end{equation}
+where the tensor product, $\otimes$, was defined in Eq.~\er{7.58}. The wedge product is an antisymmetric vector product. In component form, Eq.~\er{7.64} becomes
+% Source PDF 306
+\origpage{297}%
+\begin{equation}
+(u \wedge v)^{\alpha\beta} = u^\alpha v^\beta - v^\alpha u^\beta. \eqn{7.64'}
+\end{equation}
+Successive $\wedge$ operations can be strung together just like the $\otimes$ operator. The wedge product is useful whenever we deal with antisymmetric expressions. In particular, when we look at the electromagnetic field in the next section, we will discover that the fundamental field tensor, called \emph{Faraday}, can be expressed in terms of the wedge product.
+
+Consider the two-dimensional example used previously, where $\vect{u} = u^1 \vect{e}_1 + u^2 \vect{e}_2$ and $\vect{v} = v^1 \vect{e}_1 + v^2 \vect{e}_2$. The wedge product in Eq.~\er{7.64'} has components $W = u \wedge v$ given by
+\begin{equation*}
+W = \begin{pmatrix} u^1 v^1 - v^1 u^1 & u^1 v^2 - u^2 v^1 \\ u^2 v^1 - v^2 u^1 & u^2 v^2 - v^2 u^2 \end{pmatrix} = \begin{pmatrix} 0 & u^1 v^2 - v^1 u^2 \\ u^2 v^1 - v^2 u^1 & 0 \end{pmatrix}.
+\end{equation*}
+Although the examples given above assumed a certain combination of 1-form slots and vector slots, we must stress that the metric tensor can be used to produce a tensor with indices in any desired position.
+
+\sect{Forces in the Special Theory; Electromagnetism}{FORCES IN THE SPECIAL THEORY; ELECTROMAGNETISM}
+
+The preceding material has been concerned with the kinematics of the special theory. The dynamics of the theory follows from the assumption that Newton's laws are correct for objects at rest in the rest frame of the observer, nearly correct for objects moving slowly relative to the speed of light, and require generalizations to covariant equations. The correct generalization of the three-velocity to the four-velocity was given in Eq.~\er{7.27}. So we must generalize the force law,
+\begin{equation}
+\vect{F}' = \frac{\dd (m\vect{v}')}{\dd t}, \eqn{7.65}
+\end{equation}
+to a covariant form.
+
+Since Maxwell's equations are assumed to be a correct description, we shall briefly consider a covariant reformulation of electromagnetic theory as a guide for the correct form of the force laws of mechanics. The vector and scalar electromagnetic potentials form a four-vector $A^\mu = (\phi/c, \vect{A})$. If the potentials satisfy the Lorentz condition (in SI units), which is the vanishing of the four-divergence of the electromagnetic potential 4-vector,
+\begin{equation}
+\square \cdot \vect{A} = \nabla \cdot \vect{A} = \frac{\partial A^\mu}{\partial x^\mu} = \nabla \cdot \vect{A} + \mu_0 \varepsilon_0 \frac{\partial \phi}{\partial t} = 0, \eqn{7.66}
+\end{equation}
+they separately satisfy the wave equations of the form (where $\mu_0 \varepsilon_0 = 1/c^2$)
+\begin{equation}
+\square^2 \vect{A} = \nabla^2 \vect{A} = \frac{1}{c^2} \frac{\partial^2 \vect{A}}{\partial t^2} - \nabla^2 \vect{A} = \mu_0 \vect{j} \eqn{7.67a}
+\end{equation}
+% Source PDF 307
+\origpage{298}%
+for the space components and for the time component
+\begin{equation}
+\square^2 \phi = \nabla^2 \phi = \frac{1}{c^2} \frac{\partial^2 \phi}{\partial t^2} - \nabla^2 \phi = \frac{\rho}{\varepsilon_0}. \eqn{7.67b}
+\end{equation}
+In terms of $\phi$ and $\vect{A}$, the Lorentz force is $\vect{F} = e\{-\nabla\phi + \frac{1}{c^2} \frac{\partial \vect{A}}{\partial t} + \frac{1}{c} [\vect{v} \times (\nabla \times \vect{A})]\}$. This suggests that we should generalize the Lorentz force law to
+\begin{equation}
+\frac{dp_\mu}{\dd \tau} = e \left( \frac{\partial(u^\nu A_\nu)}{\partial x^\mu} - \frac{dA_\mu}{\dd \tau} \right). \eqn{7.68}
+\end{equation}
+For the three-momentum, $p_3$, and three-velocity, $v$, Eq.~\er{7.68} becomes
+\begin{equation}
+\frac{dp_3}{\dd t} = e(\vect{E} + \vect{v} \times \vect{B}), \eqn{7.68'}
+\end{equation}
+with $\vect{E}$ the electric field, $\vect{B}$ the magnetic field, and $e$ the electric charge. The geometric approach is to define a tensor $F$, named \textbf{Faraday}, whose components will be the electromagnetic field tensor and write, with $u$ the 4-velocity,
+\begin{equation}
+\frac{\dd p}{\dd \tau} = eF(u). \eqn{7.69}
+\end{equation}
+In component notation, this becomes
+\begin{equation}
+\frac{\dd p^\mu}{\dd \tau} = eF^\mu_{\ \beta} u^\beta. \eqn{7.70}
+\end{equation}
+This produces Maxwell's equations, provided (according to Eq.~\er{7.68}) $F^\alpha_{\ \beta}$ is given by
+\begin{equation}
+F^\alpha_{\ \beta} = \begin{pmatrix} 0 & E_x & E_y & E_z \\ E_x & 0 & cB_z & -cB_y \\ E_y & -cB_z & 0 & cB_x \\ E_z & cB_y & -cB_x & 0 \end{pmatrix}. \eqn{7.71}
+\end{equation}
+In Minkowski space, the indices are raised and lowered by the metric tensor (Eq.~\er{7.33}), so
+\begin{equation}
+F^{\alpha\beta} = \begin{pmatrix} 0 & -E_x & -E_y & -E_z \\ E_x & 0 & -cB_z & cB_y \\ E_y & cB_z & 0 & -cB_x \\ E_z & -cB_y & cB_x & 0 \end{pmatrix}. \eqn{7.71'}
+\end{equation}
+and
+\begin{equation}
+F_{\alpha\beta} = \begin{pmatrix} 0 & E_x & E_y & E_z \\ -E_x & 0 & -cB_z & cB_y \\ -E_y & cB_z & 0 & -cB_x \\ -E_z & -cB_y & cB_x & 0 \end{pmatrix}. \eqn{7.71''}
+\end{equation}
+% Source PDF 308
+\origpage{299}%
+The Faraday tensor can be written in at least two different ways using either the tensor product, Eq.~\er{7.58}, or the wedge product, Eq.~\er{7.64}, as
+\begin{equation*}
+\vect{F} = F_{\alpha\beta} \dd x^\alpha \otimes \dd x^\beta = \frac{1}{2} F_{\alpha\beta} \dd x^\alpha \wedge \dd x^\beta.
+\end{equation*}
+The latter expression explicitly shows the antisymmetry.
+
+We can write Maxwell's equation in their normal component form using geometric notation:
+\begin{equation}
+\nabla F = 0 \quad \text{and} \quad \nabla \cdot F = J, \eqn{7.72}
+\end{equation}
+where $J$ is the 4-current density with components $(\rho c, \vect{j})$, where $\rho$ is the charge density and $\vect{j}$ is the three-current density. The first of these equations produces (using three-dimensional notation) $\nabla \cdot \vect{B} = 0$ and $\partial \vect{B} / \partial t + \nabla \times \vect{E} = 0$, while the second gives $\nabla \cdot \vect{E} = \rho / \epsilon_0$ and $(1/c^2) \partial \vect{E} / \partial t - \nabla \times \vect{B} = -\mu_0 \vect{j}$.
+
+Following the guide provided by the covariant formulation of electromagnetic theory, the proper generalization of Newton's second law, Eq.~\er{7.65}, is
+\begin{equation}
+\frac{\dd p^\mu}{\dd \tau} = K^\mu, \eqn{7.73}
+\end{equation}
+where $K^\mu$ is a 4-vector force, known as the \emph{Minkowski force}. The spatial components of $K^\mu$ are not the components of the force in Eq.~\er{7.65}, but rather they are quantities that reduce to the $F^i$ as $\beta \rightarrow 0$. The exact form clearly results from the Lorentz transformation properties of the forces present. Some aspects of the 4-force are listed in Table~\tr{7.1}.
+
+The general question (which cannot be uniquely resolved) is, How do we find the proper relativistic expression for force? Electromagnetism is used to justify the special theory, so we should expect no problem with it. As we saw in the previous paragraphs, this is trivial for electromagnetic forces because the special theory and the Lorentz transformations are constructed to make Maxwell's electromagnetic theory covariant. For example, the electromagnetic force is given by Eq.~\er{7.68} as
+\begin{equation}
+K_\mu = -q \left( \frac{\partial u_v A^v}{\partial x^\mu} - \frac{d A_\mu}{\dd \tau} \right), \eqn{7.74}
+\end{equation}
+with $q$ the charge on the particles and $A_\mu$ the components of the four-potential given by $(\phi/c, \vect{A})$. Note that $\phi$ is the scalar potential and $\vect{A}$ is the three-dimensional electromagnetic vector potential. So the ordinary force, $F_i$, and the spatial component of the Minkowski electromagnetic force, $K_i$, are related by
+\begin{equation}
+F_i = K_i \sqrt{1 - \beta^2}. \eqn{7.75}
+\end{equation}
+What about other forces? Two methods are commonly used to deduce acceptable transformation properties of forces and hence the correct relativistic form of the forces.
+
+The first method is to argue that there are only four fundamental forces in nature---gravitational, weak nuclear, electromagnetic, and strong nuclear. A cor-
+% Source PDF 309
+\origpage{300}%
+rect relativistic theory must provide valid expressions for these four forces. These expressions, if stated in covariant form, will automatically provide the transformation properties of the forces. In this approach, since we understand electromagnetic forces, it remains to find expressions for the other three fundamental forces in a covariant form in some frame and assume this is correct in all inertial frames. It is assumed the transformations involve no terms that vanish in the chosen frame; for example, there is no need to arbitrarily add terms proportional to $(v/c)^3$. This program has been carried out for two of the remaining three forces (weak nuclear and strong nuclear) and for weak gravitational forces. It fails completely for strong gravitational effects. It is beyond the scope of the present text to probe more deeply in to this question.
+
+The second approach of determining the correct relativistic force is to simply define force as being the time rate of change of the momentum. Then we write
+\begin{equation}
+\frac{dp_i}{\dd t} = F_i \eqn{7.76}
+\end{equation}
+where the $p_i$ in Eq.~\er{7.76} is some relativistic generalization of the Newtonian momentum that reduces to $mv_i$ in the limit of small $\beta$. The simplest generalization is the one given in Eq.~\er{7.36}. This second approach has thus far failed to produce any results other than those predicted by the first approach.
+
+\sect{Relativistic Kinematics of Collisions and Many-Particle Systems}{RELATIVISTIC KINEMATICS OF COLLISIONS AND MANY-PARTICLE SYSTEMS}
+
+The formulations of the previous sections enable us to generalize relativistically the discussion of Section~\sr{3.11} on the transformation of collision phenomena between various systems. The subject is of considerable interest in experimental high-energy physics. While the forces between elementary particles are only imperfectly known, and are certainly far from classical, so long as the particles involved in a reaction are outside the region of mutual interaction their mean motion can be described by classical mechanics. Further, the main principle involved in the transformations---conservation of the four-vector of momentum---is valid in both classical and quantum mechanics. The actual collision or reaction is taken as occurring at a point---or inside a very small black box---and we look only at the behavior of the particles before and after.
+
+Because of the importance to high-energy physics, this aspect of relativistic kinematics has become an elaborately developed field. It is impossible to give a comprehensive discussion here. All that we can do is provide some of the important tools, and cite a few simple examples that may illustrate the flavor of the techniques employed. Although many collision experiments involve colliding beams, we shall, for simplicity, confine our attentions to problems where one of the particles is at rest in the laboratory frame. The generalization to both particles moving in the laboratory frame is straightforward.
+% Source PDF 310
+\origpage{301}%
+The notion of a point designated as the center of mass obviously presents difficulties in a Lorentz-invariant theory. But the center-of-mass system can be suitably generalized as the Lorentz frame of reference in which the total spatial linear momentum of all particles is zero. That such a Lorentz frame can always be found follows from the theorem that the total momentum 4-vector is timelike for a system of mass points.
+
+One such frame is the center-of-momentum frame. This is a frame in which the components of the spatial momentum of the initial particles add to zero. Such a frame obviously exists. Let us define $E$ and $\vect{p}$ in Eq.~\er{7.36} to be
+\begin{equation}
+E = \sum_{i=1}^n E_i \quad \text{and} \quad \vect{p} = \sum_{i=1}^n \vect{p}_i \eqn{7.77}
+\end{equation}
+where the sum is over the particles involved. The left-hand side of Eq.~\er{7.38} becomes
+\begin{equation}
+\sum_{r,s} m_r m_s c^2 - \sum_{r,s} m_r m_s \gamma_r \gamma_s (\vect{v}_r \cdot \vect{v}_s). \eqn{7.78}
+\end{equation}
+This clearly is positive (\emph{hint}: separate the negative terms in which $r = s$), so it is possible to find a frame in which the three-momentum, $\vect{p}$, equals zero. The Lorentz system, in which the spatial components of the total momentum are zero, is termed the \emph{center-of-momentum system}, or more loosely, and somewhat incorrectly, as the center-of-mass system, and will be designated by the abbreviation ``C-O-M system.''
+
+As an example, let us consider a particle of mass $m_1$ and momentum $p^1$ in the $x$-direction, which suffers a head-on collision with a particle of mass $m_2$ at rest in an experimenter's frame (called the laboratory frame). The initial 4-momentum is
+\begin{equation}
+p^\mu = ([m_1 \gamma + m_2]c, m_1 \gamma \vect{v}^1, 0, 0). \eqn{7.79}
+\end{equation}
+The length squared of momentum has the magnitude
+\begin{equation}
+p^\mu p_\mu = (m_1^2 + m_2^2 + 2m_1 \gamma m_2) c^2. \eqn{7.79'}
+\end{equation}
+When components are given, we shall follow the practice of denoting the primed frame by primes on the indices. The two particles are denoted by subscripts 1 and 2 respectively.
+
+In the C-O-M system, the total momentum is
+\begin{equation}
+([m_1 \gamma'_1 + m_2 \gamma'_2]c, 0, 0, 0), \eqn{7.80}
+\end{equation}
+since by definition the space part of the momentum vanishes,
+\begin{equation}
+m_1 \gamma'_1 \bvec{\beta}'_1 c + m_2 \gamma'_2 \bvec{\beta}'_2 c = 0, \eqn{7.81}
+\end{equation}
+% Source PDF 311
+\origpage{302}%
+where $\beta'_1$ and $\beta'_2$ are the velocities of $m_1$ and $m_2$, respectively, in the C-O-M frame.
+
+The boost, $\beta'$, needed to go from the laboratory to the C-O-M frame, has the value
+\begin{equation}
+\beta'_2 = -\beta'. \eqn{7.81'}
+\end{equation}
+Since all velocities are parallel, the velocity addition formula Eq.~\er{7.15} gives the velocity $\beta'_1$ of mass $m_1$ in the C-O-M system in terms of $\beta'$ and its velocity $\beta = v/c$ in the laboratory frame,
+\begin{equation}
+\beta'_1 = \frac{\beta - \beta'}{1 - \beta\beta'}. \eqn{7.82}
+\end{equation}
+The total squared momentum in the C-O-M frame given in Eq.~\er{7.80} can be rewritten using the results of Eqs. \er{7.81} and \er{7.82} as
+\begin{equation}
+p^\mu p_\mu = \frac{m_2^2 \beta^2 (1 - \beta'^2) c^2}{\beta - \beta'}. \eqn{7.83}
+\end{equation}
+Equating Eqs. \er{7.79'} and \er{7.83} gives a single equation that can be solved for the boost velocity $\beta'$. There are two real roots, one of which corresponds to the physically meaningful case of $\beta' < 1$.
+
+Since the spatial momentum in the C-O-M frame is zero, there is clearly more energy, $p^0$, in this frame than in the laboratory frame.* The excess energy in the C-O-M frame, $\Delta E$, is obtained by subtracting the time component of Eq.~\er{7.79} from the time component of Eq.~\er{7.80}.
+
+The total momentum four vector is conserved, which automatically implies both conservation of spatial linear momentum and conservation of total energy (including rest mass energy). Our major tools for making use of the conservation principle are Lorentz transformations to and from the C-O-M system, and the formation of Lorentz invariants (world scalars) having the same value in all Lorentz frames. Since energy and momentum are combined into one conservation law, the relativistic results are more easily obtained than the nonrelativistic results of previous chapters. The transformations between laboratory system and C-O-M system are merely special cases of the Lorentz transformation.
+
+As an example of the use of Lorentz invariants, let us consider a reaction initiated by two particles that produces another set of particles with masses $m_r$, $r = 3, 4, 5, \dots$. In the C-O-M system, the transformed total momentum is
+\begin{equation}
+P^{\mu'} = (E'/c, 0, 0, 0). \eqn{7.84}
+\end{equation}
+It is often convenient to look on the C-O-M system as the proper (or rest) system of a composite mass particle of mass $M = E'/c^2$.\textsuperscript{†} The square of the magnitude of
+
+\fn{For a single particle, the energy has a minimum value, $mc^2$, in the rest frame. The C-O-M frame is not the rest frame of either particle.}
+
+\fn{\textsuperscript{†}Although it is customary in high-energy physics to use units in which $c = 1$, it seems more helpful in an introductory exposition such as this to retain the powers of $c$ throughout.}
+% Source PDF 312
+\origpage{303}%
+$P$ must be invariant in all Lorentz systems and conserved in the reaction. Hence, we have
+\begin{equation}
+P_\mu P^\mu = P_{\mu'} P^{\mu'} = \frac{E'^2}{c^2} = M^2 c^2. \eqn{7.85}
+\end{equation}
+But for the initial particles, $P_\mu P^\mu$ can be evaluated as
+\begin{equation}
+P_\mu P^\mu = (m_1^2 + m_2^2)c^2 - 2p_{1\mu}p_2^\mu. \eqn{7.86}
+\end{equation}
+The energy in the C-O-M system, or equivalent mass $M$, is therefore given in terms of the incident particles as
+\begin{equation}
+E'^2 \equiv M^2 c^4 = (m_1^2 + m_2^2)c^4 + 2(E_1 E_2 - c^2 \vect{p}_1 \cdot \vect{p}_2). \eqn{7.87}
+\end{equation}
+Suppose now that, one particle, say 2, was initially stationary in the laboratory system. Since then $\vect{p}_2 = 0$ and $E_2 = m_2 c^2$, the C-O-M energy becomes
+\begin{equation}
+E'^2 \equiv M^2 c^4 = (m_1^2 + m_2^2)c^4 + 2m_2 c^2 E'_1. \eqn{7.88}
+\end{equation}
+If the excess of $E_1$ over the rest mass energy be denoted by $T_1$, [cf.~Eq.~\er{7.39}] that is, the kinetic energy, this can be written
+\begin{equation}
+E'^2 \equiv M^2 c^4 = (m_1 + m_2)^2 c^4 + 2m_2 c^2 T_1. \eqn{7.89}
+\end{equation}
+It is clear that the available energy in the C-O-M system increases only slowly with incident kinetic energy. Even in the ``ultrarelativistic'' region, where the kinetic energy of motion is very large compared to the rest mass energy, $E'$ increases only as the square root of $T_1$.
+
+The effect of the proportionally small amount of incident energy available in the C-O-M system is shown dramatically in terms of the threshold energies. It is obvious that the lowest energy at which a reaction (other than elastic scattering) is possible is when the reaction products are at rest in the C-O-M system. Any finite kinetic energy requires a higher $E'$ or equivalently higher incident energy. The total four-momentum in the C-O-M system after the reaction, denoted by $P^{\mu''}$ has the magnitude at threshold given by
+\begin{equation}
+P_{\mu''} P^{\mu''} = c^2 \left( \sum_r m_r \right)^2, \eqn{7.90}
+\end{equation}
+which, by conservation of momentum, must be the same as Eq.~\er{7.85}. For a stationary target, the incident energy of motion as threshold is then given as a consequence of Eq.~\er{7.89} by
+% Source PDF 313
+\origpage{304}%
+\begin{equation*}
+\frac{T_1}{m_1 c^2} = \frac{\left( \sum_r m_r \right)^2 - (m_1 + m_2)^2}{2m_1 m_2}.
+\end{equation*}
+If the $Q$ value of the reaction is defined as*
+\begin{equation}
+Q = \left[ \sum_r m_r - (m_1 + m_2) \right] c^2, \eqn{7.91}
+\end{equation}
+this threshold energy becomes
+\begin{equation}
+\frac{T_1}{m_1 c^2} = \frac{Q^2 + 2Q(m_1 + m_2)c^2}{2m_1 m_2 c^4}. \eqn{7.92}
+\end{equation}
+A common illustration of the application of Eq.~\er{7.92} is the historic production of an antiproton, $\bar{p}$, by the reaction, involving a proton $p$,
+\begin{equation*}
+p + n \rightarrow p + n + p + \bar{p},
+\end{equation*}
+where $n$ is a nucleon, either neutron or proton. The masses of all particles involved are nearly equal at 938 MeV equivalent rest mass energy and we select $Q = 2mc^2$. Equation \er{7.92} then says that the incident particle kinetic energy at threshold must be
+\begin{equation*}
+T_1 = 6mc^2 = 5.63 \text{ GeV},
+\end{equation*}
+which is 3 times the energy represented by $Q$! If, however, the reaction was initiated by two nucleons incident on each other with equal and opposite velocity, then the laboratory system is the same as the C-O-M system. All of the kinetic energy is available in this case to go into production of the proton--antiproton pair, and each of the incident particles at threshold need have a kinetic energy of motion equivalent to only the mass of one proton, 938 MeV. It is no wonder so much effort has been put into constructing colliding beam machines!
+
+Another instructive example of a threshold calculation is photomeson production, say, by the reaction
+\begin{equation}
+\gamma + p = \Sigma^0 + K^+, \eqn{7.93}
+\end{equation}
+where $\gamma$ stands for an incoming photon. For the purposes of classical mechanics, a photon is a zero-mass particle with spatial momentum ${}^0p$ and energy ${}^0pc$.\textsuperscript{7} In calculating $Q$, the mass $m_1$ of the photon is zero:
+\begin{equation*}
+Q = (m_{\Sigma^0} + m_p)c^2 = 749 \text{ MeV}.
+\end{equation*}
+\fn{$Q$ here has the opposite sign to the convention adopted in Eq.~\er{3.112}.}
+
+\fn{The square of the magnitude of the photon momentum four-vector is zero, so the vector can be described as ``lightlike'' The C-O-M theorem is imperiled only if all of the particles are photons, and even then only if the photons are going in the same direction.}
+% Source PDF 314
+\origpage{305}%
+Equation \er{7.92} is rewritten for a reaction involving an incident photon as
+\begin{equation*}
+T_1 = {}^0 pc = \frac{Q^2 + 2Qm_2c^2}{2m_2c^2}.
+\end{equation*}
+From the value of $Q$ and the rest mass energy $m_2$ of the proton, the threshold energy for the reaction Eq.~\er{7.93} is then
+\begin{equation*}
+T_1 = 1.05 \text{ GeV},
+\end{equation*}
+which is only slightly higher than $Q$.
+
+We can also easily find the energy of the reaction products in the laboratory system at threshold. The C-O-M system is the rest system for the mass $M$, with $P^0 = Mc$. In any other system, the zeroth component of the 4-vector is $P^0 = Mc\gamma$. But in the laboratory system
+\begin{equation*}
+P^0 = \frac{1}{c}(E_1 + E_2) = \frac{1}{c}(E_1 + m_2c^2),
+\end{equation*}
+where the last form holds only for a stationary target particle. Hence, the C-O-M system moves relative to the laboratory system such that
+\begin{equation}
+\gamma = \frac{E_1 + m_2c^2}{Mc^2}. \eqn{7.94}
+\end{equation}
+But at threshold all the reaction products are at rest in the C-O-M system so that $M = \sum_r m_r$, and therefore
+\begin{equation}
+\gamma = \frac{T_1 + (m_1 + m_2)c^2}{\sum_r m_r c^2} \quad (\text{threshold}). \eqn{7.95}
+\end{equation}
+The kinetic energy of the $s$th reaction product in the laboratory system is then
+\begin{equation}
+T_s = m_s c^2 (\gamma - 1). \eqn{7.96}
+\end{equation}
+Thus, the antiproton at threshold has a kinetic energy $T_{\bar{p}} = mc^2 = 938 \text{ MeV}$. In contrast, the $K^+$ meson emerges at threshold with 494 MeV.
+
+In Section~\sr{3.11}, the kinematic transformations of a two-body nonrelativistic collision were investigated. Eq.~\er{3.117'} gives the reduction in energy of an incident particle after elastic scattering from a stationary target, as a function of the scattering angle in the C-O-M system. The derivation of the relativistic analog provides another interesting example of the methods of relativistic kinematics. Use of Lorentz invariants here is not particularly helpful; instead direct Lorentz transformations are made between the laboratory and C-O-M systems. Figure~\fr{7.4} illustrates the relations of the incident and scattered \emph{spatial} momentum vectors in both systems. The incident and scattered momentum vectors define a plane, in-
+% Source PDF 315
+\origpage{306}%
+\bookfig{7.4}{Momentum vectors for relativistic elastic scattering in C-O-M and laboratory Lorentz frames.}
+
+variant in orientation under Lorentz transformation, here taken to be the $x_z$ plane with the incident direction along the $z$ axis. Because the collision is elastic, the masses of the incident particle, $m_1$, and of the stationary target, $m_2$, remain unchanged; that is, $m_3 = m_1$, $m_4 = m_2$. Primes on the vectors denote C-O-M values, unprimed vectors are in the laboratory system. To distinguish clearly between before and after the scattering, the indexes 3 and 4 will be retained for the vectors \emph{after} scattering. We have only to remember that 3 denotes the scattered incident particle, and 4 the recoiling target particle. Components of the separate particle 4-vectors will always have two indices: the first for the particle, the second for the component.
+
+The Lorentz transformation from the laboratory to the C-O-M system is defined by the $\gamma$ of Eq.~\er{7.94} with $M$ given by Eq.~\er{7.89}:
+\begin{equation}
+\gamma = \frac{E_1 + m_2 c^2}{\sqrt{2m_2 c^2 E_1 + (m_1^2 + m_2^2) c^4}} = \frac{T_1 + (m_1 + m_2) c^2}{\sqrt{2m_2 c^2 T_1 + (m_1 + m_2)^2 c^4}}. \eqn{7.97}
+\end{equation}
+The quantity $\beta$ can be found from $\gamma$, or more directly by arguments similar to those used to obtain $\gamma$. In the C-O-M system, the spatial part of the total momentum four-vector is zero; in any other system, the spatial part is $M c \beta \gamma$. However, in the laboratory system the spatial part is $\vect{p}_1$. Hence, by Eq.~\er{7.94} $\beta$ must be given as
+\begin{equation}
+\beta = \frac{\vect{p}_1 c}{E_1 + m_2 c^2} = \frac{\vect{p}_1 c}{T_1 + (m_1 + m_2) c^2}. \eqn{7.98}
+\end{equation}
+Because $\beta$ is along the $z$ axis, the Lorentz transformation takes (with $\beta_x = \beta_y = 0$) the form given by Eq.~\er{7.11}, and the components of $p_1^{\mu'}$ in the C-O-M system are given by
+% Source PDF 316
+\origpage{307}%
+\begin{equation}
+\begin{aligned} p'_1 = p_1^{3'} &= \gamma \left( p_1 - \frac{\beta E_1}{c} \right) \\ \frac{E'_1}{c} = p_1^{0'} &= \gamma \left( \frac{E_1}{c} - \beta p_1 \right). \end{aligned} \eqn{7.99}
+\end{equation}
+After the collision, $p'_3$ is no longer along the $z$ axis, but since the collision is elastic, its magnitude is the same as that of $p'_1$. If $\Theta$ is the angle between $p'_3$ and the incident direction, as in Section~\sr{3.11}, then the components of $p'_3$ in the C-O-M system are
+\begin{equation}
+p_3^{1'} = p'_1 \sin \Theta, \quad p_3^{3'} = p'_1 \cos \Theta, \quad p_3^{0'} = p_1^{0'} = \frac{E'_1}{c}. \eqn{7.100}
+\end{equation}
+The transformation back to the laboratory system is the same Lorentz transformation but with relative velocity $-\bvec{\beta}$. Hence, the components of $\vect{p}_3$ are
+\begin{equation}
+\begin{aligned} p_3^{1'} &= p_3^{1'} = p'_1 \sin \Theta \\ p_3^{3'} &= \gamma(p_3^{3'} - \beta p_3^{0'}) = \gamma \left( p'_1 \cos \Theta + \frac{\beta E'_1}{c} \right) \\ p_3^{0'} &= \gamma(p_3^{0'} + \beta p_3^{3'}) = \gamma \left( \frac{E'_1}{c} + \beta p_1^{0'} \cos \Theta \right). \end{aligned} \eqn{7.101}
+\end{equation}
+If $E'_1$ and $p'_1$ are substituted in the last of Eqs. \er{7.101}, from Eqs. \er{7.99} we obtain, after a little simplification, an expression for the energy of the scattered particle in terms of its incident properties:
+\begin{equation}
+E_3 = E_1 - \gamma^2 \beta (1 - \cos \Theta)(p_1 c - \beta E_1). \eqn{7.102}
+\end{equation}
+In Eq.~\er{7.102}, $\gamma$ and $\beta$ must be expressed terms of the incident quantities through Eqs. \er{7.97} and \er{7.98}, resulting in the relation
+\begin{equation}
+\gamma^2 \beta (p_1 c - \beta E_1) = \frac{m_2 p_1^2 c^2}{2m_2 E_1 + (m_1^2 + m_2^2) c^2}. \eqn{7.103}
+\end{equation}
+With the help of the relation between $p_1$ and $E_1$, Eq.~\er{7.38'}, this can be written
+\begin{equation}
+\gamma^2 \beta (p_1 c - \beta E_1) = \frac{m_2 T_1 (T_1 + 2m_1 c^2)}{2m_2 T_1 + (m_1 + m_2)^2 c^2}. \eqn{7.104}
+\end{equation}
+Some further algebraic manipulation then enables us to rewrite Eq.~\er{7.102} as
+\begin{equation}
+\frac{T_3}{T_1} = 1 - \frac{2\rho(1 - \mathcal{E}_1/2)}{(1 + \rho)^2 + 2\rho\mathcal{E}_1} (1 - \cos \Theta), \eqn{7.105}
+\end{equation}
+% Source PDF 317
+\origpage{308}%
+where $\rho = m_1/m_2$, as in Section~\sr{3.11} for elastic scattering, and $\mathcal{E}_1$ is the kinetic energy of the incident particle in units of the rest mass energy,
+\begin{equation}
+\mathcal{E}_1 = \frac{T_1}{m_1 c^2}. \eqn{7.106}
+\end{equation}
+Equation \er{7.105} is the relativistic counterpart of Eq.~\er{3.117'}. It is easy to see that Eq.~\er{7.105} reduces to the nonrelativistic case as $\mathcal{E}_1 \rightarrow 0$, and that if $\rho = 1$ (equal masses), the relativistic corrections cancel completely. Equation \er{7.105} implies that the minimum energy after scattering, in units of $m_1 c^2$, is given by
+\begin{equation}
+(\mathcal{E}_3)_{\min } = \mathcal{E}_1 \frac{(1 - \rho)^2}{(1 + \rho)^2 + 2\rho\mathcal{E}_1}. \eqn{7.107}
+\end{equation}
+In the nonrelativistic limit, the minimum fractional energy after scattering is
+\begin{equation}
+\frac{(\mathcal{E}_3)_{\min }}{\mathcal{E}_1} = \left( \frac{1 - \rho}{1 + \rho} \right)^2; \quad \mathcal{E}_1 \ll 1, \eqn{7.108}
+\end{equation}
+which is a well-known result, easily obtained from Eq.~\er{3.117'}. Equation \er{7.108} says that in the nonrelativistic region a particle of mass $m_1$ cannot lose much kinetic energy through scattering from a much heavier particle, that is, when $\rho \ll 1$, which clearly agrees with common sense. However, in the ultrarelativistic region, when $\rho\mathcal{E}_1 \gg 1$, the minimum energy after scattering is independent of $\mathcal{E}_1$:
+\begin{equation}
+(T_3)_{\min } = \frac{(m_2 - m_1)^2 c^2}{2m_2}; \quad \rho\mathcal{E}_1 \gg 1. \eqn{7.109}
+\end{equation}
+Since the condition on $\mathcal{E}_1$ is equivalent to requiring $T_1 \gg m_2 c^2$, it follows from Eq.~\er{7.109} that such a particle can lose a large fraction of its energy even when scattered by a much heavier particle. This behavior is unexpected, but it should be remembered that for particles at these energies, traveling very close to the speed of light, even a slight change in velocity corresponds to a large change in energy.
+
+Finally, we may easily obtain the relation between the scattering angles in the C-O-M and laboratory system by noting that (first index particle, second component)
+\begin{equation}
+\tan \vartheta = \frac{p_{31}}{p_{33}} = \frac{\sin \Theta}{\gamma \left( \cos \Theta + \frac{\beta E'_1}{p'_1 c} \right)}. \eqn{7.110}
+\end{equation}
+By Eq.~\er{7.36},
+\begin{equation}
+\frac{p'_1 c}{E'_1} = \frac{v'_1}{c} \equiv \beta'_1, \eqn{7.111}
+\end{equation}
+so that $\tan \vartheta$ can also be written
+% Source PDF 318
+\origpage{309}%
+\begin{equation}
+\tan \vartheta = \frac{\sin \Theta}{\gamma(\cos \Theta + \beta/\beta'_1)}. \eqn{7.112}
+\end{equation}
+In terms of initial quantities, Eqs. \er{7.99} show that
+\begin{equation}
+\frac{\beta E'_1}{p'_1 c} = \frac{\beta \left( \frac{E_1}{c} - \beta p_1 \right)}{p_1 - \frac{\beta E_1}{c}}. \eqn{7.113}
+\end{equation}
+This can be further reduced by employing the relations (cf.~Eq.~\er{7.98})
+\begin{equation}
+\frac{\beta}{p_1 - \frac{\beta E_1}{c}} = \frac{1}{m_2 c}. \eqn{7.114}
+\end{equation}
+\begin{equation}
+E_1 - \beta p_1 = \frac{m_1(m_1 + m_2)c^4 + m_2 c^2 T_1}{(m_1 + m_2)c^2 + T_1}. \eqn{7.115}
+\end{equation}
+The final expression for $\tan \vartheta$ can then be written as
+\begin{equation}
+\tan \vartheta = \frac{\sin \Theta}{\gamma[\cos \Theta + \rho g(\rho, \mathcal{E}_1)]}, \eqn{7.116}
+\end{equation}
+where $g(\rho, \mathcal{E}_1)$ is the function
+\begin{equation}
+g(\rho, \mathcal{E}_1) = \frac{1 + \rho(1 + \mathcal{E}_1)}{(1 + \mathcal{E}_1) + \rho}, \eqn{7.117}
+\end{equation}
+and $\gamma$, by Eq.~\er{7.97}, takes the form
+\begin{equation}
+\gamma(\rho, \mathcal{E}_1) = \frac{1 + \mathcal{E}_1 + \rho}{\sqrt{(1 + \rho)^2 + 2\rho\mathcal{E}_1}}. \eqn{7.118}
+\end{equation}
+Again, in the nonrelativistic region, $\gamma$ and $g$ tend to unity, and Eq.~\er{7.116} reduces to Eq.~\er{3.107}. The correction function $g(\rho, \mathcal{E}_1)$ never really amounts to much, approaching the constant limit $\rho$ as $\mathcal{E}_1$ becomes very large. The important factor affecting the transformed angle is $\gamma$, which of course increases indefinitely as $\mathcal{E}_1$ increases. It does not affect the bounds of the angular distribution, when $\Theta = 0$ or $\pi$, but its presence means that at other angles $\vartheta$ is always smaller than it would be nonrelativistically. The Lorentz transformation from C-O-M to the laboratory system, which does not affect the transverse component of the momentum, thus always tends to distort the scattered angular distribution into the forward direction.
+
+\sect{Relativistic Angular Momentum}{RELATIVISTIC ANGULAR MOMENTUM}
+
+In Chapter~\chr{1}, it was proven that the nonrelativistic angular momentum obeys an equation of motion much like that for the linear momentum, but with torques
+% Source PDF 319
+\origpage{310}%
+replacing forces. It was shown that for an isolated system obeying the law of action and reaction the total angular momentum is conserved, and that in the C-O-M system it is independent of the point of reference. All of these statements have their relativistic counterparts, at times involving some additional restrictions.
+
+For a single particle, let us define an antisymmetric tensor of rank $\binom{2}{0}$ in Minkowski space using the formalism of Eq.~\er{7.64}
+\begin{equation}
+m = x \wedge p \eqn{7.119}
+\end{equation}
+whose elements would be
+\begin{equation}
+m^{\mu\nu} = x^\mu p^\nu - x^\nu p^\mu. \eqn{7.120}
+\end{equation}
+The $3 \times 3$ subtensor $m^{ij}$ clearly corresponds, as was seen in Section~\sr{5.1}, with the spatial angular momentum of the particle. An equation of motion for $m^{\mu\nu}$ can be found by taking its derivative with respect to the particle's proper time and making use of Eq.~\er{7.73} giving
+\begin{equation}
+\frac{\dd m}{\dd \tau} = u \wedge p + x \wedge K = x \wedge K, \eqn{7.121}
+\end{equation}
+where the first term vanishes by the antisymmetry of the wedge product and $K$ is the Minkowski force. In component notation, Eq.~\er{7.121} becomes
+\begin{equation}
+\frac{\dd m^{\mu\nu}}{\dd \tau} = x^\mu K^\nu - x^\nu K^\mu. \eqn{7.122}
+\end{equation}
+This suggests we define the relativistic generalization of the torque by
+\begin{equation}
+N = x \wedge K, \eqn{7.123}
+\end{equation}
+whose components are
+\begin{equation}
+N^{\mu\nu} = x^\mu K^\nu - x^\nu K^\mu. \eqn{7.124}
+\end{equation}
+Thus, $m$ obeys the equations of motion
+\begin{equation}
+\frac{\dd m}{\dd \tau} = N, \eqn{7.125}
+\end{equation}
+whose component form is
+\begin{equation}
+\frac{\dd m^{\mu\nu}}{\dd \tau} = N^{\mu\nu}, \eqn{7.126}
+\end{equation}
+with Eq.~\er{1.11} as the nonrelativistic limiting form.
+
+For a system involving a collection of particles, a total angular momentum 4-tensor can be defined (analogously to the total linear momentum 4-vector) as
+\begin{equation}
+M = \sum_s m_s \eqn{7.127}
+\end{equation}
+% Source PDF 320
+\origpage{311}%
+or in component form
+\begin{equation}
+M^{\mu\nu} = \sum_s m_s^{\mu\nu}, \eqn{7.128}
+\end{equation}
+where the index $s$ denotes the $s$th particle. It is more difficult to form an equation of motion for $M$ because each particle has its own proper time. (For the same reason, we did not attempt it even for $P$.) Nevertheless, plausible arguments can be given for the conservation of $M$ under certain circumstances. If the system is completely isolated and the particles do not interact with each other or with the outside world (including fields), then $m$ for each particle is conserved by Eq.~\er{7.126}, and therefore $M$ is also conserved. Even if the particles interact, but the interaction takes place only through binary collisions at a point, there still could be conservation as can be seen from the following argument. Instantaneously when the two particles collide they are traveling together and have the same proper time. In other words, their world lines cross and they share the same \emph{event}. One can therefore write an equation of motion of the form of Eq.~\er{7.126} for the sum of their angular momenta. If the impulsive forces of contact are equal and opposite---as we would expect from conservation of linear momentum in the collision---then the sum of the impulsive torques cancel. Hence relativistic angular momentum is also conserved through such collisions. Note that unlike the nonrelativistic case covariance requires that the interactions are assumed to be instantaneous point collisions.
+
+The relativistic angular momentum obeys the same kind of theorem regarding translation of the reference point as does its nonrelativistic counterpart. In the definition, Eq.~\er{7.120} or Eq.~\er{7.128}, the reference point (really reference ``event'') is the arbitrary origin of the Lorentz system. With respect to some other reference event $\vect{a}_\lambda$, the total angular momentum is
+\begin{equation}
+M(a_\lambda) = \sum_s (x_s - a_\lambda) \wedge p_s \eqn{7.129}
+\end{equation}
+\begin{equation}
+= M(0) - a_\lambda \wedge P \eqn{7.130}
+\end{equation}
+As in the nonrelativistic case, the change in the angular momentum components is equal to the angular momentum, relative to the origin, that the whole system would have if it were located at $\vect{a}_\lambda$.
+
+In Chapter~\chr{1}, one particular reference point played an important role---the center of mass. We can find something similar here, at least in one Lorentz frame, by examining the nature of the mixed time and space components of $M^{\mu\nu}$, namely, $M^{0j} = -M^{j0}$. By definition, in some particular Lorentz frame, these components are given by
+\begin{equation}
+M^{0j} = \sum_s (x_s^0 p_s^j - x_s^j p_s^0) \eqn{7.131}
+\end{equation}
+\begin{equation}
+= c \sum_s \left( t p_s^j - \frac{x_s^j E_s}{c^2} \right). \eqn{7.132}
+\end{equation}
+% Source PDF 321
+\origpage{312}%
+In the C-O-M frame, the total linear momentum $p = \sum p_i$ vanishes, and $M^{0j}$ in this frame has the form
+\begin{equation}
+M^{0j} = -c \sum_s \frac{x_s E_s}{c^2}. \eqn{7.133}
+\end{equation}
+If the system is such that the total angular momentum is conserved, as described above, then along with other components $M$ is conserved and hence
+\begin{equation*}
+\sum_s x_s^j E_s = \text{constant}.
+\end{equation*}
+Conservation of total linear momentum means that $E = \sum E_s$ is also conserved. It is therefore possible to define a \emph{spatial} point $R_j$,
+\begin{equation}
+R_j = \frac{\sum x_s^j E_s}{\sum_s E_s}, \eqn{7.134}
+\end{equation}
+associated with the system, which is stationary in the C-O-M coordinate frame. In the nonrelativistic limit, where to first approximation $E_s = m_i c^2$, Eq.~\er{7.134} reduces to the usual definition, Eq.~\er{1.21}. Thus, a meaningful center of mass (sometimes called \emph{center of energy}) can be defined in special relativity only in terms of the angular-momentum tensor, and only for a particular frame of reference. Finally, it should be noted that by Eq.~\er{7.130} the spatial part of the angular momentum tensor, $M$, is independent of reference point in the C-O-M system, exactly as in the nonrelativistic case.
+
+Except for the special case of point collisions, we have so far carefully skirted the problem of finding the motion of a relativistic particle given the Minkowski forces. To this more general problem we address ourselves in the next section, within the nominal framework of the Lagrangian formulation.
+
+\sect{The Lagrangian Formulation of Relativistic Mechanics}{THE LAGRANGIAN FORMULATION OF RELATIVISTIC MECHANICS}
+
+Having established the appropriate generalization of Newton's equation of motion for special relativity, we can now seek to establish a Lagrangian formulation of the resulting relativistic mechanics. Generally speaking, there are two ways in which this has been attempted. One method makes no pretense at a manifestly covariant formulation and instead concentrates on reproducing, for some particular Lorentz frame, the spatial part of the equation of motion, Eq.~\er{7.76}. The forces $F_i$ may or may not be suitably related to a covariant Minkowski force. The other method sets out to obtain a covariant Hamilton's principle and ensuing Lagrange's equations in which space and time are treated in common fashion as coordinates in a four-dimensional configuration space. The basis for the first method is at times quite shaky, especially when the forces are not relativistically well formulated. Most of
+% Source PDF 322
+\origpage{313}%
+the time, however, the equations of motion so obtained, while not manifestly co-variant, are relativistically correct for some particular Lorentz frame. The second method, on the other hand, seems clearly to be the proper approach, but it quickly runs into difficulties that require skillful handling if they are to be solvable, even for a single particle. For a system of more than one particle, it breaks down almost from the start. No satisfactory formulation for an interacting multiparticle system exists in classical relativistic mechanics except for some few special cases.
+
+This section follows the first method, seeking to find a Lagrangian that leads to the relativistic equations of motion in terms of the coordinates of some particular inertial system. Within these limitations there is no great difficulty in constructing a suitable Lagrangian. It is true that the method of Section \er{1.4}, deriving the Lagrangian from D'Alembert's principle, will not work here. While the principle itself remains valid in any given Lorentz frame, the derivation there is based on $p_i = m_i \vect{v}_i$, which is no longer valid relativistically. But we may also approach the Lagrangian formulation from the alternative route of Hamilton's principle (Section~\sr{2.1}) and attempt simply to find a function $L$ for which the Euler-Lagrange equations, as obtained from the variational principle
+\begin{equation}
+\delta I = \delta \int_{t_1}^{t_2} L \dd t = 0. \eqn{7.135}
+\end{equation}
+agree with the known relativistic equations of motion, Eq.~\er{7.76}.
+
+A suitable relativistic Lagrangian for a single particle acted on by conservative forces independent of velocity would be*
+\begin{equation}
+L = -mc^2 \sqrt{1 - \beta^2} - V, \eqn{7.136}
+\end{equation}
+where $V$ is the potential, depending only upon position, and $\beta^2 = v^2/c^2$, with $v$ the speed of the particle in the Lorentz frame under consideration. That this is the correct Lagrangian can be shown by demonstrating that the resultant Lagrange equations,
+\begin{equation*}
+\frac{\dd}{\dd t} \left( \frac{\partial L}{\partial v^i} \right) - \frac{\partial L}{\partial x^i} = 0,
+\end{equation*}
+agree with Eq.~\er{7.76}. Since the potential is velocity independent $v_i$ occurs only in the first term of \er{7.136} and therefore
+\begin{equation}
+\frac{\partial L}{\partial v^i} = \frac{mv^i}{\sqrt{1 - \beta^2}} = \mathcal{P}^i. \eqn{7.137}
+\end{equation}
+The equations of motion derived from the Lagrangian \er{7.136} are then
+
+\fn{We do not choose $L = mc^2 \sqrt{1 - \sqrt{1 - \beta^2}} - V$ because we want $h$ in Eq.~\er{7.139} to be the total energy}
+% Source PDF 323
+\origpage{314}%
+\begin{equation*}
+\frac{\dd}{\dd t} \frac{mv^i}{\sqrt{1-\beta^2}} = -\frac{\partial V}{\partial x^i} = F^i,
+\end{equation*}
+which agree with \er{7.76}. Note that the Lagrangian is no longer $L = T - V$ but that the partial derivative of $L$ with velocity is still the momentum. Indeed, it is this last fact that ensures the correctness of the Lagrange equations, and we could have worked backward from Eq.~\er{7.137} to supply at least the velocity dependence of the Lagrangian.
+
+We can readily extend the Lagrangian \er{7.136} to systems of many particles and change from Cartesian to any desired set of generalized coordinates $q$. The canonical momenta, $\mathcal{P}$, will still be defined by
+\begin{equation}
+\mathcal{P}_i = \frac{\partial L}{\partial \dot{q}^i}, \eqn{7.138}
+\end{equation}
+so that the connection between cyclic coordinates and conservation of the corresponding momenta remains just as in the nonrelativistic theory. Further, just as in Section \er{2.7}, if $L$ does not contain the time explicitly, there exists a constant of the motion
+\begin{equation}
+h = \dot{q}^i \mathcal{P}_i - L. \eqn{7.139}
+\end{equation}
+However, the identification of $h$ with the energy for, say, a Lagrangian of the form of Eq.~\er{7.136} cannot proceed along the same route as in Section \er{2.7}. Note that $L$ in Eq.~\er{7.136} is not at all a homogeneous function of the velocity components. Nonetheless, direct evaluation of Eq.~\er{7.139} from Eq.~\er{7.136} shows that in this case $h$ is indeed the total energy:
+\begin{equation*}
+h = \frac{mv_i v^i}{\sqrt{1-\beta^2}} + mc^2 \sqrt{1-\beta^2} + V,
+\end{equation*}
+which, on collecting terms, reduces to
+\begin{equation}
+h = \frac{mc^2}{\sqrt{1-\beta^2}} + V = T + V + mc^2 = E. \eqn{7.140}
+\end{equation}
+The quantity $h$ is thus again seen to be the total energy $E$, which is therefore a constant of the motion under these conditions.
+
+The introduction of velocity-dependent potentials produces no particular difficulty here and can be performed in exactly the same manner as in Section~\sr{1.5} for nonrelativistic mechanics. Thus, the Lagrangian for a single particle of charge, $q$, in an electromagnetic field is
+\begin{equation}
+L = -mc^2 \sqrt{1-\beta^2} - q\phi + q\vect{A} \cdot \vect{v}. \eqn{7.141}
+\end{equation}
+% Source PDF 324
+\origpage{315}%
+Note that the \emph{canonical} momentum is no longer $mu$; there are now additional terms arising from the velocity dependent part of the potential:
+\begin{equation}
+\mathcal{P}^i = mu^i + qA^i. \eqn{7.142}
+\end{equation}
+This phenomenon is not a relativistic one of course; exactly the same additional term was found in the earlier treatment (cf.~Eq.~\er{2.47}). The formulation of Eq.~\er{7.141} is not manifestly covariant. But we can confidently expect that the results will hold in all Lorentz frames as a consequence of the relativistic covariance of the Lorentz force derivable from the velocity dependent potential in Eq.~\er{7.141}.
+
+Almost all of the procedures devised previously for the solution of specific mechanical problems thus can be carried over into relativistic mechanics. A few simple examples will be considered here by way of illustration.
+
+1. \emph{Motion under a constant force; hyperbolic motion.} It will be no loss of generality to take the $x$ axis as the direction of the constant force. The Lagrangian is therefore
+\begin{equation}
+L = -mc^2\sqrt{1 - \beta^2} - max, \eqn{7.143}
+\end{equation}
+where $\beta$ is $\dot{x}/c$ and $a$ is the constant magnitude of the force per unit mass. Either from Eq.~\er{7.143} or directly on the basis of Eq.~\er{7.76}, the equation of motion is easily found to be
+\begin{equation*}
+\frac{\dd}{\dd t} \left( \frac{\beta}{\sqrt{1 - \beta^2}} \right) = \frac{a}{c}.
+\end{equation*}
+The first integration leads to
+\begin{equation*}
+\frac{\beta}{\sqrt{1 - \beta^2}} = \frac{at + \alpha}{c}
+\end{equation*}
+or
+\begin{equation*}
+\beta = \frac{at + \alpha}{\sqrt{c^2 + (at + \alpha)^2}},
+\end{equation*}
+where $\alpha$ is a constant of integration. A second integration over $t$ from 0 to $t$ and $x$ from $x_0$ to $x$,
+\begin{equation*}
+x - x_0 = c \int_0^t \frac{(at' + \alpha)\dd t'}{\sqrt{c^2 + (at' + \alpha)^2}},
+\end{equation*}
+leads to the complete solution
+% Source PDF 325
+\origpage{316}%
+\begin{equation}
+x - x_0 = \frac{c}{a} \left[ \sqrt{c^2 + (at + \alpha)^2} - \sqrt{c^2 + \alpha^2} \right]. \eqn{7.144}
+\end{equation}
+If the particle starts at rest from the origin so that $x_0 = 0$ and $v_0 = 0 = \alpha$, then Eq.~\er{7.144} can be written as
+\begin{equation*}
+\left( x + \frac{c^2}{a} \right)^2 - c^2 t^2 = \frac{c^4}{a^2},
+\end{equation*}
+which is the equation of a hyperbola in the $x, t$ plane. (Under the same conditions the nonrelativistic motion is of course a parabola in the $x, t$ plane). The nonrelativistic limit is obtained from Eq.~\er{7.144} by considering $(at + \alpha)$ small compared to $c$; the usual freshman-physics formula for $x$ as a function of $t$ is then easily obtained, recognizing that in this limit $\alpha \rightarrow v_0$.
+
+The motion described in this example arises in reasonably realistic situations. It corresponds, for example, to the acceleration of electrons to relativistic speeds in the laboratory system by means of a constant and uniform electric field. The illustration considered next is more academic, but is of interest as an example of the techniques employed.
+
+2. \emph{The relativistic one-dimensional harmonic oscillator:} The Lagrangian in this case is of the form of Eq.~\er{7.136} with
+\begin{equation}
+V(x) = \frac{1}{2}kx^2. \eqn{7.145}
+\end{equation}
+Since $L$ is then not explicitly a function of time and $V$ is not velocity dependent, the total energy $E$ is constant. Equation \er{7.140} may now be solved for the velocity $x$ as
+\begin{equation}
+\frac{1}{c^2} \left( \frac{\dd x}{\dd t} \right)^2 = 1 - \frac{m^2 c^4}{(E - V)^2}. \eqn{7.146}
+\end{equation}
+For the moment, we shall postpone substituting in the particular form of $V(x)$ and generalize the problem slightly to include any potential sharing the qualitative characteristics of Eq.~\er{7.145}. Thus, let us suppose that $V(x)$ is any potential function symmetric about the origin and possessing a minimum at that point. Then providing $E$ lies between $V(0)$ and the maximum of $V$, the motion will be oscillatory between limits $x = -b$ and $x = +b$, determined by
+\begin{equation*}
+V(\pm b) = E.
+\end{equation*}
+The period of the oscillatory motion is, by Eq.~\er{7.146}, to be obtained from
+\begin{equation}
+\tau = \frac{4}{c} \int_0^b \frac{\dd x}{\sqrt{1 - \frac{m^2 c^4}{(E - V(x))^2}}}. \eqn{7.147}
+\end{equation}
+% Source PDF 326
+\origpage{317}%
+Equation \er{7.147}, when specialized to the particular Hooke's law form \er{7.145} for $V(x)$, can be expressed in terms of elliptic integrals. We shall instead examine the first-order relativistic corrections when the potential energy is always small compared to the rest mass energy $mc^2$. A change of notation is helpful. The energy $E$ can be written as
+\begin{equation*}
+E = mc^2(1 + \mathcal{E})
+\end{equation*}
+so that here
+\begin{equation}
+\frac{E - V(x)}{mc^2} = 1 + \mathcal{E} - \kappa x^2 = 1 + \kappa(b^2 - x^2), \eqn{7.148}
+\end{equation}
+where
+\begin{equation}
+\kappa = \frac{k}{2mc^2}. \eqn{7.149}
+\end{equation}
+To the order $(\kappa b^2)^2$, the period, Eq.~\er{7.147} then reduces to
+\begin{equation}
+\tau \simeq \frac{4}{c} \int_0^b \frac{\dd x}{\sqrt{2\kappa(b^2 - x^2)}} \left[ 1 - \frac{3\kappa}{4}(b^2 - x^2) \right]. \eqn{7.150}
+\end{equation}
+The integral in Eq.~\er{7.150} can be evaluated by elementary means, most simply by changing variable through $x = b \sin \phi$; the final result is
+\begin{equation*}
+\tau \simeq \frac{2\pi}{c} \frac{1}{\sqrt{2\kappa}} \left( 1 - \frac{3}{8} \kappa b^2 \right) = 2\pi \sqrt{\frac{m}{k}} \left( 1 - \frac{3}{16} \frac{kb^2}{mc^2} \right).
+\end{equation*}
+Note that the expression in front of the bracket is $\tau_0$, the nonrelativistic period of the harmonic oscillator. In special relativity, the period of the harmonic oscillator is thus not independent of the amplitude; instead, there is an amplitude dependent correction given approximately by
+\begin{equation}
+\frac{\Delta v}{v_0} = -\frac{\Delta \tau}{v_0} \simeq \frac{3}{16} \frac{kb^2}{mc^2} = \frac{3}{8} \mathcal{E}. \eqn{7.151}
+\end{equation}
+3. \emph{Motion of a charged particle in a constant magnetic field.} In principle, we should start from a Lagrangian of the form of Eq.~\er{7.141} with the scalar potential $\phi = 0$ and $\vect{A}$ appropriate to a constant magnetic field (Eq.~5.106). But we know such a Lagrangian corresponds to the Lorentz force on the charged particle of charge $q$, given by
+\begin{equation}
+\vect{F} = q(\vect{v} \times \vect{B}) \eqn{7.152}
+\end{equation}
+(cf.~Eq.~1.60). Hence, the equation of motion must be
+\begin{equation}
+\frac{\dd \vect{p}}{\dd t} = q(\vect{v} \times \vect{B}) = \frac{q}{m\gamma}(\vect{p} \times \vect{B}). \eqn{7.153}
+\end{equation}
+% Source PDF 327
+\origpage{318}%
+The nature of the force, Eq.~\er{7.152}, is clearly such that the magnetic field does no work on the particle: $\vect{F} \cdot \vect{v} = 0$. Hence, $E$ must be a constant, as also $p$ and $\gamma$ by Eq.~\er{7.38'}. Further, by Eq.~\er{7.152}, there is no component of the force parallel to $\vect{B}$, and the momentum component along that direction must remain constant. It is therefore no loss of generality to consider the motion only in the plane perpendicular to $\vect{B}$ and to let $\vect{p}$ represent the projection of the total linear momentum on to that plane. Equation \er{7.153} then says that the vector $\vect{p}$ (whose magnitude is constant) is precessing around the direction of the magnetic field with a frequency
+\begin{equation}
+\Omega = \frac{qB}{m\gamma} \eqn{7.154}
+\end{equation}
+referred to as the cyclotron frequency. In the nonrelativistic limit $\gamma \rightarrow 1$. This agrees with the cyclotron resonance expression found in solid state physics texts. Because $\gamma$ is constant, the velocity vector in the plane is also of constant magnitude and rotating with the same frequency. The particle must therefore move uniformly in a circular orbit in the plane with angular speed $\Omega$. Since the centrifugal force, $F$, equals $mu^2/r$, it follows that the magnitude of the linear momentum in the plane must be given by
+\begin{equation*}
+p = m\gamma r\Omega.
+\end{equation*}
+Combining this expression with Eq.~\er{7.154} leads to the relation between the circle radius and the momentum:
+\begin{equation}
+r = \frac{p}{qB}. \eqn{7.155}
+\end{equation}
+The radius of curvature into which the particle motion is bent depends only upon the particle properties through the ratio $p/q$ ($= Br$), which is sometimes called the \emph{magnetic rigidity} of the particle. Note that while $\Omega$ (Eq.~\er{7.154}) shows relativistic corrections through the presence of $\gamma$, the relation between $r$ and $p$ is the same both relativistically and nonrelativistically. Recall that in both Eqs. \er{7.154} and \er{7.155} $p$ is the magnitude of the momentum perpendicular to $B$, but in calculating $\gamma$ we must use both the perpendicular and parallel components to find $\beta$.*
+
+\sect{Covariant Lagrangian Formulations}{COVARIANT LAGRANGIAN FORMULATIONS}
+
+The Lagrangian procedure as given above certainly predicts the correct relativistic equations of motion. Yet it is a relativistic formulation only ``in a certain sense.''
+
+\fn{The Larmor precession frequency $\omega_L$ of Eq.~\er{5.104} has an extra factor of 2, and corresponds to the precession of a magnetic moment in a constant magnetic field. This is a physically different case from that of the cyclotron resonance of a charged particle moving at a constant speed in a magnetic field.}
+% Source PDF 328
+\origpage{319}%
+No effort has been made to keep to the ideal of a covariant four-dimensional form for all the laws of mechanics. Thus, the time $t$ has been treated as a parameter entirely distinct from the spatial coordinates, while a covariant formulation would require that space and time be considered as entirely similar coordinates in world space. Clearly some invariant parameter should be used, instead of $t$, to trace the progress of the system point in configuration space. Further, the examples of Lagrangian functions discussed in the previous section do not have any particular Lorentz transformation properties. Hamilton's principle must itself be manifestly covariant, which can only mean in this case that the action integral must be a world scalar. If the parameter of integration is a Lorentz invariant, then the Lagrangian function itself must be a world scalar in any covariant formulation. Finally, instead of being a function of $x_i$ and $\dot{x}_i$, the Lagrangian should be a function of the coordinates in Minkowski space and of their derivatives with respect to the invariant parameter.
+
+We shall consider primarily a system of only one particle. The natural choice of the invariant parameter in such a system would seem to be the particle's proper time $\tau$. But the various components of the generalized velocity, $u^\nu$, must then obey the relation
+\begin{equation}
+u \cdot u = u_\nu u^\nu = c^2, \eqn{7.35}
+\end{equation}
+which shows they are not independent. Therefore, we shall instead assume the choice of some Lorentz-invariant quantity $\theta$ with no further specification than that it be a monotonic function of the progress of the world point along the particle's world line. For the purpose of this discussion, a superscript prime will be used to denote differentiation with respect to $\theta$:
+\begin{equation*}
+x'^\nu \equiv \frac{\dd x^\nu}{\dd \theta},
+\end{equation*}
+while a dot over the letter indicates differentiation with respect to $t$. A suitably covariant Hamilton's principle must therefore appear as
+\begin{equation}
+\delta I = \delta \int_{\theta_1}^{\theta_2} \Lambda(x^\mu, x'^\mu) \dd \theta, \eqn{7.156}
+\end{equation}
+where the Lagrangian function $\Lambda$ must be a world scalar and the $(x^\mu, x'^\mu)$ means a function of all or any of these. Note that this formulation includes what would have ordinarily been called "time-dependent Lagrangians," because $\Lambda$ is considered a function of $x^0$. The Euler-Lagrange equations corresponding to Eq.~\er{7.156} are
+\begin{equation}
+\frac{\dd}{\dd \theta} \left( \frac{\partial \Lambda}{\partial x'^\mu} \right) - \frac{\partial \Lambda}{\partial x^\mu} = 0. \eqn{7.157}
+\end{equation}
+The problem is to find the form of $\Lambda$ such that Eqs. \er{7.157} are equivalent to the equations of motion, Eq.~\er{7.73}.
+
+One way of seeking $\Lambda$ is to transform the action integral from the usual integral over $t$ to one over $\theta$, and to treat the time $t$ appearing explicitly in the Lagrangian
+% Source PDF 329
+\origpage{320}%
+not as a parameter but as an additional generalized coordinate. Since $\theta$ must be a monotonic function of $t$ as measured in some Lorentz frame, we have
+\begin{equation}
+\frac{\dd x^t}{\dd t} = \frac{\dd x^t}{\dd \theta} \frac{\dd \theta}{\dd t} = c \frac{x'^t}{x'^0}. \eqn{7.158}
+\end{equation}
+Hence, the action integral is transformed as
+\begin{equation*}
+I = \int_{t_1}^{t_2} L(x^j, t, \dot{x}^j) \dd t = \frac{1}{c} \int_{\theta_1}^{\theta_2} L \left( x^j, c \frac{x'^j}{x'^0} \right) x'^0 \dd \theta.
+\end{equation*}
+It would seem therefore that a recipe for a suitable $\Lambda$ is given by the relation
+\begin{equation}
+\Lambda(x^\mu, x'^\mu) = \frac{x'^\mu}{c} L \left( x^\mu, c \frac{x'^j}{x'^0} \right). \eqn{7.159}
+\end{equation}
+The Lagrangian obtained this way is however a strange creature, unlike any Lagrangian we have so far met. Note that no matter what the functional form of $L$, the new Lagrangian $\Lambda$ is a homogeneous function of the generalized velocities in the first degree:
+\begin{equation}
+\Lambda(x^\mu, ax'^\mu) = a\Lambda(x^\mu, x'^\mu). \eqn{7.160}
+\end{equation}
+This is not a phenomenon of relativistic physics per se; it is a mathematical consequence of enlarging configuration space to include $t$ as a dynamical variable and using some other parameter to mark the system-point's travel through the space. A Lagrangian obeying Eq.~\er{7.160} is often called (somewhat misleadingly) a homogeneous Lagrangian and the corresponding "homogeneous" problem of the calculus of variations requires special treatment. The most serious of the resulting difficulties will arise in the Hamiltonian formulation, but we can glimpse some of them by noting that in consequence the energy function $h$, according to Eq.~\er{2.53}, is identically zero. It follows from Euler's theorem on homogeneous functions that if $\Lambda$ is homogeneous to first degree in $x'^\mu$, then
+\begin{equation*}
+\Lambda = x'^\mu \frac{\partial \Lambda}{\partial x'^\mu}.
+\end{equation*}
+We can then show (cf.~Derivation 10 at the end of this chapter) that as a result the function $\Lambda$ \emph{identically} satisfies the relation
+\begin{equation}
+\left[ \frac{\dd}{\dd \theta} \left( \frac{\partial \Lambda}{\partial x'^\mu} \right) - \frac{\partial \Lambda}{\partial x^\mu} \right] x'^\mu = 0. \eqn{7.161}
+\end{equation}
+Thus, if any three of the Lagrangian Eqs. \er{7.157} are satisfied, it will follow, solely as a consequence of the homogeneous property of $\Lambda$, that the fourth is satisfied identically.
+
+Being thus forewarned to tread carefully, so to speak, let us carry out this transformation for a free particle. From Eq.~\er{7.136}, the "relativistic" but "noncovari-
+% Source PDF 330
+\origpage{321}%
+ant'' Lagrangian for the free particle is
+\begin{equation*}
+L = -mc\sqrt{c^2 - \dot{x}^i \dot{x}_i}.
+\end{equation*}
+By the transformation of Eq.~\er{7.159}, a possible covariant Lagrangian is then
+\begin{equation}
+\Lambda = -mc\sqrt{x'_\mu x'^\mu}. \eqn{7.162}
+\end{equation}
+With this Lagrangian, the Euler--Lagrange equations are equivalent to
+\begin{equation*}
+\frac{\dd}{\dd \theta} \left( \frac{mcx'}{\sqrt{x'^\mu x'_\mu}} \right) = 0.
+\end{equation*}
+The parameter $\theta$ must be a monotonic function of the proper time $\tau$ so that derivatives with respect to $\theta$ are related to those in terms of $\tau$ according to
+\begin{equation*}
+x' \equiv \frac{\dd x}{\dd \theta} = \frac{\dd \tau}{\dd \theta} u.
+\end{equation*}
+Hence, the Lagrangian equations correspond to
+\begin{equation*}
+\frac{\dd}{\dd \tau} \left( \frac{mcu}{\sqrt{u_v u^v}} \right) = \frac{\dd (mu)}{\dd \tau} = 0,
+\end{equation*}
+which are Eqs. \er{7.73} for a free particle. As we have seen above, the fourth of these equations says that the kinetic energy $T$ is conserved, which is indeed not new but can be derived from the other three equations.
+
+We have thus been led to a covariant Lagrangian procedure that works, at least for a single free particle, but only in a tortuous fashion. The elaborate superstructure can be greatly simplified however by a few bold pragmatic steps. First of all, we can avoid using $\theta$ and work in terms of the proper time $\tau$ directly by a procedure introduced in a slightly different context by Dirac. The constraint on the generalized velocities in terms of $\tau$, Eq.~\er{7.35}, is not a true dynamical constraint on the motion; rather it is a geometric consequence of the way in which $\tau$ is defined. Equation \er{7.35} says in effect that we cannot roam over the full four-dimensional $u$ space; we are confined to a particular three-dimensional surface in the space. Dirac calls relations such as Eq.~\er{7.35} \emph{weak equations}. We can with impunity treat $u^\nu$ as unconstrained quantities, and only \emph{after} all differentiation operations have been carried out, need the condition of Eq.~\er{7.35} be imposed. Certainly the procedure would have worked above for the free particle Lagrangian. There would have been no difference if $\theta$ were set equal to $\tau$ from the start and Eq.~\er{7.35} applied only in the last step. The covariant Lagrange equations can with this proviso therefore be written directly in terms of $\tau$:
+\begin{equation}
+\frac{\dd}{\dd \tau} \left( \frac{\partial \Lambda}{\partial u^\nu} \right) - \frac{\partial \Lambda}{\partial x^\nu} = 0. \eqn{7.163}
+\end{equation}
+% Source PDF 331
+\origpage{322}%
+Secondly, it is not a sacrosanct physical law that the action integral in Hamilton's principle must have the same value whether expressed in terms of $t$ or in terms of $\theta$ (or $\tau$). It \emph{needn't} be given by the prescription of Eq.~\er{7.159}. All that is required is that $\Lambda$ be a world scalar (or function of a world scalar) that leads to the correct equations of motion. It doesn't \emph{have} to be homogeneous to first degree in the generalized velocities. For example, a suitable $\Lambda$ for a free particle would clearly be the quadratic expression
+\begin{equation}
+\Lambda = \frac{1}{2}mu_\nu u^\nu. \eqn{7.164}
+\end{equation}
+Many other possibilities are available.* We shall use Eq.~\er{7.162} for the "kinetic energy" part of the Lagrangian in all subsequent discussions; many present and future headaches will thereby be avoided.
+
+If the particle is not free, but is acted on by external forces, then interaction terms have to be added to the Lagrangian of Eq.~\er{7.164} that would lead to the corresponding Minkowski forces. Very little can be said at this time about the additional terms, other than they must be Lorentz-invariant. For example, if $G^\mu$ were some (external) four-vector, then $G_\mu x^\mu$ would be suitable interaction term. If in some particular Lorentz frame $G_1 = mu$ and all other components vanish, then we would have an example of a constant force such as discussed in the previous section. In general, these terms will represent the interaction of the particle with some external field. The specific form will depend upon the covariant formulation of the field theory. We have only one example of a field already expressed in a covariant way---the electromagnetic field---and it is instructive therefore to examine the Lagrangian for a particle in an electromagnetic field.
+
+A suitable Lagrangian can easily be seen to be
+\begin{equation}
+\Lambda(x^\mu, u^\mu) = \frac{1}{2}mu_\mu u^\mu + qu^\mu A_\mu(x^\lambda). \eqn{7.165}
+\end{equation}
+The corresponding Lagrange's equations are then
+\begin{equation*}
+\frac{\dd}{\dd \tau}(mu^\nu) = -\frac{q}{\dd \tau} \frac{\dd A^\nu}{\dd \tau} + \frac{\partial}{\partial x^\nu} (qu^\mu A_\mu),
+\end{equation*}
+which are exactly the generalized equations of motion Eq.~\er{7.73}, with the Minkowski force $K_\nu$ on a charged particle, Eq.~\er{7.74}. Note that again the "mechanical momentum" four-vector $p^\mu$ differs from the \emph{canonical} momentum $\mathcal{P}^\mu$:
+
+*In general, $\Lambda$ can have the form $mf(u_\nu u^\nu)$, where $f(y)$ is any function of $y$ such that
+\begin{equation*}
+\left. \frac{\partial f}{\partial y} \right|_{y=c}^2 = \frac{1}{2}.
+\end{equation*}
+In Eq.~\er{7.164}, we have used $f(u_\nu u^\nu) = \frac{1}{2}u_\nu u^\nu$. The choice
+\begin{equation*}
+f(u_\nu u_\nu) = -c\sqrt{u_\nu u^\nu}
+\end{equation*}
+corresponds to Eq.~\er{7.162}
+% Source PDF 332
+\origpage{323}%
+\begin{equation}
+\mathcal{P}^\mu = \frac{\partial \Lambda}{\partial u^\mu} = mu^\mu + qA^\mu = p^\mu + qA^\mu \eqn{7.166}
+\end{equation}
+by a term linear in the electromagnetic potential. The canonical momentum, $\mathcal{P}$, conjugate to $x^0$ is now
+\begin{equation*}
+\mathcal{P}^0 = \frac{E}{c} + q \frac{\phi}{c} = \frac{1}{c} \bar{E},
+\end{equation*}
+where $E$ is the mechanical energy and $\bar{E}$ is the total energy of the particle, $E + q\phi$. Thus, the momentum conjugate to the \emph{time} coordinate is proportional to the total \emph{energy}. A similar conjugate connection between these two quantities will recur later in nonrelativistic theory. The connection between the magnitude of the spatial ``mechanical'' momentum and the energy $E$ is still given by Eq.~\er{7.38'}. From Eq.~\er{7.166}, it is seen that the canonical momenta conjugate to $x$ form the components of a spatial Cartesian vector $\mathcal{P}$ related to $\vect{p}$ by
+\begin{equation}
+\mathcal{P} = \vect{p} + q\vect{A}. \eqn{7.167}
+\end{equation}
+In terms of $\mathcal{P}$, Eq.~\er{7.100} can be rewritten as
+\begin{equation}
+E^2 = (\mathcal{P} - q\vect{A})^2 + m^2 c^4, \eqn{7.168}
+\end{equation}
+which is a useful relation between the energy $E$ and the canonical momentum vector $\mathcal{P}$.
+
+The interaction term in the Lagrangian of Eq.~\er{7.165} is an example of a vector field interaction (as is also a term of the form $G_\mu x^\mu$). We could also have a simple scalar field interaction where the term added to the Lagrangian would be some world scalar $\psi(x^\mu)$. Or more complicated invariant interaction terms can be created involving an external tensor field. The nature of such Lagrangians properly stems from the physical field theory involved and cannot concern us further here.
+
+So far we have spoken only of systems comprising a single mass particle. Multiparticle systems introduce new complications. One obvious problem is finding an invariant parameter to describe the evolution of the system---each particle in the system has its own proper time. With a little thought, however, we could imagine ways of solving this difficulty. For example, the proper time associated with the C-O-M system involves a symmetric treatment of all the particles and might prove suitable. We could also include in the picture interactions of the particles with external fields very much as was done for a single particle. The great stumbling block however is the treatment of the type of interaction that is so natural and common in nonrelativistic mechanics---direct interaction between particles.
+
+At first sight, it would seem indeed that such interactions are impossible in relativistic mechanics. To say that the force on a particle depends upon the positions or velocities of other particles at the same time implies propagation of effects with infinite velocity from one particle to another---``action at a distance.'' In special relativity, where signals cannot travel faster than the speed of light,
+% Source PDF 333
+\origpage{324}%
+action-at-a-distance seems outlawed. And in a certain sense this seems to be the correct picture. It has been proven that if we require certain properties of the system to behave in the normal way (such as conservation of total linear momentum), then there can be no covariant direct interaction between particles except through contact forces.
+
+There have been many attempts in recent years to get around this ``no-interaction'' theorem. After all, we have seen that electromagnetic forces can be expressed covariantly, and a static electric field gives rise to the Coulomb law of attraction, which has the same form as the supposedly banned Newtonian gravitational attraction. Some of these attempts have led to approximately covariant Lagrangians, correct through orders of $v^2/c^2$. Others involve formulations of mechanics at variance with our normal structures; most for example cannot be stated in terms of a simple Hamilton's principle.
+
+\sect{Introduction to the General Theory of Relativity}{INTRODUCTION TO THE GENERAL THEORY OF RELATIVITY}
+
+Thus far we have been careful to use the term ``special theory of relativity'' and not to introduce the term ``special relativity,'' by which we endeavored to make clear that it is the theory that is special, not the relativity. The special theory uses ideal inertial frames that are assumed to exist over all of spacetime. The general theory not only removes that requirement, but also has a spacetime whose nature is part of the solution to the question of motion. To paraphrase John A. Wheeler: ``\emph{Matter tells space how to bend, and space returns the compliment by telling matter how to move.}'' The general theory is often interpreted in terms of non-Euclidean geometry, so terms like geodesic (paths of shortest distance) and curvature of spacetime are often used. In this brief section we can only outline the formalism of the general theory to show how the full tensor notation is used.
+
+Five principles guided Einstein in the development of the general theory:
+\begin{enumerate}
+\item \emph{Mach's principle}---the special theory used inertial frames. E. Mach observed that Newtonian inertial frames were not rotating with respect to the fixed stars. This suggests Mach's principle, whereby inertial properties are determined by the presence of other bodies in the universe.
+
+\item \emph{Principle of equivalence}---whereby the gravitational mass for each body in the universe can be consistently and universally chosen to equal its inertial mass. To the best accuracy of all experiments performed to date, the ratio of the gravitational mass (the mass that appears in Newton's force law for gravity) to the inertial mass (the mass that appears in the second law) of any object is independent of both the total mass and of the composition of the object. This means that no local experiments can distinguish nonrotating free fall in a gravitational field from uniform motion in the absence of any gravitational fields. Likewise, local experiments cannot distinguish between being at rest in a uniform gravitational field and undergoing uniform acceleration in the absence of any gravitational field (that is, in a rocket).
+\end{enumerate}
+% Source PDF 334
+\origpage{325}%
+\begin{enumerate}
+\item \emph{Principle of covariance}---in the special theory, all inertial observers are equivalent. The general theory extends this idea by postulating the principle of covariance. This principle is that all observers, inertial or not, observe the same laws of physics. That means the laws of physics can be expressed in terms of tensors, since tensors are geometric objects defined independent of any coordinate system.
+\item \emph{Correspondence principle}---in weak gravitational fields with velocities small compared to light, the general theory should make predictions that approximate the predictions of gravitational behavior in Newtonian mechanics. As gravitational fields go to zero, the correspondence principle states the predictions of the general theory should approach those of the special theory.
+\item \emph{Principle of minimal gravitational coupling}---this principle postulates that no terms explicitly containing the curvature should be added in making the transition from the special theory to the general theory.
+\end{enumerate}
+
+Newton's first law tells us that in the absence of external force bodies move along straight lines without acceleration. The preceding guiding principles suggest that in the general theory, objects will move along the geodesics of spacetime. For example, let us consider a family of geodesics that start out parallel. If gravitational effects in the region under consideration are uniform, the geodesics will remain parallel. If there is a nonuniform gravitational field, the geodesics should start to approach or recede. The change in separation, or \emph{geodesic deviation}, is the proper measure of the gravitational field. Near Earth's surface, we often assume the gravitational field is uniform over small regions. Thus, we assume two falling bodies released side by side fall parallel. An experiment for larger separations or longer fall times measures the nonuniformity of Earth's gravitational field.
+
+To illustrate this, let us consider an example of two balls separated horizontally by a distance, $d$, which are dropped at the same time from the same height high above Earth. Very close to either ball, and neglecting the gravitational mass of the balls, local experiments will give results that allow us to treat the local region as an inertial frame. Locally, gravity can be made to vanish by a choice of coordinate frame. Let us choose this local free-fall frame for our observations. Locally this satisfies the conditions for an inertial frame. However, as the balls fall toward Earth, their separation, $d$, decreases. This change in separation, rather than the fall toward Earth, is the local measure of the gravitational effect of Earth since it can not be eliminated by a choice of frame. This is reflected by the general theory statement that only the tides (differential effects) are real gravitational effects. Any other gravitational effects can be locally eliminated by freely falling.
+
+Now consider two geodesics as shown in Figure~\fr{7.5}. We can define two vector fields at any point. One field, denoted by $u$, gives the 4-velocity of motion along the geodesic, while the other field, denoted by $\xi$, gives the separation to the next geodesic. We assume at some time, $\tau$, there were test particles at the head and tail of the $\xi$ vector.
+% Source PDF 335
+\origpage{326}%
+\bookfig{7.5}{Tangent vector, $u$, and deviation vector, $\dot{\xi}$.}
+
+We shall use the proper time at the tail of the deviation vector and have the head point to where the other test particle is at that time. In general, as the motion progresses, the proper time of the first test particle will not be the same proper time for the other test particle. A straightforward calculation, in the Newtonian limit, for the example of two falling balls, gives for the space components of $\dot{\xi}$ perpendicular to the direction toward Earth's center,
+\begin{equation}
+\frac{\dd ^2 \dot{\xi}'}{\dd t^2} = R \dot{\xi}', \eqn{7.169}
+\end{equation}
+where $R$ depends upon the distance to Earth's center and other physical constants. Equation \er{7.169} says the acceleration in the separation of two geodesics is proportional to their separation. A two-dimensional example is the geodesics on the surface of a sphere. Consider two initially parallel geodesics on a sphere. These geodesics will meet after they have traveled one-quarter of the circumference of the sphere. For this case, Eq.~\er{7.169} has $R = 1/a^2$, where $a$ is the radius of the sphere.
+
+If we analyze this problem in three or more dimensions, the relative acceleration is written as $D^2 \dot{\xi}/\dd s^2$ where $\dd s$ is the length of the travel along the geodesic and we use a $D$ for the derivative since our coordinate system is completely arbitrary. The twists and turns in the coordinate system can cause changes in the components of $\dot{\xi}$ even if its magnitude is not changing. As he developed more of the theory, Einstein discovered that the mathematicians---in particular, Riemann---had already developed the mathematical tools needed. The metric serves the role of potentials and derivatives of the metric give the geometric forces. Since the derivatives of the metric are not tensors, a combination of the derivatives and the metric must be used. There are also problems introduced by the freedom of using any coordinate system. Some of the changes are due to physical forces and others are due to the choice of the coordinate system in analogy to the Coriolis effect in a rotating coordinate system. The correct expression for the deviation of geodesic motion is provided by a tensor named \emph{Riemann}. It is constructed of linear combinations of second derivatives of the metric contracted with the metric. \emph{Riemann} has slots for three vectors and one slot for a single one-form. If we put the tangent vector into the second and fourth slots and the deviation vector into the third slot,
+% Source PDF 336
+\origpage{327}%
+\emph{Riemann} produces
+\begin{equation}
+\nabla_u \nabla_u \xi + \text{Riemann}(\dots, u, \xi, u) = 0, \eqn{7.170}
+\end{equation}
+where $\nabla_u \nabla_u = \frac{D^2}{\dd \tau^2}$. In component notation, Eq.~\er{7.170} is
+\begin{equation}
+\frac{\dd ^2 \xi^\alpha}{\dd s^2} + R^\alpha_{\beta\gamma\delta} \frac{\dd x^\beta}{\dd \tau} \xi^\gamma \frac{\dd x^\delta}{\dd \tau} = 0. \eqn{7.171}
+\end{equation}
+If we contract \emph{Riemann} on slots 1 and 3, we produce a tensor called \emph{Ricci}, defined as
+\begin{equation}
+\text{Ricci}(u, v) = \text{Riemann}(w^\alpha, u, e_\alpha, v), \eqn{7.172}
+\end{equation}
+whose components are
+\begin{equation}
+R_{\mu\nu} = R^\alpha_{\mu\alpha\nu}. \eqn{7.173}
+\end{equation}
+Another critical contraction produces the \emph{curvature scalar}, called $R$
+\begin{equation}
+R = \text{Ricci}(w^\alpha, e_\alpha) = R^\alpha_{\alpha}. \eqn{7.174}
+\end{equation}
+Of all these possible contractions of \emph{Riemann}, only one tensor of rank $\binom{2}{0}$ retains all the differential symmetries of \emph{Riemann}. That tensor is called \emph{Einstein} (denoted by $G$) and is defined as
+\begin{equation}
+G = \text{Ricci} - \frac{1}{2}gR, \eqn{7.175}
+\end{equation}
+with components
+\begin{equation}
+G_{\mu\nu} = R_{\mu\nu} - \frac{1}{2}g_{\mu\nu}R. \eqn{7.176}
+\end{equation}
+Using $T$ to denote the stress-energy tensor, Einstein's field equations make \emph{Einstein} proportional to $T$.
+\begin{equation}
+G = kT. \eqn{7.177}
+\end{equation}
+These equations for weak gravitational fields and for speeds much less than light approach Newtonian gravitational theory, and for no gravitational fields produce the results of the special theory. They also correctly predict all the measured first- and second-order corrections to the special theory of relativity in experiments thus far performed. In addition, the theory predicts the existence of gravitational waves from moving masses. Although these waves have not, at this writing, been directly observed, measured changes in the periods of several binary star systems are consistent with the existence of such radiation existing.
+
+Soon after Einstein proposed Eqs. \er{7.177}, astronomers pointed out that the solutions of these equations were not consistent with their observation of a static universe that was neither expanding nor contracting. Einstein modified the equations by adding a term that was proportional to the metric tensor. The constant of
+% Source PDF 337
+\origpage{328}%
+proportionality, called the \emph{cosmological constant}, was denoted by $\Lambda$ giving
+\begin{equation}
+G + \Lambda g = kT. \eqn{7.178}
+\end{equation}
+Soon after that, astronomers decided that the observational data showed that the universe was expanding and the cosmological constant was not needed, and most physicists dropped the term. Einstein said that the cosmological constant was his greatest mistake. However, the early 21st century observational data on distant galaxies suggests that the universe is accelerating as it expands. This would reintroduce the cosmological constant into the field equations. The current terminology, since this would be a $\Lambda < 0$, is to refer to the cosmological constant as ``dark energy,'' since it is a positive contribution to the right-hand side of Eq.~\er{7.178}.
+
+\derivations
+\begin{enumerate}
+\item Consider a mechanical system of $n$ particles, with a conservative potential consisting of terms dependent only upon the scalar distance between pairs of particles. Show explicitly that the Lagrangian for the system when expressed in coordinates derived by a Galilean transformation differs in form from the original Lagrangian only by a term that is a total time derivative of a function of the position vectors. This is a special case of invariance under a point transformation (cf.~Derivation 10, Chapter~\chr{1}).
+
+\item Obtain the Lorentz transformation in which the velocity is at an infinitesimal angle $\dd \theta$ counterclockwise from the $x$ axis, by means of a similarity transformation applied to Eq.~\er{7.16}. Show directly that the resulting matrix is orthogonal and that the inverse matrix is obtained by substituting $-v$ for $v$.
+
+\item The Einstein addition law can also be obtained by remembering that the second velocity is related directly to the space components of a four-velocity, which may then be transformed back to the initial system by a Lorentz transformation. If the second system is moving with a speed $v'$ relative to the first in the direction of their $z$ axes, while a third system is moving relative to the second with an arbitrarily oriented velocity $v''$, show by this procedure that the magnitude of the velocity $v$ between the first and third system is given by
+\end{enumerate}
+\begin{equation*}
+\sqrt{1 - \beta^2} = \frac{\sqrt{1 - \beta'^2} \sqrt{1 - \beta''^2}}{1 + \beta' \beta''_z},
+\end{equation*}
+and that the components of $v$ are
+\begin{equation*}
+\beta_\lambda = \frac{\beta''_x \sqrt{1 - \beta'^2}}{1 + \beta' \beta''_z}, \quad \beta_y = \frac{\beta''_y \sqrt{1 - \beta'^2}}{1 + \beta' \beta''_z}, \quad \beta_z = \frac{\beta' + \beta''_z}{1 + \beta' \beta''_z}
+\end{equation*}
+Here $\beta''_x = v''_x/c$, and so forth.
+\begin{enumerate}
+\item Show that the magnitude of the velocity of the preceding exercise between the first and the third systems can be given in general by
+\end{enumerate}
+% Source PDF 338
+\origpage{329}%
+\begin{equation*}
+\beta^2 = \frac{(\beta' + \beta'')^2 - (\beta' \times \beta'')^2}{(1 + \beta' \cdot \beta'')^2}.
+\end{equation*}
+5. Show that the matrix $\vect{R}$ defined by Eq.~\er{7.21} has the form of a spatial rotation by doing the matrix multiplication, and by examining the properties of the $3 \times 3$ submatrix with elements $R_{ij}$. Prove that there cannot be two rotation matrices such that Eq.~\er{7.21} is satisfied; that is, $\vect{R}$ is unique. Finally, show that $\vect{L}$ can similarly be uniquely factored into a rotation and a pure Lorentz transformation in the form
+\begin{equation*}
+\vect{L} = \vect{P}'\vect{R}'.
+\end{equation*}
+6. Show that to each plane wave there is associated a covariant four-vector involving the frequency and the wave number. From the consequent transformation equations of the components of the four-vector, derive the Doppler-effect equations.
+
+
+7. From the transformation properties of the world acceleration, show that the components of the acceleration $\vect{a}$ are given in terms of the transformed acceleration $\vect{a}'$ in a system momentarily at rest with respect to the particle by the formulas
+\begin{equation*}
+a'_x = \frac{a_x}{(1 - \beta^2)^{3/2}}, \quad a'_y = \frac{a^y}{1 - \beta^2}, \quad a'_z = \frac{a_z}{1 - \beta^2},
+\end{equation*}
+the $x$ axis being chosen in the direction of the relative velocity.
+
+8. By expanding the equation of motion, Eq.~\er{7.73}, with Eq.~\er{7.36} for the momentum show that the force is parallel to the acceleration only when the velocity is either parallel or perpendicular to the acceleration. Obtain expressions for the coefficients of the acceleration in these two cases. In the older literature, these coefficients were known as the longitudinal and transverse masses, respectively.
+
+
+9. A generalized potential suitable for use in a covariant Lagrangian for a single particle
+\begin{equation*}
+\mathcal{U} = -A_{\lambda v}(x^\mu)u^\lambda u^\nu
+\end{equation*}
+where $A_{\lambda v}$ stands for a symmetric world tensor of the second rank and $u^\nu$ are the components of the world velocity. If the Lagrangian is made up of Eq.~\er{7.164} minus $\mathcal{U}$, obtain the Lagrange equations of motion. What is the Minkowski force? Give the components of the force as observed in some Lorentz frame.
+
+10. Show that if $\Lambda$ satisfies the Lagrange equations, it identically satisfies Eq.~\er{7.161} on the basis of the homogeneity of $\Lambda$, by explicitly forming the total derivative with respect to $\theta$ that occurs in the equation.
+
+
+11. In special relativity, it is not necessarily obvious that the velocity of system B as observed in system A is the negative of the velocity vector of system A observed in system B. From the orthogonality properties of $\vect{L}$, prove that the two vectors have the same magnitude and are in fact the negative of each other. For simplicity, a pure Lorentz transformation may be assumed, although this condition is not necessary for the proof.
+
+
+12. A set of transformations are said to have the group property if they possess the following four characteristics:
+% Source PDF 339
+\origpage{330}%
+\begin{itemize}
+\item The transformation equivalent to two successive transformations (``product'' of transformations) is a member of the set.
+
+\item The product operation obeys the associative law.
+
+\item The identity transformation is a member of the set.
+
+\item The inverse of each transformation in the set is also a member of the set.
+\end{itemize}
+Prove that the sets of full Lorentz transformations and of restricted Lorentz transformation have (separately) the group property.
+
+\exercises
+
+13. Show by direct multiplication of the vector form of the Lorentz transformation, Eqs. \er{7.9}, that
+\begin{equation*}
+r'^2 - c^2 t'^2 = r^2 - c^2 t^2.
+\end{equation*}
+14. A rocket of length $l_0$ in its rest system is moving with constant speed along the $z$ axis of an inertial system. An observer at the origin of this system observes the apparent length of the rocket at any time by noting the $z$ coordinates that can be seen for the head and tail of the rocket. How does this apparent length vary as the rocket moves from the extreme left of the observer to the extreme right? How do these results compare with measurements in the rest frame of the observer? (Note: observe, not measure).
+
+
+15. A beam of particles moving with uniform velocity collides with a collection of target particles that are at rest in a particular system. Let $\sigma_0$ be the collision cross section observed in this system. In another system, the incident particles have a normalized velocity $\beta_1$ and the target particles a normalized velocity $\beta_2$. If $\sigma$ is the observed cross section in this system, show that
+\begin{equation*}
+\sigma = \sigma_0 \sqrt{1 - \frac{(\beta_1 \times \beta_2)^2}{(\beta_1 - \beta_2)^2}}.
+\end{equation*}
+Remember that collision rate must be invariant under a Lorentz transformation.
+
+16. For a ``close'' satellite of Earth (semimajor axis approximately the radius of Earth) calculate numerically the value of the Thomas precession rate. Compare the result with the precession rate induced in the orbit because of the oblate figure of Earth. Assume the satellite orbital plane is inclined at $30^\circ$ to the equator.
+
+
+17. Two particles with rest masses $m_1$ and $m_2$ are observed to move along the observer's $z$ axis toward each other with speeds $v_1$ and $v_2$, respectively. Upon collision, they are observed to coalesce into one particle of rest mass $m_3$ moving with speed $v_3$ relative to the observer. Find $m_3$ and $v_3$ in terms of $m_1$, $m_2$, $v_1$, and $v_2$. Would it be possible for the resultant particle to be a photon, that is, $m_3 = 0$, if neither $m_1$ nor $m_2$ are zero?
+
+
+18. In the $\beta$ disintegration considered in Exercise 17, Chapter~\chr{1}, the electron has a mass equivalent to a rest energy of 0.511 MeV, while the neutrino has essentially no mass
+% Source PDF 340
+\origpage{331}%
+What are the total energies carried away by the electron and neutrino? What fraction of the nuclear mass is converted into kinetic energy (including the electron rest energy)?
+
+19. A meson of mass $m_\pi$ at rest disintegrates into a meson of mass $m_\mu$ and a neutrino of effectively zero mass. Show that the kinetic energy of motion of the $\mu$ meson is
+\begin{equation*}
+T = \frac{(m_\pi - m_\mu)^2}{2m_\pi} c^2.
+\end{equation*}
+20. A $\pi^+$ meson of rest mass 139.6 MeV collides with a neutron (rest mass 939.6 MeV) stationary in the laboratory system to produce a $K^+$ meson (rest mass 494 MeV) and a $\Lambda$ hyperon (rest mass 1116 MeV). What is the threshold energy for this reaction in the laboratory system?
+
+
+21. A photon may be described classically as a particle of zero mass possessing nevertheless a momentum $h/\lambda = hv/c$, and therefore a kinetic energy $hv$. If the photon collides with an electron of mass $m$ at rest, it will be scattered at some angle $\theta$ with a new energy $hv'$. Show that the change in energy is related to the scattering angle by the formula
+\begin{equation*}
+\lambda' - \lambda = 2\lambda_c \sin^2 \frac{\theta}{2},
+\end{equation*}
+where $\lambda_c = h/mc$, is known as the Compton wavelength. Show also that the kinetic energy of the recoil motion of the electron is
+\begin{equation*}
+T = hv \frac{2 \left( \frac{\lambda_c}{\lambda} \right) \sin^2 \frac{\theta}{2}}{1 + 2 \left( \frac{\lambda_c}{\lambda} \right) \sin^2 \frac{\theta}{2}}.
+\end{equation*}
+22. A photon of energy $\mathcal{E}$ collides at angle $\theta$ with another photon of energy $E$. Prove that the minimum value of $\mathcal{E}$ permitting formation of a pair of particles of mass $m$ is
+\begin{equation*}
+\mathcal{E}_{th} = \frac{2m^2 c^4}{E(1 - \cos \theta)}.
+\end{equation*}
+23. The theory of rocket motion developed in Exercise 13, Chapter~\chr{1}, no longer applies in the relativistic region, in part because there is no longer conservation of mass. Instead, all the conservation laws are combined into the conservation of the world momentum; the change in each component of the rocket's world momentum in an infinitesimal time $\dd t$ must be matched by the value of the same component of $p_v$ for the gases ejected by the rocket in that time interval. Show that if there are no external forces acting on the rocket, the differential equation for its velocity as a function of the mass is
+\begin{equation*}
+m \frac{\dd v}{\dd m} + a \left( 1 - \frac{v^2}{c^2} \right) = 0,
+\end{equation*}
+where $a$ is the constant velocity of the exhaust gases \emph{relative to the rocket}. Verify that the solution can be put in the form
+% Source PDF 341
+\origpage{332}%
+\begin{equation*}
+\beta = \frac{1 - \left(\frac{m}{m_0}\right)^{2a/c}}{1 + \left(\frac{m}{m_0}\right)^{2a/c}},
+\end{equation*}
+$m_0$ being the initial mass of the rocket. Since mass is not conserved, what happens to the mass that is lost?
+
+24. A particle in hyperbolic motion starts from the origin at $t = 0$. Find the time $t_0$ such that if a photon is emitted from the origin after $t_0$, it will never catch up with the particle.
+
+
+25. A particle of rest mass $m$, charge $q$, and initial velocity $\vect{v}_0$ enters a uniform electric field $\vect{E}$ perpendicular to $\vect{v}_0$. Find the subsequent trajectory of the particle and show that it reduces to a parabola as the limit $c$ becomes infinite.
+
+
+26. Show that the relativistic motion of a particle in an attractive inverse-square law of force is a precessing ellipse. Compute the precession of the perihelion of Mercury resulting from this effect. (The answer, about $7''$ per century, is much smaller than the actual precession of $43''$ per century that can be accounted for correctly only by general relativity. The other planets produce a precession greater than $5.000''$ per century.)
+
+
+27. Starting from the equation of motion \er{7.73}, derive the relativistic analog of the virial theorem, which states that for motions bounded in space and such that the velocities involved do not approach indefinitely close to $c$, then
+\begin{equation*}
+\overline{L}_0 + \overline{T} = -\overline{\vect{F} \cdot \vect{r}},
+\end{equation*}
+where $L_0$ is the form the Lagrangian takes in the absence of external forces. Note that although neither $L_0$ nor $T$ corresponds exactly to the kinetic energy in nonrelativistic mechanics, their sum, $L + T$, plays the same role as twice the kinetic energy in the nonrelativistic virial theorem, Eq.~\er{3.26}.
+
+28. Let $\vect{e}_1$ and $\vect{e}_2$ be the basis vectors for a Cartesian coordinate system in a two-dimensional Euclidean space that contains a crystal whose lattice vectors are $\vect{a} = \vect{e}_1$ and $\vect{b} = \vect{e}_1 + \vect{e}_2$. Use the underlying Euclidean geometry to determine that the reciprocal lattice vectors are $\vect{A} = \vect{e}_1 - \vect{e}_2$ and $\vect{B} = \vect{e}_2$. Using the $\vect{a}$, $\vect{b}$ pair as basis vectors, determine the metric tensor $\vect{g}$ necessary for $\vect{A}$ and $\vect{B}$ to be the 1-forms as defined by Eqs. \er{7.34'} and \er{7.49}.
+
+
+29. Using \emph{Maple} or \emph{Mathematica} calculate the Lorentz transformation matrix in Eq.~\er{7.17}, then without assuming that the velocities in the frame $S'$ are small, find the exact Lorentz boost from $S$ to $S''$, (generalization of Eq.~\er{7.20}) and the rotation (generalization of Eq.~\er{7.21}). Show that your results reduce to Eqs. \er{7.20} and \er{7.21}.
+
+
+30. Using \emph{Maple} or \emph{Mathematica} or a similar program calculate the Einstein field equations for spherical coordinates assuming $T_{\mu\nu} = 0$ everywhere except possibly for $r = 0$, where the coordinate system is undefined. The most general spherical static metric corresponds to an interval given by
+\begin{equation*}
+\dd s^2 = e^{\nu(r)} c^2 \dd t^2 - e^{\lambda(r)} \dd r^2 - r^2(\dd \theta^2 + \sin^2 \theta \dd \phi^2),
+\end{equation*}
+where $r$, $\theta$, and $\phi$ correspond to the usual three-dimensional spherical coordinates. Solve these equations using an integration constant $m$ to obtain the Schwarzchild so-
+% Source PDF 342
+\origpage{333}%
+lution for a point source of mass $m$. As you will discover, these coordinates have a singularity at $r = 2m$. Show that this is a coordinate singularity (a singularity determined by the choice of coordinates) rather than a physical singularity by examining the components of \emph{Riemann} as $r$ crosses $2m$.
+\begin{enumerate}
+\item To show that the word ``relativity'' in the special theory of relativity does not have its ordinary meaning, consider a disk rotating in an inertial frame about an axis fixed at its center and perpendicular to the disk. Mounted on the edge of the disk are mirrors arranged so that light emitted tangentially from a point on the disk is reflected tangentially around the disk back to the starting location. Compare the behavior of light emitted in the direction of rotation (assumed clockwise) to the behavior of light emitted in the opposite direction. Now consider a pulse of light emitted by a source on the axis and used to synchronize the clocks on the perimeter. Since clocks are commonly synchronized by light and distance in the special theory (elapsed time = distance/$c$), what does this say about the absolute sense of rotation in the special theory?
+\item Show that the space components of Eq.~\er{7.68} are identical to the components in the equation on the preceding line.
+\end{enumerate}

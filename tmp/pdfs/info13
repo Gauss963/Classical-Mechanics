@@ -1,0 +1,35 @@
+567 Section-Header \sect{The Transition from a Discrete to a Continuous System}{THE TRANSITION FROM A DISCRET
+567 Image 304 741 954 893 
+567 Caption 294 898 963 934 \textbf{FIGURE 13.1} A discrete system of equal mass points connected by springs, as 
+570 Section-Header \sect{The Lagrangian Formulation for Continuous Systems}{THE LAGRANGIAN FORMULATION FOR CO
+573 Footnote 278 904 953 937 *Unless otherwise noted, the summation convention will be used in the remainder of th
+575 Section-Header \sect{The Stress-Energy Tensor and Conservation Theorems}{THE STRESS-ENERGY TENSOR AND CON
+575 Footnote 285 902 962 935 *A more general attack on the conservation properties inherent in the Lagrangian will
+577 Diagram 422 690 799 907 
+577 Caption 284 916 943 935 \textbf{FIGURE 13.2} Diagram illustrating calculation of energy current density in el
+579 Image 392 641 881 905 
+579 Caption 316 916 963 934 \textbf{FIGURE 13.3} Force in $x$ direction on a volume element $\dd x \dd y \dd z$ o
+580 Table 280 168 956 292 \begin{tabular}{cc}
+$T_0^0$ & field energy density divided by $c$, \\
+
+$T_0$, with co
+581 Section-Header \sect{Hamiltonian Formulation}{HAMILTONIAN FORMULATION}
+585 Caption 275 596 928 630 \textbf{TABLE 13.1} Comparison of Minkowski 4-dimensional spacetime and symplectic st
+585 Table 275 634 943 931 \begin{tabular}{ccc}
+Comparison item & Hamiltonian symplectic structure & Minkowski s
+586 Section-Header \sect{Relativistic Field Theory}{RELATIVISTIC FIELD THEORY}
+589 Image 453 677 771 891 
+589 Caption 281 898 951 934 \textbf{FIGURE 13.4} Regions of integration in Hamilton's principle for a system exte
+590 Image 441 725 790 902 
+590 Caption 402 915 834 934 \textbf{FIGURE 13.5} Schematic integration volume in 4-space
+592 Section-Header \sect{Examples of Relativistic Field Theories}{EXAMPLES OF RELATIVISTIC FIELD THEORIES}
+592 Footnote 285 903 964 937 *As shall be seen in the next section, complex fields lead naturally to an associated
+596 Footnote 278 874 956 936 *Part of the difficulty in handling the electromagnetic field arises from the fact th
+598 Section-Header \sect{Noether'S Theorem}{NOETHER'S THEOREM}
+601 Figure 336 93 919 203 
+601 Caption 297 212 963 247 \textbf{FIGURE 13.6} Schematic illustration of the transformation of the invariant ac
+602 Image 438 702 789 891 
+602 Caption 281 899 958 935 \textbf{FIGURE 13.7} The integration regions in two dimensions involved in the transf
+604 Footnote 283 904 962 937 *The familiar gauge transformation of the electromagnetic field, which adds a 4-gradi
+607 Section-Header \exercises
+13 through 609

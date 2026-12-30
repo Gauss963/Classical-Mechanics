@@ -1,0 +1,63 @@
+493 Section-Header \sect{Periodic Motion}{PERIODIC MOTION}
+495 Figure 451 644 797 873 
+495 Caption 293 883 960 935 \textbf{FIGURE 11.1} Circular orbits in the $p_1, q_1$ phase space for three values o
+496 Image 369 97 859 316 
+496 Caption 283 327 953 396 \textbf{FIGURE 11.2} Circular motions of a low-frequency ($\omega_1$) harmonic oscill
+496 Section-Header \sect{Perturbations and the Kolmogorov--Arnold--Moser Theorem}{PERTURBATIONS AND THE KOLMO
+498 Section-Header \sect{Attractors}{ATTRACTORS}
+498 Footnote 280 888 949 936 *See, for example, H. Bai-Lin, \emph{Chaos}, Singapore: World Science, 1984; E. A. Ja
+500 Figure 10 96 259 315 
+500 Caption 138 362 161 378 (a)
+500 Figure 316 96 638 352 
+500 Caption 466 362 490 378 (b)
+500 Figure 691 157 957 305 
+500 Caption 838 362 867 378 (c)
+500 Caption 296 388 963 474 \textbf{FIGURE 11.3} Limit cycles (darkened curves) of the van der Pol equation in th
+500 Section-Header \sect{Chaotic Trajectories and Liapunov Exponents}{CHAOTIC TRAJECTORIES AND LIAPUNOV EXPON
+500 Footnote 296 919 854 937 *See A. B. Çambel, \emph{Applied Chaos Theory}, New York: Academic Press. 1993, p. 70
+503 Section-Header \sect{Poincaré Maps}{POINCARÉ MAPS}
+504 Figure 343 519 886 836 
+504 Caption 283 849 954 934 \textbf{FIGURE 11.4} Precessing elliptic orbits of the Keplerian problem sketched in 
+505 Figure 450 97 795 300 
+505 Caption 293 311 960 363 \textbf{FIGURE 11.5} A $p_x x$ Poincaré section for the Kepler problem with the solid
+505 Section-Header \sect{Hénon--Heiles Hamiltonian}{HÉNON--HEILES HAMILTONIAN}
+506 Footnote 284 888 964 936 *M. Hénon, \emph{Numerical Exploration of Hamiltonian Systems}, Course 2 in Chaotic B
+507 Figure 452 97 789 332 
+507 Caption 291 343 967 416 \textbf{FIGURE 11.6} Hénon--Heiles equipotentials labeled with their dimensionless en
+508 Figure 434 651 799 872 
+508 Caption 285 881 950 933 \textbf{FIGURE 11.7} Poincaré section in the $\dot{y}y$ plane showing the successive 
+509 Figure 389 99 826 397 
+509 Caption 276 404 949 442 \textbf{FIGURE 11.8(a)} Poincaré maps in the $\dot{y}$, $y$ plane showing several Hén
+510 Figure 372 94 850 690 
+510 Caption 279 699 947 757 \textbf{FIGURE 11.8(b\&c)} (b) $E = \frac{1}{8}$ with regions of regular motion and r
+511 Figure 388 96 850 475 
+511 Caption 284 483 954 535 \textbf{FIGURE 11.9} Fraction of the available Hénon--Heiles Hamiltonian phase space 
+512 Figure 298 388 922 891 
+512 Caption 275 897 943 934 \textbf{FIGURE 11.10(a)} (a) Trajectories in coordinate space for the quadratic mappi
+513 Figure 296 388 932 894 
+513 Caption 282 901 950 936 \textbf{FIGURE 11.10(b)} (b) Enlargement of the rightmost hyperbolic point of (a) sho
+514 Section-Header \sect{Bifurcations, Driven-Damped Harmonic Oscillator, and Parametric Resonance}{BIFURCATI
+516 Figure 310 95 922 427 
+516 Figure 310 446 922 772 
+516 Caption 285 778 954 865 \textbf{FIGURE 11.11} Phase space diagram of an orbit of the driven, damped harmonic 
+517 Figure 308 98 930 702 
+517 Caption 284 712 954 797 \textbf{FIGURE 11.12} Feigenbaum plot of the driven, damped harmonic oscillator showi
+518 Section-Header \sect{The Logistic Equation}{THE LOGISTIC EQUATION}
+520 Caption 280 96 940 198 \textbf{TABLE 11.1} Examples of iterations of the logistic equation (11.31) before bi
+520 Table 280 203 950 639 \begin{tabular}{cccccccc}
+& Normal, $a = 2.0$ & Normal, $a = 3.2$ & Chaotic, $a = 4.0
+521 Figure 273 96 961 721 
+521 Caption 283 728 951 865 \textbf{FIGURE 11.13} Correlation between Feigenbaum plot (a) and the Liapunov expone
+522 Figure 354 98 884 837 
+522 Caption 281 843 954 914 \textbf{FIGURE 11.14} Feigenbaum diagram of the logistic equation over a wide range (
+524 Figure 369 97 869 851 
+524 Caption 285 856 954 909 \textbf{FIGURE 11.15} Feigenbaum diagram of the logistic equation showing regions of 
+525 Section-Header \sect{Fractals and Dimensionality}{FRACTALS AND DIMENSIONALITY}
+526 Figure 379 94 850 599 
+526 Caption 285 607 951 677 \textbf{FIGURE 11.16} Recursive procedure that generates (a) the Cantor set, and (b) 
+528 Footnote 285 888 951 935 *See A. B. Çambel, \emph{Applied Chaos Theory}, New York: Academic Press, 1993, p. 70
+529 Figure 395 437 837 875 
+529 Caption 282 882 950 935 \textbf{FIGURE 11.17} Role of the Liapunov exponents $\lambda_1 < 0$ and $\lambda_2 >
+531 Section-Header \derivations
+532 Section-Header \exercises
+11 through 534

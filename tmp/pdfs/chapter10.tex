@@ -1,0 +1,1456 @@
+% Source PDF 439
+\chap{Hamilton--Jacobi Theory and Action-Angle Variables}{Hamilton--Jacobi Theory and Action-Angle Variables}
+\origpage{430}%
+It has already been mentioned that canonical transformations may be used to provide a general procedure for solving mechanical problems. Two methods have been suggested. If the Hamiltonian is conserved, then a solution could be obtained by transforming to new canonical coordinates that are all cyclic, thereby providing new equations of motion with trivial solutions. An alternative technique is to seek a canonical transformation from the coordinates and momenta, $(q, p)$, at the time $t$, to a new set of constant quantities, which may be the $2n$ initial values, $(q_0, p_0)$, at $t = 0$. With such a transformation, the equations of transformation relating the old and new canonical variables are exactly the desired solution of the mechanical problem:
+\begin{equation*}
+q = q(q_0, p_0, t),
+\end{equation*}
+\begin{equation*}
+p = p(q_0, p_0, t).
+\end{equation*}
+They give the coordinates and momenta as a function of their initial values and the time. This last procedure is the more general one, especially as it is applicable, in principle at least, even when the Hamiltonian involves the time. We shall therefore begin our discussion by considering how such a transformation may be found.
+
+\sect{The Hamilton--Jacobi Equation for Hamilton’S Principal Function}{THE HAMILTON--JACOBI EQUATION FOR HAMILTON’S PRINCIPAL FUNCTION}
+
+We can automatically ensure that the new variables are constant in time by requiring that the transformed Hamiltonian, $K$, shall be identically zero, for then the equations of motion are
+\begin{equation}
+\begin{aligned} \frac{\partial K}{\partial P_i} &= \dot{Q}_i = 0, \\ -\frac{\partial K}{\partial Q_i} &= \dot{P}_i = 0. \end{aligned} \eqn{10.1}
+\end{equation}
+As we have seen, $K$ must be related to the old Hamiltonian and to the generating function by the equation
+\begin{equation*}
+K = H + \frac{\partial F}{\partial t},
+\end{equation*}
+% Source PDF 440
+\origpage{431}%
+and hence will be zero if $F$ satisfies the equation
+\begin{equation}
+H(q, p, t) + \frac{\partial F}{\partial t} = 0. \eqn{10.2}
+\end{equation}
+It is convenient to take $F$ as a function of the old coordinates $q_i$, the new constant momenta $P_i$, and the time; in the notation of the previous chapter we would designate the generating function as $F_2(q, P, t)$. To write the Hamiltonian in Eq.~\er{10.2} as a function of the same variables, use may be made of the equations of transformation (cf.~Eq.~\er{9.17a}),
+\begin{equation*}
+P_i = \frac{\partial F_2}{\partial q_i},
+\end{equation*}
+so that Eq.~\er{10.2} becomes
+\begin{equation}
+H\left(q_1, \dots, q_n; \frac{\partial F_2}{\partial q_i}, \dots, \frac{\partial F_2}{\partial q_n}; t\right) + \frac{\partial F_2}{\partial t} = 0. \eqn{10.3}
+\end{equation}
+Equation \er{10.3}, known as the \emph{Hamilton--Jacobi equation}, constitutes a partial differential equation in $(n + 1)$ variables, $q_1, \dots, q_n$; $t$, for the desired generating function. It is customary to denote the solution $F_2$ of Eq.~\er{10.3} by $S$ and to call it \emph{Hamilton's principal function}.
+
+Of course, the integration of Eq.~\er{10.3} only provides the dependence on the old coordinates and time; it would not appear to tell how the new momenta are contained in $S$. Indeed, the new momenta have not yet been specified except that we know they must be constants. However, the nature of the solution indicates how the new $P_i$'s are to be selected.
+
+Mathematically Eq.~\er{10.3} has the form of a first-order partial differential equation in $n + 1$ variables. Suppose there exists a solution to Eq.~\er{10.3} of the form
+\begin{equation}
+F_2 \equiv S = S(q_1, \dots, q_n; \alpha_1, \dots, \alpha_{n+1}; t), \eqn{10.4}
+\end{equation}
+where the quantities $\alpha_1, \dots, \alpha_{n+1}$ are $n + 1$ \emph{independent} constants of integration. Such solutions are known as \emph{complete solutions} of the first-order partial differential equation.* One of the constants of integration, however, is in fact irrelevant to the solution, for it will be noted that $S$ itself does not appear in Eq.~\er{10.3}; only its partial derivatives with respect to $q$ or $t$ are involved. Hence, if $S$ is some solution of the differential equation, then $S + \alpha$, where $\alpha$ is any constant, must also be a solution. One of the $n + 1$ constants of integration in Eq.~\er{10.4} must therefore appear only as an additive constant tacked on to $S$. But by the same token, an additive constant has no importance in a generating function, since only partial derivatives of the generating function occur in the transformation equations.
+
+\fn{Equation \er{10.4} is not the only type of solution possible for Eq.~\er{10.3}. The most general form of the solution involves one or more arbitrary functions rather than arbitrary constants. Nor is there necessarily a unique solution of the form \er{10.4}. There may be several complete solutions for the given equation. But all that is important for the subsequent argument is that there exist $a$ complete solution.}
+% Source PDF 441
+\origpage{432}%
+Hence, for our purposes a complete solution to Eq.~\er{10.3} can be written in the form
+\begin{equation}
+S = S(q_1, \dots, q_n; \alpha_1, \dots, \alpha_n; t), \eqn{10.5}
+\end{equation}
+where none of the $n$ independent constants is solely additive. In this mathematical garb, $S$ tallies exactly with the desired form for an $F_2$ type of generating function, for Eq.~\er{10.5} presents $S$ as a function of $N$ coordinates, the time $t$, and $n$ independent quantities $\alpha_i$. We are therefore at liberty to take the $n$ constants of integration to be the new (constant) momenta:
+\begin{equation}
+P_i = \alpha_i. \eqn{10.6}
+\end{equation}
+Such a choice does not contradict the original assertion that the new momenta are connected with the initial values of $q$ and $p$ at time $t_0$. The $n$ transformation equations \er{9.17a} can now be written as
+\begin{equation}
+p_i = \frac{\partial S(q, \alpha, t)}{\partial q_i}, \eqn{10.7}
+\end{equation}
+where $q, \alpha$ stand for the complete set of quantities. At the time $t_0$, these constitute $n$ equations relating the $n$ $\alpha$'s with the initial $q$ and $p$ values, thus enabling us to evaluate the constants of integration in terms of the specific initial conditions of the problem. The other half of the equations of transformation, which provide the new constant coordinates, appear as
+\begin{equation}
+Q_i = \beta_i = \frac{\partial S(q, \alpha, t)}{\partial \alpha_i}. \eqn{10.8}
+\end{equation}
+The constant $\beta$'s can be similarly obtained from the initial conditions, simply by calculating the value of the right side of Eq.~\er{10.8} at $t = t_0$ with the known initial values of $q_i$. Equations \er{10.8} can then be ``turned inside out'' to furnish $q_j$ in terms of $\alpha, \beta$, and $t$:
+\begin{equation}
+q_j = q_j(\alpha, \beta, t), \eqn{10.9}
+\end{equation}
+which solves the problem of giving the coordinates as functions of time and the initial conditions.* After the differentiation in Eqs. \er{10.7} has been performed,
+
+\fn{As a mathematical point, it may be questioned whether the process of ``turning inside out'' is feasible for Eqs. \er{10.7} and \er{10.8}, that is, whether they can be solved for $\alpha_i$ and $q_i$, respectively. The question hinges on whether the equations in each set are independent, for otherwise they are obviously not sufficient to determine the $n$ independent quantities $\alpha_i$ or $q_i$ as the case may be. To simplify the notation, let $S_\alpha$ symbolize members of the set of partial derivatives of $S$ with respect to $\alpha_i$, so that Eq.~\er{10.8} is represented by $\beta = S_\alpha$. That the derivatives $S_\alpha$ in \er{10.8} form independent functions of the $q$'s follows directly from the nature of a complete solution to the Hamilton--Jacobi equation; indeed this is what we mean by saying the $n$ constants of integration are independent. Consequently, the Jacobian of $S_\alpha$ with respect to $q_i$ cannot vanish. Since the order of differentiation is immaterial, this is equivalent to saying that the Jacobian of $S_q$ with respect to $\alpha_i$ cannot vanish, which proves the independence of Eqs. \er{10.7}.}
+% Source PDF 442
+\origpage{433}%
+Eqs. \er{10.9} may be substituted for the $q$'s, thus giving the momenta $p_i$ as functions of the $\alpha$, $\beta$, and $t$:
+\begin{equation}
+p_i = p_i(\alpha, \beta, t). \eqn{10.10}
+\end{equation}
+Equations \er{10.9} and \er{10.10} thus constitute the desired complete solution of Hamilton's equations of motion.
+
+Hamilton's principal function is thus the generator of a canonical transformation to constant coordinates and momenta; \emph{when solving the Hamilton--Jacobi equation, we are at the same time obtaining a solution to the mechanical problem}. Mathematically speaking, we have established an equivalence between the $2n$ canonical equations of motion, which are first-order differential equations, to the first-order partial differential Hamilton--Jacobi equation. This correspondence is not restricted to equations governed by the Hamiltonian; indeed, the general theory of first-order partial differential equations is largely concerned with the properties of the equivalent set of first-order ordinary differential equations. Essentially, the connection can be traced to the fact that both the partial differential equation and its canonical equations stem from a common variational principle, in this case Hamilton's modified principle.
+
+To a certain extent, the choice of the $\alpha_i$'s as the new momenta is arbitrary. We could just as well choose any $n$ quantities, $\gamma_i$, which are independent functions of the $\alpha_i$ constants of integration:
+\begin{equation}
+\gamma_i = \gamma_i(\alpha_i, \dots, \alpha_n). \eqn{10.11}
+\end{equation}
+By means of these defining relations, Hamilton's principal function can be written as a function of $q_i$, $\gamma_i$, and $t$, and the rest of the derivation then goes through unchanged. It often proves convenient to take some particular set of $\gamma_i$'s as the new momenta, rather than the constants of integration that appear naturally in integrating the Hamilton--Jacobi equation.
+
+Further insight into the physical significance of Hamilton's principal function $S$ is furnished by an examination of its total time derivative, which can be computed from the formula
+\begin{equation*}
+\frac{\dd S}{\dd t} = \frac{\partial S}{\partial q_i} \dot{q}_i + \frac{\partial S}{\partial t},
+\end{equation*}
+since the $P_i$'s are constant in time. By Eqs. \er{10.7} and \er{10.3}, this relation can also be written
+\begin{equation}
+\frac{\dd S}{\dd t} = p_i \dot{q}_i - H = L, \eqn{10.12}
+\end{equation}
+so that Hamilton's principal function differs at most from the indefinite time integral of the Lagrangian only by a constant:
+\begin{equation}
+S = \int L \dd t + \text{constant}. \eqn{10.13}
+\end{equation}
+% Source PDF 443
+\origpage{434}%
+Now, Hamilton's principle is a statement about the definite integral of $L$, and from it we obtained the solution of the problem via the Lagrange equations. Here the same action integral, in an indefinite form, furnishes another way of solving the problem. In actual calculations, the result expressed by Eq.~\er{10.13} is of no help, because we cannot integrate the Lagrangian with respect to time until $q_i$ and $p_i$ are known as functions of time, that is, until the problem is solved.
+
+When the Hamiltonian does not depend explicitly upon the time, Hamilton's principle function can be written in the form
+\begin{equation}
+S(q, \alpha, t) = W(q, \alpha) - at, \eqn{10.14}
+\end{equation}
+where $W(q, \alpha)$ is called \emph{Hamilton's characteristic function}. The physical significance of $W$ can be understood by writing its total time derivative
+\begin{equation*}
+\frac{\dd W}{\dd t} = \frac{\partial W}{\partial q_i} \dot{q}_i.
+\end{equation*}
+Comparing this expression to the results of substituting Eq.~\er{10.14} into Eq.~\er{10.7}, it is clear that
+\begin{equation}
+p_i = \frac{\partial W}{\partial q_i}, \eqn{10.15}
+\end{equation}
+and hence,
+\begin{equation}
+\frac{\dd W}{\dd t} = p_i \dot{q}_i. \eqn{10.16}
+\end{equation}
+This can be integrated to give
+\begin{equation}
+W = \int p_i \dot{q}_i \dd t = \int p_i dq_i, \eqn{10.17}
+\end{equation}
+which is just the abbreviated action defined by Eq.~\er{8.80}.
+
+\sect{The Harmonic Oscillator Problem as an Example of the Hamilton--Jacobi Method}{THE HARMONIC OSCILLATOR PROBLEM AS AN EXAMPLE OF THE HAMILTON--JACOBI METHOD}
+
+To illustrate the Hamilton--Jacobi technique for solving the motion of mechanical systems, we shall work out in detail the simple problem of a one-dimensional harmonic oscillator. The Hamiltonian is
+\begin{equation}
+H = \frac{1}{2m}(p^2 + m^2\omega^2q^2) \equiv E, \eqn{10.18}
+\end{equation}
+where
+\begin{equation}
+\omega = \sqrt{\frac{k}{m}}, \eqn{10.19}
+\end{equation}
+% Source PDF 444
+\origpage{435}%
+$k$ being the force constant. We obtain the Hamilton--Jacobi equations for $S$ by setting $p$ equal to $\partial S / \partial q$ and substituting in the Hamiltonian; the requirement that the new Hamiltonian vanishes becomes
+\begin{equation}
+\frac{1}{2m} \left[ \left( \frac{\partial S}{\partial q} \right)^2 + m^2 \omega^2 q^2 \right] + \frac{\partial S}{\partial t} = 0. \eqn{10.20}
+\end{equation}
+Since the explicit dependence of $S$ on $t$ is present only in the last term, Eq.~\er{10.14} can be used to eliminate the time from the Hamilton--Jacobi equation \er{10.20}
+\begin{equation}
+\frac{1}{2m} \left[ \left( \frac{\partial W}{\partial q} \right)^2 + m^2 \omega^2 q^2 \right] = \alpha. \eqn{10.21}
+\end{equation}
+The integration constant $\alpha$ is thus to be identified with the total energy $E$. This can also be recognized directly from Eq.~\er{10.14} and the relation (cf.~Eq.~\er{10.3})
+\begin{equation*}
+\frac{\partial S}{\partial t} + H = 0,
+\end{equation*}
+which then reduces to
+\begin{equation*}
+H = \alpha.
+\end{equation*}
+Equation \er{10.21} can be integrated immediately to
+\begin{equation}
+W = \sqrt{2m\alpha} \int \dd q \sqrt{1 - \frac{m\omega^2 q^2}{2\alpha}}, \eqn{10.22}
+\end{equation}
+so that
+\begin{equation}
+S = \sqrt{2m\alpha} \int \dd q \sqrt{1 - \frac{m\omega^2 q^2}{2\alpha}} - \alpha t. \eqn{10.23}
+\end{equation}
+While the integration involved in Eq.~\er{10.23} is not particularly difficult, there is no reason to carry it out at this stage, for what is desired is not $S$ but its partial derivatives. The solution for $q$ arises out of the transformation equation \er{10.8}:
+\begin{equation*}
+\beta' = \frac{\partial S}{\partial \alpha} = \sqrt{\frac{m}{2\alpha}} \int \frac{\dd q}{\sqrt{1 - \frac{m\omega^2 q^2}{2\alpha}}} - t,
+\end{equation*}
+which can be integrated without trouble to give
+\begin{equation}
+t + \beta' = \frac{1}{\omega} \arcsin q \sqrt{\frac{m\omega^2}{2\alpha}}. \eqn{10.24}
+\end{equation}
+% Source PDF 445
+\origpage{436}%
+Equation \er{10.24} can be immediately ``turned inside out'' to furnish $q$ as a function of $t$ and the two constants of integration $\alpha$ and $\beta = \beta'\omega$:
+\begin{equation}
+q = \sqrt{\frac{2\alpha}{m\omega^2}} \sin(\omega t + \beta), \eqn{10.25}
+\end{equation}
+which is the familiar solution for a harmonic oscillator. Formally, the solution for the momentum comes from the transformation equation \er{10.7}, which, using Eq.~\er{10.22}, can be written
+\begin{equation}
+p = \frac{\partial S}{\partial q} = \frac{\partial W}{\partial q} = \sqrt{2m\alpha - m^2\omega^2q^2}. \eqn{10.26}
+\end{equation}
+In conjunction with the solution for $q$, Eq.~\er{10.25}, this becomes
+\begin{equation*}
+p = \sqrt{2m\alpha(1 - \sin^2(\omega t + \beta))},
+\end{equation*}
+or
+\begin{equation}
+p = \sqrt{2m\alpha} \cos(\omega t + \beta) \eqn{10.27}
+\end{equation}
+Of course, this result checks with the simple identification of $p$ as $m\dot{q}$.
+
+To complete the story, the constants $\alpha$ and $\beta$ must be connected with the initial conditions $q_0$ and $p_0$ at time $t = 0$. By squaring Eqs. \er{10.25} and \er{10.27}, it is clearly seen that $\alpha$ is given in terms of $q_0$ and $p_0$ by the equation
+\begin{equation}
+2m\alpha = p_0^2 + m^2\omega^2q_0^2. \eqn{10.28}
+\end{equation}
+The same result follows immediately of course from the previous identification of $\alpha$ as the conserved total energy $E$. Finally, the phase constant $\beta$ is related to $q_0$ and $p_0$ by
+\begin{equation}
+\tan \beta = m\omega \frac{q_0}{p_0}. \eqn{10.29}
+\end{equation}
+The choice $q_0 = 0$ and hence $\beta = 0$ corresponds to starting the motion with the oscillator at its equilibrium position $q = 0$.
+
+Thus, Hamilton's principle function is the generator of a canonical transformation to a new coordinate that measures the phase angle of the oscillation and to a new canonical momentum identified as the total energy.
+
+If the solution for $q$ is substituted into Eq.~\er{10.23}, Hamilton's principal function can be written as
+\begin{equation}
+S = 2\alpha \int \cos^2(\omega t + \beta) \dd t - \alpha t = 2\alpha \int (\cos^2(\omega t + \beta) - \frac{1}{2}) \dd t. \eqn{10.30}
+\end{equation}
+% Source PDF 446
+\origpage{437}%
+Now, the Lagrangian is
+\begin{equation*}
+\begin{aligned} L &= \frac{1}{2m}(p^2 - m^2\omega^2q^2) \\ &= \alpha(\cos^2(\omega t + \beta) - \sin^2(\omega t + \beta)) \\ &= 2\alpha(\cos^2(\omega t + \beta) - \frac{1}{2}), \end{aligned}
+\end{equation*}
+so that $S$ is the time integral of the Lagrangian, in agreement with the general relation \er{10.13}. Note that the identity could not be proved until \emph{after} the solution to the problem had been obtained.
+
+As another illustration for the Hamilton--Jacobi method, it is instructive to consider the two-dimensional anisotropic harmonic oscillator. If we let $m$ be the mass of the oscillating body and $k_x$ and $k_y$ be the spring constants in the $x$- and $y$-directions, respectively, the Hamiltonian is
+\begin{equation*}
+E = \frac{1}{2m}(p_x^2 + p_y^2 + m^2\omega_x^2x^2 + m^2\omega_y^2y^2),
+\end{equation*}
+where
+\begin{equation*}
+\omega_x = \sqrt{\frac{k_x}{m}} \quad \text{and} \quad \omega_y = \sqrt{\frac{k_y}{m}}.
+\end{equation*}
+Since the coordinates and momenta separate into two distinct sets, the principal function can be written as a sum of the characteristic function for each pair. Assuming that we solve the $y$-functional dependency first, this means
+\begin{equation}
+S(x, y, \alpha, \alpha_y, t) = F_x(x, \alpha) + F_y(y, \alpha_y) - \alpha t, \eqn{10.31}
+\end{equation}
+and the Hamilton--Jacobi equation assumes the form
+\begin{equation}
+\frac{1}{2m} \left[ \left( \frac{\partial W}{\partial x} \right)^2 + m^2\omega_x^2x^2 + \left( \frac{\partial W}{\partial y} \right)^2 + m^2\omega_y^2y^2 \right] = \alpha \eqn{10.32}
+\end{equation}
+in analogy with Eq.~\er{10.18}. Since the variables are separated, the $y$-part of the Eq.~\er{10.32} must be equal to a constant, which we call $\alpha_y$, so
+\begin{equation}
+\frac{1}{2m} \left( \frac{\partial W}{\partial y} \right)^2 + \frac{1}{2}m\omega_y^2y^2 = \alpha_y, \eqn{10.33}
+\end{equation}
+and we replace the $y$-term in \er{10.32} with $\alpha_y$ from \er{10.33}, yielding
+\begin{equation}
+\frac{1}{2m} \left( \frac{\partial W}{\partial x} \right)^2 + \frac{1}{2}m\omega_x^2x^2 = \alpha_x, \eqn{10.34}
+\end{equation}
+where we write $\alpha - \alpha_y = \alpha_x$ showing the symmetry of Eqs. \er{10.33} and \er{10.34}.
+% Source PDF 447
+\origpage{438}%
+Each equation has a solution analogous to Eqs. \er{10.25} and \er{10.27}, so
+\begin{equation}
+\begin{aligned} x &= \sqrt{\frac{2\alpha_x}{m\omega_x^2}} \sin(\omega_x t + \beta_x) \\ p_x &= \sqrt{2m\alpha_x} \cos(\omega_x t + \beta_x) \\ y &= \sqrt{\frac{2\alpha_y}{m\omega_y^2}} \sin(\omega_y t + \beta_y) \\ p_y &= \sqrt{2m\alpha_y} \cos(\omega_y t + \beta_y), \end{aligned} \eqn{10.35}
+\end{equation}
+where the $\beta_i$'s are phase constants and the total energy is given by
+\begin{equation*}
+E = \alpha_x + \alpha_y = \alpha.
+\end{equation*}
+As a third example of Hamilton-Jacobi theory, we again consider the two-dimensional harmonic oscillator; only we will assume the oscillator is isotropic, so
+\begin{equation*}
+k_x = k_y = k \quad \text{and} \quad \omega_x = \omega_y = \omega,
+\end{equation*}
+and use polar coordinates to write
+\begin{equation}
+\begin{aligned} x &= r \cos \theta & r &= \sqrt{x^2 + y^2} \\ y &= r \sin \theta & \theta &= \tan^{-1} \frac{y}{x} \\ p_x &= m\dot{x} & p_r &= m\dot{r} \\ p_y &= m\dot{y} & p_\theta &= mr^2\dot{\theta}. \end{aligned} \eqn{10.36}
+\end{equation}
+The Hamiltonian now written as
+\begin{equation}
+E = \frac{1}{2m} \left( p_r^2 + \frac{p_\theta^2}{r^2} + m^2 \omega^2 r^2 \right) \eqn{10.37}
+\end{equation}
+is cyclic in the angular coordinate $\theta$. The principle function can then be written as
+\begin{equation}
+\begin{aligned} S(r, \theta, \alpha, \alpha_\theta) &= W_r(r, \alpha) + W_\theta(\theta, \alpha_\theta) - \alpha t \\ &= W_r(r, \alpha) + \theta \alpha_\theta - \alpha t, \end{aligned} \eqn{10.38}
+\end{equation}
+where, as we show later, a cyclic coordinate $q_i$ always has the characteristic function component $W_{q_i} = q_i \alpha_i$. The canonical momentum $p_\theta$ associated with the cyclic coordinate, $\theta$, is calculated from the generating function
+\begin{equation*}
+p_\theta = \frac{\partial F_\theta}{\partial \theta} = \alpha_\theta
+\end{equation*}
+has its expected constant value.
+% Source PDF 448
+\origpage{439}%
+When this $p_\theta$ is substituted into Eqs. \er{10.37} and \er{10.38}, $W_r(r, \alpha)$ satisfies
+\begin{equation}
+\frac{1}{2m} \left( \frac{\partial W_r}{\partial r} \right)^2 + \frac{\alpha^2}{2mr^2} + \frac{1}{2}m\omega^2 r^2 = \alpha. \eqn{10.39}
+\end{equation}
+Rather than solving this equation directly for $W_r$, we shall write the Cartesian coordinate solution for these conditions as
+\begin{equation}
+\begin{aligned} x &= \sqrt{\frac{2\alpha}{m\omega^2}} \sin(\omega t + \beta) & p_x &= \sqrt{2m\alpha} \cos(\omega t + \beta) \\ y &= \sqrt{\frac{2\alpha}{m\omega^2}} \sin \omega t & p_y &= \sqrt{2m\alpha} \cos \omega t, \end{aligned} \eqn{10.35'}
+\end{equation}
+and use these to get the polar counterparts,
+\begin{equation*}
+r = \sqrt{\frac{2\alpha}{m\omega^2}} \sqrt{\sin^2 \omega t + \sin^2(\omega t + \beta)}, \quad p_r = m\dot{r},
+\end{equation*}
+and \er{10.40}
+\begin{equation*}
+\theta = \tan^{-1} \left[ \frac{\sin \omega t}{\sin(\omega t + \beta)} \right], \quad p_\theta = mr^2 \dot{\theta}.
+\end{equation*}
+There are two limiting cases. The linear case is when $\beta = 0$, for which
+\begin{equation*}
+r = \sqrt{\frac{4\alpha}{m\omega^2}} \sin \omega t, \quad p_r = \sqrt{2m\alpha} \cos \omega t,
+\end{equation*}
+and \er{10.41}
+\begin{equation*}
+\theta = \frac{\pi}{4}, \quad p_\theta = 0.
+\end{equation*}
+The motion in an $x$-$y$ plot will be an oscillation along a diagonal line as shown in Fig.~\fr{10.1}a. The other limiting case is when $\beta = \pi/2$, for which
+\begin{equation}
+\begin{aligned} r &= r_0 = \sqrt{\frac{2\alpha}{m\omega^2}}, & p_r &= 0 \\ \theta &= \omega t, & p_\theta &= mr_0^2 \omega. \end{aligned} \eqn{10.42}
+\end{equation}
+The motion in an $x$-$y$ plot for this limiting case is a circle of radius $r_0$ as is shown in Figure~\fr{10.1}b. For other values of $\beta$ ($0 < \beta < \pi/2$), the orbit in coordinate space is an ellipse. The case for $\beta = \pi/4$ is shown in Fig.~\fr{10.1}c. The plots shown in Fig.~\fr{10.1} are further examples of \emph{Lissajous figures}.
+% Source PDF 449
+\origpage{440}%
+\bookfig{10.1}{The two limiting cases (a) and (b) for the harmonic oscillator and an intermediate example (c).}
+
+\sect{The Hamilton--Jacobi Equation for Hamilton’S Characteristic Function}{THE HAMILTON--JACOBI EQUATION FOR HAMILTON’S CHARACTERISTIC FUNCTION}
+
+It was possible to integrate the Hamilton--Jacobi equation for the simple harmonic oscillator primarily because $S$ could be separated into two parts, one involving $q$ only and the other only time. Such a separation of variables using Hamilton's characteristic function $W(q, \alpha)$ (Eq.~\er{10.14}) is always possible \emph{whenever the old Hamiltonian does not involve time explicitly}. This provides us with the restricted Hamilton--Jacobi equation
+\begin{equation}
+H\left(q_i, \frac{\partial W}{\partial q_i}\right) = \alpha_1, \eqn{10.43}
+\end{equation}
+which no longer involves the time. One of the constants of integration, namely $\alpha_1$, is thus equal to the constant value of $H$. (Normally $H$ will be the energy, but remember that this need not always be the case, cf.~Section~\sr{8.2}.)
+
+The time-independent function, Hamilton's characteristic function $W$, appears here merely as a part of the generating function $S$ when $H$ is constant. It can also be shown that $W$ separately generates its own contact transformation with properties quite different from that generated by $S$. Let us consider a canonical transformation in which the new momenta are all constants of the motion $\alpha_i$, and where $\alpha_1$ in particular is the constant of motion $H$. If the generating function for this transformation be denoted by $W(q, P)$, then the equations of transformation are
+\begin{equation}
+p_i = \frac{\partial W}{\partial q_i}, \quad Q_i = \frac{\partial W}{\partial P_i} = \frac{\partial W}{\partial \alpha_i}. \eqn{10.44}
+\end{equation}
+While these equations resemble Eqs. \er{10.7} and \er{10.8} respectively for Hamilton's principal function $S$, the condition now determining $W$ is that $H$ is the new canonical momentum $\alpha_1$:
+\begin{equation*}
+H(q_i, p_i) = \alpha_1.
+\end{equation*}
+% Source PDF 450
+\origpage{441}%
+Using Eqs. \er{10.44}, this requirement becomes the partial differential equation:
+\begin{equation*}
+H\left(q_i, \frac{\partial W}{\partial q_i}\right) = \alpha_1,
+\end{equation*}
+which is seen to be identical with Eq.~\er{10.43}. Since $W$ does not involve the time, the new and old Hamiltonians are equal, and it follows that $K = \alpha_1$.
+
+Hamilton's characteristic function $W$ thus generates a canonical transformation in which all the new coordinates are cyclic. It was noted in the introduction to this chapter that when $H$ is a constant of the motion, a transformation of this nature in effect solves the mechanical problem involved, for the integration of the new equations of motion is then trivial. The canonical equations for $P_i$, in fact, merely repeat the statement that the momenta conjugate to the cyclic coordinates are all constant:
+\begin{equation}
+\dot{P}_i = -\frac{\partial K}{\partial Q_i} = 0, \quad P_i = \alpha_i. \eqn{10.45}
+\end{equation}
+Because the new Hamiltonian depends upon only one of the momenta $\alpha_i$, the equations of motion for $\dot{Q}_i$ are
+\begin{equation*}
+\begin{aligned} \dot{Q}_i &= \frac{\partial K}{\partial \alpha_i} = 1, \quad i = 1, \\ &= 0, \quad i \neq 1, \end{aligned}
+\end{equation*}
+with the immediate solutions
+\begin{equation}
+\begin{aligned} Q_1 &= t + \beta_i \equiv \frac{\partial W}{\partial \alpha_1}, \\ Q_i &= \beta_i \equiv \frac{\partial W}{\partial \alpha_i} \quad i \neq 1. \end{aligned} \eqn{10.46}
+\end{equation}
+The only coordinate that is not simply a constant of the motion is $Q_1$, which is equal to the time plus a constant. We have here another instance of the conjugate relationship between the time as a coordinate and the Hamiltonian as its conjugate momentum.
+
+The dependence of $W$ on the old coordinates $q_i$ is determined by the partial differential equation \er{10.43}, which, like Eq.~\er{10.3}, is also referred to as the Hamilton--Jacobi equation. There will now be $n$ constants of integration in a complete solution, but again one of them must be merely an additive constant. The $n - 1$ remaining independent constants, $\alpha_2, \dots, \alpha_n$, together with $\alpha_1$ may then be taken as the new constant canonical momenta. When evaluated at $t_0$ the first half of Eqs. \er{10.44} serve to relate the $n$ constants $\alpha_i$ with the initial values of $q_i$ and $p_i$. Finally, Eqs. \er{10.45} and \er{10.46} can be solved for the $q_i$ as a function of $\alpha_i$, $\beta_i$, and the time $t$, thus completing the solution of the problem. It will be noted
+% Source PDF 451
+\origpage{442}%
+that $(n - 1)$ of the Eqs. \er{10.46} do not involve the time at all. One of the $q_i$'s can be chosen as an independent variable, and the remaining coordinates can then be expressed in terms of it by solving only these time-independent equations. We are thus led directly to the \emph{orbit equations} of the motion. In central force motion, for example, this technique would furnish $r$ as a function of $\theta$, without the need for separately finding $r$ and $\theta$ as functions of time.
+
+It is not always necessary to take $\alpha_1$ and the constants of integration in $W$ as the new constant canonical momenta. Occasionally it is desirable rather to use some particular set of $n$ independent functions of the $\alpha_i$'s as the transformed momenta. Designating these constants by $\gamma_i$ the characteristic function $W$ can then be expressed in terms of $q_i$ and $\gamma_i$ as the independent variables. The Hamiltonian will in general depend upon more than one of the $\gamma_i$'s and the equations of motion for $\dot{Q}_i$ become
+\begin{equation*}
+\dot{Q}_i = \frac{\partial K}{\partial \gamma_i} = v_i,
+\end{equation*}
+where the $v_i$'s are functions of $\gamma_i$. In this case, all the new coordinates are linear functions of time:
+\begin{equation}
+Q_i = v_i t + \beta_i. \eqn{10.47}
+\end{equation}
+The form of $W$ cannot be found a priori without obtaining a complete integral of the Hamilton--Jacobi equation. The procedures involved in solving a mechanical problem by either Hamilton's principal or characteristic function may now by summarized in the following tabular form:
+
+The two methods of solution are applicable when the Hamiltonian
+\begin{tabular}{cc}
+is any general function of $q, p, t$: 
+$H(q, p, t)$. & is conserved: 
+$H(q, p) = \text{constant}$. \\
+\end{tabular}
+
+We seek canonical transformations to new variables such that
+\begin{tabular}{cc}
+all the coordinates and momenta 
+$Q_i, P_i$ are constants of the motion. & all the momenta $P_i$ are constants. \\
+\end{tabular}
+
+To meet these requirements it is sufficient to demand that the new Hamiltonian
+\begin{tabular}{cc}
+shall vanish identically: 
+$K = 0$. & shall be cyclic in all the coordinates: 
+$K = H(P_i) = \alpha_1$. \\
+\end{tabular}
+
+Under these conditions, the new equations of motion become
+\begin{tabular}{cc}
+$\dot{Q}_i = \frac{\partial K}{\partial P_i} = 0,$ 
+$\dot{P}_i = -\frac{\partial K}{\partial Q_i} = 0,$ & $\dot{Q}_i = \frac{\partial K}{\partial P_i} = v_i,$ 
+$\dot{P}_i = -\frac{\partial K}{\partial Q_i} = 0,$ \\
+\end{tabular}
+% Source PDF 452
+\origpage{443}%
+with the immediate solutions
+\begin{equation*}
+\begin{array}{ll}
+ Q_i = \beta_i, & | & Q_i = v_i t + \beta_i \\
+ P_i = \gamma_i, & | & P_i = \gamma_i
+ \end{array}
+\end{equation*}
+which satisfy the stipulated requirements.
+
+The generating function producing the desired transformation is Hamilton's
+\begin{equation*}
+\begin{array}{ll}
+ \text{Principal Function:} & | & \text{Characteristic Function:} \\
+ S(q, P, t), & | & W(q, P),
+ \end{array}
+\end{equation*}
+satisfying the Hamilton--Jacobi partial differential equation:
+\begin{equation*}
+H\left(q, \frac{\partial S}{\partial q}, t\right) + \frac{\partial S}{\partial t} = 0. \quad | \quad H\left(q, \frac{\partial W}{\partial q}\right) - \alpha_1 = 0.
+\end{equation*}
+A complete solution to the equation contains
+\begin{equation*}
+\begin{array}{ll}
+ n \text{ nontrivial constants of integration } \alpha_1, \dots, \alpha_n. & | & n - 1 \text{ nontrivial constants of integration, which together with } \alpha_1 \text{ form a set of } n \text{ independent constants } \alpha_1, \dots, \alpha_n.
+ \end{array}
+\end{equation*}
+The new constant momenta, $P_i = \gamma_i$, can be chosen as any $n$ independent functions of the $n$ constants of integration:
+\begin{equation*}
+P_i = \gamma_i(\alpha_1, \dots, \alpha_n), \quad | \quad P_i = \gamma_i(\alpha_1, \dots, \alpha_n),
+\end{equation*}
+so that the complete solutions to the Hamilton--Jacobi equation may be considered as functions of the new momenta:
+\begin{equation*}
+S = S(q_i, \gamma_i, t). \quad | \quad W = W(q_i, \gamma_i).
+\end{equation*}
+In particular, the $\gamma_i$'s may be chosen to be the $\alpha_i$'s themselves. One-half of the transformations equations,
+\begin{equation*}
+p_i = \frac{\partial S}{\partial q_i}, \quad | \quad p_i = \frac{\partial W}{\partial q_i},
+\end{equation*}
+are fulfilled automatically, since they have been used in constructing the Hamilton--Jacobi equation. The other half,
+\begin{equation*}
+Q_i = \frac{\partial S}{\partial \gamma_i} = \beta_i, \quad | \quad Q_i = \frac{\partial W}{\partial \gamma_i} = v_i(\gamma_j)t + \beta_i,
+\end{equation*}
+can be solved for $q_i$ in terms of $t$ and the $2n$ constants $\beta_i, \gamma_i$. The solution to the problem is then completed by evaluating these $2n$ constants in terms of the initial values, $(q_{i0}, p_{i0})$, of the coordinates and momenta.
+% Source PDF 453
+\origpage{444}%
+When the Hamiltonian does not involve time explicitly, both methods are suitable, and the generating functions are then related to each other according to the formula
+\begin{equation*}
+S(q, P, t) = W(q, P) - \alpha_1 t.
+\end{equation*}
+\sect{Separation of Variables in the Hamilton--Jacobi Equation}{SEPARATION OF VARIABLES IN THE HAMILTON--JACOBI EQUATION}
+
+It might appear from the preceding section that little practical advantage has been gained through the introduction of the Hamilton--Jacobi procedure. Instead of solving the $2n$ ordinary differential equations that make up the canonical equations of motion, we now must solve the partial differential Hamilton--Jacobi equation, and partial differential equations can be notoriously complicated to solve. Under certain conditions, however, it is possible to separate the variables in the Hamilton--Jacobi equation, and the solution can then always be reduced to quadratures. In practice, the Hamilton--Jacobi technique becomes a useful computational tool only when such a separation can be effected.
+
+A coordinate $q_j$ is said to be separable in the Hamilton--Jacobi equation when (say) Hamilton's principal function can be split into two additive parts, one of which depends only on the coordinate $q_j$ and the other is entirely independent of $q_j$. Thus, if $q_1$ is taken as a separable coordinate, then the Hamiltonian must be such that one can write
+\begin{equation}
+S(q_1, \dots, q_n; \alpha_1, \dots, \alpha_n; t) = S_1(q_1; \alpha_1, \dots, \alpha_n; t) + S'(q_2, \dots, q_n; \alpha_1, \dots, \alpha_n; t), \eqn{10.48}
+\end{equation}
+and the Hamilton--Jacobi equation can be split into two equations---one separately for $S_1$ and the other for $S'$. Similarly the Hamilton--Jacobi equation is described as \emph{completely separable} (or simply, \emph{separable}) if all the coordinates in the problem are separable. A solution for Hamilton's principal function of the form
+\begin{equation}
+S = \sum_i S_i(q_i; \alpha_1, \dots, \alpha_n; t) \eqn{10.49}
+\end{equation}
+will then split the Hamilton--Jacobi equation into $n$ equations of the type
+\begin{equation}
+H_i \left( q_j; \frac{\partial S_j}{\partial q_j}; \alpha_1, \dots, \alpha_n; t \right) + \frac{\partial S_j}{\partial t} = 0. \eqn{10.50}
+\end{equation}
+If the Hamiltonian does not explicitly depend upon the time, then, for each $S_i$ we have
+\begin{equation}
+S_i(q_j; \alpha_1, \dots, \alpha_n; t) = W_i(q_j; \alpha_1, \dots, \alpha_n; t) - \alpha_i t, \eqn{10.51}
+\end{equation}
+which provide $n$ restricted Hamilton--Jacobi equations,
+% Source PDF 454
+\origpage{445}%
+\begin{equation}
+H_i \left( q_i; \frac{\partial W_i}{\partial q_i}; \alpha_1, \dots, \alpha_n \right) = \alpha_i. \eqn{10.52}
+\end{equation}
+(No summation in Eqs. \er{10.50} to \er{10.52}!)
+
+The functions $H_i$ in Eqs. \er{10.50} and \er{10.52} may or may not be Hamiltonians, and the $\alpha_i$ may be an energy, an angular momentum squared, or some other quantity depending on the nature of $q_i$. We shall show this by example in the Kepler problem in the next section.
+
+The constants $\alpha_i$ are referred to now as the \emph{separation constants}. Each of the Eqs. \er{10.52} involves only one of the coordinates $q_i$ and the corresponding partial derivative of $W_i$ with respect to $q_i$. They are therefore a set of ordinary differential equations of a particularly simple form. Since the equations are only of first order, it is always possible to reduce them to quadratures; we have only to solve for the partial derivative of $W_i$ with respect to $q_i$ and then integrate over $q_i$. In practice, each $H_i$ will only contain one or at most a few of the $\alpha$'s. There will also be cases where a subset of $r$ variables can be separated in this fashion, leaving $n - r$ variables, which will not separate. We shall also examine this eventuality in the next section.
+
+It is possible to find examples in which the Hamilton--Jacobi equation can be solved without separating the time variable (cf.~Exercise 8). Nonetheless, almost all useful applications of the Hamilton--Jacobi method involve Hamiltonians not explicitly dependent upon time, for which $t$ is therefore a separable variable. The subsequent discussion on separability is thus restricted to such systems where $H$ is a constant of motion, and Hamilton's characteristic function $W$ will be used exclusively.
+
+\sect{Ignorable Coordinates and the Kepler Problem}{IGNORABLE COORDINATES AND THE KEPLER PROBLEM}
+
+We can easily show that any cyclic or ignorable coordinate is separable. Suppose that the cyclic coordinate is $q_1$; the conjugate momentum $p_1$ is a constant, say $\gamma$. The Hamilton--Jacobi equation for $W$ is then
+\begin{equation}
+H \left( q_2, \dots, q_n; \gamma; \frac{\partial W}{\partial q_2}, \dots, \frac{\partial W}{\partial q_n} \right) = \alpha_1. \eqn{10.53}
+\end{equation}
+If we try a separated solution of the form
+\begin{equation}
+W = W_1(q_1, \alpha) + W'(q_2, \dots, q_n; \alpha), \eqn{10.54}
+\end{equation}
+then it is obvious that Eq.~\er{10.53} involves only the separate function $W'$, while $W_1$ is the solution of the equation
+\begin{equation}
+p_1 = \gamma = \frac{\partial W_1}{\partial q_1}. \eqn{10.55}
+\end{equation}
+% Source PDF 455
+\origpage{446}%
+The constant $\gamma$ is thus the separation constant, and the obvious solution for $W_1$ (to within a trivial additive constant) is
+\begin{equation*}
+W_1 = \gamma q_1,
+\end{equation*}
+and $W$ is given by
+\begin{equation}
+W = W' + \gamma q_1. \eqn{10.56}
+\end{equation}
+There is an obvious resemblance between Eq.~\er{10.56} and the form $S$ assumes when $H$ is not an explicit function of time, Eq.~\er{10.43}. Indeed, both equations can be considered as arising under similar circumstances. We have seen that $t$ may be considered in some sense as a generalized coordinate with $-H$ as its canonical momentum (cf.~Eq.~\er{8.58}). If $H$ is conserved, then $t$ may be treated as a cyclic coordinate.
+
+If $S$ of the $n$ coordinates are noncyclic (that is, they appear explicitly in the Hamiltonian), then the Hamiltonian is of the form $H(q_1, \dots, q_s; \alpha_1, \dots, \alpha_n; t)$. The characteristic function can then be written as
+\begin{equation}
+W(q_1, \dots, q_s; \alpha_1, \dots, \alpha_n) = \sum_{i=1}^s W_i(q_i; \alpha_1, \dots, \alpha_n) + \sum_{i=s+1}^n q_i \alpha_i, \eqn{10.56'}
+\end{equation}
+and there are $s$ Hamilton-Jacobi equations to be solved:
+\begin{equation}
+H\left(q_1; \frac{\partial W_1}{\partial q_1}; \alpha_2, \dots, \alpha_n\right) = \alpha_1. \eqn{10.57}
+\end{equation}
+Since these are ordinary first-order differential equations in the independent variable $q_1$, they can be immediately reduced to quadratures, and the complete solutions for $W$ can be obtained.
+
+In general, a coordinate $q_j$ can be separated if $q_j$ and the conjugate momentum $p_j$ can be segregated in the Hamiltonian into some function $f(q_j, p_j)$ that does not contain any of the other variables. If we then seek a trial solution of the form
+\begin{equation*}
+W = W_j(q_j, \alpha) + W'(q_i, \alpha),
+\end{equation*}
+where $q_i$ represents the set of all $q$'s \emph{except} $q_j$, then the Hamilton-Jacobi equation appears as
+\begin{equation}
+H\left(q_i, \frac{\partial W'}{\partial q_i}, f\left(q_j, \frac{\partial W_j}{\partial q_j}\right)\right) = \alpha_1. \eqn{10.58}
+\end{equation}
+In principle, at least, Eq.~\er{10.58} can be inverted so as to solve for $f$:
+\begin{equation}
+f\left(q_j, \frac{\partial W_j}{\partial q_j}\right) = g\left(q_i, \frac{\partial W'}{\partial q_i}, \alpha_1\right). \eqn{10.59}
+\end{equation}
+% Source PDF 456
+\origpage{447}%
+The argument used previously in connection with Eq.~\er{10.51} holds here in slightly varied guise; $f$ is not a function of any of the $q$'s except $q_j$; $g$ on the other hand is independent of $q_j$. Hence, Eq.~\er{10.59} can hold only if both sides are equal to the same constant, independent of all $q$'s:
+\begin{equation}
+\begin{aligned} f\left(q_j, \frac{\partial W_j}{\partial q_j}\right) &= \alpha_j, \\ g\left(q_i, \frac{\partial W'}{\partial q_i}\right) &= \alpha_j, \end{aligned} \eqn{10.60}
+\end{equation}
+and the separation of the variable has been accomplished.
+
+Note that the separability of the Hamilton--Jacobi equation depends not only on the physical problem involved but also on the choice of the system of generalized coordinates employed. Thus, the one-body central force problem is separable in polar coordinates, but not in Cartesian coordinates. For some problems, it is not possible to completely separate the Hamilton--Jacobi equation, the famous three-body problem being one illustration. On the other hand, in many of the basic problems of mechanics and atomic physics, separation is possible in more than one set of coordinates. In general, it is feasible to solve the Hamilton--Jacobi equation in closed form only when the variables are completely separable. Considerable ingenuity has therefore been devoted to finding the separable systems of coordinates appropriate to each problem.
+
+No simple criterion can be given to indicate what coordinate systems lead to separable Hamilton--Jacobi equations for any particular problem. In the case of orthogonal coordinate systems, the so-called Staeckel conditions have proved useful. They provide necessary and sufficient conditions for separability under certain circumstances. A proof of the sufficiency of the conditions and references will be found in Appendix~D of the second edition of this text.
+
+The Staeckel conditions for the separation of the Hamilton--Jacobi equations are:
+\begin{enumerate}
+\item The Hamiltonian is conserved.
+
+\item The Lagrangian is no more than a quadratic function of the generalized velocities, so the Hamiltonian takes the form:
+\end{enumerate}
+\begin{equation}
+H = \frac{1}{2}(\vec{p} - \vec{a})T^{-1}(\vec{p} - \vec{a}) + V(q). \eqn{8.27}
+\end{equation}
+\begin{enumerate}
+\item The vector $\vec{a}$ has elements $a_i$ that are functions only of the corresponding coordinate, that is $a_i = a_i(q_i)$.
+
+\item the potential function can be written as a sum of the form
+\end{enumerate}
+\begin{equation}
+V(q) = \sum_i \frac{V_i(q_i)}{T_{ii}}. \eqn{10.61}
+\end{equation}
+% Source PDF 457
+\origpage{448}%
+5. Consider the matrix $\phi^{-1}$, with an inverse $\phi$ whose elements are
+\begin{equation}
+\delta_{ij}\phi_{ij}^{-1} = \frac{1}{T_{ii}}. \quad (\text{no summation on } i) \eqn{10.62}
+\end{equation}
+where
+\begin{equation*}
+\left(\frac{\partial W_i}{\partial q_i} - a_i\right) = 2\delta_{ik}\phi_{kj}\gamma_j
+\end{equation*}
+with $\gamma$ a constant unspecified vector. If the diagonal elements of both $\phi$ and $\phi^{-1}$ depend only upon the associated coordinate, that is, $\phi^{-1}_{ii}$ and $\phi_{ii}$ are constants or a function of $q_i$ only, then provided 1--4 are true, the Hamiltonian--Jacobi equations separate.
+
+Since we have assumed that the generalized coordinates $q_i$ form an orthogonal coordinate system, the matrix $\vect{T}$ (introduced in Section~\sr{8.1}) is diagonal. It follows that the inverse matrix $\vect{T}^{-1}$ is also diagonal and, if we are dealing with a particle in an external force field, the diagonal elements are:
+\begin{equation}
+\phi_{ii}^{-1} = \frac{1}{T_{ii}} = \frac{1}{m}, \quad (\text{no summation}) \eqn{10.63}
+\end{equation}
+so the fifth Staeckel condition is satisfied.
+
+If the Staeckel conditions are satisfied, then Hamilton's characteristic function is completely separable:
+\begin{equation*}
+W(q) = \sum_i W_i(q_i),
+\end{equation*}
+with the $W_i$ satisfying equations of the form
+\begin{equation}
+\left(\frac{\partial W_i}{\partial q_i} - a_i\right)^2 = -2V_i(q_i) + 2\phi_{ij}\gamma_j, \eqn{10.64}
+\end{equation}
+where $\gamma_j$ are constants of integration (and there is summation only over the index $j$).
+
+While these conditions appear mysterious and complicated, their application usually is fairly straightforward. As an illustration of some of the ideas developed here about separability, the Hamilton--Jacobi equation for a particle moving in a central force will be discussed in polar coordinates. The problem will then be generalized to arbitrary potential laws, to furnish an application of the Staeckel conditions.
+
+Let us first consider the central force problem in terms of the polar coordinates $(r, \psi)$ in the plane of the orbit. The motion then involves only two degrees of freedom and the Hamiltonian has the form
+\begin{equation}
+H = \frac{1}{2m} \left( p_r^2 + \frac{p_\psi^2}{r^2} \right) + V(r), \eqn{10.65}
+\end{equation}
+% Source PDF 458
+\origpage{449}%
+which is cyclic in $\psi$. Consequently, Hamilton's characteristic function appears as
+\begin{equation}
+W = W_1(r) + \alpha_\psi \psi, \eqn{10.66}
+\end{equation}
+where $\alpha_\psi$ is the constant angular momentum $p_\psi$ conjugate to $\psi$. The Hamilton-Jacobi equation then becomes
+\begin{equation}
+\left( \frac{\partial W_1}{\partial r} \right)^2 + \frac{\alpha_\psi^2}{r^2} + 2mV(r) = 2m\alpha_1, \eqn{10.67}
+\end{equation}
+where $\alpha_1$ is the constant identified physically as the total energy of the system. Solving Eq.~\er{10.66} for the partial derivative of $W_1$ we obtain
+\begin{equation*}
+\frac{\partial W_1}{\partial r} = \sqrt{2m(\alpha_1 - V) - \frac{\alpha_\psi^2}{r^2}},
+\end{equation*}
+so that $W$ is
+\begin{equation}
+W = \int \dd r \sqrt{2m(\alpha_1 - V) - \frac{\alpha_\psi^2}{r^2}} + \alpha_\psi \psi. \eqn{10.68}
+\end{equation}
+With this form for the characteristic function, the transformation equations \er{10.46} appear as
+\begin{equation}
+t + \beta_1 = \frac{\partial W}{\partial \alpha_1} = \int \frac{m \dd r}{\sqrt{2m(\alpha_1 - V) - \frac{\alpha_\psi^2}{r^2}}}, \eqn{10.69a}
+\end{equation}
+and
+\begin{equation}
+\beta_2 = \frac{\partial W}{\partial \alpha_\psi} = - \int \frac{\alpha_\psi \dd r}{r^2 \sqrt{2m(\alpha_1 - V) - \frac{\alpha_\psi^2}{r^2}}} + \psi. \eqn{10.69b}
+\end{equation}
+Equation \er{10.69a} furnishes $r$ as a function of $t$ and agrees with the corresponding solution, Eq.~\er{3.18}, found in Chapter~\chr{3}, with $\alpha_1$ and $\alpha_\psi$ written explicitly as $E$ and $l$, respectively. It has been remarked previously that the remaining transformation equations for $Q_i$, here only Eq.~\er{10.69b}, should provide the orbit equation. If the variable of integration in Eq.~\er{10.69b} is changed to $u = 1/r$, the equation reduces to
+\begin{equation*}
+\psi = \beta_2 - \int \frac{\dd u}{\sqrt{\frac{2m}{\alpha_\psi^2}(\alpha_1 - V) - u^2}}
+\end{equation*}
+which agrees with Eq.~\er{3.37} previously found for the orbit, identifying $\psi$ as $\theta$ and $\beta_2$ as $\theta_0$.
+% Source PDF 459
+\origpage{450}%
+As a further example of separation of variables, we shall examine the same central force problem, but in spherical polar coordinates, that is, ignoring our a priori knowledge that the orbit lies in a plane. The appropriate Hamiltonian has been shown to be (cf.~Eq.~\er{8.29}):
+\begin{equation}
+H = \frac{1}{2m} \left( p_r^2 + \frac{p_\theta^2}{r^2} + \frac{p_\phi^2}{r^2 \sin^2 \theta} \right) + V(r). \eqn{10.70}
+\end{equation}
+If the variables in the corresponding Hamilton--Jacobi equation are separable, then Hamilton's characteristic function must have the form
+\begin{equation}
+W = W_r(r) + W_\theta(\theta) + W_\phi(\phi). \eqn{10.71}
+\end{equation}
+The coordinate $\phi$ is cyclic in the Hamiltonian and hence
+\begin{equation}
+W_\phi = \alpha_\phi \phi \eqn{10.72}
+\end{equation}
+where $\alpha_\phi$ is a constant of integration. In terms of this form for $W$, the Hamilton--Jacobi equation reduces to
+\begin{equation}
+\left( \frac{\partial W_r}{\partial r} \right)^2 + \frac{1}{r^2} \left[ \left( \frac{\partial W_\theta}{\partial \theta} \right)^2 + \frac{\alpha_\phi^2}{\sin^2 \theta} \right] + 2mV(r) = 2mE, \eqn{10.73}
+\end{equation}
+where we have explicitly identified the constant Hamiltonian with the total energy $E$. Note that all dependence on $\theta$, and on $\theta$ alone, has been segregated into the expression within the square brackets. The Hamilton--Jacobi equation then conforms to the appearance of Eq.~\er{10.58}, and following the argument given there we see that the quantity in the square brackets must be a constant:
+\begin{equation}
+\left( \frac{\partial W_\theta}{\partial \theta} \right)^2 + \frac{\alpha_\phi^2}{\sin^2 \theta} = \alpha_\theta^2. \eqn{10.74}
+\end{equation}
+Finally the dependence of $W$ on $r$ is given by the remainder of the Hamilton--Jacobi equation:
+\begin{equation}
+\left( \frac{\partial W_r}{\partial r} \right)^2 + \frac{\alpha_\theta^2}{r^2} = 2m(E - V(r)). \eqn{10.75}
+\end{equation}
+The variables in the Hamilton--Jacobi equation are thus completely separated. Equations \er{10.74} and \er{10.75} may be easily reduced to quadratures providing at least a formal solution for $W_\theta(\theta)$ and $W_r(r)$, respectively.
+
+Note that the constants of integration $\alpha_\phi$, $\alpha_\theta$, $\alpha_1$ all have directly recognizable physical meanings. The quantity $\alpha_\phi$ is of course the constant value of the angular momentum about the polar axis (cf.~Eq.~\er{10.44}):
+\begin{equation}
+\alpha_\phi = p_\phi = \frac{\partial W_\phi}{\partial \phi}. \eqn{10.76}
+\end{equation}
+% Source PDF 460
+\origpage{451}%
+To identify $\alpha_\theta$ we use Eq.~\er{10.44} to rewrite Eq.~\er{10.74} as
+\begin{equation}
+p_\theta^2 + \frac{p_\theta^2}{\sin^2 \theta} = \alpha_\theta^2, \eqn{10.74'}
+\end{equation}
+so that the Hamiltonian, Eq.~\er{10.70} appears as
+\begin{equation}
+H = \frac{1}{2m} \left( p_r^2 + \frac{\alpha_\theta^2}{r^2} \right) + V(r). \eqn{10.70'}
+\end{equation}
+Comparison with Eq.~\er{10.65} for the Hamiltonian as expressed in terms of polar coordinates in the plane of the orbit shows that $\alpha_\theta$ is the same as $p_\psi$, the magnitude of the total angular momentum:
+\begin{equation}
+\alpha_\theta = p_\psi \equiv l. \eqn{10.77}
+\end{equation}
+Lastly, $\alpha_1$ is of course the total energy $E$. Indeed, the three differential equations for the component parts of $W$ can be looked on as statements of conservation theorems. Equation \er{10.75} says the $z$-component of the angular momentum vector, $\vect{L}$, is conserved, while Eq.~\er{10.74} states the conservation of the magnitude, $l$, of the angular momentum. And Eq.~\er{10.75} is a form of the energy conservation theorem.
+
+In this simple example, some of the power and elegance of the Hamilton--Jacobi method begins to be apparent. A few short steps suffice to obtain the dependence of $r$ on $t$ and the orbit equation, Eqs. (10.69a and b), results derived earlier only with considerable labor. The conserved quantities of the central force problem also appear automatically. Separation of variables for the purely central force problem can also be performed in other coordinate systems, for example, parabolic coordinates, and the conserved quantities appear there in forms appropriate to the particular coordinates.
+
+Finally, we can employ the Staeckel conditions to find the most general form of a scalar potential $V$ for a single particle for which the Hamilton--Jacobi equation is separable in spherical polar coordinates. The matrix $\bvec{\phi}$ of the Staeckel conditions depends only on the coordinate system and not on the potential. Since the Hamilton--Jacobi equation is separable in spherical polar coordinates for at least one potential, that is, the central force potential, it follows that the matrix $\bvec{\phi}$ does exist. The specific form of $\bvec{\phi}$ is not needed to answer our question. Further, since a by hypothesis is zero, all we need do is apply Eq.~\er{10.62} to find the most general separable form of $V$. From the kinetic energy (Eq.~8.28'), the diagonal elements of $T$ are
+\begin{equation*}
+T_{rr} = m, \quad T_{\theta\theta} = mr^2, \quad T_{\phi\phi} = mr^2 \sin^2 \theta.
+\end{equation*}
+By Eq.~\er{10.62} it follows that the desired potential must have the form
+\begin{equation}
+V(q) = V_r(r) + \frac{V_\theta(\theta)}{r^2} + \frac{V_\phi(\phi)}{r^2 \sin^2 \theta}. \eqn{10.78}
+\end{equation}
+% Source PDF 461
+\origpage{452}%
+It is easy to verify directly that with this potential the Hamilton--Jacobi equation is still completely separable in spherical polar coordinates.
+
+\sect{Action-Angle Variables in Systems of One Degree of Freedom}{ACTION-ANGLE VARIABLES IN SYSTEMS OF ONE DEGREE OF FREEDOM}
+
+Of especial importance in many branches of physics are systems in which the motion is periodic. Very often we are interested not so much in the details of the orbit as in the frequencies of the motion. An elegant and powerful method of handling such systems is provided by a variation of the Hamilton--Jacobi procedure. In this technique, the integration constants $\alpha_i$ appearing directly in the solution of the Hamilton--Jacobi equation are not themselves chosen to be the new momenta. Instead, we use suitably defined constants $J_i$, which form a set of $n$ independent functions of the $\alpha_i$'s, and which are known as the \emph{action variables}.
+
+For simplicity, we shall first consider in this section systems of one degree of freedom. It is assumed the system is conservative so that the Hamiltonian can be written as
+\begin{equation*}
+H(q, p) = \alpha_1.
+\end{equation*}
+Solving for the momentum, we have that
+\begin{equation}
+p = p(q, \alpha_1), \eqn{10.79}
+\end{equation}
+which can be looked on as the equation of the orbit traced out by the system point in the two-dimensional phase space, $p, q$ when the Hamiltonian has the constant value $\alpha_1$. What is meant by the term ``periodic motion'' is determined by the characteristics of the phase space orbit. Two types of periodic motion may be distinguished:
+\begin{enumerate}
+\item In the first type, the orbit is \emph{closed}, as shown in Fig.~\fr{10.2}(a), and the system point retraces its steps periodically. Both $q$ and $p$ are then periodic functions of the time with the same frequency. Periodic motion of this nature will be found when the initial position lies between two zeros of the kinetic energy. It is often designated by the astronomical name \emph{libration}, although to a physicist it is more likely to call to mind the common oscillatory systems, such as the one-dimensional harmonic oscillator.
+
+\item In the second type of periodic motion, the orbit in phase space is such that $p$ is some periodic function of $q$, with period $q_0$, as illustrated in Fig.~\fr{10.2}(b). Equivalently, this kind of motion implies that when $a$ is increased by $q_0$, the configuration of the system remains essentially unchanged. The most familiar example is that of a rigid body constrained to rotate about a given axis, with $q$ as the angle of rotation. Increasing $q$ by $2\pi$ then produces no essential change in the state of the system. Indeed, the position coordinate in this type of periodicity is invariably an angle of rotation, and the motion
+\end{enumerate}
+% Source PDF 462
+\origpage{453}%
+\bookfig{10.2}{Orbit of the system point in phase space for periodic motion of one-dimensional systems.}
+
+will be referred to simply as \emph{rotation}, in contrast to libration. The values of $q$ are no longer bounded but can increase indefinitely.
+
+It may serve to clarify these ideas to note that both types of periodicity may occur in the same physical system. The classic example is the simple pendulum where $q$ is the angle of deflection $\theta$. If the length of the pendulum is $l$ and the potential energy is taken as zero at the point of suspension, then the constant energy of the system is given by
+\begin{equation}
+E = \frac{p_{\theta}^2}{2ml^2} - mgl \cos \theta. \eqn{10.80}
+\end{equation}
+Solving Eq.~\er{10.64} for $p_{\theta}$, the equation of the path of the system point in phase space is
+\begin{equation}
+p_{\theta} = \pm \sqrt{2ml^2(E + mgl \cos \theta)}. \eqn{10.81}
+\end{equation}
+If $E$ is less than $mgl$, then physical motion of the system can only occur for $|\theta|$ less than a bound, $\theta'$, defined by the equation
+\begin{equation*}
+\cos \theta' = -\frac{E}{mgl}.
+\end{equation*}
+Under these conditions, the pendulum oscillates between $-\theta'$ and $+\theta'$, which is a periodic motion of the libration type. The system point then traverses some such path in phase space as the curve 1 of Fig.~\fr{10.3}. However, if $E > mgl$, all values of $\theta$ correspond to physical motion and $\theta$ can increase without limit to produce a periodic motion of the rotation type. What happens physically in this case is that the pendulum has so much energy that it can swing through the vertical position
+% Source PDF 463
+\origpage{454}%
+\bookfig{10.3}{Phase space orbits for the simple pendulum.}
+
+$\theta = \pi$ and therefore continues rotating. Curve 3 in Fig.~\fr{10.3} corresponds to the rotation motion of the pendulum. The limiting case when $E = mgl$ is illustrated by curves 2 and $2'$ in Fig.~\fr{10.3}. At this energy, the pendulum arrives at $\theta = \pi$, the vertical position, with zero kinetic energy, that is, $p_\theta = 0$. It is then in unstable equilibrium and could in principle remain there indefinitely. However, if there is the slightest perturbation, it could continue its motion either along curve 2 or switch to curve $2'$---it could fall down either way. The point $\theta = \pi$, $p_\theta = 0$ is a saddle point of the Hamiltonian function $H = E(p_\theta, \theta)$ and there are two paths of constant $E$ in phase space that intersect at the saddle point. We have here an instance of what is called a \emph{bifurcation}, a phenomenon that will be discussed extensively in the next chapter. (See also Section~\sr{6.6}.)
+
+For either type of periodic motion, we can introduce a new variable $J$ designed to replace $\alpha_1$ as the transformed (constant) momentum. The so-called action variable $J$ is defined as (cf.~Eq.~\er{8.80})
+\begin{equation}
+J = \oint p \dd q, \eqn{10.82}
+\end{equation}
+where the integration is to be carried over a complete period of libration or of rotation, as the case may be. (The designation as action variable stems from the resemblance of Eq.~\er{10.82} to the abbreviated action of Section~\sr{8.6}. Note that $J$ always has the dimensions of an angular momentum.) From Eq.~\er{10.79}, it follows that $J$ is always some function of $\alpha_1$ alone:
+\begin{equation}
+\alpha_1 \equiv H = H(J). \eqn{10.83}
+\end{equation}
+Hence, Hamilton's characteristic function can be written as
+\begin{equation}
+W = W(q, J). \eqn{10.84}
+\end{equation}
+% Source PDF 464
+\origpage{455}%
+The generalized coordinate conjugate to $J$, known as the \emph{angle variable} $w$, is defined by the transformation equation:
+\begin{equation}
+w = \frac{\partial W}{\partial J}. \eqn{10.85}
+\end{equation}
+Correspondingly, the equation of motion for $w$ is
+\begin{equation}
+\dot{w} = \frac{\partial H(J)}{\partial J} = v(J), \eqn{10.86}
+\end{equation}
+where $v$ is a constant function of $J$ only. Equation \er{10.86} has the immediate solution
+\begin{equation}
+w = vt + \beta, \eqn{10.87}
+\end{equation}
+so that $w$ is a linear function of time, exactly as in Eq.~\er{10.47}.
+
+So far the action-angle variables appear as no more than a particular set of the general class of transformed coordinates to which the Hamilton--Jacobi equation leads. Equation \er{10.85} could be solved for $q$ as a function of $w$ and $J$, which, in combination with Eq.~\er{10.87}, would give the desired solution for $q$ as a function of time. But when employed in this fashion the variables have no significant advantage over any other set of coordinates generated by $W$. Their particular merit rises rather from the physical interpretation that can be given to $v$. Consider the change in $w$ as $q$ goes through a complete cycle of libration or rotation, as given by
+\begin{equation}
+\Delta w = \oint \frac{\partial w}{\partial q} \dd q. \eqn{10.88}
+\end{equation}
+By Eq.~\er{10.85}, this can also be written
+\begin{equation}
+\Delta w = \oint \frac{\partial^2 W}{\partial q \partial J} \dd q. \eqn{10.89}
+\end{equation}
+Because $J$ is a constant, the derivative with respect to $J$ can be taken outside the integral sign:
+\begin{equation}
+\Delta w = \frac{\dd}{\dd J} \oint \frac{\partial W}{\partial q} \dd q = \frac{\dd}{\dd J} \oint p \dd q = 1, \eqn{10.90}
+\end{equation}
+where the last step follows from the definition for $J$, Eq.~\er{10.82}.
+
+Equation \er{10.90} states that $w$ changes by unity as $q$ goes through a complete period. But from Eq.~\er{10.87}, it follows that if $\tau$ is the period for a complete cycle of $q$, then
+\begin{equation*}
+\Delta w = 1 = v\tau.
+\end{equation*}
+% Source PDF 465
+\origpage{456}%
+Hence, the constant $v$ can be identified as the reciprocal of the period,
+\begin{equation}
+v = \frac{1}{\tau}, \eqn{10.91}
+\end{equation}
+and is therefore \emph{the frequency associated with the periodic motion of $q$}. The use of action-angle variables thus provides a powerful technique for obtaining the frequency of periodic motion \emph{without finding a complete solution to the motion of the system}. If it is known a priori that a system of one degree of freedom is periodic according to the definitions given above, then the frequency can be found once $H$ is determined as a function of $J$. The derivative of $H$ with respect to $J$, by Eq.~\er{10.86}, then directly gives the frequency $v$ of the motion. The designation of $w$ as an angle variable becomes obvious from the identification of $v$ in Eq.~\er{10.87} as a frequency. Since $J$ has the dimensions of an angular momentum, the coordinate $w$ conjugate to it is an angle.*
+
+As an illustration of the application of action-angle variables to find frequencies, let us again consider the familiar linear harmonic oscillator problem. From Eqs. \er{10.26} and the defining equation \er{10.82}, the constant action variable $J$ is given by
+\begin{equation}
+J = \oint p \, \dd q = \oint \sqrt{2m\alpha - m^2\omega^2q^2} \, \dd q, \eqn{10.92}
+\end{equation}
+where $\alpha$ is the constant total energy and $\omega^2 = k/m$. The substitution \er{10.25}
+\begin{equation*}
+q = \sqrt{\frac{2\alpha}{m\omega^2}} \sin \theta
+\end{equation*}
+reduces the integral to
+\begin{equation}
+J = \frac{2\alpha}{\omega} \int_0^{2\pi} \cos^2 \theta \, \dd \theta, \eqn{10.93}
+\end{equation}
+where the limits are such as to correspond to a complete cycle in $q$. This integrates to
+\begin{equation*}
+J = \frac{2\pi\alpha}{\omega}
+\end{equation*}
+or, solving for $\alpha$,
+\begin{equation}
+\alpha \equiv H = \frac{J\omega}{2\pi}. \eqn{10.94}
+\end{equation}
+The frequency of oscillation is therefore
+
+\fn{For some applications the action variable is defined in the literature of celestial mechanics as $(2\pi)^{-1}$ times the value given in Eq.~\er{10.82}. By Eq.~\er{10.90}, the corresponding angle variable is $2\pi$ times our definition and in place of $v$ we have $\omega$, the angular frequency. However, we shall stick throughout to the familiar definitions used in physics, as given above.}
+% Source PDF 466
+\origpage{457}%
+\begin{equation}
+\frac{\partial H}{\partial J} = v = \frac{\omega}{2\pi} = \frac{1}{2\pi} \sqrt{\frac{k}{m}}, \eqn{10.95}
+\end{equation}
+which is the customary formula for the frequency of a linear harmonic oscillator. Although it is entirely unnecessary for obtaining the frequencies, it is nevertheless instructive (and useful for future applications) to write the solutions, Eqs. \er{10.25} and \er{10.27}, in terms of $J$ and $w$. It will be recognized first that the combination $(\omega t + \beta)$ is by Eqs. \er{10.95} and \er{10.87} the same as $2\pi w$, with the constant of integration suitably redefined. Hence, the solutions for $q$, Eq.~\er{10.25}, and $p$, Eq.~\er{10.27}, take on the form
+\begin{equation}
+q = \sqrt{\frac{J}{\pi m\omega}} \sin 2\pi w, \eqn{10.96}
+\end{equation}
+\begin{equation}
+p = \sqrt{\frac{mJ\omega}{\pi}} \cos 2\pi w. \eqn{10.97}
+\end{equation}
+Note that Eqs. \er{10.96} and \er{10.97} can also be looked on as the transformation equations from the $(w, J)$ set of canonical variables to the $(q, p)$ canonical set.
+
+\sect{Action-Angle Variables for Completely Separable Systems*}{ACTION-ANGLE VARIABLES FOR COMPLETELY SEPARABLE SYSTEMS*}
+
+Action-angle variables can also be introduced for certain types of motion of systems with many degrees of freedom, providing there exists one or more sets of coordinates in which the Hamilton--Jacobi equation is completely separable. As before, only conservative systems will be considered, so that Hamilton's characteristic function will be used. Complete separability means that the equations of canonical transformation have the form
+\begin{equation}
+p_i = \frac{\partial W_i(q_i; \alpha_1, \dots, \alpha_n)}{\partial q_i}, \eqn{10.98}
+\end{equation}
+which provides each $p_i$ as a function of the $q_i$ and the $n$ integration constants $\alpha_j$:
+\begin{equation}
+p_i = p_i(q_i; \alpha_1, \dots, \alpha_n). \eqn{10.99}
+\end{equation}
+Equation \er{10.99} is the counterpart of Eq.~\er{10.79}, which applied to systems of one degree of freedom. It will be recognized that Eq.~\er{10.99} here represents the orbit equation of the projection of the system point on the $(p_i, q_i)$ plane in phase space. We can define action-angle variables for the system when the orbit equations for \emph{all} of the $(q_i, p_i)$ pairs describe either closed orbits (libration, as in Fig.~\fr{10.2}(a)) or periodic functions of $q_i$ (rotation, as in Fig.~\fr{10.2}(b)).
+
+Note that this characterization of the motion does not mean that each $q_i$ and $p_i$ will necessarily be periodic functions of the time, that is, that they repeat their
+
+\fn{Unless otherwise stated, the summation convention will \emph{not} be used in this section.}
+% Source PDF 467
+\origpage{458}%
+values at fixed time intervals. Even when each of the separated $(q_i, p_i)$ sets are indeed periodic in this sense, the overall system motion need not be periodic. Thus, in a three-dimensional harmonic oscillator the frequencies of motion along the three Cartesian axes may all be different. In such an example, it is clear the complete motion of the particle may not be periodic. If the separate frequencies are not rational fractions of each other, the particle will not traverse a closed curve in space but will describe an open ``Lissajous figure.'' Such motion will be described as \emph{multiply periodic}. It is the advantage of the action-angle variables that they lead to an evaluation of all the frequencies involved in multiply periodic motion without requiring a complete solution of the motion.
+
+In analogy to Eq.~\er{10.82}, the action variables $J_i$ are defined in terms of line integrals over complete periods of the orbit in the $(q_i, p_i)$ plane:
+\begin{equation}
+J_i = \oint p_i dq_i. \eqn{10.100}
+\end{equation}
+If one of the separation coordinates is cyclic, its conjugate momentum is constant. The corresponding orbit in the $q_i, p_i$ plane of phase space is then a horizontal straight line, which would not appear to be in the nature of a periodic motion. Actually the motion can be considered as a limiting case of the rotation type of periodicity, in which $q_i$ may be assigned any arbitrary period. Since the coordinate in a rotation periodicity is invariably an angle, such a cyclic $q_i$ always has a natural period of $2\pi$. Accordingly, the integral in the definition of the action variable corresponding to a cyclic angle coordinate is to be evaluated from 0 to $2\pi$, and hence
+\begin{equation}
+J_i = 2\pi p_i \eqn{10.101}
+\end{equation}
+for all cyclic variables.
+
+By Eq.~\er{10.98}, $J_i$ can also be written as
+\begin{equation}
+J = \oint \frac{\partial W_i(q_i; \alpha_1, \dots, \alpha_n)}{\partial q_i} dq_i. \eqn{10.102}
+\end{equation}
+Since $q_i$ is here merely a variable of integration, each action variable $J_i$ is a function only of the $n$ constants of integration appearing in the solution of the Hamilton-Jacobi equation. Further, it follows from the independence of the separate variable pairs $(q_i, p_i)$ that the $J_i$'s form $n$ independent functions of the $\alpha_i$'s and hence are suitable for use as a set of new constant momenta. Expressing the $\alpha_i$'s as functions of the action variables, the characteristic function $W$ can be written in the form
+\begin{equation*}
+W = W(q_1, \dots, q_n; J_1, \dots, J_n) = \sum_j W_j(q_j; J_1, \dots, J_n),
+\end{equation*}
+while the Hamiltonian appears as a function of the $J_i$'s only:
+\begin{equation}
+H = \alpha_1 = H(J_1, \dots, J_n). \eqn{10.103}
+\end{equation}
+% Source PDF 468
+\origpage{459}%
+As in the system of one degree of freedom, we can define conjugate angle variables $w_i$ by the equations of transformation that here appear as
+\begin{equation}
+w_i = \frac{\partial W}{\partial J_i} = \sum_{j=1}^n \frac{\partial W_j(q_j; J_1, \dots, J_n)}{\partial J_i}. \eqn{10.104}
+\end{equation}
+Note in general $w_i$ could be a function of several or all of the $q_i$; that is, $w_i = w_i(q_i, \dots, q_n; J_1, \dots, J_n)$. The $w_i$'s satisfy equations of motion given by
+\begin{equation}
+\dot{w}_i = \frac{\partial H(J_1, \dots, J_n)}{\partial J_i} = v_i(J_1, \dots, J_n). \eqn{10.105}
+\end{equation}
+Because the $v_i$'s are constants, functions of the action variables only, the angle variables are all linear functions of time
+\begin{equation}
+w_i = v_i t + \beta_i. \eqn{10.106}
+\end{equation}
+Note that in general the separate $w_i$'s increase in time at different rates.
+
+The constants $v_i$ can be identified with the frequencies of the multiply periodic motion, but the argument to demonstrate the relation is more subtle than for periodic systems of one degree of freedom. The transformation equations to the $(w, J)$ set of variables implies that each $q_j$ (and $p_j$) is a function of the constants $J_i$ and the variables $w_i$. What we want to find is what sort of mathematical function the $q$'s are of the $w$'s. To do this, we examine the change in a particular $w_i$ when each of the variables $q_j$ is taken through an integral number, $m_j$, of cycles of libration or rotation. In carrying out this purely mathematical procedure, we are clearly \emph{not} following the motion of the system in time. It is as if the flow of time were suspended and each of the $q$'s were moved, manually as it were, independently through a number of cycles of their motion. In effect, we are dealing with analogues of the virtual displacements of Chapter~\chr{1}, and accordingly the infinitesimal change in $w_i$ as the $q_j$'s are changed infinitesimally will be denoted by $\delta w_i$ and is given by
+\begin{equation*}
+\delta w_i = \sum_j \frac{\partial w_i}{\partial q_j} dq_j = \sum_j \frac{\partial^2 W}{\partial J_i \partial q_j} dq_j,
+\end{equation*}
+where use has been made of Eq.~\er{10.104}. The derivative with respect to $q_i$ vanishes except for the $W_j$ constituent of $W$, so that by Eq.~\er{10.98} $\delta w_i$ reduces to
+\begin{equation}
+\delta w_i = \frac{\partial}{\partial J_i} \sum_j p_j(q_j, J) dq_j. \eqn{10.107}
+\end{equation}
+Equation \er{10.107} represents $\delta w_i$ as the sum of independent contributions each involving the $q_j$ motion. The total change in $w_i$ as a result of the specified ma-
+% Source PDF 469
+\origpage{460}%
+neuver is therefore
+\begin{equation}
+\Delta w_i = \sum_j \frac{\partial}{\partial J_i} \oint_{m_j} p_j(q_j, J) dq_j. \eqn{10.108}
+\end{equation}
+the differential operator with respect to $J_i$ can be kept outside the integral signs because throughout the cyclic motion of $q_i$ all the $J$'s are of course constant. Below each integral sign, the symbol $m_j$ indicates the integration is over $m_j$ cycles of $q_j$. But each of the integrals is, by the definition of the action variables, exactly $m_j J_j$. Since the $J$'s are independent, it follows that
+\begin{equation}
+\Delta w_i = m_i. \eqn{10.109}
+\end{equation}
+Further, note that if any $q_j$ does not go through a complete number of cycles, then in the integration over $q_j$ there will be a remainder of an integral over a fraction of a cycle and $\Delta w_i$ will not have an integral value. If the sets of $w$'s and $m$'s are treated as vectors $\vect{w}$ and $\vect{m}$, respectively, Eq.~\er{10.109} can be written as
+\begin{equation}
+\Delta \vect{w} = \vect{m}. \eqn{10.109'}
+\end{equation}
+Suppose, first, that the separable motions are all of the libration type so that each $q_j$, as well as $p_j$, returns to its initial value on completion of a complete cycle. The result described by Eq.~\er{10.109'} could now be expressed somewhat as follows: $\bvec{\eta}$ (the vector of $q$'s and $p$'s) is such a function of $\vect{w}$ that a change $\Delta \bvec{\eta} = 0$ corresponds to a change $\Delta \vect{w} = \vect{m}$, a vector of integer values. Since the number of cycles in the chosen motions of $q_j$ are arbitrary, $\vect{m}$ can be taken as zero except for $m_i = 1$, and all the components of $\bvec{\eta}$ remain unchanged or return to their original values. Hence, in the most general case the components of $\bvec{\eta}$ must be periodic functions of each $w_i$ with period unity; that is, the $q$'s and $p$'s are multiply periodic functions of the $w$'s with unit periods. Such a multiply periodic function can always be represented by a multiple Fourier expansion, which for $q_k$, say, would appear as
+\begin{equation}
+q_k = \sum_{j_1=-\infty}^{\infty} \sum_{j_2=-\infty}^{\infty} \dots, \sum_{j_n=-\infty}^{\infty} a_{j_1, \dots, j_n}^{(k)} e^{2\pi i(j_1 w_1 + j_2 w_2 + j_3 w_3 + \dots + j_n w_n)}, \quad (\text{libration}) \eqn{10.110}
+\end{equation}
+where the $j$'s are $n$ integer indices running from $-\infty$ to $\infty$. By treating the set of $j$'s also as a vector in the same $n$-dimensional space with $\vect{w}$, the expansion can be written more compactly as
+\begin{equation}
+q_k = \sum_j a_j^{(k)} a^{2\pi i j \cdot \vect{w}}, \quad (\text{libration}). \eqn{10.110'}
+\end{equation}
+If we similarly write Eq.~\er{10.109'} as a vector equation,
+\begin{equation}
+\vect{w} = \vect{v}t + \bvec{\beta}, \eqn{10.106'}
+\end{equation}
+% Source PDF 470
+\origpage{461}%
+then the time dependence of $q_k$ appears in the form
+\begin{equation}
+q_k(t) = \sum_j a_j^{(k)} e^{2\pi j \cdot (v_t + \beta)}, \quad (\text{libration}). \eqn{10.111}
+\end{equation}
+Note that in general $q_k(t)$ is \emph{not} a periodic function of $t$. Unless the various $v_i$'s are commensurate (that is, rational multiples of each other), $q_k$ will not repeat its values at regular intervals of time. Considered as a function of $t$, $q_k$ is designated as a \emph{quasi-periodic} function. Finally it should be remembered that the coefficients $a_j^{(k)}$ can be found by the standard procedure for Fourier coefficients; that is, they are given by the multiple integral over the unit cell in $\vect{w}$ space:
+\begin{equation}
+a_j^{(k)} = \int_0^1 \dots, \int_0^1 q_k(\vect{w}) e^{-2\pi i j \cdot \vect{w}} (\dd \vect{w}). \eqn{10.112}
+\end{equation}
+Here $(\dd \vect{w})$ stands for the volume element in the $n$-dimensional space of the $w_i$'s.
+
+When the motion is in the nature of a rotation, then in a complete cycle of the separated variable pair $(q_k, p_k)$ the coordinate $q_k$ does not return to its original value, but instead increases by the value of its period $q_{0k}$. Such a rotation coordinate is therefore not itself even multiply periodic. However, during the cycle we have seen that $w_k$ increases by unity. Hence, the function $q_k - w_k q_{0k}$ does return to its initial value and, like the librational coordinates, is a multiply periodic function of all the $w$'s with unit periods. We can therefore expand the function in a multiple Fourier series analogous to Eq.~\er{10.110}
+\begin{equation}
+q_k - w_k q_{0k} = \sum_j a_j^{(k)} e^{2\pi i j \cdot \vect{w}}, \quad (\text{rotation}) \eqn{10.113}
+\end{equation}
+or
+\begin{equation}
+q_k = q_{0k}(v_k t + \beta_k) + \sum_j a_j^{(k)} e^{2\pi i j \cdot (v_t + \beta)}, \quad (\text{rotation}). \eqn{10.114}
+\end{equation}
+Thus, it is always possible to derive a multiply periodic function from a rotation coordinate, which can then be handled exactly like a libration coordinate. To simplify the further discussion, we shall therefore confine ourselves primarily to the libration type of motion.
+
+The separable momentum coordinates, $p_k$, are by the nature of the assumed motion also multiply periodic functions of the $w$'s and can be expanded in a multiple Fourier series similar to Eq.~\er{10.110}. It follows then that any function of the several variable pairs $(q_k, p_k)$ will also be multiply periodic functions of the $w$'s and can be written in the form
+\begin{equation}
+f(q, p) = \sum_j b_j e^{2\pi i j \cdot \vect{w}} = \sum_j b_j e^{2\pi i j \cdot (v_t + \beta)}. \eqn{10.115}
+\end{equation}
+For example, where the Cartesian coordinate of particles in the system are not themselves the separation coordinates, they can still be written as functions of time in the fashion of Eq.~\er{10.115}.
+% Source PDF 471
+\origpage{462}%
+While Eqs. \er{10.110} and \er{10.111} represent the most general type of motion consistent with the assumed nature of the problem, not all systems will exhibit this full generality. In particular, for most problems simple enough to be used as illustrations of the application of action-angle variables, Eq.~\er{10.104} simplifies to
+\begin{equation}
+w_i = \frac{\partial w_i}{\partial J_i}(q_i; J_1, \dots, J_n) \eqn{10.116}
+\end{equation}
+and each separation coordinate $q_i$ is a function only of its corresponding $w_k$. When this happens, $q_k$ is then a periodic function of $w_k$ (and therefore of time), and the multiple Fourier series reduces to a single Fourier series:
+\begin{equation}
+q_k = \sum_j a_j^{(k)} e^{2\pi i j w_k} = \sum_j a_j^{(k)} e^{2\pi i j (v_k t + \beta_k)}. \eqn{10.117}
+\end{equation}
+In the language of Chapter~\chr{6}, in such problems the $q_k$'s are in effect the normal coordinates of the system. However, even when the motion in the $q$'s can be so simplified, it frequently happens that functions of all the $q$'s, such as Cartesian coordinates, remain multiply periodic functions of the $w$'s and must be represented as in Eq.~\er{10.115}. If the various frequencies $v_k$ are incommensurate, then such functions are not periodic functions of time. The motion of a two-dimensional anisotropic harmonic oscillator provides a convenient and familiar example of these considerations.
+
+Suppose that in a particular set of Cartesian coordinates the Hamiltonian is given by
+\begin{equation*}
+H = \frac{1}{2m} [(p_x^2 + 4\pi^2 m^2 v_x^2 x^2) + (p_y^2 + 4\pi^2 m^2 v_y^2 y^2)].
+\end{equation*}
+These Cartesian coordinates are therefore suitable separation variables, and each will exhibit simple harmonic motion with frequencies $v_x$ and $v_y$, respectively. Thus, the solutions for $x$ and $y$ are particularly simple forms of the single Fourier expansions of Eq.~\er{10.117}. Suppose now that the coordinates are rotated $45^\circ$ about the $z$ axis; the components of the motion along the new $x'$, $y'$ axes will be
+\begin{equation}
+\begin{aligned} x' &= \frac{1}{\sqrt{2}} [x_0 \cos 2\pi(v_x t + \beta_x) + y_0 \cos 2\pi(v_y t + \beta_y)], \\ y' &= \frac{1}{\sqrt{2}} [y_0 \cos 2\pi(v_y t + \beta_y) - x_0 \cos 2\pi(v_x t + \beta_x)]. \end{aligned} \eqn{10.118}
+\end{equation}
+If $v_x/v_y$ is a rational number, these two expressions will be commensurate. corresponding to closed Lissajous figures of the type shown in Fig.~\fr{10.4}. But if $v_x$ and $v_y$ are incommensurable, the Lissajous figure never exactly retraces its steps and Eqs. \er{10.118} provide simple examples of multiply periodic series expansions of the form \er{10.117}.
+
+Even when $q_k$ is a multiply periodic function of all the $w$'s, we intuitively feel there must be a special relationship between $q_k$ and its corresponding $u_k$ (and
+% Source PDF 472
+\origpage{463}%
+\bookfig{10.4}{Lissajous figures for Eq.~\er{10.118}. (a) $\beta_x = \beta_y = \frac{1}{4}$, $\frac{v_x}{v_y} = \frac{1}{2}$ (b) $\beta_x = \frac{1}{4}$, $\beta_y = 0$, $\frac{v_x}{v_y} = \frac{1}{3}$.}
+
+therefore $v_k$). After all, the argument culminating in Eq.~\er{10.109} says that when $q_k$ alone goes through its complete cycle, $w_k$ increases by unity, while the other $w$'s return to their initial values. It was only in 1961 that J. Vinti succeeded in expressing this intuitive feeling in a precise and rigorous statement.*
+
+Suppose that the time interval $T$ contains $m$ complete cycles of $q_k$ plus a fraction of a cycle. In general, the times required for each successive cycle will be different, since $q_k$ will not be a periodic function of $t$. Then Vinti showed, on the basis of a theorem in number theory, that as $T$ increases indefinitely,
+\begin{equation}
+\lim_{t \rightarrow \infty} \frac{m}{T} = v_k. \eqn{10.119}
+\end{equation}
+The \emph{mean} frequency of the motion of $q_k$ is therefore always given by $v_k$, even when the entire motion is more complicated than a periodic function with frequency $v_k$.
+
+Barring commensurability of all the frequencies, a multiply periodic function can always be formed from the generating function $W$. The defining equation for $J_i$, Eq.~\er{10.102}, in effect states that when $q_i$ goes through a complete cycle; that is, when $w_i$ changes by unity, the characteristic function increases by $J_i$. It follows that the function
+\begin{equation}
+W' = W - \sum_k w_k J_k \eqn{10.120}
+\end{equation}
+remains unchanged when \emph{each} $w_k$ is increased by unity, all the other angle variables remaining constant. Equation \er{10.120} therefore represents a multiply periodic function that can be expanded in terms of the $w_i$ (or of the frequencies $v_i$) by a series of the form of Eq.~\er{10.115}. Since the transformation equations for the
+
+\fn{J. Vinti, \emph{J. Res. Nat. Bur. Standards}, \textbf{65B}, 131 (1961).}
+% Source PDF 473
+\origpage{464}%
+angle variables are
+\begin{equation*}
+w_k = \frac{\partial W}{\partial J_k},
+\end{equation*}
+it will be recognized that Eq.~\er{10.120} defines a Legendre transformation from the $q$, $J$ basis to the $q$, $w$ basis. Indeed, comparison with Eq.~\er{9.15} in combination with Eq.~\er{9.12} shows that if $W(q, J)$ is a generating function of the form $F_2(q, P)$, then $W'(q, w)$ is the corresponding generating function of the type $F_1(q, Q)$, transforming in both cases from the $(q, p)$ variables to the $(w, J)$ variables. While $W'$ thus generates the same transformation as $W$, it is of course \emph{not} a solution of the Hamilton Jacobi equation.
+
+It has been emphasized that the system configuration is multiply periodic only if the frequencies $v_i$ are not rational fractions of each other. Otherwise, the configuration repeats after a sufficiently long time and would therefore be simply periodic. The formal condition for the commensurability of two frequencies $v_i$ and $v_j$ is that they satisfy the relation $j_i v_i = j_j v_j$ (no sum) where $j_i$ and $j_j$ are nonzero positive integers. For complete commensurability, all pairs of frequencies must satisfy relations of the form
+\begin{equation}
+j_i v_i = j_k v_k, \quad (\text{no sum}) \eqn{10.121}
+\end{equation}
+where the $j_i$ and $j_k$ are nonzero positive integers.
+
+When we can express any $v_i$ as a rational fraction of any of the other frequencies, the system is said to be \emph{completely commensurate}. If only $m + 1$ of the $n$ frequencies satisfy Eq.~\er{10.121}, the system is said to be $m$-fold commensurate. For example, consider the set of seven frequencies $v_1 = 3$ MHz, $v_2 = 5$ MHz, $v_3 = 7$ MHz, $v_4 = 2\sqrt{2}$ MHz, $v_5 = 3\sqrt{2}$ MHz, $v_6 = \sqrt{3}$ MHz, $v_7 = \sqrt{7}$ MHz. The first three $v_1$, $v_2$, and $v_3$ are triply commensurate, the next two $v_4$ and $v_5$ are doubly commensurate.
+
+There is an interesting connection between commensurability and the coordinates in which the Hamilton-Jacobi equation is separable. It can be shown that the path of the system point for a noncommensurate system completely fills a limited region of both configuration and phase space. This can be seen in the Lissajous figures of incommensurate frequencies.
+
+Suppose the problem is such that the motion in any one of the separation coordinates is simply periodic and has therefore been shown to be independent of the motion of the other coordinates. Hence, the path of the system point as a whole must be limited by the surfaces of constant $q_i$ and $p_i$ that mark the bounds of the oscillatory motion of the separation variables. (The argument is easily extended to rotation by limiting all angles to the region $0$ to $2\pi$.) These surfaces therefore define the volume in space that is densely filled by the system point orbit. It follows that the separation of variables in noncommensurate systems must be unique: the Hamilton-Jacobi equation cannot be separated in two different coordinate systems (aside from trivial variations such as change of scale). The possibility of separating the motion in more than one set of coordinates thus normally provides evidence that the system is commensurate.
+% Source PDF 474
+\origpage{465}%
+The simplest example of being commensurate is degeneracy which occurs when two or more of the frequencies are equal. If two of the force constants in a three-dimensional harmonic oscillator are equal, then the corresponding frequencies are identical and the system is singly degenerate. In an isotropic linear oscillator, the force constants are the same along all directions, all frequencies are equal, and the system is completely degenerate.
+
+Whenever this simple degeneracy is present, the fundamental frequencies are no longer independent, and the periodic motion of the system can be described by less than the full complement of $n$ frequencies. Indeed, the $m$ conditions of degeneracy can be used to reduce the number of frequencies to $n - m + 1$. The reduction of the frequencies may be most elegantly performed by means of a point transformation of the action-angle variables. The $m$ degeneracy conditions may be written where $j_{ki}$ are positive or negative integers
+\begin{equation}
+\sum_{i=1}^n j_{ki} v_i = 0, \quad k = 1, \dots, m. \eqn{10.122}
+\end{equation}
+Consider now a point transformation from $(w, J)$ to $(w', J')$ defined by the generating function (cf.~Eq.~\er{9.26} where the summation convention is used):
+\begin{equation}
+F_2 = \sum_{k=1}^m \sum_{i=1}^n J'_k j_{ki} w_i + \sum_{k=m+1}^n J'_k w_k. \eqn{10.123}
+\end{equation}
+The transformed coordinates are
+\begin{equation}
+\begin{aligned} w'_k &= \sum_{i=1}^n j_{ki}, & k &= 1, \dots, m, \\ &= w_k, & k &= m + 1, \dots, n. \end{aligned} \eqn{10.124}
+\end{equation}
+Correspondingly, the new frequencies are
+\begin{equation}
+\begin{aligned} v'_k &= \dot{w}'_k = \sum_{i=1}^n j_{ki} v_i = 0 & k &= 1, \dots, m, \\ &= v_k & k &= m + 1, \dots, n. \end{aligned} \eqn{10.125}
+\end{equation}
+Thus in the transformed coordinates, $m$ of the frequencies are zero, and we are left with a set of $n - m$ independent frequencies plus the zero frequency. It is obvious that the new $w'_k$ may also be termed as angle variables in the sense that the system configuration is multiply periodic in the $w'_k$ coordinates with the fundamental period unity. The corresponding constant action variables are given as the solution of the $n$ equations of transformation
+\begin{equation}
+J_i = \sum_{k=1}^m J'_k j_{ki} + \sum_{k=m+1}^n J'_k \delta_{ki}. \eqn{10.126}
+\end{equation}
+% Source PDF 475
+\origpage{466}%
+The zero frequencies correspond to constant factors in the Fourier expansion. These are of course also present in the original Fourier series in terms of the $v$'s, Eq.~\er{10.110}, occurring whenever the indices $j_i$ are such that degeneracy conditions are satisfied. Since
+\begin{equation*}
+v'_i = \frac{\partial H}{\partial J'_i},
+\end{equation*}
+the Hamiltonian must be independent of the action variables $J'_i$ whose corresponding frequencies vanish. In a completely degenerate system, the Hamiltonian can therefore be made to depend upon only one of the action variables.
+
+Note that Hamilton's characteristic function $W$ also serves as the generating function for the transformation from the $(q, p)$ set to the $(w', J')$ set. Since the $J'$ quantities are $n$ independent constants, the original constants of integration may be expressed in terms of the $J'$ set, and $W$ given as $W(q, J')$. In this form, it is a generating function to a new set of canonical variables for which the $J'$ quantities are the canonical momenta. But by virtue of the point transformation generated by the $F_2$ of Eq.~\er{10.123}, we know that $w'$ is conjugate to $J'$. Hence, it follows that the new coordinates generated by $W(q, J')$ must be the angle variable $w'$ set, with equations of transformation given by
+\begin{equation}
+w'_i = \frac{\partial W}{\partial J'_i}. \eqn{10.127}
+\end{equation}
+(For a more formal proof of Eq.~\er{10.127} based on the algebraic structure of Eq.~\er{10.123}, see Derivation 3.)
+
+The problem of the bound motion of a particle in an inverse-square law central force illustrates many of the phenomena involved in degeneracy. A discussion of this problem also affords an opportunity to show how the action-angle technique is applied to specific systems, and to indicate the connections with Bohr's quantum mechanics and with celestial mechanics. Accordingly, the next section is devoted to a detailed treatment of the Kepler problem in terms of action-angle variables.
+
+\sect{The Kepler Problem in Action-Angle Variables*}{THE KEPLER PROBLEM IN ACTION-ANGLE VARIABLES*}
+
+To exhibit all of the properties of the solution, we shall examine the motion in three dimensional space, rather than make use of our a priori knowledge that the orbit lies in a plane. In terms of spherical polar coordinates, the Kepler problem becomes a special case of the general treatment given above in Section~\sr{10.5} for central force motion in space. Equations \er{10.70} through \er{10.77} can be taken over here immediately, replacing $V(r)$ wherever it occurs by its specific form
+\begin{equation}
+V(r) = -\frac{k}{r}. \eqn{10.128}
+\end{equation}
+\fn{The summation convention will be resumed from here on.}
+% Source PDF 476
+\origpage{467}%
+Since the potential $V(r)$ depends only upon one of the three coordinates, it follows that the Hamilton-Jacobi equation is completely separable in spherical polar coordinates. We shall confine our discussion to the bound case, that is, $E < 0$. Hence, the motion in each of the coordinates will be periodic---libration in $r$ and $\theta$, and rotation in $\phi$. The conditions for the application of action-angle variables are thus satisfied, and we can proceed to construct the action variables on the basis of the defining equation \er{10.102}. From Eq.~\er{10.72}, it follows that
+\begin{equation}
+J_\phi = \oint \frac{\partial W}{\partial \phi} \dd \phi = \oint \alpha_\phi \dd \phi. \eqn{10.129a}
+\end{equation}
+Similarly, on the basis of Eq.~\er{10.74}, $J_\theta$ is given by
+\begin{equation}
+J_\theta = \oint \frac{\partial W}{\partial \theta} \dd \theta = \oint \sqrt{\alpha_\theta^2 - \frac{\alpha_\phi^2}{\sin^2 \theta}} \dd \theta. \eqn{10.129b}
+\end{equation}
+Finally the integral for $J_r$ from Eq.~\er{10.75}, is
+\begin{equation}
+J_r = \oint \frac{\partial W}{\partial r} \dd r = \oint \sqrt{2mE + \frac{2mk}{r} - \frac{\alpha_\theta^2}{r^2}} \dd r. \eqn{10.129c}
+\end{equation}
+The first integral is trivial; $\phi$ goes through $2\pi$ radians in a complete revolution and therefore
+\begin{equation}
+J_\phi = 2\pi\alpha_\phi = 2\pi p_\phi. \eqn{10.130}
+\end{equation}
+This result could have been predicted beforehand, for $\phi$ is a cyclic coordinate in $H$, and Eq.~\er{10.130} is merely a special case of Eq.~\er{10.101} for the action variables corresponding to cyclic coordinates. Integration of Eq.~\er{10.129b} can be performed in various ways; a procedure involving only elementary rules of integration will be sketched here. If the polar angle of the total angular momentum vector is denoted by $i$, so that
+\begin{equation}
+\cos i = \frac{\alpha_\phi}{\alpha_\theta}, \eqn{10.131}
+\end{equation}
+then Eq.~\er{10.129b} can also be written as
+\begin{equation}
+J_\theta = \alpha_\theta \oint \sqrt{1 - \cos^2 i \csc^2 \theta} \dd \theta. \eqn{10.132}
+\end{equation}
+The complete circuital path of integration is for $\theta$ going from a limit $-\theta_0$ to $+\theta_0$ and back again, where $\sin \theta_0 = \cos i$, or $\theta_0 = (\pi/2) - i$. Hence, the circuital integral can be written as 4 times the integral over from 0 to $\theta_0$, or after some manipulation,
+\begin{equation*}
+J_\theta = 4\alpha_\theta \int_0^{\theta_0} \csc \theta \sqrt{\sin^2 i - \cos^2 \theta} \dd \theta.
+\end{equation*}
+% Source PDF 477
+\origpage{468}%
+The substitution
+\begin{equation*}
+\cos \theta = \sin i \sin \psi
+\end{equation*}
+transforms the integral to
+\begin{equation}
+J_\theta = 4\alpha_\theta \sin^2 i \int_0^{\pi/2} \frac{\cos^2 \psi \dd \psi}{1 - \sin^2 i \sin^2 \psi}. \eqn{10.133}
+\end{equation}
+Finally, with the substitution
+\begin{equation*}
+u = \tan \psi,
+\end{equation*}
+the integral becomes
+\begin{equation}
+\begin{aligned} J_\theta &= 4\alpha_\theta \sin^2 i \int_0^\infty \frac{\dd u}{(1+u^2)(1+u^2 \cos^2 i)} \\ &= 4\alpha_\theta \int_0^\infty \dd u \left( \frac{1}{1+u^2} - \frac{\cos^2 i}{1+u^2 \cos^2 i} \right). \end{aligned} \eqn{10.134}
+\end{equation}
+This last form involves only well-known integrals, and the final result* is
+\begin{equation}
+J_\theta = 2\pi \alpha_\theta (1 - \cos i) = 2\pi (\alpha_\theta - \alpha_\phi). \eqn{10.135}
+\end{equation}
+The last integral (Eq.~\er{10.129c}), for $J_r$, can now be written as
+\begin{equation}
+J_r = \oint \sqrt{2mE + \frac{2mk}{r} - \frac{(J_\theta + J_\phi)^2}{4\pi^2 r^2}} \dd r. \eqn{10.136}
+\end{equation}
+After performing the integration, this equation can be solved for the energy $E \equiv H$ in terms of the three action variables $J_\phi$, $J_\theta$, $J_r$. Note that $J_\phi$ and $J_\theta$ can occur in $E$ only in the combination $J_\theta + J_\phi$, and hence the corresponding frequencies $v_\phi$ and $v_\theta$ must be equal, indicating a degeneracy. This result has not involved the inverse-square law nature of the central force; \emph{any motion produced by a central force is at least singly degenerate}. The degeneracy is of course a consequence of the fact that the motion is confined to a plane normal to the constant angular momentum vector $\vect{L}$. Motion in this plane implies that $\theta$ and $\phi$ are related to each other such that as $\phi$ goes through a complete $2\pi$ period, $\theta$ varies through a complete cycle between the limits $(\pi/2) \pm i$. Hence, the frequencies in $\theta$ and $\phi$ are necessarily equal.
+
+The integral involved in Eq.~\er{10.136} can be evaluated by elementary means, but the integration is most elegantly and quickly performed using the complex
+
+\fn{In evaluating the integral of the second term in the final integrand of Eq.~\er{10.134}, it has been assumed that $\cos i$ is positive. This is always possible, since there is no preferred direction for the $z$ axis in the problem and it may be chosen at will. If $\cos i$ were negative, the sign of $\alpha_\phi$ in Eq.~\er{10.135} would be positive. For changes in the subsequent formulas, see Exercise 23.}
+% Source PDF 478
+\origpage{469}%
+contour integration method of residues. For the benefit of those familiar with this technique, we shall outline the steps involved in integrating Eq.~\er{10.136}. Bound motion can occur only when $E$ is negative (cf.~Section~\sr{3.3}), and since the integrand is equal to $p_r = m\dot{r}$, the limits of the motion are defined by the roots $r_1$ and $r_2$ of the expression in the square root sign. If $r_1$ is the inner bound, as in Fig.~\fr{3.6}, a complete cycle of $r$ involves going from $r_1$ to $r_2$ and then back again to $r_1$. On the outward half of the journey, from $r_1$ to $r_2$, $p_r$ is positive and we must take the positive square root. However, on the return trip to $r_1$, $p_r$ is negative and the square root must likewise be negative. The integration thus involves both branches of a double-valued function, with $r_1$ and $r_2$ as the branch points. Consequently, the complex plane can be represented as one of the sheets of a Riemann surface, slit along the real axis from $r_1$ to $r_2$ (as indicated in Fig.~\fr{10.5}).
+
+Since the path of integration encloses the line between the branch points $r_1$ and $r_2$, the method of residues cannot be applied directly. However, we may also consider the path as enclosing all the rest of the complex plane, the direction of integration now being in the reverse (clockwise) direction. The integrand is single-valued in this region, and there is now no bar to the application of the method of residues. Only two singular points are present, namely, the origin and infinity, and the integration path can be distorted into two clockwise circles enclosing these two points. Now, the sign in front of the square root in the integrand must be negative for the region along the real axis below $r_1$, as can be seen by examining the behavior of the function in the neighborhood of $r_1$. If the integrand is represented as
+\begin{equation*}
+-\sqrt{A + \frac{2B}{r} - \frac{C}{r^2}},
+\end{equation*}
+the residue at the origin is
+\begin{equation*}
+R_0 = -\sqrt{-C}.
+\end{equation*}
+Above $r_2$, the sign of the square root on the real axis is found to be positive, and the residue is obtained by the standard technique of changing the variable of integration to $z = r^{-1}$:
+\begin{equation}
+-\oint \frac{1}{z^2} \sqrt{A + 2Bz - Cz^2} \dd z. \eqn{10.137}
+\end{equation}
+\bookfig{10.5}{The complex $r$ plane in the neighborhood of the real axis; showing the paths of integration occurring in the evaluation of $J$.}
+% Source PDF 479
+\origpage{470}%
+Expansion about $z = 0$ now furnishes the residue
+\begin{equation*}
+R_\infty = -\frac{B}{\sqrt{A}}.
+\end{equation*}
+The total integral is $-2\pi i$ times the sum of the residues:
+\begin{equation}
+J_r = 2\pi i \left( \sqrt{-C} + \frac{B}{\sqrt{A}} \right), \eqn{10.138}
+\end{equation}
+or, upon substituting the coefficients $A$, $B$, and $C$:
+\begin{equation}
+J_r = -(J_\theta + J_\phi) + \pi k \sqrt{\frac{2m}{-E}}. \eqn{10.139}
+\end{equation}
+Equation \er{10.139} supplies the functional dependence of $H$ upon the action variables; for solving for $E$, we have
+\begin{equation}
+H \equiv E = -\frac{2\pi^2 m k^2}{(J_r + J_\theta + J_\phi)^2}. \eqn{10.140}
+\end{equation}
+Note that, as predicted, $J_\theta$ and $J_\phi$ occur only in the combination $J_\theta + J_\phi$. More than that, all three of the action variables appear only in the form $J_r + J_\theta + J_\phi$. Hence, all of the frequencies are equal; \emph{the motion is completely degenerate}. This result could also have been predicted beforehand, for we know that with an inverse-square law of force the orbit is closed for negative energies. With a closed orbit, the motion is simply periodic and therefore, in this case, completely degenerate. If the central force contained an $r^{-3}$ term, such as is provided by first-order relativistic corrections, then the orbit is no longer closed but is in the form of a precessing ellipse. One of the degeneracies will be removed in this case, but the motion is still singly degenerate, since $v_\theta = v_\phi$ for all central forces. The one frequency for the motion here is given by
+\begin{equation}
+v = \frac{\partial H}{\partial J_r} = \frac{\partial H}{\partial J_\theta} = \frac{\partial H}{\partial J_\phi} = \frac{4\pi^2 m k^2}{(J_r + J_\theta + J_\phi)^3}. \eqn{10.141}
+\end{equation}
+If we evaluate the sum of the $J$'s in terms of the energy from Eq.~\er{10.140} the period of the orbit is
+\begin{equation}
+\tau = \pi k \sqrt{\frac{m}{-2E^3}}. \eqn{10.142}
+\end{equation}
+This formula for the period agrees with Kepler's third law, Eq.~\er{3.71}, if it is remembered that the semimajor axis $a$ is equal to $-k/2E$.
+
+The degenerate frequencies may be eliminated by canonical transformation to a new set of action-angle variables, following the procedure outlined in the previous section. Expressing the degeneracy conditions as
+\begin{equation*}
+v_\phi - v_\theta = 0, \quad v_\theta - v_r = 0,
+\end{equation*}
+% Source PDF 480
+\origpage{471}%
+the appropriate generating function is
+\begin{equation}
+F = (w_\phi - w_\theta)J_1 + (w_\theta - w_r)J_2 + w_r J_3. \eqn{10.143}
+\end{equation}
+The new angle variables are
+\begin{equation}
+\begin{aligned} w_1 &= w_\phi - w_\theta \\ w_2 &= w_\theta - w_r, \\ w_3 &= w_r, \end{aligned} \eqn{10.144}
+\end{equation}
+and, as planned, two of the new frequencies, $v_1$ and $v_2$, are zero. We can obtain the new action variables from the transformation equations
+\begin{equation*}
+\begin{aligned} J_\phi &= J_1, \\ J_\theta &= J_2 - J_1, \\ J_r &= J_3 - J_2, \end{aligned}
+\end{equation*}
+which yields the relations
+\begin{equation}
+\begin{aligned} J_1 &= J_\phi, \\ J_2 &= J_\phi + J_\theta, \\ J_3 &= J_\phi + J_\theta + J_r. \end{aligned} \eqn{10.145}
+\end{equation}
+In terms of these transformed variables the Hamiltonian appears as
+\begin{equation}
+H = -\frac{2\pi^2 m k^2}{J_3^2}, \eqn{10.146}
+\end{equation}
+a form involving only that action variable for which the corresponding frequency is different from zero.
+
+If we are willing to use, from the start, our a priori knowledge that the motion for the bound Kepler problem is a particular closed orbit in a plane, then the integrals for $J_\theta$ and $J_r$ can be evaluated very quickly and simply. For the $J_\theta$ integral, we can apply the following procedure. It will be recalled that when the defining equations for the generalized coordinates do not involve time explicitly, then (cf.~Eq.~\er{8.20} and the material following \er{8.20})
+\begin{equation*}
+p_i \dot{q}_i = 2L_2 \dot{q}_i \dot{q}_i = 2T.
+\end{equation*}
+Knowing that the motion is confined to a plane, we can express the kinetic energy $T$ either in spherical polar coordinates or in the plane polar coordinates $(r, \psi)$. It follows, then, that
+\begin{equation}
+2T = p_r \dot{r} + p_\theta \dot{\theta} + p_\phi \dot{\phi} = p_r \dot{r} + p_\psi \dot{\psi}, \eqn{10.147}
+\end{equation}
+% Source PDF 481
+\origpage{472}%
+where $p$ ($\equiv l$) is the magnitude of the total angular momentum. Hence, the definition for $J_\theta$ can also be written as
+\begin{equation}
+J_\theta \equiv \oint p_\theta \dd \theta = \oint p \dd \psi - \oint p_\phi \dd \phi. \eqn{10.148}
+\end{equation}
+Because the frequencies for $\theta$ and $\phi$ are equal, both $\phi$ and $\psi$ vary by $2\pi$ as $\theta$ goes through a complete cycle of libration, and the integrals defining $J_\theta$ reduce to
+\begin{equation*}
+J_\theta = 2\pi(p - p_\phi) = 2\pi(\alpha_\theta - \alpha_\phi).
+\end{equation*}
+in agreement with Eq.~\er{10.135}.
+
+The integral for $J_r$, Eq.~\er{10.136}, was evaluated in order to obtain $H \equiv E$ in terms of the three action variables. If we use the fact that the closed elliptical orbit in the bound Kepler problem is such that the frequency for $r$ is the same as that for $\theta$ and $\phi$, then the functional dependence of $H$ on $J$ can also be obtained from Eq.~\er{10.147}. In effect then we are evaluating $J_r$ in a different way. The virial theorem for the bound orbits in the Kepler problem says that (cf.~Eq.~\er{3.30})
+\begin{equation*}
+\bar{V} = -2\bar{T},
+\end{equation*}
+where the bar denotes an average over a single complete period of the motion. It follows that
+\begin{equation}
+H \equiv E' = \bar{T} + \bar{V} = -\bar{T}. \eqn{10.149}
+\end{equation}
+Integrating Eq.~\er{10.147} with respect to time over a complete period of motion we have
+\begin{equation}
+\frac{2\bar{T}}{v_3} = J_r + J_\theta + J_\phi = J_3, \eqn{10.150}
+\end{equation}
+where $v_3$ is the frequency of the motion, that is, the reciprocal of the period. Combining Eqs. \er{10.149} and \er{10.150} leads to the relation
+\begin{equation}
+-\frac{2}{J_3} = \frac{v_3}{H} = \frac{1}{H} \frac{\dd H}{dJ_3}, \eqn{10.151}
+\end{equation}
+where use has been made of Eq.~\er{10.105}. Equation \er{10.151} is in effect a differential equation for the functional behavior of $H$ on $J_3$. Integration of the equation immediately leads to the solution
+\begin{equation}
+H = \frac{D}{J_3^2}, \eqn{10.152}
+\end{equation}
+where $D$ is a constant that cannot involve any of the $J$'s, and must therefore depend only upon $m$ and $k$. Hence, we can evaluate $D$ by considering the elementary case of a circular orbit, of radius $r_0$, for which $J_r = 0$ and $J_3 = 2\pi p$. The total energy is here
+% Source PDF 482
+\origpage{473}%
+\begin{equation}
+H = -\frac{k}{2r_0} \eqn{10.153}
+\end{equation}
+(as can most immediately be seen from the virial theorem). Further, the condition for circularity, Eq.~\er{3.40}, can be written for the inverse-square force law as
+\begin{equation}
+\frac{k}{r_0^2} = \frac{p^2}{mr_0^3} = \frac{J_3}{4\pi^2 mr_0^3}. \eqn{10.154}
+\end{equation}
+Eliminating $r_0$ between Eqs. \er{10.153} and \er{10.154} leads to
+\begin{equation}
+H = -\frac{2\pi^2 m k^2}{J_3^2}. \eqn{10.155}
+\end{equation}
+This result has been derived only for circular orbits. But Eq.~\er{10.152} says it must also be correct for \emph{all} bound orbits of the Kepler problem, and indeed it is identical with Eq.~\er{10.146}. Thus, if the existence of a single period for all coordinates is taken as known beforehand, it is possible to obtain $H(J)$ without direct evaluation of the circuital integrals.
+
+In any problem with three degrees of freedom, there must be course be six constants of motion. It has previously been pointed out that in the Kepler problem five of these are algebraic functions of the coordinates and momenta and describe the nature of the orbit in space, and only the last refers to the position of the particle in the orbit at a given time (cf.~Sections 3.7 to 3.9). It is easy to see that five parameters are needed to completely specify, say, the elliptical orbit of the bound Kepler problem in space. Since the motion is in a plane, two constants are needed to describe the orientation of that plane in space. One constant is required to give the \emph{scale} of the ellipse, for example, the semimajor axis $a$, and the other the \emph{shape} of the ellipse, say, through the eccentricity $e$. Finally, the fifth parameter must specify the \emph{orientation} of the ellipse relative to some arbitrary direction in the orbital plane.
+
+The classical astronomical \emph{elements} of the orbit provide the orbital parameters almost directly in the form given above. Two of the angles appearing in these elements have unfamiliar but time-honored names. Their definitions, and functions as orbital parameters, can best be seen from a diagram, such as is given in Fig.~\fr{10.6}. Here $xyz$ defines the chosen set of axes fixed in space, and the unit vector $\vect{n}$ characterizes the normal to the orbital plane. The intersection between the $xy$ plane and the orbital plane is called the \emph{line of nodes}. There are two points on the line of nodes at which the elliptical orbit intersects the $xy$ plane; the point at which the particle enters from below into the upper hemisphere (or goes from the ``southern'' to the ``northern'' hemispheres) is known as the \emph{ascending node}. In Fig.~\fr{10.6}, the portion of the orbit in the southern hemisphere is shown, for clarity, as a dashed line. The dot-dashed line $ON$ is a portion of the line of nodes containing the ascending node. We can measure the direction of $ON$ in the $xy$ plane by the angle $xON$, which is customarily denoted by $\Omega$, and is known as the \emph{longitude}
+% Source PDF 483
+\origpage{474}%
+\bookfig{10.6}{Angular elements of the orbit in the bound Kepler problem.}
+
+\emph{of the ascending node.} Finally, if $C$ denotes the point of periapsis in the orbit, then the angle $NOC$ in the orbital plane is denoted by $\omega$ and is called the \emph{argument of the perihelion}.* The more familiar angle $i$, introduced in Eq.~\er{10.131}, is in its astronomical usage known as the \emph{inclination of the orbit}. One usual set of astronomical elements therefore consists of the six constants
+\begin{equation*}
+i, \Omega, a, e, \omega, T,
+\end{equation*}
+where the last one, $T$, is the time of passage through the periapsis point. Of the remaining five, the first two define the orientation of the orbital plane in space, while $a$, $e$, and $\omega$ directly specify the scale, shape, and orientation of the elliptic orbit, respectively.
+
+The action-angle variable treatment of the Kepler problem also leads to five algebraic constants of the motion. Three of them are obvious as the three constant action variables, $J_1$, $J_2$, and $J_3$. The remaining two are the angle variables $w_1$ and $w_2$, which are constants, because their corresponding frequencies are zero. It must therefore be possible to express the five constants $J_1$, $J_2$, $J_3$, $w_1$, and $w_2$ in terms of the classical orbital elements $i$, $\Omega$, $a$, $e$, and $\omega$, and vice versa. Some of these interrelations are immediately obvious. From Eqs. \er{10.145} and \er{10.135} it follows that
+\begin{equation}
+J_2 = 2\pi\alpha_\theta \equiv 2\pi l, \eqn{10.156}
+\end{equation}
+and hence, by Eq.~\er{10.131},
+\begin{equation}
+\frac{J_1}{J_2} = \cos i. \eqn{10.157}
+\end{equation}
+As is well known, the semimajor axis $a$ is a function only of the total energy $E$ (cf.~Eq.~\er{3.61}) and therefore, by Eq.~\er{10.146}, $a$ is given directly in terms of $J_3$:
+
+\fn{This terminology appears to be commonly used even for orbits that are not around the sun. The proper term for orbits about stars is periastra; for Earth-orbiting satellites, this term is perigee.}
+% Source PDF 484
+\origpage{475}%
+\begin{equation}
+a = -\frac{k}{2E} = \frac{J_3^2}{4\pi^2 mk}. \eqn{10.158}
+\end{equation}
+In terms of $J_2$, Eq.~\er{3.62} for the eccentricities can be written as
+\begin{equation*}
+e = \sqrt{1 - \frac{J_2^2}{4\pi^2 mka}},
+\end{equation*}
+or
+\begin{equation}
+e = \sqrt{1 - \left(\frac{J_2}{J_3}\right)^2}. \eqn{10.159}
+\end{equation}
+It remains only to relate the angle variables $w_1$ and $w_2$ to the classic orbital elements. Obviously, they must involve $\Omega$ and $\omega$. In fact, it can be shown that for suitable choice of additive constants of integration they are indeed proportional to $\Omega$ and $\omega$, respectively. This will be demonstrated for $w_1$; the identification of $w_2$ will be left as an exercise.
+
+The equation of transformation defining $w_1$ is, by Eq.~\er{10.127},
+\begin{equation*}
+w_1 = \frac{\partial W}{\partial J_1}.
+\end{equation*}
+It can be seen from the separated form of $W$, Eq.~\er{10.71}, that $W$ can be written as the sum of indefinite integrals:
+\begin{equation}
+W = \int p_\phi \dd \phi + \int p_\theta \dd \theta + \int p_r \dd r. \eqn{10.160}
+\end{equation}
+As we have seen from the discussion on $J_r$, the radial momentum $p_r$ does not involve $J_1$, but only $J_3$ (through $E$) and the combination $J_\theta + J_\phi = J_2$. Only the first two integrals are therefore involved in the derivative with respect to $J_1$. By Eq.~\er{10.130},
+\begin{equation}
+p_\phi = \alpha_\phi = \frac{J_1}{2\pi}, \eqn{10.161}
+\end{equation}
+and by Eq.~\er{10.74}, with the help of Eqs. \er{10.156} and \er{10.161},
+\begin{equation}
+p_\theta = \pm \sqrt{\alpha_\theta^2 - \frac{\alpha_\phi^2}{\sin^2 \theta}} = \pm \frac{1}{2\pi} \sqrt{J_2^2 - \frac{J_1^2}{\sin^2 \theta}}. \eqn{10.162}
+\end{equation}
+It turns out that in order to relate $w_1$ to the ascending node, it is necessary to choose the negative sign of the square root.* The angular variable $w_1$ is therefore determined by
+
+\fn{Note that when the particle passes through the ascending node (cf.~Fig.~\fr{10.6}) $\theta$ is \emph{decreasing} and the corresponding momentum is negative. In calculating $J_\theta$, it was not necessary to worry about the choice of sign because in going through a complete cycle both signs are encountered.}
+% Source PDF 485
+\origpage{476}%
+\begin{equation*}
+w_1 = \frac{\phi}{2\pi} + \frac{J_1}{2\pi} \int \frac{\dd \theta}{\sin^2 \theta \sqrt{J_2^2 - J_1^2 \csc^2 \theta}},
+\end{equation*}
+or
+\begin{equation*}
+\begin{aligned} 2\pi w_1 &= \phi + \cos i \int \frac{\dd \theta}{\sin^2 \theta \sqrt{1 - \cos^2 i \csc^2 \theta}} \\ &= \phi + \int \frac{\cot i \csc^2 \theta \dd \theta}{\sqrt{1 - \cot^2 i \cot^2 \theta}}. \end{aligned}
+\end{equation*}
+By a change of variable to $u$, defined through
+\begin{equation}
+\sin u = \cot i \cot \theta, \eqn{10.163}
+\end{equation}
+the integration can be performed trivially, and the expression for $w_1$ reduces to
+\begin{equation}
+2\pi w_1 = \phi - u. \eqn{10.164}
+\end{equation}
+The angle coordinate $\phi$ is the azimuthal angle of the projection on the $xy$ plane measured relative to the $x$ axis. Clearly, from Eq.~\er{10.163} $u$ is a function of the polar angle $\theta$ of the particle. But what is its geometrical significance? We can see what $u$ is by reference to Napier's rules* as applied to the spherical triangle defined by the line of nodes, the radius vector, and the projection of the radius vector on the $xy$ plane. However, it may be more satisfying to indulge in a little trigonometric manipulation and derive the relation \emph{ab initio}. In Fig.~\fr{10.7}, the line $ON$ is the line of nodes, $OR$ is the line of the radius vector at some time, and the dotted line $OP$ is the projection of the radius vector on the $xy$ plane. The angle that $OP$ makes with the $x$ axis is the azimuth angle $\phi$. We contend that $u$ is the angle $OP$ makes with the line of nodes. To prove this, imagine a plane normal both to the $xy$ plane and to the line of nodes, which intersects the radius vector at unit distance $OB$ from the origin $O$. The points of intersection $A$, $B$, and $C$ of this plane, with the three lines from the origin, define with the origin four right triangles. Since $OB$ has unit length, it follows that $BC = \cos \theta$ and therefore $AC = \cos \theta \cot i$. On the other hand, $OC = \sin \theta$ and therefore it is also true that $AC = \sin \theta \sin u$. Hence, $\sin u = \cot i \cot \theta$, which is identical with Eq.~\er{10.163} and proves the stipulated identification of the angle $u$. Figure~\fr{10.7} shows clearly that the difference between $\phi$ and $u$ must be $\Omega$, so that
+\begin{equation}
+2\pi w_1 = \Omega. \eqn{10.165}
+\end{equation}
+In a similar fashion, we can identify the physical nature of the constant $w_2$. Of the integrals making up $W$, Eq.~\er{10.160}, the two over $\theta$ and $r$ contain $J_2$ and
+
+\fn{For an explanation of Napier's rules for spherical triangles, see handbooks such as the \emph{Handbook of Mathematical Tables} (Chemical Rubber Publishing Co.) or \emph{Handbook of Applied Mathematics} (Van Nostrand-Reinhold).}
+% Source PDF 486
+\origpage{477}%
+\bookfig{10.7}{Diagram illustrating angles appearing in action-angle treatment of the Kepler problem.}
+
+are therefore involved in finding $w_2$. After differentiation with respect to $J_2$, the integral over $\theta$ can be performed by the same type of trigonometric substitution as employed for $w_1$. The corresponding integral over $r$ can be carried out in a number of ways, most directly by using the orbit equation for $r$ in terms of the polar coordinate angle in the orbital plane. By suitable choice of the arbitrary lower limit of integration, it can thus be found that $2\pi w_2$ is the difference between two angles in the orbital plane, one of which is the angle of the radius vector relative to the line of nodes and the other is the same angle but relative to the line of the periapsis. In other words, $2\pi w_2$ is the argument of the perihelion:
+\begin{equation}
+2\pi w_2 = \omega. \eqn{10.166}
+\end{equation}
+Detailed derivation is left to one of the exercises.
+
+The method of action-angle variables is certainly not the quickest way to solve the Kepler problem, and the practical usefulness of the set of variables is not obvious. However, their value has long been demonstrated in celestial mechanics, where they appear under the guise of the \emph{Delaunay variables}.* As will be seen in Section~\sr{12.2}, they provide the natural orbital elements that can be used in perturbation theory, to describe the modifications of the nominal Kepler orbits produced by small deviations of the force from the inverse-square law. Many of the basic studies on possible perturbations of satellite orbits were carried out in terms of the action-angle variables.
+
+\fn{As customarily defined, the Delaunay variables differ from the $(J_i, w_i)$ set by multiplicative constants.}
+% Source PDF 487
+\origpage{478}%
+\derivations
+\begin{enumerate}
+\item For a conservative system show that by solving an appropriate partial differential equation we can construct a canonical transformation such that the new Hamiltonian is a function of the new \emph{coordinates} only. (Do not use the exchange transformation, $F_1$.) Show how a formal solution to the motion of the system is given in terms of the new coordinates and momenta.
+
+\item In the text, the Hamilton-Jacobi equation for $S$ was obtained by seeking a contact transformation from the canonical coordinates $(q, p)$ to the constants $(\alpha, \beta)$. Conversely, if $S(q_i, \alpha_i, t)$ is any complete solution of the Hamilton-Jacobi equation \er{10.3}, show that the set of variables $(Q_i, p_i)$ defined by Eqs. \er{10.7} and \er{10.8} are canonical variables, that is, that they satisfy Hamilton's equations.
+
+\item In the action-angle formalism, the arguments of Hamilton's characteristic function are the original coordinates $q_k$ and the action variables $J_k$. In the case of degeneracy, a subsequent canonical transformation is made to new variables $(w'_i, J'_i)$ from $(w_k, J_k)$, in order to replace the degeneracies by zero frequencies. By considering each $J_k$ a function of the $J'_i$ quantities as defined by Eq.~\er{10.126}, show that it remains true that
+\end{enumerate}
+\begin{equation*}
+\frac{\partial W}{\partial J'_i} = w'_i.
+\end{equation*}
+\begin{enumerate}
+\item The so-called Poincaré elements of the Kepler orbits can be written as
+\end{enumerate}
+\begin{equation*}
+\begin{aligned} w_1 + w_2 + w_3, && J_\phi, \\ \frac{J_r}{\pi} \cos 2\pi(w_2 + w_1), && \frac{J_r}{\pi} \sin 2\pi(w_2 + w_1), \\ \frac{J_\theta}{\pi} \cos 2\pi w_1, && \frac{J_\theta}{\pi} \sin 2\pi w_1. \end{aligned}
+\end{equation*}
+Show that they form a canonical set of coordinates, with the new coordinates forming the left-hand column, their conjugate momenta being given on the right-hand side.
+
+\exercises
+\begin{enumerate}
+\item Show that the function
+\end{enumerate}
+\begin{equation*}
+S = \frac{m\omega}{2}(q^2 + \alpha^2) \cot \omega t - m\omega q \alpha \csc \omega t
+\end{equation*}
+is a solution of the Hamilton-Jacobi for Hamilton's principal function for the linear harmonic oscillator with
+\begin{equation*}
+H = \frac{1}{2m}(p^2 + m^2\omega^2q^2).
+\end{equation*}
+Show that this function generates a correct solution to the motion of the harmonic oscillator.
+\begin{enumerate}
+\item A charged particle is constrained to move in a plane under the influence of a central force potential (nonelectromagnetic) $V = \frac{1}{2}kr^2$, and a constant magnetic field $\vect{B}$
+\end{enumerate}
+% Source PDF 488
+\origpage{479}%
+perpendicular to the plane, so that
+\begin{equation*}
+\vect{A} = \frac{1}{2} \vect{B} \times \vect{r}
+\end{equation*}
+Set up the Hamilton--Jacobi equation for Hamilton's characteristic function in plane polar coordinates. Separate the equation and reduce it to quadratures. Discuss the motion if the canonical momentum $p_\theta$ is zero at time $t = 0$.
+
+7. (a) A single particle moves in space under a conservative potential. Set up the Hamilton--Jacobi equation in ellipsoidal coordinates $u, v, \phi$ defined in terms of the usual cylindrical coordinates $r, z, \phi$ by the equations
+\begin{equation*}
+r = a \sinh v \sin u, \quad z = a \cosh v \cos u.
+\end{equation*}
+For what forms of $V(u, v, \phi)$ is the equation separable?
+
+(b) Use the results of part (a) to reduce to quadratures the problem of a point particle of mass $m$ moving in the gravitational field of two unequal mass points fixed on the $z$ axis a distance $2a$ apart.
+
+8. Suppose the potential in a problem of one degree of freedom is linearly dependent upon time, such that the Hamiltonian has the form
+\begin{equation*}
+H = \frac{p^2}{2m} - mAtx,
+\end{equation*}
+where $A$ is a constant. Solve the dynamical problem by means of Hamilton's principal function, under the initial conditions $t = 0, x = 0, p = mv_0$.
+
+9. Set up the plane Kepler problem in terms of the generalized coordinates
+\begin{equation*}
+u = r + x,
+\end{equation*}
+\begin{equation*}
+v = r - x.
+\end{equation*}
+Obtain the Hamilton--Jacobi equation in terms of these coordinates, and reduce it to quadratures (at least).
+
+10. One end of a uniform rod of length $2l$ and mass $m$ rests against a smooth horizontal floor and the other against a smooth vertical surface. Assuming that the rod is constrained to move under gravity with its ends always in contact with the surfaces, use the Hamilton--Jacobi equations to reduce the solution of the problem to quadratures.
+
+
+11. A particle is constrained to move on a roller coaster, the equation of whose curve is
+\begin{equation*}
+z = A \cos^2 \frac{2\pi x}{\lambda}.
+\end{equation*}
+There is the usual constant downward force of gravity. Discuss the system trajectories in phase space under all possible initial conditions, describing the phase space orbits in as much detail as you can, paying special attention to turning points and transitions between different types of motion.
+
+12. A particle of mass $m$ moves in a plane in a square well potential:
+\begin{equation*}
+\begin{aligned} V(r) &= -V_0 & 0 < r < r_0, \\ &= 0 & r > r_0. \end{aligned}
+\end{equation*}
+% Source PDF 489
+\origpage{480}%
+(a) Under what initial conditions can the method of action-angle variables be applied?
+
+
+(b) Assuming these conditions hold, use the method of action-angle variables to find the frequencies of the motion.
+
+
+13. A particle moves in periodic motion in one dimension under the influence of a potential $V(x) = F|x|$, where $F$ is a constant. Using action-angle variables, find the period of the motion as a function of the particle's energy.
+
+
+14. A particle of mass $m$ moves in one dimension under a potential $V = -k/|x|$. For energies that are negative, the motion is bounded and oscillatory. By the method of action-angle variables, find an expression for the period of motion as a function of the particle's energy.
+
+
+15. A particle of mass $m$ moves in one dimension subject to the potential
+\begin{equation*}
+V = \frac{a}{\sin^2\left(\frac{x}{x_0}\right)}.
+\end{equation*}
+Obtain an integral expression for Hamilton's characteristic function. Under what conditions can action-angle variables be used? Assuming these are met, find the frequency of oscillation by the action-angle method. (The integral for $J$ can be evaluated by manipulating the integrand so that the square root appears in the denominator.) Check your result in the limit of oscillations of small amplitude.
+
+16. A particle of mass $m$ is constrained to move on a curve in the vertical plane defined by the parametric equations
+\begin{equation*}
+y = l(1 - \cos 2\phi),
+\end{equation*}
+\begin{equation*}
+x = l(2\phi + \sin 2\phi).
+\end{equation*}
+There is the usual constant gravitational force acting in the vertical $y$ direction. By the method of action-angle variables, find the frequency of oscillation for all initial conditions such that the maximum of $\phi$ is less than or equal to $\pi/4$.
+
+17. Solve the problem of the motion of a point projectile in a vertical plane, using the Hamilton--Jacobi method. Find both the equation of the trajectory and the dependence of the coordinates on time, assuming the projectile is fired off at time $t = 0$ from the origin with the velocity $v_0$, making an angle $\alpha$ with the horizontal.
+
+
+18. For the system described in Exercise 12 of Chapter~\chr{6}, find a linear point transformation to variables in which the Hamilton--Jacobi equation is separable. By use of the action-angle variables, find the eigenfrequencies of the system.
+
+
+19. A three-dimensional harmonic oscillator has the force constant $k_1$ in the $x$- and $y$-directions and $k_3$ in the $z$-direction. Using cylindrical coordinates (with the axis of the cylinder in the $z$ direction), describe the motion in terms of the corresponding action-angle variables, showing how the frequencies can be obtained. Transform to the ``proper'' action-angle variables to eliminate degenerate frequencies.
+
+
+20. Find the frequencies of a three-dimensional harmonic oscillator with \emph{unequal} force constants using the method of action-angle variables. Obtain the solution for each Cartesian coordinate and conjugate momentum as functions of the action-angle variables.
+% Source PDF 490
+\origpage{481}%
+\begin{enumerate}
+\item (a) In the harmonic oscillator of Exercise 20, allow all the frequencies to become equal (isotropic oscillator) so that the motion is completely degenerate. Transform to the ``proper'' action-angle variables, expressing the energy in terms of only one of the action variables. (b) Solve the problem of the isotropic oscillator in action-angle variables using spherical polar coordinates. Transform again to proper action-angle variables and compare with the result of part (a). Are the two sets of proper variables the same? What are their physical significances? This problem illustrates the feasibility of separating a degenerate motion in more than one set of coordinates. The nondegenerate oscillator can be separated only in Cartesian coordinates, not in polar coordinates.
+\item The motion of a degenerate plane harmonic oscillator can be separated in any Cartesian coordinate system. Obtain the relations between the two sets of action-angle variables corresponding to two Cartesian systems of axes making an angle $\theta$ with each other. Note that the transformation between the two sets is \emph{not} the orthogonal transformation of the rotation.
+\item (a) Evaluate the $J_\theta$ integral in the Kepler problem by the method of complex contour integration. To get the integral into a useful form, it is suggested that the substitution $\cos \theta = x \sin i$ might be made. (b) Verify the integration procedure used for $J_\theta$ in the text, carrying out the final integrations in Eq.~\er{10.134}. (c) Follow the consequences of the inclination being greater than $90^\circ$, that is, $\cos i$ negative. In particular, what are the changes in Eq.~\er{10.135}, in the canonical transformations to zero frequencies and therefore in Eqs. \er{10.145}? Can you write these equations in such a form that they are valid whether $\cos i$ is positive or negative? Justify your answer.
+\item Evaluate the integral for $J_r$ in the Kepler problem by elementary means. This includes using tables of integrals, but if so, explicit and detailed references should be given to the tables used.
+\item Show, but the method outlined in the text (or any other), that $2\pi w_2$ is $\omega$, the argument of the periapsis, in the three-dimensional Kepler problem.
+\item Set up the problem of the heavy symmetrical top, with one point fixed, in the Hamilton--Jacobi method, and obtain the formal solution to the motion as given by Eq.~\er{5.63}.
+\item Describe the phenomenon of small radial oscillations about steady circular motion in a central force potential as a one-dimensional problem in the action-angle formalism. With a suitable Taylor series expansion of the potential, find the period of the small oscillations. Express the motion in terms of $J$ and its conjugate angle variable.
+\item Set up the problem of the relativistic Kepler motion in action-angle variables, using the Hamiltonian in the form given by Eq.~\er{8.54}. Show in particular that the total energy (including rest mass) is given by
+\end{enumerate}
+% Source PDF 491
+\origpage{482}%
+\begin{equation*}
+\frac{E}{mc^2} = \frac{1}{\sqrt{1 + \frac{4\pi^2 k^2}{[(J_3' - J_2')c + \sqrt{J_2'^2 c^2 - 4\pi^2 k^2}]^2}}}.
+\end{equation*}
+Note that the degeneracy has been partly lifted, because the orbit is no longer closed, but is still confined to a plane. In the limit as $c$ approaches infinity, show that this reduces to Eq.~\er{10.146}.

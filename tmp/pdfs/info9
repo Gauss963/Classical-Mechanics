@@ -1,0 +1,39 @@
+377 Section-Header \sect{The Equations of Canonical Transformation}{THE EQUATIONS OF CANONICAL TRANSFORMATION
+379 Footnote 293 890 962 937 *It has been remarked in a jocular vein that if $H$ stands for the Hamiltonian, $K$ m
+382 Caption 91 698 612 716 \textbf{TABLE 9.1} Properties of the Four Basic Canonical Transformations
+382 Table 91 721 942 931 \begin{tabular}{ccccc}
+Generating Function & Generating Function Derivatives & Trivia
+384 Section-Header \sect{Examples of Canonical Transformations}{EXAMPLES OF CANONICAL TRANSFORMATIONS}
+386 Section-Header \sect{The Harmonic Oscillator}{THE HARMONIC OSCILLATOR}
+387 Footnote 290 844 959 937 *It can be argued that $F_1$ does not unambiguously specify the canonical transformat
+389 Figure 294 100 957 688 
+389 Caption 291 697 957 733 \textbf{FIGURE 9.1} The harmonic oscillator in two canonical coordinate systems. Draw
+390 Section-Header \sect{The Symplectic Approach to Canonical Transformations}{THE SYMPLECTIC APPROACH TO CAN
+392 Footnote 286 890 954 937 *Readers of Section~7.5 will have recognized that Eq. (9.50) is the statement that $\
+397 Section-Header \sect{Poisson Brackets and Other Canonical Invariants}{POISSON BRACKETS AND OTHER CANONICA
+399 Footnote 294 875 960 937 *Note that for a scale transformation, or an extended canonical transformation, where
+401 Footnote 294 799 962 876 *Of course, we must not mistake the mathematical acceptability of this version of the
+401 Footnote 294 921 879 937 where on the left $u, v$ are classical functions and on the right they are quantum op
+403 Footnote 294 905 967 937 \textsuperscript{*}In the literature, the connection between the symplectic approach 
+404 Footnote 281 903 949 938 *Of course, if the $Q$ transformation equation is not invertable, as in the identity 
+405 Section-Header \sect{Equations of Motion, Infinitesimal Canonical Transformations, and Conservation Theor
+407 Footnote 292 890 958 937 *In view of the "correspondence principle" between the classical Poisson bracket and 
+409 Image 365 95 882 260 
+409 Caption 389 271 863 289 FIGURE 9.2 The passive view of a canonical transformation.
+409 Image 500 739 746 908 
+409 Caption 394 918 858 936 FIGURE 9.3 The active view of a canonical transformation.
+413 Footnote 288 904 954 938 *This can most easily be seen from the canonically invariant Eq. (9.100). The change 
+417 Section-Header \sect{The Angular Momentum Poisson Bracket Relations}{THE ANGULAR MOMENTUM POISSON BRACKET
+420 Footnote 284 807 953 931 *It has been remarked previously that the correspondence between quantum and classica
+421 Section-Header \sect{Symmetry Groups of Mechanical Systems}{SYMMETRY GROUPS OF MECHANICAL SYSTEMS}
+421 Footnote 292 886 963 937 *Some physicists define a Lie algebra with the expression $[u_i, u_j] = i \sum_k c_{i
+423 Footnote 294 889 969 937 *Some reduction in the length of the derivation is obtained by identifying $\vect{p} 
+424 Footnote 277 919 894 938 *The arguments of Section~3.9 are independent of the sign of either $E$ or the force 
+426 Footnote 283 871 952 937 *An equivalent form of the condition Eq. (9.147) is that the determinant of $\vect{A}
+427 Footnote 296 902 963 935 *A matrix is unitary if its inverse is its transpose complex conjugate, and a unimodu
+428 Section-Header \sect{Liouville'S Theorem}{LIOUVILLE'S THEOREM}
+429 Figure 475 690 775 903 
+429 Caption 373 915 884 934 \textbf{FIGURE 9.4} Motion of a volume in two-dimensional phase space.
+430 Section-Header \derivations
+433 Section-Header \exercises
+9 through 438

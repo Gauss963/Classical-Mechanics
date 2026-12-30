@@ -1,0 +1,36 @@
+439 Section-Header \sect{The Hamilton--Jacobi Equation for Hamilton’S Principal Function}{THE HAMILTON--JACOB
+440 Footnote 283 873 953 937 *Equation (10.4) is not the only type of solution possible for Eq. (10.3). The most g
+441 Footnote 294 767 963 937 *As a mathematical point, it may be questioned whether the process of “turning inside
+443 Section-Header \sect{The Harmonic Oscillator Problem as an Example of the Hamilton--Jacobi Method}{THE HA
+449 Figure 318 98 938 264 
+449 Caption 295 274 963 310 \textbf{FIGURE 10.1} The two limiting cases (a) and (b) for the harmonic oscillator a
+449 Section-Header \sect{The Hamilton--Jacobi Equation for Hamilton’S Characteristic Function}{THE HAMILTON--
+453 Section-Header \sect{Separation of Variables in the Hamilton--Jacobi Equation}{SEPARATION OF VARIABLES IN
+454 Section-Header \sect{Ignorable Coordinates and the Kepler Problem}{IGNORABLE COORDINATES AND THE KEPLER P
+461 Section-Header \sect{Action-Angle Variables in Systems of One Degree of Freedom}{ACTION-ANGLE VARIABLES I
+462 Figure 279 94 954 335 
+462 Caption 285 344 950 378 \textbf{FIGURE 10.2} Orbit of the system point in phase space for periodic motion of 
+463 Figure 426 95 819 335 
+463 Caption 397 345 853 363 FIGURE 10.3 Phase space orbits for the simple pendulum.
+465 Footnote 287 875 954 939 *For some applications the action variable is defined in the literature of celestial 
+466 Section-Header \sect{Action-Angle Variables for Completely Separable Systems*}{ACTION-ANGLE VARIABLES FOR
+466 Footnote 282 921 839 937 *Unless otherwise stated, the summation convention will \emph{not} be used in this se
+472 Figure 345 97 882 314 
+472 Caption 280 322 947 372 \textbf{FIGURE 10.4} Lissajous figures for Eq. (10.118). (a) $\beta_x = \beta_y = \fr
+472 Footnote 280 919 644 936 *J. Vinti, \emph{J. Res. Nat. Bur. Standards}, \textbf{65B}, 131 (1961).
+475 Section-Header \sect{The Kepler Problem in Action-Angle Variables*}{THE KEPLER PROBLEM IN ACTION-ANGLE VA
+475 Footnote 287 920 678 937 *The summation convention will be resumed from here on.
+477 Footnote 288 874 962 937 *In evaluating the integral of the second term in the final integrand of Eq. (10.134)
+478 Image 282 811 940 888 
+478 Caption 282 897 947 934 \textbf{FIGURE 10.5} The complex $r$ plane in the neighborhood of the real axis; show
+483 Image 473 95 775 304 
+483 Caption 343 314 910 332 \textbf{FIGURE 10.6} Angular elements of the orbit in the bound Kepler problem.
+483 Footnote 293 905 958 938 *This terminology appears to be commonly used even for orbits that are not around the
+484 Footnote 283 888 953 937 *Note that when the particle passes through the ascending node (cf.~Fig.~10.6) $\thet
+485 Footnote 296 889 966 937 *For an explanation of Napier's rules for spherical triangles, see handbooks such as 
+486 Image 393 94 840 365 
+486 Caption 285 374 953 409 \textbf{FIGURE 10.7} Diagram illustrating angles appearing in action-angle treatment 
+486 Footnote 285 903 953 935 *As customarily defined, the Delaunay variables differ from the $(J_i, w_i)$ set by m
+487 Section-Header \derivations
+487 Section-Header \exercises
+10 through 491

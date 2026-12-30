@@ -1,7 +1,12 @@
 note: Running TeX ...
 note: Rerunning TeX because "part-7.out" changed ...
 note: Running xdvipdfmx ...
-note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-7.out` (1.3818359375 KiB)
-note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-7.log` (51.6396484375 KiB)
-note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-7.aux` (11.298828125 KiB)
-note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-7.pdf` (117.4482421875 KiB)
+note: downloading ntxsym.vf
+note: downloading txsyb.tfm
+note: downloading txsyb.pfb
+note: downloading txsya.tfm
+note: downloading txsya.pfb
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-7.pdf` (299.9326171875 KiB)
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-7.log` (55.4169921875 KiB)
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-7.aux` (34.462890625 KiB)
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-7.out` (3.3076171875 KiB)

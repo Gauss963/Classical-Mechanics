@@ -1,0 +1,322 @@
+% Source PDF 614
+\chap{Groups and Algebras}{Groups and Algebras}
+\origpage{605}%
+As we have seen in almost every chapter of this text, invariances in the formulation of classical mechanics display themselves as symmetries in the equations of motion. This property is formally discussed in Section~\sr{13.7} as Noether's theorem. Newtonian mechanics was formulated with the explicit assumption that the laws are invariant under any Galilean transformation to another inertial frame. In the special theory of relativity, the laws are formulated to be invariant under Lorentz transformations between inertial frames. The general theory of relativity is formulated to remove the restriction of using inertial frames. These and other invariances and transformation properties that we have discussed can be understood in terms of groups of transformations. In many cases, physicists deal extensively with representations of groups, rather than the groups themselves. So we will put some stress on representations. For example, the set of $3 \times 3$ rotation matrices with determinant $+1$, which appear so extensively in the text, is a representation of the special orthogonal group in three dimensions (denoted by $SO(3)$). Since the reader's knowledge of groups may not be extensive, we will begin with basics by defining a group and give some examples of finite groups. We shall then discuss infinite groups* and representations.
+
+\subsection*{PROPERTIES OF GROUPS}
+
+A group is a set of objects called elements with a product operation and the following defining properties:
+\begin{enumerate}
+\item Closure---the product of two elements equals a third element in the group. If $a$ and $b$ are elements in the group, the product $ab = c$ where $c$ is also a member of the group.
+
+\item Multiplication is associative---if $a, b$, and $c$ are group members, $a(bc) = (ab)c$.
+
+\item The group contains a unit element, $I$, called the identity with the property that for all elements of the group, $a = aI = Ia$.
+
+\item Each element $a$ of the group has an inverse element, $a^{-1}$ with the property $aa^{-1} = a^{-1}a = I$.
+\end{enumerate}
+
+\fn{Mathematicians at this point will use a different terminology for infinite groups. We shall follow the physicist's convention of referring to both finite and infinite collections of elements as groups.}
+% Source PDF 615
+\origpage{606}%
+\textbf{TABLE B.1} Multiplication Table for the Four-Element Cyclic Abelian Group, $C_4$
+\begin{tabular}{ccccc}
+& 1 & -1 & i & -i \\
+1 & 1 & -1 & i & -i \\
+
+-1 & -1 & 1 & -i & i \\
+
+i & i & -i & -1 & 1 \\
+
+-i & -i & i & 1 & -1 \\
+\end{tabular}
+
+A group is \emph{abelian} if the multiplication operation commutes; that is, for all elements $a$ and $b$ of the group, $ab = ba$. If any of the group elements fail to commute, then the group is \emph{nonabelian}. An example of a finite abelian group is the set of elements $\{1, -1, i, -i\}$ where 1 is the identity, and $i = \sqrt{-1}$. This group has four elements, so it is said to be of order $h = 4$. We shall use $h$ for the group order. This group multiplication table is shown in Table~\tr{B.1}.
+
+Each group element appears once and only once in each row and in each column of the multiplication table. This group can be generated from one element, $i$, called the generator, with the property
+\begin{equation*}
+i^2 = -1, \quad i^3 = -1, \quad i^4 = 1, \quad (\text{B.1})
+\end{equation*}
+so it is called $C_4$, the cyclic group of four elements. Any cyclic group, $C_n$, of order $h = n$ elements has a generator element $A$ with the property that the $m$th element of the group, $A_m$, is of the form
+\begin{equation*}
+A_m = A^m, \quad (\text{B.2})
+\end{equation*}
+where
+\begin{equation*}
+A^n = I. \quad (\text{B.3})
+\end{equation*}
+A \emph{dihedral} group, $D_n$, is a group with $h = 2n$ members and two generators $A$ and $F$ with the properties
+\begin{equation*}
+A^n = I \quad \text{and} \quad F^2 = I. \quad (\text{B.4})
+\end{equation*}
+A \emph{subgroup} is a collection of some of the elements of a larger group that by themselves form a smaller group. For example, in $C_4$ as we can see from the multiplication table, the elements 1 and $-1$ form a subgroup. Two elements $b$ and $c$ are \emph{conjugate} with respect to each other if for some element of the group, $a$,
+\begin{equation*}
+aba^{-1} = c. \quad (\text{B.5})
+\end{equation*}
+The collection of all elements ``$c$'' conjugate to $b$ as $a$ runs through all the elements of the group is called a \emph{class}. All classes are disjoint subsets of the group with each element belonging to one and only one class. For abelian groups, such as the one shown in Table~\tr{B.1}, all elements are their own class. The identity element, $I$, always belongs to a class by itself. The class structure is important for nonabelian groups.
+% Source PDF 616
+\origpage{607}%
+There are two groups with six elements, the cyclic group $C_6$ and the dihedral group $D_3$. The elements of $D_3$ are usually denoted by $I$, $A$, $B$, $C$, $D$, and $F$. The generator $A$ has the property $A^3 = I$. It generates the element $B$
+\begin{equation}
+AA = A^2 = B, \eqn{B.6}
+\end{equation}
+and $A^{-1} = B$ and $B^{-1} = A$, since
+\begin{equation}
+AB = BA = I. \eqn{B.7}
+\end{equation}
+The element $F$, has the property $F^2 = I$ and generates the remaining two elements $C$ and $D$ through multiplications of $A$ and $B$. The elements $C$, $D$ and $F$ are their own reciprocals since $F^2 = C^2 = D^2 = I$; that is,
+\begin{equation}
+C^{-1} = C, \quad D^{-1} = D, \quad \text{and} \quad F^{-1} = F. \eqn{B.8}
+\end{equation}
+This is a \emph{nonabelian} group since, for example, the elements $A$ and $C$ do not commute
+\begin{equation}
+AC = F \quad CA = D. \eqn{B.9}
+\end{equation}
+The group multiplication table is shown in Table~\tr{B.2}.
+
+The subgroups are
+\begin{enumerate}
+\item subgroup 1 $\rightarrow I, C$
+
+\item subgroup 2 $\rightarrow I, D$
+
+\item subgroup 3 $\rightarrow I, F$
+
+\item subgroup 4 $\rightarrow I, A, B$.
+\end{enumerate}
+
+The six elements divide into three classes,
+\begin{enumerate}
+\item class 1 $I$
+
+\item class 2 $A, B$
+
+\item class 3 $C, D, F$.
+\end{enumerate}
+
+\textbf{TABLE B.2} The Multiplication Table for the Dihedral Group, $D_3$
+\begin{tabular}{ccccccc}
+& $I$ & $A$ & $B$ & $C$ & $D$ & $F$ \\
+$I$ & $I$ & $A$ & $B$ & $C$ & $D$ & $F$ \\
+
+$A$ & $A$ & $B$ & $I$ & $F$ & $C$ & $D$ \\
+
+$B$ & $B$ & $I$ & $A$ & $D$ & $F$ & $C$ \\
+
+$C$ & $C$ & $D$ & $F$ & $I$ & $A$ & $B$ \\
+
+$D$ & $D$ & $F$ & $C$ & $B$ & $I$ & $A$ \\
+
+$F$ & $F$ & $C$ & $D$ & $A$ & $B$ & $I$ \\
+\end{tabular}
+% Source PDF 617
+\origpage{608}%
+Note that in Table~\tr{B.2} class 3 appears only in the upper-right and the lower-left quadrant of the multiplication table, while classes 1 and 2 appear only in the upper-left and lower-right. This shows the representations that are possible for $D_3$.
+
+\subsection*{REPRESENTATIONS OF GROUPS}
+
+A \emph{representation} of a group is a set of matrices that satisfies the multiplication table of the group.* By a representation we mean what is more precisely called an inequivalent \emph{irreducible} representation, $\Gamma_i$, or a set of $m \times m$ matrices that cannot be simultaneously decomposed into lower-order matrices. A theorem in group theory states that the number of irreducible representations, $k$, is equal to the number of classes and the sum of the squares of the dimensions, $l_i$, of the irreducible representations, $\Gamma_i$ equals the group order, $h$. That is,
+\begin{equation*}
+\sum_{i=1}^k l_i^2 = h, \quad (\text{B.10})
+\end{equation*}
+where $h$ is the number of elements in the group, $k$ is the number of irreducible representations, and $l_i$ is the dimension of the $i$th representation. For the group $D_3$, $k = 3$ and $h = 6$, so Eq.~\er{B.10} becomes
+\begin{equation*}
+l_1^2 + l_2^2 + l_3^2 = 6, \quad (\text{B.11})
+\end{equation*}
+whose only solution is $l_i = l_2 = 1, l_3 = 2$. There is, as for all groups, a one-dimensional identity representation, $\Gamma_1$ in which we map each element onto $+1$. Another one-dimensional representation of $D_3$ is the set $\Gamma_2 = \{1, -1\}$, where the mapping is $\{I, A, B\} \rightarrow 1$ and $\{C, D, F\} \rightarrow -1$ as can be seen from Table~\tr{B.2}. The two-dimensional matrix representation, $\Gamma_3$, can be given in terms of the unit matrix and the Pauli matrices:
+\begin{equation*}
+I = \begin{bmatrix} 1 & 0 \\ 0 & 1 \end{bmatrix}, \quad \sigma_1 = \begin{bmatrix} 0 & 1 \\ 1 & 0 \end{bmatrix}, \quad \sigma_2 = \begin{bmatrix} 0 & -i \\ i & 0 \end{bmatrix}, \quad \sigma_3 = \begin{bmatrix} 1 & 0 \\ 0 & -1 \end{bmatrix}, \quad (\text{B.12})
+\end{equation*}
+with
+\begin{equation*}
+\begin{aligned} I &= 1, & A &= -\frac{1}{2} (I - i\sigma_2\sqrt{3}), & B &= -\frac{1}{2} (I + i\sigma_2\sqrt{3}), \\ C &= \frac{1}{2} (\sqrt{3}\sigma_1 + \sigma_3), & D &= -\frac{1}{2} (\sqrt{3}\sigma_1 - \sigma_3), & F &= \sigma_3. \end{aligned} \quad (\text{B.13})
+\end{equation*}
+Notice how the group elements in class 3 involve only $\sigma_1$ and $\sigma_3$. Thus, they are independent of the matrices $I$ and $\sigma_2$, as is expected from the structure of the
+
+\fn{Mathematicians always mean matrices when they refer to representations. Some field theorists take a more general meaning.}
+% Source PDF 618
+\origpage{609}%
+multiplication table. However, since each representation has an identity element, there is no simple association between classes and representations.
+
+The representation of a group can be \emph{faithful} or \emph{unfaithful}. For a faithful matrix representation, each element in the group is represented by a unique matrix. In an unfaithful matrix representation, more than one element in the group is represented by the same matrix. The representations $\Gamma_1$ and $\Gamma_2$ of $D_3$ are unfaithful, while $\Gamma_3$ is a faithful representation. A faithful representation is an \emph{isomorphism} or a one-to-one mapping of the group elements onto the matrices of the representation. An unfaithful representation is a \emph{homomorphism} or a many-to-one mapping.
+
+We have discussed the dihedral group $D_3$ as an abstract entity, that is, as a set of elements that satisfy a group multiplication table, and which has a two-dimensional representation that is a set of matrices also satisfying the same multiplication table. Groups also have mathematical and physical realizations in nature. For example, the permutation group of three numbers (123) is a $D_3$ group. It has the identity (123), three twofold cycles (213), (132), and (321), which correspond with the elements $C$, $D$, and $F$, and two threefold cycles, (231) and (312), which correspond to the elements $A$ and $B$. A physical realization of this group is the symmetry operations of an equilateral triangle. The elements $A$ and $B$ are $120^\circ$ and $240^\circ$ rotations about a centered axis perpendicular to the plane of the triangle, and the reflection planes $m_1$, $m_2$, and $m_3$, correspond to the elements $C$, $D$, and $F$ of the group. This is sketched in Fig.~\fr{B.1}. We say that the abstract group $D_3$, the threefold permutation group and the invariance group of operations on the equilateral triangle are isomorphisms because there is a one-to-one mapping between their elements.
+
+As a further example, let us consider the quaternion group, $Q$, which is one of the five groups of order 8 (8 elements). The multiplication table is normally written as shown in Table~\tr{B.3}. This group has 5 classes
+
+\bookfig{B.1}{Equilateral triangle showing the three mirror planes $m_i$.}
+% Source PDF 619
+\origpage{610}%
+\textbf{TABLE B.3} The Multiplication Table for the Quaternion Group
+\begin{tabular}{ccccccccc}
+& $I$ & $-I$ & $e_1$ & $-e_1$ & $e_2$ & $-e_2$ & $e_3$ & $-e_3$ \\
+$I$ & $I$ & $-I$ & $e_1$ & $-e_1$ & $e_2$ & $-e_2$ & $e_3$ & $-e_3$ \\
+
+$-I$ & $-I$ & $I$ & $-e_1$ & $e_1$ & $-e_2$ & $e_2$ & $-e_3$ & $e_3$ \\
+
+$e_1$ & $e_1$ & $-e_1$ & $-I$ & $I$ & $e_3$ & $-e_3$ & $-e_2$ & $e_2$ \\
+
+$-e_1$ & $-e_1$ & $e_1$ & $I$ & $-I$ & $-e_3$ & $e_3$ & $e_2$ & $-e_2$ \\
+
+$e_2$ & $e_2$ & $-e_2$ & $-e_3$ & $e_3$ & $-I$ & $I$ & $e_1$ & $-e_1$ \\
+
+$-e_2$ & $-e_2$ & $e_2$ & $e_3$ & $-e_3$ & $I$ & $-I$ & $-e_1$ & $e_1$ \\
+
+$e_3$ & $e_3$ & $-e_3$ & $e_2$ & $-e_2$ & $-e_1$ & $e_1$ & $-I$ & $I$ \\
+
+$-e_3$ & $-e_3$ & $e_3$ & $-e_2$ & $e_2$ & $e_1$ & $-e_1$ & $I$ & $-I$ \\
+\end{tabular}
+
+Class 1 $\rightarrow I$
+
+Class 2 $\rightarrow -I$
+
+Class 3 $\rightarrow \pm e_1$
+
+Class 4 $\rightarrow \pm e_2$
+
+Class 5 $\rightarrow \pm e_3$
+
+From Eq.~\er{B.10}, we have
+\begin{equation*}
+l_1^2 + l_2^2 + l_3^2 + l_4^2 + l_5^2 = 8,
+\end{equation*}
+which has the solution
+\begin{equation*}
+l_1 = l_2 = l_3 = l_4 = 1, \quad \text{and} \quad l_5 = 2. \quad (\text{B.14})
+\end{equation*}
+For the one-dimensional representations, all elements can be mapped into $+1$, or they can be mapped into the one-dimensional representation $\Gamma = \{1, -1\}$ by $\{I, -I, e_1, -e_1\} \rightarrow +1$ and $\{e_2, -e_2, e_3, -e_3\} \rightarrow -1$. The two-dimensional faithful matrix representation has elements (cf.~Eq.~\er{B.12})
+\begin{equation*}
+I = I, \quad -I = -I, \quad \pm e_1 = \mp i\sigma_1, \quad \pm e_2 = \mp i\sigma_2, \quad \text{and} \quad \pm e_3 = \mp i\sigma_3. \quad (\text{B.15})
+\end{equation*}
+Thus far we have confined our attention to finite groups. However, the rotations in three-space and the Lorentz transformations are infinite dimensional groups since the rotation angles and the boost velocities can take on values from the continuum. The set of all proper (determinant = $+1$) $3 \times 3$ rotation matrices are a faithful representation of the special orthogonal group in three dimensions, $\text{SO}(3)$. If we add the inversion operation, we include the improper rotations with determinant = $-1$ and obtain the larger orthogonal group $\text{O}(3)$. The group $\text{SO}(3)$ is a subgroup of the group $\text{O}(3)$. The set of Lorentz transformation matrices in one direction constitutes a group with the $\text{O}(3)$ a subgroup. If we allow boosts in two directions, we have a much larger group of inhomogeneous Lorentz transformations.
+% Source PDF 620
+\origpage{611}%
+\textbf{TABLE B.4} The Character Table for $D_3$
+\begin{tabular}{cccc}
+$D_3$ & $C_1$ & $2C_2$ & $3C_3$ \\
+$\Gamma_1$ & 1 & 1 & 1 \\
+
+$\Gamma_2$ & 1 & 1 & -1 \\
+
+$\Gamma_3$ & 2 & -1 & 0 \\
+\end{tabular}
+
+The sum of the diagonal elements of a matrix is called the \emph{trace} of the matrix. The trace of the matrix in an irreducible representation, $\Gamma_i$, is called the \emph{character}, $\chi_i$, of that matrix. The character of a matrix in a representation is determined by the class; that is, all the matrices of a representation that correspond to the same class have the same character. For the dihedral group $D_3$, the relation between the classes $C_i$ of the two-dimensional representation, $\Gamma_3$, is given as follows:
+\begin{tabular}{ccc}
+Class $C_i$ & Elements & Character $\chi_i$ \\
+Class 1 & $I$ & +2 \\
+
+Class 2 & $A, B$ & -1 \\
+
+Class 3 & $C, D, F$ & 0 \\
+\end{tabular}
+
+For the one-dimensional representations $\Gamma_1$ and $\Gamma_2$ of $D_3$, the characters are the same as the one-dimensional matrices. This information can be most conveniently expressed in a \emph{character table}. For $D_3$, this is shown in Table~\tr{B.4}.
+
+In Table~\tr{B.4}, the headings $nC_m$ on the columns give the number of elements $n$ in the class $C_m$ of that row. The characters in the first row for class $C_1$ also give the dimensionality of the representation. The rows of the character table are orthogonal to each other, provided we take into account the number of elements in each column. For example, considering $\Gamma_2$ and $\Gamma_3$, we have $1 \times 2 + 2 \times (1 \times -1) + 3 \times (-1 \times 0) = 0$. As an application, in quantum mechanics the $\Gamma_i$'s can represent energy levels split from a parent atomic state by an electric field environment of $D_3$ symmetry.
+
+\subsection*{LIE GROUPS AND ALGEBRAS}
+
+The terms Lie group and the associated idea of Lie algebra are used in several chapters. A Lie group is a manifold, which is also a group. A manifold is a continuous geometric object; for example, Euclidean space, the spacetime of the special theory, and a circle of radius 1 in the complex plane are all manifolds. Most of the manifolds considered in physics are continuous manifolds.* For a manifold to be a Lie group, there must exist a group operation (termed multiplication) for
+
+\fn{A continuous manifold is a manifold with the concept of nearness. That is, for every point, $P$, in the manifold, there exist other points in the manifold that are as close to $P$ as desired. As the mathematicians would say, for every point, $P$, in the manifold and given any $\varepsilon > 0$, there exists another point in the manifold that is closer to $P$ than $\varepsilon$, no matter how small $\varepsilon$.}
+% Source PDF 621
+\origpage{612}%
+all pairs of points in the manifold, which is consistent with the continuous nature of the manifold. Consider four points in the manifold $a, b, c$, and $d$ and denote the group operation of $a$ and $c$ by $ac$. Consistent means, if $a$ and $b$ are close to each other and $c$ and $d$ are also close to each other, then $ac, ad, bc$, and $bd$ are all close to each other. If we restrict our attention to the Lie groups that physicists are likely to encounter, there are only a few. One set of Lie group elements corresponds to rotations in odd dimensions, for example, the three-dimensional rotation group $O(3)$. A second set is the rotations in even dimensions, for example, the Lorentz group in 4 dimensions. Another set involves the unitary groups, for example, $SU(2)$, which is the set of $2 \times 2$ unitary matrices with determinant $+1$. The final set contains the symplectic groups (See Section~\sr{9.4}). There are also five special finite groups.
+
+Corresponding to the Lie groups are Lie algebras, which are flat vector spaces with a Lie bracket or commutator defined for a set of vector fields, $\{\tau_i\}$, which can serve as the basis vectors of the space. These vectors satisfy
+\begin{equation}
+[\tau_i, \tau_j] = \tau_i \tau_j - \tau_j \tau_i = c_{ij}^k \tau_k \quad (\text{summation convention}) \eqn{B.16}
+\end{equation}
+where the $c_{ij}^k$ (which clearly satisfy $c_{ij}^k = -c_{ij}^k$) are called the \emph{structure constants} of the algebra. All Lie algebras must, by symmetry, satisfy the Jacobi identity
+\begin{equation}
+J(\tau_i, \tau_j, \tau_k) = [\tau_i, [\tau_j, \tau_k]] + [\tau_j, [\tau_k, \tau_i]] + [\tau_k, [\tau_i, \tau_j]] = 0. \eqn{B.17}
+\end{equation}
+For example, the Pauli matrices satisfy Eqs. \er{B.16} and \er{B.17} with the structure constants $c_{ij}^k = 2i\epsilon_{ijk}$, where $\epsilon_{ijk}$ is the Levi--Civita density symbol. They form a Lie algebra.
+
+There is a distinction between the elements of the Lie group and the elements of the Lie algebra. The manifold of the Lie group is not conceptually identical with the flat vector space of the Lie algebra. The relation between the Lie group and the associated Lie algebra is exponential. The Lie algebra is the logarithm of the Lie group, and conversely the Lie group is the exponential of the Lie algebra in the following sense. Let $a_m$ be a member of the Lie group, then
+\begin{equation}
+a_m = e^{(i \sum_k \theta_m^k \tau_k)}, \eqn{B.18}
+\end{equation}
+where $\tau_k$ is a basis vector of the Lie algebra. The equal sign is interpreted as a one-to-one uniqueness. For infinite dimensional Lie groups and algebras, the sum in Eq.~\er{B.18} is replaced by an integral and $m$ is replaced by a continuous index. Each quantity $\theta_m^k$ is the $k$th component (along the basis vector $\tau_k$) of a vector $\theta_m$ of the algebra associated with the $m$th element of the Lie group. The vector $\theta$ is said to parameterize the Lie group and the Lie algebra.
+
+An example of the group--algebra relationship is provided by the $SU(2)$ representation of the rotation group. The algebra basis vectors are the unitary Pauli matrices Eq.~\er{B.12} which satisfy Eq.~\er{B.16} (cf. page 412) with the structure constants given above. For a rotation through the angle $\theta$ about the direction of the
+% Source PDF 622
+\origpage{613}%
+unit vector $\vect{n}$, we have the rotation matrix $Q(\theta, \vect{n})$ where $\vect{n}$ is a unit vector
+\begin{equation*}
+Q = I \cos \frac{\theta}{2} + i\vect{n} \cdot \bvec{\sigma} \sin \frac{\theta}{2}. \quad (\text{B.19})
+\end{equation*}
+This can be written in the form of Eq.~\er{B.18}
+\begin{equation*}
+Q = \vect{e}^{[i(\theta/2)\vect{n} \cdot \bvec{\sigma}]}. \quad (\text{B.20})
+\end{equation*}
+This follows from the expansion of the exponential in a power series. An expansion of the scalar product
+\begin{equation*}
+\vect{n} \cdot \bvec{\sigma} = n_x \sigma_x + n_y \sigma_y + n_z \sigma_z \quad (\text{B.21})
+\end{equation*}
+enables us to identify $\frac{1}{2}n_k\theta$ with the parameter $\theta_m^k$ of Eq.~\er{B.18} and to identify $\tau_k$ as $\sigma_k$. The matrices $Q$ are a faithful representation of $\text{SU}(2)$. The use of $\text{SU}(2)$ was introduced into classical dynamics long before quantum mechanics was devised. It was used because $\text{SU}(2)$ notation allows a finite rotation to be described in terms of a single angle and a single direction vector (cf.~Eq.~\er{B.21}). For a more extended discussion, see Section~\sr{4.5} of the 2nd edition of this text.
+
+Another example of the Lie group--Lie algebra relationship is the Heisenberg algebra which, in one dimension, has the three elements $x$, $p$ and $I$, and the three commutators
+\begin{equation*}
+\begin{aligned} [x, p] &= I = i\hbar/2\pi, \\ [x, I] &= 0 \\ [p, I] &= 0. \end{aligned} \quad (\text{B.22})
+\end{equation*}
+An associated Lie subgroup comprises the infinite set of elements $e^{i\alpha p}$ which transform a wavefunction $|x|$ in the quantum-mechanical coordinate representation as follows:
+\begin{equation*}
+e^{i\alpha p}|x| >= |\alpha + x|, \quad (\text{B.23})
+\end{equation*}
+where $\alpha$ is a real constant. Another Lie subgroup comprises the $e^{i\beta x}$ operators which transform a wavefunction $|p|$ in the quantum-mechanical momentum representation in the following manner:
+\begin{equation*}
+e^{i\beta x}|p| >= |\beta + p|, \quad (\text{B.24})
+\end{equation*}
+where $\beta$ is real. The overall Heisenberg Lie group is formed by group multiplication of the corresponding subgroup elements $e^{i\alpha p}$ with $e^{i\beta x}$.
+
+For most physical theories, there exists an action that remains unchanged in value for certain continuous chances in the dynamical variables. This is used in Chapters 1, 7, 8, 10, and 13 to derive dynamical equations of the Lagrange and Hamiltonian approaches. We can now see that the set of transformations of the dynamical variables that leave the action integral unchanged form a representation of the invariance group (often a Lie group) of that physical theory.
+% Source PDF 623
+\origpage{614}%
+\subsection*{CLIFFORD ALGEBRAS}
+
+The three Pauli matrices $\sigma_k$, their three counterparts $i\sigma_k$, the $2 \times 2$ unit matrix $\vect{I}$ and the matrix $\vect{il}$ together form another type of algebra called a Clifford algebra. The lowest order Clifford algebra contains the two elements $i$ and 1. A higher order Clifford algebra is formed from the $4 \times 4$ Dirac matrices $\gamma_i$ and their products. The $\gamma_i$ can be expressed as direct products of Pauli matrices and the unit matrix $\vect{I}$ as follows:
+\begin{equation*}
+\begin{aligned} \gamma_1 &= \begin{bmatrix} 0 & \sigma_1 \\ \sigma_1 & 0 \end{bmatrix} & \gamma_2 &= \begin{bmatrix} 0 & \sigma_2 \\ \sigma_2 & 0 \end{bmatrix} & \gamma_3 &= \begin{bmatrix} 0 & \sigma_3 \\ \sigma_3 & 0 \end{bmatrix} \\ \gamma_4 &= \begin{bmatrix} \vect{I} & 0 \\ 0 & -\vect{I} \end{bmatrix} \end{aligned} \quad (\text{B.25})
+\end{equation*}
+In a Pauli matrix Clifford algebra formalism the scalar $(\vect{A} \cdot \vect{B})$ and cross $(\vect{A} \times \vect{B})$ products combine into a single operation $\vect{AB}$ called a geometric product: $\vect{AB} = \vect{A} \cdot \vect{B} + \vect{A} \times \vect{B}$. The coordinate vector is written in the form $\vect{r} = x\sigma_1 + y\sigma_2 + z\sigma_3$, so the Pauli matrices act as basis vectors. A quantity $(S, \vect{V}|\vect{V}_p, S_p)$ defined in this algebra, called a multivector, has one scalar component $S$, three vector components $V_x, V_y, V_z$, three pseudovector components from $\vect{V}_p$, and one pseudoscalar component $S_p$. Several examples of multivectors and multivector transformations are:
+\begin{equation*}
+\text{energy-momentum 4-vector} \quad (0, 0|p, E/c) \quad (\text{B.26a})
+\end{equation*}
+\begin{equation*}
+\text{electromagnetic field tensor} \quad (0, \vect{E}|c\vect{B}, 0) \quad (\text{B.26b})
+\end{equation*}
+\begin{equation*}
+\text{space rotation} \quad (\cos \theta/2, 0|\vect{n} \sin \theta/2, 0) \quad (\text{B.26c})
+\end{equation*}
+\begin{equation*}
+\text{special Lorentz transformation} \quad ([[\gamma - 1]/2]^{1/2}, -\vect{B}[(\gamma + 1)/2]^{1/2}|0, 0) \quad (\text{B.26d})
+\end{equation*}
+\begin{equation*}
+\text{identity transformation} \quad (1, 0|0, 0) \quad (\text{B.26e})
+\end{equation*}
+The first four expressions constitute various ways of combining the nonzero parts of the four terms $S, V, V_p$, and $S_p$ in pairs. For example, the electromagnetic fields $\vect{B}$ and $\vect{E}$ combine together in a multivector in which $\vect{E}$ is the vector part, $c\vect{B}$ is the pseudovector part, and the scalar and pseudoscalar components are zero. Note that Eq.~\er{B.26c} reduces to \er{B.26e} in the limit $\theta \Rightarrow 0$. In this formalism the product of two successive individual rotations about different axes automatically provides the axis direction $\vect{n}$ and angle $\theta$ of the equivalent single rotation, information which cannot be readily obtained from the usual rotation matrix product operation. This convenient successive rotation technique involving the use of half angles was described in Section~\sr{4.5} of the second edition of the present text, and is omitted in the present third edition to make room for new material. The Clifford algebra approach was developed by Hestenes in his \emph{New Foundations for Classical Mechanics} where he called it \emph{geometric algebra} (see selected bibliography).
+% Source PDF 624
+\origpage{615}%
+\subsection*{GROUP THEORY CLASSIFICATION OF ELEMENTARY PARTICLES}
+
+The power of group theory is demonstrated by the simple unitary group $SU(n)$ classification schemes of elementary particles. We briefly discuss this for baryons. A small submultiplet containing $N$ baryons is classified in terms of an $SU(2)$ representation by its isospin number $I$ where
+\begin{equation}
+N = 2I + 1. \eqn{B.27}
+\end{equation}
+For example $I = 1/2$ for the neutron, proton pair $n$ and $p$, and $I = 1$ for the sigma triplet $\Sigma^-$, $\Sigma^0$, and $\Sigma^+$. Each particle is labeled by its $m_I$ value, where for a given $I$ the $m_I$ values have integer spacings in the range $-I \leq m_I \leq I$. When the next higher unitary group $SU(3)$ is invoked a new quantum number called strangeness, $s$, is added, and various $SU(2)$ submultiplets with different $s$ values group together in the larger irreducible representations $\Gamma_i$ of $SU(3)$. Each baryon has three quarks called up ($u$), down ($d$) and strange ($s$) for a total of $3^3 = 27$ combinations (e.g., a proton has the \emph{uud} grouping), and the $SU(3)$ group theory classification divides these 27 into three irreducible representations $\Gamma_1$, $\Gamma_8$ and $\Gamma_{10}$, with $\Gamma_8$ appearing twice, and the respective dimensionalities of $\Gamma_i$ add as follows
+\begin{equation}
+\Gamma_1 + \Gamma_8 + \Gamma_8 + \Gamma_{10} = 1 + 8 + 8 + 10 = 27 \eqn{B.28}
+\end{equation}
+Figure~\fr{B.2} presents a plot of $s$ versus $m_I$ for the particles of the ground state $SU(3)$ octet $\Gamma_8$ which combines four $SU(2)$ submultiplets: $(n, p, I = 1/2)$, $(\Lambda^0, I = 0)$, $(\Sigma^-, \Sigma^0, \Sigma^+, I = 1)$, and $(\Xi^-, \Xi^0, I = 1/2)$. A higher order classification of the baryons in terms of the special unitary group $SU(4)$ takes into account a fourth quark $c$ called charm, and groups together $SU(3)$ multiplets in terms of their total charm values. Now there are four types of quarks, $u$, $d$, $s$, and $c$, corresponding
+
+\bookfig{B.2}{Plot of strangeness ($s$) on the ordinate versus isotopic spin ($m_I$) on the abscissa. The strangeness ranges from $-2$ to $0$ while the isotopic spin ranges from $-1$ to $+1$. Horizontal lines of constant strangeness contain $SU(2)$ submultiplets.}
+% Source PDF 625
+\origpage{616}%
+\bookfig{B.3}{Two of the 20-fold supermultiplets of the SU(4) classification of baryons. Charm (\emph{c}) is plotted vertically and strangeness (\emph{s}) and isotopic spin (\emph{m}\textsubscript{\emph{l}}) are plotted on the horizontal plane. (a) has the uncharmed ground-state octet, $\Gamma_8$ of Fig.~\fr{B.2} at the bottom. (b) is the plot of another supermultiplet of SU(4). (See \emph{Phys. Rev.}, D54, Part 1, 1996, p. 100.)}
+
+to $4^3 = 64$ baryon quark combinations. Figure~\fr{B.3}a shows a plot of the 20-fold SU(4) supermultiplet formed by horizontal groupings of SU(3) multiplets, with each particle labeled by its quark composition. In the lowest level we find the ground state uncharmed baryons of Fig.~\fr{B.2}, that is baryons which contain only combinations of the quarks \emph{u}, \emph{d}, and \emph{s}. The middle level contains singly charmed particles, that is baryons with one \emph{c} and two ordinary quarks, and the upper layer contains doubly charmed particles such as $\Omega_{cc}^+$ with the quark content \emph{scc}. Figure~\fr{B.3}b shows another of the SU(4) supermultiplets.
+
+These classification schemes are of more than academic interest because they provide selection rules for predicting elementary particle interactions, such as the conservation of strangeness for strong and electromagnetic interactions, but not for weak interactions. Mesons, each of which contains a quark plus an antiquark, also conform to classification schemes by the simple unitary groups SU(\emph{n}).

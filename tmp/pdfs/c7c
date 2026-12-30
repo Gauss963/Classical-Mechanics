@@ -1,0 +1,21 @@
+ if i>=301:
+  if i in [301,302,303,304,305,306]:
+   s=s.replace(r'\omega^',r'\bvec{\omega}^').replace(r'\vect{L}',r'\mat{L}')
+   s=re.sub(r'(?<![\\a-zA-Z])e_',r'\\vect e_',s).replace(r'\vect \vect e_',r'\vect e_')
+  if i==303:s=s.replace(r'\dd a','da').replace(r'\dd b','db')
+  if i==311:s=movefn(s.replace('laboratory frame.*','laboratory frame.!fn!'),['!fn!',r'\textsuperscript{†}'])
+  if i==313:s=movefn(s.replace('defined as*','defined as!fn!'),['!fn!',r'\textsuperscript{7}'])
+  if i==322:s=movefn(s.replace('would be*','would be!fn!'),['!fn!'])
+  if i==327:s=movefn(s.replace(r'$\beta$.*',r'$\beta$.!fn!'),['!fn!'])
+  if i==328:s=s.replace(r'\eqn{7.35}',r'\tag{7.35}\label{eq:7.35-repeat}')
+  if i==331:
+   a,b=s.split('*In general,')
+   b=b.replace('y=c}^2','y=c^2}').replace(r'\begin{equation*}',r'\[').replace(r'\end{equation*}',r'\]')
+   s=a.replace('available.*','available.\\fn{In general,'+b.strip()+'}').replace(r'\frac{q}{\dd \tau} \frac{\dd A',r'\frac{q\,\dd A')
+  if i==334:s=s.replace(r'\begin{enumerate}',r'\begin{enumerate}[start=3]')
+  if i==335:s=s.replace(r"\dot{\xi}'",r'\xi^i').replace(r'\dot{\xi}',r'\xi')
+  if i==315:s=s.replace('$x_z$','$xz$')
+  if i==337:s=s.replace(r'\beta_\lambda',r'\beta_x')
+  if i==338:s=s.replace(r'A_{\lambda v}',r'A_{\lambda\nu}')
+  s=s.replace(r'\dd ^',r'\dd^')
+ return s

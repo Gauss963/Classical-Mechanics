@@ -1,0 +1,1166 @@
+% Source PDF 567
+\chap{Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields}{Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields}
+\origpage{558}%
+All the formulations of mechanics discussed thus far have been devised for treating systems with a finite or at most a denumerably infinite number of degrees of freedom. There are some mechanical problems, however, that involve continuous systems, as, for example, the problem of a vibrating elastic solid. Here each point of the continuous solid partakes in the oscillations, and the complete motion can only be described by specifying the position coordinates of \emph{all} points. It is not difficult to modify the previous formulations of mechanics so as to handle such problems. The concepts of field theory can be developed by approximating the continuous system with a discrete system, solving that problem, and taking the continuous limit.
+
+\sect{The Transition from a Discrete to a Continuous System}{THE TRANSITION FROM A DISCRETE TO A CONTINUOUS SYSTEM}
+
+We shall apply this procedure to an infinitely long elastic rod that can undergo small longitudinal vibrations, that is, oscillatory displacements of the particles of the rod parallel to the axis of the rod. A system composed of discrete particles that approximates the continuous rod is an infinite chain of equal mass points spaced a distance $a$ apart and connected by uniform massless springs having force constants $k$ (cf.~Fig.~\fr{13.1}). It will be assumed that the mass points can move only along the length of the chain. The discrete system will be recognized as an extension of the linear polyatomic molecule discussed in Section~\sr{6.4}. We can therefore
+
+\bookfig{13.1}{A discrete system of equal mass points connected by springs, as an approximation to a continuous elastic rod.}
+% Source PDF 568
+\origpage{559}%
+obtain the equations describing the motion by the customary techniques for small oscillations. Denoting the displacement of the $i$th particle from its equilibrium position by $\eta_i$, the kinetic energy is
+\begin{equation}
+T = \frac{1}{2} \sum_i m \dot{\eta}_i^2, \eqn{13.1}
+\end{equation}
+where $m$ is the mass of each particle. The corresponding potential energy is the sum of the potential energies of each spring as the result of being stretched or compressed from its equilibrium length (cf.~Section~\sr{6.4}):
+\begin{equation}
+V = \frac{1}{2} \sum_i k(\eta_{i+1} - \eta_i)^2. \eqn{13.2}
+\end{equation}
+Combining Eqs. \er{13.1} and \er{13.2}, the Lagrangian for the system is
+\begin{equation}
+L = T - V = \frac{1}{2} \sum_i [m \dot{\eta}_i^2 - k(\eta_{i+1} - \eta_i)^2], \eqn{13.3}
+\end{equation}
+which can also be written as
+\begin{equation}
+L = \frac{1}{2} \sum_i a \left[ \frac{m}{a} \dot{\eta}_i^2 - ka \left( \frac{\eta_{i+1} - \eta_i}{a} \right)^2 \right] = \sum_i a L_i, \eqn{13.4}
+\end{equation}
+where $a$ is the equilibrium separation between the points (cf.~Fig.~\fr{13.1}). The resulting Lagrange equations of motion for the coordinates $\eta_i$ are
+\begin{equation}
+\frac{m}{a} \ddot{\eta}_i - ka \left( \frac{\eta_{i+1} - \eta_i}{a^2} \right) + ka \left( \frac{\eta_i - \eta_{i-1}}{a^2} \right) = 0. \eqn{13.5}
+\end{equation}
+The particular form of $L$ in Eq.~\er{13.4}, and of the corresponding equations of motion, has been chosen for convenience in going to the limit of a continuous rod as $a$ approaches zero. It is clear that $m/a$ reduces to $\mu$, the mass per unit length of the continuous system, but the limiting value of $ka$ may not be so obvious. For an elastic rod obeying Hooke's law, it will be remembered that the extension of the rod \emph{per unit length} is directly proportional to the force or tension exerted on the rod, a relation that can be written as
+\begin{equation*}
+F = Y\xi,
+\end{equation*}
+where $\xi$ is the elongation per unit length and $Y$ is Young's modulus. Now the extension of a length $a$ of a discrete system, per unit length, will be $\xi = (\eta_{i+1} - \eta_i)/a$. The force necessary to stretch the spring by this amount is
+\begin{equation*}
+F = k(\eta_{i+1} - \eta_i) = ka \left( \frac{\eta_{i+1} - \eta_i}{a} \right),
+\end{equation*}
+% Source PDF 569
+\origpage{560}%
+so that $ka$ must correspond to the Young's modulus of the continuous rod. In going from the discrete to the continuous case, the integer index $i$ identifying the particular mass point becomes the continuous position coordinate $x$; instead of the variable $\eta_i$ we have $\eta(x)$. Further, the quantity
+\begin{equation*}
+\frac{\eta_{i+1} - \eta_i}{a} = \frac{\eta(x+a) - \eta(x)}{a}
+\end{equation*}
+occurring in $L_i$ obviously approaches the limit
+\begin{equation*}
+\frac{\dd \eta}{\dd x},
+\end{equation*}
+as $a$, playing the role of $\dd x$, approaches zero. Finally, the summation over a discrete number of particles becomes an integral over $x$, the length of the rod, and the Lagrangian \er{13.4} appears as
+\begin{equation}
+L = \frac{1}{2} \int \left[ \mu \dot{\eta}^2 - Y \left( \frac{\dd \eta}{\dd x} \right)^2 \right] \dd x. \eqn{13.6}
+\end{equation}
+In the limit as $a$ goes to zero, the last two terms in the equation of motion \er{13.5} become
+\begin{equation*}
+\lim_{a \rightarrow 0} -\frac{Y}{a} \left[ \left( \frac{\dd \eta}{\dd x} \right)_x - \left( \frac{\dd \eta}{\dd x} \right)_{x-a} \right],
+\end{equation*}
+which clearly defines a second derivative of $\eta$. Hence, the equation of motion for the continuous elastic rod is
+\begin{equation}
+\mu \frac{\dd ^2\eta}{\dd t^2} - Y \frac{\dd ^2\eta}{\dd x^2} = 0, \eqn{13.7}
+\end{equation}
+the familiar wave equation in one dimension with the propagation velocity
+\begin{equation}
+v = \sqrt{\frac{Y}{\mu}}. \eqn{13.8}
+\end{equation}
+Equation \er{13.8} is the well-known formula for the velocity of longitudinal elastic waves.
+
+This simple example is sufficient to illustrate the salient features of the transition from a discrete to a continuous system. The most important fact to grasp is the role played by the position coordinate $x$. It is \emph{not} a generalized coordinate; it serves merely as a continuous index replacing the discrete $i$. Just as each value of $i$ corresponds to a different one of the generalized coordinates, $\eta_i$, of the system, so here for each value of $x$ there is a generalized coordinate $\eta(x)$. Since $\eta$ depends also upon the continuous variable $t$, we should perhaps write more accurately $\eta(x, t)$, indicating that $x$, like $t$, can be considered as a parameter entering into the Lagrangian. If the continuous system were three-dimensional,
+% Source PDF 570
+\origpage{561}%
+rather than one-dimensional as here, the generalized coordinates would be distinguished by three continuous indices $x$, $y$, $z$, and would be written as $\eta(x, y, z, t)$. Note that the quantities $x$, $y$, $z$, and $t$ are completely independent of each other, and appear only as explicit variables in $\eta$. Derivatives of $\eta$ with respect to any of them can therefore always be written as total derivatives without any ambiguity. Equation \er{13.6} also shows that the Lagrangian appears as an integral over the continuous index $x$; in the corresponding three-dimensional case the Lagrangian would have the form
+\begin{equation}
+L = \iint \int \mathcal{L} \dd x \dd y \dd z, \eqn{13.9}
+\end{equation}
+where $\mathcal{L}$ is known as the \emph{Lagrangian density}. For the longitudinal vibrations of the continuous rod the Lagrangian density is
+\begin{equation}
+\mathcal{L} = \frac{1}{2} \left[ \mu \left( \frac{\dd \eta}{\dd t} \right)^2 - Y \left( \frac{\dd \eta}{\dd x} \right)^2 \right], \eqn{13.10}
+\end{equation}
+corresponding to the continuous limit of the quantity $L_i$, appearing in Eq.~\er{13.4}. It is the Lagrangian density, rather than the Lagrangian itself, that will be used to describe the motion of the system.
+
+\sect{The Lagrangian Formulation for Continuous Systems}{THE LAGRANGIAN FORMULATION FOR CONTINUOUS SYSTEMS}
+
+It will be noted from Eq.~\er{13.9} that $\mathcal{L}$ for the elastic rod, besides being a function of $\dot{\eta} \equiv \partial\eta/\partial t$, also involves a spatial derivative of $\eta$, namely, $\partial\eta/\partial x$; $x$ and $t$ thus play a similar role as parameters of the Lagrangian density. If there were local forces present in addition to the nearest neighbor interactions, then $\mathcal{L}$ would be a function of $\eta$ itself as well as of the spatial gradient of $\eta$. Of course, in the general case $\mathcal{L}$ might well be an explicit function of $x$ and $t$ also. So the Lagrangian density for any one-dimensional continuous system would appear as a function of the form
+\begin{equation}
+\mathcal{L} = \mathcal{L} \left( \eta, \frac{\dd \eta}{\dd x}, \frac{\dd \eta}{\dd t}, x, t \right). \eqn{13.11}
+\end{equation}
+The total Lagrangian, following Eq.~\er{13.10}, is then the integral of $\mathcal{L}$ over the range of $x$ defining the system, and Hamilton's principle, Eq.~\er{2.2}, in the limit of the continuous system appears as
+\begin{equation}
+\delta I = \delta \int_1^2 \int \mathcal{L} \dd x \dd t = 0. \eqn{13.12}
+\end{equation}
+If Hamilton's principle for the continuous system is to have any usefulness, it must be possible to derive the continuous limit of the equation of motion, for ex-
+% Source PDF 571
+\origpage{562}%
+ample, Eq.~\er{13.7}, directly by variation of the double integral of $\mathcal{L}$ in Eq.~\er{13.12}. We can carry out this variation by methods that differ only slightly from those used in Chapter~\chr{2} for a discrete system. The variation is only on $\eta$ and its derivatives; the parameters $x$ and $t$ are not affected by the variation either directly or in the ranges of integration. Just as the variation of $\eta$ is taken to be zero at the end points $t_1$ and $t_2$, so the variation of $\eta$ at the limits $x_1$ and $x_2$ of the integration in $x$ is also to be zero. As in Section~\sr{2.2}, a suitable varied path of integration in the $\eta$ space can be obtained, for example, by choosing $\eta$ from a one-parameter family of possible $\eta$ functions:
+\begin{equation}
+\eta(x, t; \alpha) = \eta(x, t; 0) + \alpha \zeta(x, t). \eqn{13.13}
+\end{equation}
+Here $\eta(x, t; 0)$ stands for the correct function that will satisfy Hamilton's principle, and $\zeta$ is any well-behaved function that vanishes at the end points in $t$ and $x$. If $I$ is considered as a function of $\alpha$, to be an extremum for $\eta(x, t; 0)$ the derivative of $I$ with respect to $\alpha$ vanishes at $\alpha = 0$. By straightforward differentiation,
+\begin{equation}
+\frac{\dd I}{\dd \alpha} = \int_{t_1}^{t_2} \int_{x_1}^{x_2} \dd x \dd t \left[ \frac{\partial \mathcal{L}}{\partial \eta} \frac{\partial \eta}{\partial \alpha} + \frac{\partial \mathcal{L}}{\partial \frac{\dd \eta}{\dd t}} \frac{\partial}{\partial \alpha} \left( \frac{\dd \eta}{\dd t} \right) + \frac{\partial \mathcal{L}}{\partial \frac{\dd \eta}{\dd x}} \frac{\partial}{\partial \alpha} \left( \frac{\dd \eta}{\dd x} \right) \right]. \eqn{13.14}
+\end{equation}
+Because the variation of $\eta$, that is, $\alpha \zeta$, vanishes at the end points, integration by parts in $x$ and $t$ yields the relations
+\begin{equation*}
+\int_{t_1}^{t_2} \frac{\partial \mathcal{L}}{\partial \frac{\dd \eta}{\dd t}} \frac{\partial}{\partial \alpha} \left( \frac{\dd \eta}{\dd t} \right) \dd t = - \int_{t_1}^{t_2} \frac{\dd}{\dd t} \left( \frac{\partial \mathcal{L}}{\partial \frac{\dd \eta}{\dd t}} \right) \frac{\partial \eta}{\partial \alpha} \dd t,
+\end{equation*}
+and
+\begin{equation*}
+\int_{x_1}^{x_2} \frac{\partial \mathcal{L}}{\partial \frac{\dd \eta}{\dd x}} \frac{\partial}{\partial \alpha} \left( \frac{\dd \eta}{\dd x} \right) \dd x = - \int_{x_1}^{x_2} \frac{\dd}{\dd x} \left( \frac{\partial \mathcal{L}}{\partial \frac{\dd \eta}{\dd x}} \right) \frac{\partial \eta}{\partial \alpha} \dd x.
+\end{equation*}
+Hamilton's principle can therefore be written as
+\begin{equation}
+\int_{t_1}^{t_2} \int_{x_1}^{x_2} \dd x \dd t \left[ \frac{\partial \mathcal{L}}{\partial \eta} - \frac{\dd}{\dd t} \left( \frac{\partial \mathcal{L}}{\partial \frac{\dd \eta}{\dd t}} \right) - \frac{\dd}{\dd x} \left( \frac{\partial \mathcal{L}}{\partial \frac{\dd \eta}{\dd x}} \right) \right] \left( \frac{\partial \eta}{\partial \alpha} \right)_0 = 0, \eqn{13.15}
+\end{equation}
+and by the same arguments as in Section~\sr{2.2} the arbitrary nature of the varied path implies the vanishing of the expression in the brackets:
+\begin{equation}
+\frac{\dd}{\dd t} \left( \frac{\partial \mathcal{L}}{\partial \frac{\dd \eta}{\dd t}} \right) + \frac{\dd}{\dd x} \left( \frac{\partial \mathcal{L}}{\partial \frac{\dd \eta}{\dd x}} \right) - \frac{\partial \mathcal{L}}{\partial \eta} = 0. \eqn{13.16}
+\end{equation}
+The Euler-Lagrange equations \er{13.16} (cf.~Eq.~\er{2.18}) is the appropriate form of the equation of motion as derived from Hamilton's principle, Eq.~\er{13.12}.
+% Source PDF 572
+\origpage{563}%
+A system of $n$ discrete degrees of freedom will have $n$ Lagrange equations of motion; for the continuous system with an infinite number of degrees of freedom we seem to obtain only one Lagrange equation! It must be remembered, however, that the equation of motion for $\eta$ is a differential equation involving the time only, and in that sense Eq.~\er{13.15} furnishes a separate equation of motion for each value of $x$. The continuous nature of the indices $x$ appears in that Eq.~\er{13.15} is a partial differential equation in the two variables $x$ and $t$, yielding $\eta$ as $\eta(x, t)$.
+
+For the specific instance of longitudinal vibrations in an elastic rod, it is seen from the form of the Lagrangian density, Eq.~\er{13.10}, that
+\begin{equation*}
+\frac{\partial \mathcal{L}}{\partial \frac{\dd \eta}{\dd t}} = \mu \frac{\dd \eta}{\dd t}, \quad \frac{\partial \mathcal{L}}{\partial \frac{\dd \eta}{\dd x}} = -Y \frac{\dd \eta}{\dd x}, \quad \frac{\partial \mathcal{L}}{\partial \eta} = 0.
+\end{equation*}
+Thus, as desired, Eq.~\er{13.16}, reduces properly to the equation of motion, Eq.~\er{13.7}.
+
+The Lagrangian formulation developed here for one-dimensional continuous systems needs obviously to be extended to two- and three-dimensional situations, for example, a general elastic solid. Further, instead of one field quantity $\eta$ there may be several; for example, displacement from an equilibrium position would be described by a spatial vector $\bvec{\eta}$ with three components. There is no difficulty in carrying out the mathematical steps for the more general situation in close parallelism to the one-component one-dimensional case. However, the formulas become lengthy and cumbersome if written in the same manner, especially in view of the two tiers of derivatives. Considerable gain in notational simplicity can be achieved by noticing that time $t$ and the spatial coordinates $x, y, z$ play the same type of mathematical role in Hamilton's principle. The field quantities are functions of the coordinates of both time and space that are to be treated as independent variables. No variation of the field quantities occurs at the limits of integration in Hamilton's principle over both time and space.
+
+It is mathematically convenient to think in terms of a four-dimensional space with coordinates $x^0 = ct$, $x^1 = x$, $x^2 = y$, $x^3 = z$. No physical significance is implied for this space. The $c$ in $x^0$ is the speed of light used only to convert the units of $x^0$ to the same as those used for $x^i$. The entire tensor formalism developed in Chapter~\chr{7} applies. The metric tensor $g$ will have a Euclidean metric with the Galilean transformation group as the allowed coordinate transformations on the space components of the metric tensor restricted by $g_{ij} = g_{0i} = 0$. A Roman letter superscript refers only to the three coordinates of the physical space, a Greek letter superscript or subscript refers to all four coordinates. Use of the summation convention with respect to repeated indices will be resumed for the rest of the chapter. The various components of the field quantities will be symbolized by a subscript $\rho$, which may cover a multitude of forms. At times, it will stand for a single index having two, three, four, or more values. Or it may stand for multiple indices. Thus, if the field quantity is a spatial tensor of second rank, then $\rho$ really refers to two subscript indices. Finally, a derivative of the field quantities with respect to any one of the four coordinates $x^\mu$ will be denoted by the subscript $\nu$
+% Source PDF 573
+\origpage{564}%
+separated from $\rho$ by a comma. Where there is only one field quantity the index does not appear. Examples are
+\begin{equation}
+\eta_{\rho,v} \equiv \frac{d\eta_\rho}{\dd x^v}; \quad \eta_{,j} \equiv \frac{\dd \eta}{\dd x^j}; \quad \eta_{i,\mu\nu} = \frac{\dd ^2\eta_i}{\dd x^\mu \dd x^\nu}. \eqn{13.17}
+\end{equation}
+Only the derivatives of the field quantities will be symbolized in this manner.
+
+In this notation, the most general form of the Lagrangian density to be considered here is written as
+\begin{equation}
+\mathcal{L} = \mathcal{L}(\eta_\rho, \eta_{\rho,v}x^v). \eqn{13.18}
+\end{equation}
+The total Lagrangian is then an integral over three-space:
+\begin{equation}
+L = \int \mathcal{L}(\dd x^i), \eqn{13.19}
+\end{equation}
+but it rarely occurs explicitly. Hamilton's principle appears as an integral over a region in 4-space:
+\begin{equation}
+\delta I = \delta \int \mathcal{L}(\dd x^\mu) = 0, \eqn{13.20}
+\end{equation}
+where the variation of the $\eta_\rho$ vanishes at the bounding surface $S$ of the region of integration. The derivation of the corresponding Euler--Lagrange equations of motion proceeds symbolically as before. We consider a one-parameter set of varied functions that reduce to $\eta_\rho(x^v)$ as the parameter $\alpha$ goes to zero. As previously, a possible suitable set can be constructed, for example, by adding to $\eta_\rho$ the product $\alpha\zeta_\rho$, where $\zeta_\rho(x^v)$ are convenient arbitrary functions vanishing on the bounding surface. The vanishing of the variation of $I$ is equivalent to setting the derivative of $I$ with respect to $\alpha$ equal to zero:*
+\begin{equation*}
+\frac{\dd I}{\dd \alpha} = \int \left( \frac{\partial \mathcal{L}}{\partial \eta_\rho} \frac{\partial \eta_\rho}{\partial \alpha} + \frac{\partial \mathcal{L}}{\partial \eta_{\rho,v}} \frac{\partial \eta_{\rho,v}}{\partial \alpha} \right) (\dd x^\mu).
+\end{equation*}
+Integration by parts yields
+\begin{equation}
+\begin{aligned} \frac{\dd I}{\dd \alpha} = & \int \left[ \frac{\partial \mathcal{L}}{\partial \eta_\rho} - \frac{\dd}{\dd x^v} \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,v}} \right) \right] \frac{\partial \eta_\rho}{\partial \alpha} (\dd x^\mu) \\ & + \int (\dd x^\mu) \frac{\dd}{\dd x^v} \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,v}} \frac{\partial \eta_\rho}{\partial \alpha} \right). \end{aligned} \eqn{13.21}
+\end{equation}
+The second integral vanishes in the limit as $\alpha$ goes to zero, as can be seen in various ways. We can examine it term by term: carrying out the integration for the particular $x^v$ of each derivative term, which then vanishes because the derivative with respect to $\alpha$ is zero at the end points. Or the integral can be transformed by
+
+\fn{Unless otherwise noted, the summation convention will be used in the remainder of this chapter, for all types of subscript-superscript pairs.}
+% Source PDF 574
+\origpage{565}%
+a four-dimensional divergence theorem into an integral over the surface bounding the region of integration in 4-space. The surface integral again vanishes because the variation of $\eta_\rho$ in the vicinity of the correct field functions is zero on the surface. Equation \er{13.21} in the limit as $\alpha$ goes to zero therefore reduces to
+\begin{equation}
+\left(\frac{\dd I}{\dd \alpha}\right)_0 = \int (\dd x^\mu) \left[ \frac{\partial \mathcal{L}}{\partial \eta_\rho} - \frac{\dd}{\dd x^\nu} \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \right) \right] \left( \frac{\partial \eta_\rho}{\partial \alpha} \right)_0. \eqn{13.22}
+\end{equation}
+Again, the arbitrary nature of the variation of each $\eta_\rho$ means that Eq.~\er{13.22} is satisfied only when each of the square brackets vanishes:
+\begin{equation}
+\frac{\dd}{\dd x^\nu} \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \right) - \frac{\partial \mathcal{L}}{\partial \eta_\rho} = 0. \eqn{13.23}
+\end{equation}
+Equations \er{13.23} represent a set of partial differential equations for the field quantities, with as many equations as there are different values of $\rho$. It may be worth repeating that since the space coordinates $x^i$ are indices for the field quantities, each of Eqs. \er{13.23} in effect corresponds to an entire set of Lagrange differential equations of motion in the discrete case.
+
+For a one-dimensional continuous system, where $\nu$ takes on only the values 0 and 1, Eq.~\er{13.23} expands to the same form as Eq.~\er{13.16}. The compactness of the notation is evident even in so simple an example. Although we have used covariant notation, the use of a four-dimensional space for symbolic convenience in no way requires covariant behavior (in the physicist's sense of the word) of any of the quantities in that space.
+
+For discrete systems, the Lagrangian is uncertain to a total time derivative of an arbitrary function of the generalized coordinates and time. With continuous systems, the corresponding statement is that $\mathcal{L}$ is uncertain to any ``4-divergence,'' that is, to a term of the form
+\begin{equation}
+\frac{dF_\nu(\eta_\rho, x^\mu)}{\dd x^\nu} \eqn{13.24}
+\end{equation}
+where the $F_\nu$ are any four (differentiable) functions of the field quantities $\eta_\rho$ and the coordinates $x^\mu$. That such a term makes no contribution to the variation of the action integral is obvious. Application of the divergence theorem in 4-space converts the volume integral into an integral over the bounding surface where the variation of $F_\nu$ is zero. In symbols, the relevant variation can be written
+\begin{equation}
+\delta \int (\dd x^\mu) \frac{dF_\nu(\eta_\rho, x^\mu)}{\dd x^\nu} = \delta \int F_\nu(\eta_\rho, x^\mu) \dd \sigma^\nu = 0, \eqn{13.25}
+\end{equation}
+where $\dd \sigma^\nu$ represents the components of an element of surface (in Euclidean 4-space) oriented along the direction of the outward normal.
+
+The Lagrangian formulation for a continuous set of generalized coordinates has been developed in order to treat continuous mechanical systems such as an
+% Source PDF 575
+\origpage{566}%
+elastic solid in longitudinal oscillation, or a gas vibrating in such a manner as to set up acoustic waves. As has been implied, the formulation may also be used, even in the absence of a mechanical system, to describe the equations governing a \emph{field}. Mathematically, a field is no more than a set of one or more independent functions of space and time, and the generalized coordinates fit this definition. There is no requirement that the field be related to some underlying mechanical system. In thus breaking the connection between the Lagrangian field description and purely mechanical motion, we are merely recapitulating the history of physics. For example, the electromagnetic field was long thought of in terms of the elastic vibrations of a mysterious ether. Only in recent times was it generally realized that the ether had no other role than being the subject of the verb ``to undulate.'' We recognize equally well that the variational procedures developed here also stand independent of the notion of a continuous mechanical system, and that they serve to furnish the equations describing any spacetime field. Hamilton's principle then becomes in effect a convenient and compact description of the field, one that upon expansion leads to the field equations.
+
+In addition to implying the field equations, the Lagrangian density has more to tell us about the physical nature of the field. As with systems of a discrete number of degrees of freedom, the structure of the Lagrangian also contains information on conserved properties of the system. One such set of conservation theorems is discussed in the next section.*
+
+\sect{The Stress-Energy Tensor and Conservation Theorems}{THE STRESS-ENERGY TENSOR AND CONSERVATION THEOREMS}
+
+An analog to the conservation of Jacobi's integral in point mechanics found in Section~\sr{2.6}, can be derived here, and in much the same manner. All we have to remember is that the treatment of time must be extended in parallel fashion to the $x^i$ since they are all independent parameters in $\mathcal{L}$. Thus, instead of the time derivative of $L$, we seek to evaluate the total derivative of $\mathcal{L}$ with respect to $x^\mu$:
+\begin{equation}
+\frac{d\mathcal{L}}{\dd x^\mu} = \frac{\partial \mathcal{L}}{\partial \eta_\rho} \eta_{\rho,\mu} + \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \eta_{\rho,\mu\nu} + \frac{\partial \mathcal{L}}{\partial x^\mu}. \eqn{13.26}
+\end{equation}
+By the equations of motion, Eq.~\er{13.23}, this becomes (with a slight change in notation),
+\begin{equation}
+\begin{aligned} \frac{d\mathcal{L}}{\dd x^\mu} &= \frac{\dd}{\dd x^\nu} \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \right) \eta_{\rho,\mu} + \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \frac{d\eta_{\rho,\mu}}{\dd x^\nu} + \frac{\partial \mathcal{L}}{\partial x^\mu} \\ &= \frac{\dd}{\dd x^\nu} \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \eta_{\rho,\mu} \right) + \frac{\partial \mathcal{L}}{\partial x^\mu}. \end{aligned} \eqn{13.27}
+\end{equation}
+\fn{A more general attack on the conservation properties inherent in the Lagrangian will be found in Section~\sr{13.7} on Noether's theorem.}
+% Source PDF 576
+\origpage{567}%
+Combining total derivatives, this can be written
+\begin{equation}
+\frac{\dd}{\dd x^\nu} \left[ \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \eta_{\rho,\mu} - \mathcal{L} \delta_{\mu\nu} \right] = - \frac{\partial \mathcal{L}}{\partial x^\mu}. \eqn{13.28}
+\end{equation}
+Let us suppose, now, that $\mathcal{L}$ does not depend explicitly upon $x^\mu$. This usually means that $\mathcal{L}$ represents a free field, that is, contains no external driving sources or sinks that interact with the field at explicit space points and with given time dependence. In effect, this means no interaction between the field and point particles moving in space and time through the field. Under this condition, Eq.~\er{13.28} takes on the form of a set of divergence conditions,
+\begin{equation}
+\frac{dT_\mu^\nu}{\dd x^\nu} = T_{\mu,\nu}^\nu = 0 \eqn{13.29}
+\end{equation}
+on a quantity with the form of a 4-tensor of the second rank:
+\begin{equation}
+T_\mu^\nu = \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \eta_{\rho,\mu} - \mathcal{L} \delta_{\mu\nu}. \eqn{13.30}
+\end{equation}
+That these equations have only the \emph{form} of tensor equations in 4-space is emphasized because as yet the 4-space has no transformation properties---space and time are still distinct---and there is no transformation requirement on $T_\mu^\nu$. However, the space portions of these quantities do behave like vectors and tensors in ordinary space; that is, $T_{ij}$ are the components of a three-dimensional tensor of the second rank. Before considering the possible transformations, we will determine the physical meaning of $T_\mu^\nu$.
+
+The similarity between $T_\mu^\nu$ and Jacobi's integral, Eq.~\er{2.54}, is obvious. It becomes especially clear for the component $T_0^0$:
+\begin{equation}
+T_0^0 = \frac{\partial \mathcal{L}}{\partial \dot{\eta}_\rho} \dot{\eta}_\rho - \mathcal{L}. \eqn{13.31}
+\end{equation}
+In mechanical systems, the Lagrangian density often has the form $\mathcal{L} = \mathcal{T} - \mathcal{V}$, the difference between a kinetic energy density and a potential energy density. This is the case, for example, with the Lagrangian densities for the elastic rod, with the kinetic energy density having the form of one-half the mass density times a square of the displacement velocity:
+\begin{equation*}
+\mathcal{T} = \frac{1}{2} \mu \dot{\eta}_\rho \dot{\eta}_\rho.
+\end{equation*}
+By the same arguments as used in discrete mechanics, $T_0^0$ can then be identified as a total energy density.
+
+The corresponding identification tags to be placed on the other elements of $T_\mu^\nu$ can be suggested by writing the set of Eqs. \er{13.29} as
+\begin{equation}
+\frac{dT_\mu^0}{\dd t} + \frac{dT_\mu^j}{\dd x} = 0, \eqn{13.32}
+\end{equation}
+% Source PDF 577
+\origpage{568}%
+or
+\begin{equation}
+T_{\mu,\nu}^{\nu} = \frac{dT_{\mu}^0}{cdt} + \frac{dT_{\mu}^i}{\dd x^i} = \frac{dT_{\mu}^0}{cdt} + \nabla \cdot T_{\mu} = 0 \eqn{13.33}
+\end{equation}
+where $T_{\mu}$, whose components are $T_{\mu}^{\nu}$, are a set of 4-space vectors. In either form, Eqs. \er{13.32} or \er{13.33} appear as equations of continuity, which is to say that the time rate of change of some density plus the divergence of some corresponding flux or current density vanishes. In turn, the equations of continuity imply the conservation of some integral quantities providing the field volume is finite; that is, the field can be contained within a volume beyond which the field quantities are zero, defined, in such a case, integral quantities $R_{\mu}$ by
+\begin{equation}
+R_{\mu} = \int T_{\mu}^0 \dd V, \eqn{13.34}
+\end{equation}
+where the volume integral extends beyond the region containing the field. Then, by Eqs. \er{13.33},
+\begin{equation}
+\frac{dR_{\mu}}{\dd t} = \int \nabla \cdot T_{\mu} \dd V = \int T_{\mu} \cdot \dd \vect{A} = 0. \eqn{13.35}
+\end{equation}
+It is because of these conservation theorems, derived from Eq.~\er{13.29}, that the four arrays $T_{\mu}^{\nu}$, $\mu = 0, 1, 2, 3$ are known as conserved currents, in analogy with the conservation equations for electromagnetic current.
+
+We should therefore expect $T_0$ to play the role of the components of an energy current density. That this is reasonable can be seen again from considerations of the longitudinal vibration field in an elastic rod. Imagine the rod divided by an imaginary cut at point $x$ (cf.~Fig.~\fr{13.2}). From the considerations that led to the Lagrangian, Eq.~\er{13.6}, the force exerted by the part of the rod on the right to extend the part that is to the left of the cut is
+\begin{equation}
+Y \frac{\dd \eta}{\dd x}. \eqn{13.36}
+\end{equation}
+\bookfig{13.2}{Diagram illustrating calculation of energy current density in elastic rod.}
+% Source PDF 578
+\origpage{569}%
+Hence, there is a tension at $x$ in the left-hand portion of equal magnitude but of opposite direction. Further, the left-hand portion is being stretched by an amount that at $x$ is $\eta$, and the rate at which this extension changes in time is $\dot{\eta}$. Hence, the rate of work being done by the tension at the cut is
+\begin{equation}
+-\dot{\eta}Y \frac{\dd \eta}{\dd x}, \eqn{13.37}
+\end{equation}
+which is thus the rate at which energy is being transferred to the right per unit time. Comparison shows that this is exactly $T_0^1$ for the appropriate Lagrangian density of Eq.~\er{13.10}. If $T_0^0$ is an energy density then the quantity, $R_0$, of Eq.~\er{13.34} can be identified as the total energy in the field. The fourth component of the conservation equation \er{13.35} therefore says that the total field energy is conserved if $T_0^i$ vanishes on the bounding surface, that is, if the system does not radiate energy to the outside.
+
+Physical meaning for the $T_i^0$ components can be suggested similarly by turning once more to the vibrations of the elastic rod. If the particles in the rod move by the same amount all along the rod, the motion will be that of a rigid body, that is, no oscillatory disturbances. The net change of mass in a length $\dd x$ of the rod as a result of the motion would clearly be zero, since as much mass moves past $x + \dd x$ as past $x$. There would still be a net momentum density $\mu\dot{\eta}$ for this case of rigid-body motion. When wave motion takes place, a net mass change in the length $\dd x$ exists, amounting at any given time to (cf.~Fig.~\fr{13.2})
+\begin{equation}
+\mu[\eta(x) - \eta(x + \dd x)] = -\mu \frac{\dd \eta}{\dd x} \dd x. \eqn{13.38}
+\end{equation}
+The additional momentum in the interval resulting from the wave motion is therefore
+\begin{equation*}
+-\mu\dot{\eta} \frac{\dd \eta}{\dd x} \dd x.
+\end{equation*}
+Thus, an additional momentum density, above and beyond that of the steady-state motion, can be identified as the wave or field momentum density:
+\begin{equation}
+-\mu\dot{\eta} \frac{\dd \eta}{\dd x} \dd x. \eqn{13.39}
+\end{equation}
+This quantity is just $-T_1^0$ for the Lagrangian density given by Eq.~\er{13.10}. Thus, we are led to identify $-T_i^0$ as the components of field momentum density and $-R_i$, as the total (linear) momentum of the field, at least in this four-dimensional convention.
+
+The equations of continuity, Eqs. \er{13.33}, then suggest that $-T_i$ must represent the vector flux density for the $i$th component of the field momentum density. We ascribe a vector property to $T_i$ because there can be, for example, a flow in the $y$-direction of the $x$-component of the momentum density, as measured by $-T_x^y$. An alternative interpretation of $T_i^j$ comes from considering the displacement field
+% Source PDF 579
+\origpage{570}%
+of an elastic solid. It is well known that in such a solid there are also shear forces (besides the compression forces normal to a surface) along a surface element. The entire assemblage of forces can be described by saying that the force $\dd \vect{F}$ acting on an element of area $\dd \vect{A}$ is expressed in terms of a \emph{stress tensor} $T$ such that
+\begin{equation}
+\dd \vect{F} = T \cdot \dd \vect{A}. \eqn{13.40}
+\end{equation}
+Hence, the net force, say in the $x$-direction, on a rectangular volume element $\dd x \dd y \dd z$ has a contribution from the forces on the surfaces in $yz$ planes given by (cf.~Fig.~\fr{13.3}) (where 1 indicates the $x$ component, 2 the $y$, etc.)
+\begin{equation}
+[T_1^1(x + \dd x) - T_1^1(x)] \dd y \dd z = \frac{dT_1^1}{\dd x} \dd x \dd y \dd z, \eqn{13.41}
+\end{equation}
+but there is also a contribution from the surfaces in the $xz$ plane;
+\begin{equation}
+[T_1^2(y + \dd y) - T_1^2(y)] \dd x \dd z = \frac{dT_1^2}{\dd y} \dd x \dd y \dd z, \eqn{13.42}
+\end{equation}
+and similarly from the $xy$ planes. Newton's equations of motion here correspond to saying that the time rate of change of the momentum density in the $x$ direction, $-T_1^0$, is equal to the $x$-component of the force on a unit volume element:
+\begin{equation}
+-\frac{dT_1^0}{cdt} = \frac{dT_1^1}{\dd x} + \frac{dT_1^2}{\dd y} + \frac{dT_1^3}{\dd z}, \eqn{13.43}
+\end{equation}
+which is precisely the $x$-component of Eq.~\er{13.33}. For this particular field $T_i^j$ can be identified as the elements of the three-dimensional stress tensor, hence the origin of the name "stress-energy tensor" for $T_\mu^\nu$.
+
+\bookfig{13.3}{Force in $x$ direction on a volume element $\dd x \dd y \dd z$ of an elastic solid.}
+% Source PDF 580
+\origpage{571}%
+By considerations of a continuous mechanical system, we have thus been able to attach physical identifications, or associations, to each of the components of the stress-energy tensor. Thus, the components are
+\begin{tabular}{cc}
+$T_0^0$ & field energy density divided by $c$, \\
+
+$T_0$, with components $T_0^j$ & field energy current density, \\
+
+$-T_i^0$ & field momentum density, $i$th component, \\
+
+$-T_i$, with components $T_i^0$ & current density for the $i$th component of the field momentum density, \\
+
+$T_i^j$ & three-dimensional stress tensor \\
+\end{tabular}
+
+where, as we saw discussed following Eqs. \er{13.33} and \er{13.35}, $T_0$ and $T_i$ form 4-space vectors each of which is conserved and thus identified, in analogy with the charge-current vector of electromagnetic theory as a ``4-current''. All such conserved objects are called currents in field theory.
+
+In almost all cases the three-dimensional tensor $T$ is symmetric. This is not only physically desirable, but almost necessarily a characteristic for the spatial portion of the stress-energy tensor.
+
+It must be remembered that although the example of mechanical systems gave birth to the procedures and nomenclature, the formalism can be applied to any field irrespective of its nature or origin. A classical theory of fields can be constructed not only for vibrations of an elastic solid, but also for the electromagnetic field, for the ``field'' of the Schrödinger wave function, or for the relativistic field describing a ``scalar'' meson, among others. We shall examine some of these examples in more detail later on.
+
+Recalling the identification of $R_i$, the conservation equations, Eq.~\er{13.35}, say that for a closed noninteracting system the total linear momentum of the field is conserved. We would expect no less. But there should be a corresponding conservation theorem for the total angular momentum of the field. It is simple to construct a quantity that should act as an angular momentum density. Since angular momentum is an axial vector. We expect that the components of the angular momentum density are the elements of an antisymmetric tensor of the second rank. A suitable form for this tensor is
+\begin{equation}
+\mathcal{M}^{ij} = -(x^i T^{j0} - x^j T^{i0}), \eqn{13.44}
+\end{equation}
+with the total angular momentum of the field given by
+\begin{equation}
+M^{ij} = \int \mathcal{M}^{ij} \dd V. \eqn{13.45}
+\end{equation}
+In as much as $t$ and $x^i$ are completely independent variables, the time rate of change of $M^{ij}$ is
+\begin{equation}
+\frac{\dd M^{ij}}{\dd t} = - \int \left( x^i \frac{\dd T^{j0}}{\dd t} - x^j \frac{\dd T^{i0}}{\dd t} \right) \dd V, \eqn{13.46}
+\end{equation}
+% Source PDF 581
+\origpage{572}%
+or, from the continuity conditions, Eqs. \er{13.32},
+\begin{equation}
+\frac{\dd M^{ij}}{\dd t} = - \int \left( x^i \frac{\dd T^{jk}}{\dd x^k} - x^j \frac{\dd T^{ik}}{\dd x^k} \right) \dd V. \eqn{13.47}
+\end{equation}
+Integration by parts converts this expression to
+\begin{equation}
+\frac{\dd M^{ij}}{\dd t} = - \int \frac{\dd}{\dd x^k} (x^i T^{jk} - x^j T^{ik}) \dd V + \int (T^{ij} - T^{ji}) \dd V. \eqn{13.48}
+\end{equation}
+The first integral on the right is in the form of a volume integral of a divergence. It is therefore equal to an integral over the bounding surface, which vanishes for a closed nonradiating system. Finally, if $T^{ij} = T^{ji}$, the second integral is also zero. Thus, the total angular momentum of the field is conserved if $T$ is symmetric.
+
+If the stress tensor is not symmetric, we can often make use of the ambiguity in defining the stress tensor to restore this symmetry. Just as for the Lagrangian, the form of the stress-energy tensor, Eq.~\er{13.30}, was chosen to satisfy divergence conditions (cf.~Eq.~\er{13.29}). Therefore $T_\mu^\nu$ is indeterminate by any function whose 4-divergence vanishes. Usually it is possible to find such a quantity to ``symmetrize'' the stress-energy tensor.
+
+\sect{Hamiltonian Formulation}{HAMILTONIAN FORMULATION}
+
+It is possible to obtain a Hamiltonian formulation for systems with a continuous set of coordinates much as was done in Chapter~\chr{8} for discrete systems. To indicate the method of approach, we return briefly to the linear chain of mass points discussed in Section~\sr{13.1}. Conjugate to each field component, $\eta_i$, there is a canonical momentum
+\begin{equation}
+p_i = \frac{\partial L}{\partial \dot{\eta}_i} = a \frac{\partial L_i}{\partial \dot{\eta}_i}. \eqn{13.49}
+\end{equation}
+The Hamiltonian for the system is therefore
+\begin{equation*}
+H \equiv p_i \dot{\eta}_i - L = a \frac{\partial L_i}{\partial \dot{\eta}_i} \dot{\eta}_i - L,
+\end{equation*}
+or
+\begin{equation}
+H = a \left( \frac{\partial L_i}{\partial \dot{\eta}_i} \dot{\eta}_i - L_i \right). \eqn{13.50}
+\end{equation}
+It will be remembered that in the limit of the continuous rod, when $a$ goes to zero, $L_i \rightarrow \mathcal{L}$ and the summation in Eq.~\er{13.50} becomes an integral:
+\begin{equation}
+H = \int \dd x \left( \frac{\partial \mathcal{L}}{\partial \dot{\eta}} \dot{\eta} - \mathcal{L} \right). \eqn{13.51}
+\end{equation}
+% Source PDF 582
+\origpage{573}%
+The individual canonical momenta $p_i$, as given by Eq.~\er{13.49}, vanish in the continuous limit, but we can define a \emph{momentum density}, $\pi$, that remains finite:
+\begin{equation}
+\lim_{a \rightarrow 0} \frac{p_i}{a} \equiv \pi = \frac{\partial \mathcal{L}}{\partial \dot{\eta}}. \eqn{13.52}
+\end{equation}
+Equation \er{13.51} is in the form of a space integral over a \emph{Hamiltonian density}, $\mathcal{H}$, defined by
+\begin{equation}
+\mathcal{H} = \pi \dot{\eta} - \mathcal{L}. \eqn{13.53}
+\end{equation}
+While a Hamiltonian formulation can thus be introduced in a straightforward manner for classical fields, note that the procedure singles out the time variable for special treatment. It is therefore in contrast to the development we have given for the Lagrangian formulation where the independent variables of time and space were handled symmetrically. For this reason the Hamiltonian approach, at least as introduced here, lends itself less easily to incorporation in a relativistically covariant description of fields. The Hamiltonian way of looking at fields has therefore not proved as useful as the Lagrangian method, and a rather brief description should suffice here.
+
+The obvious route for generalizing to a three-dimensional field described by field quantities $\eta_\rho$ is to define, analogously to Eq.~\er{13.52}, the canonical momentum densities
+\begin{equation}
+\pi^\rho(x^\mu) = \frac{\partial \mathcal{L}}{\partial \dot{\eta}_\rho}. \eqn{13.54}
+\end{equation}
+The quantities $\eta_\rho(x^i, t)$, $\pi^\rho(x^i, t)$ together define the infinite-dimensional \emph{phase space} describing the classical field and its time development. A conservation theorem can be found for $\pi_\rho$ that is roughly similar to that for the canonical momentum in discrete systems. If a given field quantity $\eta_\rho$ is cyclic in the sense that $\mathcal{L}$ does not contain $\eta_\rho$ explicitly (as in the case of Eq.~\er{13.10}), then the Lagrange field equation looks like an existence statement for a conserved current:
+\begin{equation}
+\frac{\dd}{\dd x^\mu} \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\mu}} = 0, \eqn{13.55}
+\end{equation}
+or
+\begin{equation}
+\frac{\dd \pi^\rho}{\dd t} + \frac{\dd}{\dd x^i} \frac{\partial \mathcal{L}}{\partial \eta_{\rho,i}} = 0. \eqn{13.56}
+\end{equation}
+It follows that if $\eta^\rho$ is cyclic, there is an integral conserved quantity
+\begin{equation*}
+\Pi^\rho = \int \dd V \pi^\rho(x^i, t).
+\end{equation*}
+The obvious generalization of Eq.~\er{13.53} for a Hamiltonian density is
+\begin{equation}
+\mathcal{H}(\eta^\rho, \eta_{\rho,i}, \pi_\rho, x^i) = \pi^\rho \dot{\eta}_\rho - \mathcal{L}, \eqn{13.57}
+\end{equation}
+% Source PDF 583
+\origpage{574}%
+where it is assumed that functional dependence upon $\dot{\eta}_\rho$ can be eliminated by inversion of the defining equations \er{13.49}. From this definition it follows that
+\begin{equation}
+\frac{\partial \mathcal{H}}{\partial \pi^\rho} = \dot{\eta}_\rho + \pi^\lambda \frac{\partial \dot{\eta}_\lambda}{\partial \pi^\rho} - \frac{\partial \mathcal{L}}{\partial \dot{\eta}_\lambda} \frac{\partial \dot{\eta}_\lambda}{\partial \pi^\rho} = \dot{\eta}_\rho, \eqn{13.58}
+\end{equation}
+by Eq.~\er{13.51}. The other half of the canonical field equation is more cumbersome. When expressed in terms of the canonical variables, $\mathcal{H}$ is a function of $\eta_\rho$ through the explicit dependence of $\mathcal{L}$, and through $\dot{\eta}_\rho$. Hence,
+\begin{equation}
+\frac{\partial \mathcal{H}}{\partial \eta_\rho} = \pi^\lambda \frac{\partial \dot{\eta}_\lambda}{\partial \eta_\rho} - \frac{\partial \mathcal{L}}{\partial \dot{\eta}_\lambda} \frac{\partial \dot{\eta}_\lambda}{\partial \eta_\rho} - \frac{\partial \mathcal{L}}{\partial \eta_\rho} = -\frac{\partial \mathcal{L}}{\partial \eta_\rho}. \eqn{13.59}
+\end{equation}
+Using the Lagrange equations, this can be written
+\begin{equation}
+\frac{\partial \mathcal{H}}{\partial \eta_\rho} = -\frac{\dd}{\dd x^\mu} \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\mu}} \right) = -\dot{\pi}^\rho - \frac{\dd}{\dd x^i} \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,i}} \right). \eqn{13.60}
+\end{equation}
+Because of the appearance of $\mathcal{L}$, we still do not have a useful form. By an exactly parallel derivation, however, we find that
+\begin{equation}
+\frac{\partial \mathcal{H}}{\partial \eta_{\rho,i}} = \pi^\lambda \frac{\partial \dot{\eta}_\lambda}{\partial \eta_{\rho,i}} - \frac{\partial \mathcal{L}}{\partial \dot{\eta}_\lambda} \frac{\partial \dot{\eta}_\lambda}{\partial \eta_{\rho,i}} - \frac{\partial \mathcal{L}}{\partial \eta_{\rho,i}} = -\frac{\partial \mathcal{L}}{\partial \eta_{\rho,i}}. \eqn{13.61}
+\end{equation}
+Hence, we can write as the second half of the canonical equations
+\begin{equation}
+\frac{\partial \mathcal{H}}{\partial \eta_\rho} - \frac{\dd}{\dd x^i} \left( \frac{\partial \mathcal{H}}{\partial \eta_{\rho,i}} \right) = -\dot{\pi}^\rho. \eqn{13.62}
+\end{equation}
+Equations \er{13.58} and \er{13.62} can be put in a notation more closely approaching Hamilton's equations for a discrete system by introducing the notion of a \emph{functional derivative} defined as
+\begin{equation}
+\frac{\delta}{\delta\psi} = \frac{\partial}{\partial\psi} - \frac{\dd}{\dd x^i} \frac{\partial}{\partial\psi, i}. \eqn{13.63}
+\end{equation}
+Since $\mathcal{H}$ is not a function of $\pi_{,i}^\rho$, Eqs. \er{13.58} and \er{13.62} can be written as
+\begin{equation}
+\dot{\eta}_\rho = \frac{\delta \mathcal{H}}{\delta \pi^\rho}, \quad \dot{\pi}^\rho = -\frac{\delta \mathcal{H}}{\delta \eta_\rho}. \eqn{13.64}
+\end{equation}
+Note that in the same symbolism the Lagrange equations, Eqs. \er{13.23}, take the form
+\begin{equation}
+\frac{\dd}{\dd t} \left( \frac{\partial \mathcal{L}}{\partial \dot{\eta}_\rho} \right) - \frac{\delta \mathcal{L}}{\delta \eta_\rho} = 0. \eqn{13.65}
+\end{equation}
+% Source PDF 584
+\origpage{575}%
+About the only advantage of the functional derivative, however, is that of the resultant similarity with discrete system. It suppresses, on the other hand, the parallel treatment of time and space variables.
+
+There is a way to treat classical fields that provides almost all of the Hamiltonian formulation of discrete mechanics. The main idea behind this treatment is to replace the continuous space variable or index by a denumerable discrete index. We can see how to do this by referring again to the longitudinal oscillations of the elastic rod. Let us suppose the rod is of finite length $L = x^2 - x^1$. The requirement that $\eta$ vanish at the extremities is a boundary condition that could be achieved physically by placing the rod between two perfectly rigid walls. Then the amplitude of oscillation can be represented by a Fourier series:
+\begin{equation}
+\eta(x) = \sum_{n=0}^{\infty} q_n \sin \frac{2\pi n(x - x_1)}{2L}. \eqn{13.66}
+\end{equation}
+Instead of the continuous index $x$, we have the discrete index $n$. We are allowed to use this representation for all $x$ only when $\eta(x)$ is a well-behaved function, which most physical field quantities are.
+
+For simplicity in illustrating how the scheme may be carried out, it will be assumed that only one real field quantity, $\eta$, can be expanded in a three-dimensional Fourier series of the form
+\begin{equation}
+\eta(\vect{r}, t) = \frac{1}{V^{1/2}} \sum_k q_k(t) e^{i\vect{k} \cdot \vect{r}}. \eqn{13.67}
+\end{equation}
+Here $\vect{k}$ is a wave vector that can take on only discrete magnitudes and directions, such that only an integral (or sometimes, half-integral) number of wavelengths fit into a given linear dimension. We say that $\vect{k}$ has a discrete spectrum. The scalar index $k$ stands for some ordering of the set of integer indices used to denumerate the discrete values of $\vect{k}$, and $V$ is the volume of the system, appearing in a normalization factor. Because $\eta$ is real, we must have $q_k^* = q_{-k}$.
+
+The orthogonality of the exponentials over the volume can be stated as the relation
+\begin{equation}
+\frac{1}{V} \int e^{i(\vect{k}-\vect{k}') \cdot \vect{r}} \dd V = \delta_{kk'}. \eqn{13.68}
+\end{equation}
+In effect, the allowed values of $\vect{k}$ are those for which the condition \er{13.68} is satisfied (as can be seen by looking at the one-dimensional Fourier series). It follows that the coefficients of expansion, $q_k(t)$, are given by
+\begin{equation}
+q_k(t) = \frac{1}{V^{1/2}} \int e^{-i\vect{k} \cdot \vect{r}} \eta(\vect{r}, t) \dd V. \eqn{13.69}
+\end{equation}
+In similar fashion, the canonical momentum density can be expanded as
+% Source PDF 585
+\origpage{576}%
+\begin{equation}
+\pi(\vect{r}, t) = \frac{1}{V^{1/2}} \sum_k p_k(t) e^{-i\vect{k} \cdot \vect{r}}, \eqn{13.70}
+\end{equation}
+again with $p_k^* = p_{-k}$. Correspondingly, the expansion coefficients, $p_k(t)$, are to be found from
+\begin{equation}
+p_k(t) = \frac{1}{V^{1/2}} \int e^{\vect{k} \cdot \vect{r}} \pi(\vect{r}, t) \dd V. \eqn{13.71}
+\end{equation}
+In a sense we have almost come full circle. We began this chapter with a discrete system employing a denumerable number of generalized coordinates. By then going to the limit of a continuous set of variables, we were able to treat continuous systems. Finally, we have introduced a description of the continuous system in terms of a denumerable, discrete set of coordinates that obey the same type of mechanics as the discrete system we started with. Because of the formal correspondence with the variables of discrete systems, the $q_k$ and $p_k$ quantities are the obvious candidates for quantization when we go from classical to quantum field theory. Indeed, the $q_k$ correspond to what are spoken of as the ``occupation numbers'' for the field.
+
+We could describe the field in terms of discrete coordinates because the finite size of the system, and the boundary conditions, permitted a discrete Fourier expansion. Equivalently, we can say that the expansion is made over a discrete spectrum of plane waves. Since the wave vector $\vect{k}$ is in quantum mechanics directly proportional to the momentum of the particle associated with the plane wave, the expansions used here are often spoken of as the \emph{momentum representation}. We
+
+\textbf{TABLE 13.1} Comparison of Minkowski 4-dimensional spacetime and symplectic structure (after Misner, Thorne \& Wheeler, \emph{Gravitation}, San Francisco: Freeman, 1973)
+\begin{tabular}{ccc}
+Comparison item & Hamiltonian symplectic structure & Minkowski spacetime metric structure \\
+Canonical coordinates & $q^1, q^2, p_1, p_2$ & $ct, x, y, z$ \\
+
+Canonical structure & $\Theta = \vect{d}p_1 \wedge \vect{d}q^1 + \vect{d}p_2 \wedge \vect{d}q^2$ & $\vect{d}s^2 = c^2 \vect{d}t \otimes \vect{d}t - \vect{d}x \otimes \vect{d}x - \vect{d}y \otimes \vect{d}y - \vect{d}z \otimes \vect{d}z$ \\
+
+Nature of ``metric'' & antisymmetric & symmetric \\
+
+Name for ``metric'' structure & canonically (or dynamically) conjugate coordinates & Lorentz coordinates \\
+
+Field equations & $\nabla \Theta = 0$ satisfied automatically & $R_{\alpha\beta\gamma\delta} = 0$: flat spacetime \\
+
+4-dimensional manifold & phase space & spacetime \\
+
+Coordinate free description & $\nabla \Theta = 0$ & $Riemann = 0$ \\
+\end{tabular}
+% Source PDF 586
+\origpage{577}%
+need not be restricted to plane wave expansions. A denumerable set of coordinates can be found whenever the field functions can be expanded in terms of a discrete set of orthonormal eigenfunctions.
+
+One final comment. The Hamiltonian or symplectic structure can be expressed in tensor notation. Table~\tr{13.1} compares the metric structure of 4-dimensional Minkowski spacetime with the symplectic structure of a Hamiltonian with coordinates $q^1, q^2, p_1$, and $p_2$.
+
+\sect{Relativistic Field Theory}{RELATIVISTIC FIELD THEORY}
+
+We saw in Chapter~\chr{7} that there is considerable difficulty in constructing relativistically covariant Lagrangian and Hamiltonian descriptions of particle mechanics. Part of the problem can be traced to the separate roles played by space and time coordinates. For point particles, the space coordinates are mechanical variables while time is a monotonic parameter. But in classical field theory there is a natural similarity in handling space and time coordinates. They are all parameters, together defining a point in the spacetime continuum at which the field variables are to be determined. While the four-dimensional spacetime system has been used so far only for reasons of notational simplicity, the easy and natural way it fits into the formulation suggests that a relativistically covariant description is quite feasible for classical fields. Indeed, only relatively minor tinkering has to be done to the formulation already presented so that it can handle relativistic fields in a manner that is manifestly Lorentz covariant.
+
+Three points require specific attention: (1) the nature (and metric) of the four-dimensional space used; (2) the Lorentz transformation properties of the field quantities, Lagrangian densities, and related functions; and (3) the covariant description of the limits of integration. The simple Cartesian, 4-space with coordinates $t, x, y, z$ that we have implicitly used so far in this chapter is not convenient for exhibiting Lorentz invariance. We will use the notation and conventions adopted in Chapter~\chr{7} as well as the results of that chapter. Accordingly, the Greek letter indices will still run from 0 to 3, with $x^0 = ct$. Note that the Lagrange equations \er{13.23} are unaffected by this change. Indeed, the term
+\begin{equation*}
+\frac{\dd}{\dd x^\nu} \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \right)
+\end{equation*}
+remains unaltered by a scale change of any of the $x^\nu$, and the other term in the Lagrange equation does not involve the coordinates at all. Further, the change in space does not affect the formulation of Hamilton's principle in Eq.~\er{13.20}, since it only introduces a multiplicative constant.
+
+All of the quantities related to the field and associated equations must now have some definite Lorentz covariant properties. The field quantities must therefore consist of 4-tensors of some given rank---scalar, 4-vector, and so on. In principle, $\eta_\rho$ need not be restricted to any one of these categories but may stand for a set of such, for example, two scalars. The Lagrangian and Hamiltonian densities must
+% Source PDF 587
+\origpage{578}%
+also be covariant. In Hamilton's principle, the volume element $(\dd x^\nu)$ of 4-space is invariant under Lorentz transformation. Since we usually think of the action $I$ as a scalar, this means that the Lagrangian density (and therefore $\mathcal{H}$) should be scalars. That is to say, they must be functions of the field quantities (possibly along with external covariant quantities) in such manner as to form scalars under Lorentz transformations. It then follows that the stress-energy tensor $T_{\mu\nu}$, as defined by Eq.~\er{13.30} is automatically a 4-tensor of the second rank. The change in the 4-space however means that the components of $T_{\mu\nu}$ may be altered in value.
+
+In tensor notation, the stress-energy tensor, $\vect{T}$, is a linear, symmetric "functional" with slots for two vectors. It has the following properties:
+\begin{enumerate}
+\item If we insert the 4-velocity $u$ of the observer into one of the slots and leave the other slot empty, the output is
+\end{enumerate}
+\begin{equation}
+\vect{T}(u, \dots) = \vect{T}(\dots, u) = - \left( \text{density of 4-momentum, } \frac{\dd \vect{p}}{\dd V} \right) \eqn{13.72}
+\end{equation}
+The right-hand side is the negative of the 4-momentum per unit three-dimensional volume as measured in the observer's frame at the event where $\vect{T}$ is measured. In component notation,
+\begin{equation}
+T^\alpha{}_\beta u^\alpha = T_\beta{}^\alpha u^\beta = - \left( \frac{\dd p^\alpha}{\dd V} \right) \eqn{13.73}
+\end{equation}
+\begin{enumerate}
+\item If we insert the 4-velocity $u$ of the observer into one of the slots and an arbitrary unit vector $n$ into the other slot, the output is
+\end{enumerate}
+\begin{equation}
+T(u, n) = T(n, u) = - \left( n \cdot \frac{\dd \vect{p}}{\dd V} \right) \eqn{13.74}
+\end{equation}
+The right-hand side is the negative of the component of the 4-momentum density along the $n$ direction. In component notation
+\begin{equation}
+T_{\alpha\beta} u^\alpha n^\beta = T_{\beta\alpha} u^\beta n^\alpha = -n_\mu \frac{\dd p^\mu}{\dd V}. \eqn{13.75}
+\end{equation}
+\begin{enumerate}
+\item If we insert the 4-velocity of the observer into both slots, the output is
+\end{enumerate}
+\begin{equation}
+T(u, u) = \text{(mass energy per unit volume)} \eqn{13.76}
+\end{equation}
+as measured in the frame with 4-velocity $u$.
+
+In component notation,
+\begin{equation}
+T_{\alpha\beta} u^\alpha u^\beta = T_{\beta\alpha} u^\beta u^\alpha = u_\mu \frac{\dd p^\mu}{\dd V}. \eqn{13.75'}
+\end{equation}
+\begin{enumerate}
+\item If we pick a frame and insert two spacelike basis vectors $e_i$ and $e_k$ in that frame, the output is
+\end{enumerate}
+% Source PDF 588
+\origpage{579}%
+\begin{equation*}
+\begin{aligned}
+T_{ik} &= T_{ki} = T(e_i, e_k) = T(e_k, e_i) \\
+&= i\text{-component of force acting from side } x^k - \delta \text{ to side } x^k + \delta \text{ across a unit surface area perpendicular to direction } e_k \\
+&= k\text{-component of force acting from side } x^i - \delta \text{ to side } x^i + \delta \text{ across a unit surface area perpendicular to direction } e_i \quad \er{13.77}
+\end{aligned}
+\end{equation*}
+For example, if we assume the Lorentz transformations apply and consider a perfect fluid moving with a 4-velocity $u$, which may vary in spacetime, we can describe the fluid in terms of its mass density, $\rho$, and an isotropic pressure, $p$, both in the rest frame of the fluid element. The stress-energy tensor is given by
+\begin{equation}
+T = (\rho + p)u \otimes u + pg \eqn{13.78}
+\end{equation}
+or in component form
+\begin{equation}
+T_{\alpha\beta} = (\rho + p)u_\alpha u_\beta + pg_{\alpha\beta}. \eqn{13.79}
+\end{equation}
+Insert the 4-velocity into one slot giving
+\begin{equation}
+T^\alpha_{\beta} u^\beta = [(\rho + p)u^\alpha u_\beta + p\delta^\alpha_{\beta}]u^\beta = \rho u^\alpha. \eqn{13.80}
+\end{equation}
+In the rest frame of the fluid, this becomes
+\begin{equation}
+T^0_{\beta} u^\beta = \rho c \eqn{13.81}
+\end{equation}
+and
+\begin{equation}
+T^i_{\beta} u^\beta = \frac{\dd p^i}{\dd V} = \text{momentum density} = 0, \eqn{13.82}
+\end{equation}
+where the last equality follows from the choice of the rest frame. Finally
+\begin{equation}
+T_{ik} = T(e_i, e_k) = p\delta_{ik}. \eqn{13.83}
+\end{equation}
+The Lagrangian density is of course uncertain to a multiplicative constant factor. It is customary to choose the factor such that $T_{00}$ (or its symmetrized form) directly represents the energy density in the field. In the chosen 4-space the quantities $R_\mu$, Eq.~\er{13.34}, are now defined as
+\begin{equation}
+R_\mu = \int T_\mu^0 \dd V. \eqn{13.84}
+\end{equation}
+Let us consider a related set $P^\mu$ defined as
+\begin{equation}
+P^\mu = \frac{1}{c} R^\mu. \eqn{13.85}
+\end{equation}
+It follows then, from Eqs. \er{13.72} to \er{13.76} and the interpretation given above for $T_{i0}$, that $P^i$ represents the components of the total linear momentum of the field,
+% Source PDF 589
+\origpage{580}%
+and $P^0$ is $E/c$, where $E$ is the total energy in the field. This suggests that we can interpret $P^\mu$ as the 4-momentum of the field. However, we still have to show that $R^\mu$ and $P^\mu$ transform like 4-vectors under a Lorentz transformation. To prove this property, we shall examine what is meant by an integration over three-space in a covariant formulation and indeed how the integration limits are to be treated in general.
+
+The first instance where the covariance of the limits of integration may be questioned is in Hamilton's principle. In Eq.~\er{13.20}, the integral appears manifestly covariant, but the limits of integration derived from Eq.~\er{13.12} are not. The spatial integration is over some fixed volume in three-space followed by an integration over time between $t_1$ and $t_2$. But an integration over $V$ for fixed $t$ is not a covariant concept, for simultaneity ("constant time") is not preserved under Lorentz transformation. A suitable covariant description is to say the integration is conducted over a hypersurface of three dimensions that is \emph{spacelike}. By a spacelike surface, we mean one in which all 4-vectors lying in it are spacelike. The vectors normal to such a surface are timelike. Now, any vector connecting two points on a surface of constant time is certainly spacelike, for its $x^0$-component vanishes. Hence, a surface at constant time is a particular example of a spacelike surface. But such a surface retains its character in all Lorentz frames, because the spacelike or timelike quality of a vector is not affected by the Lorentz transformation. In a similar fashion, what is in one frame an integration over $t$ at a fixed point can be described covariantly as an integration over a timelike surface. With a system of one dimension (in physical space), the integration in Hamilton's principle as given in Eq.~\er{13.12} is over the rectangle shown in Fig.~\fr{13.4}. A Lorentz transformation is a rotation in Minkowski space, and the sides of the rectangle will not be parallel to the axes in the transformed space. But we can describe the integration in all Lorentz frames as being over a region in 4-space contained between two spacelike hypersurfaces and bounded by intersecting timelike surfaces.
+
+\bookfig{13.4}{Regions of integration in Hamilton's principle for a system extending in only one space dimension.}
+% Source PDF 590
+\origpage{581}%
+The appropriate covariant description of integral quantities such as $P^\mu$ is then given as
+\begin{equation}
+P^\mu = \frac{1}{c} \int_S T^{\mu}_{\nu} \dd S^\nu, \eqn{13.86}
+\end{equation}
+where the integration is over a region on a spacelike hypersurface for which the 1-form elements of surface, in the direction of the surface normal, are $\dd S^\nu$ (a gradient). As $T^{\mu\nu}$ is a 4-tensor of the second rank, it is obvious that $P^\mu$ so defined is a 4-vector. But now we can show that the components of $P^\mu$ given by \er{13.86} reduce to a volume integral in ordinary three-space, \emph{providing} it is divergenceless, that is, satisfies Eq.~\er{13.29}. Imagine a region in 4-space defined by three surfaces: $S_1$ and $S_2$ that are spacelike, and $S_3$ that is timelike (cf.~Fig.~\fr{13.5}). By a four-dimensional divergence theorem, a volume integral of a divergence can be replaced by a surface integral:
+\begin{equation}
+\int_{V_4} \frac{\dd T^{\mu\nu}}{\dd x^\nu} (\dd x^4) = \int_{S_1+S_2+S_3} T^{\mu\nu} dS_\nu, \eqn{13.87}
+\end{equation}
+where $\dd x^4$ is the invariant 4-volume, $\sqrt{|g|} c \dd t \dd x \dd y \dd z$. The integration over $S_3$ corresponds to an integration over $t$ at constant $\vect{r}$. By allowing the volume to expand sufficiently, the integral over this surface will involve $\vect{r}$ outside the system, where all field quantities vanish. Because of the assumed divergenceless property of $T^{\mu\nu}$, the integral on the left-hand side also vanishes. Therefore, if the normals to the spacelike surfaces are taken in the same sense,
+\begin{equation}
+\int_{S_1} T^{\mu\nu} dS_\nu = \int_{S_2} T^{\mu\nu} dS_\nu. \eqn{13.88}
+\end{equation}
+If $S_1$ is any arbitrary spacelike surface, and $S_2$ is a particular surface for which $x^0$, or $t$, is constant, then by Eq.~\er{13.88},
+\begin{equation}
+\int_{S_1} T^{\mu\nu} dS_\nu = \int T^{\mu 0} \dd V. \eqn{13.89}
+\end{equation}
+\bookfig{13.5}{Schematic integration volume in 4-space}
+% Source PDF 591
+\origpage{582}%
+The 4-vector transformation property of the left-hand side is obvious; hence, the right-hand side, i.e., $R^\mu$ according to Eq.~\er{13.84}, also transforms as a 4-vector. Further, if \emph{both} $S_1$ and $S_2$ are surfaces at constant $t$, say $t_1$ and $t_2$, respectively, then Eq.~\er{13.88} is equivalent to
+\begin{equation}
+R^\mu(t_1) = R^\mu(t_2), \eqn{13.90}
+\end{equation}
+which is thus the covariant way proving that $R^\mu$ is conserved in time.
+
+With some care, therefore, the conserved integral quantities can still be used within the framework of a relativistic theory of classical fields. We shall not always carry through the detailed correspondence but will let it suffice in most instances that the volume integration refers to a particular Lorentz frame in which the spacelike hypersurface is a region in three-space at constant $t$. For the angular momentum density, note that the covariant analog of $\mathcal{M}^{ij}$, Eq.~\er{13.44}, is a 4-tensor of third rank:
+\begin{equation}
+\mathcal{M}^{\mu\nu\lambda} = \frac{1}{c}(x^\mu T^{\nu\lambda} - x^\nu T^{\mu\lambda}), \eqn{13.91}
+\end{equation}
+which is antisymmetric in $\mu$ and $\nu$. The corresponding global or integral quantity is
+\begin{equation}
+M^{\mu\nu} = \int \mathcal{M}^{\mu\nu\lambda} dS_\lambda, \eqn{13.92}
+\end{equation}
+where the integration is over a spacelike hypersurface. If the Lorentz frame is chosen such that the surface is one at constant $t$, then
+\begin{equation}
+M^{\mu\nu} \rightarrow \int \mathcal{M}^{\mu\nu 0} \dd V, \eqn{13.93}
+\end{equation}
+which corresponds to the previous definition. The rest of the argument on the conservation of $M^{ij}$ for symmetrical stress-energy tensors then can be carried out as before by considering this particular Lorentz frame. All of this follows from Chapter~\chr{7}.
+
+As constructed in the previous section, the Hamiltonian formulation sharply distinguishes between the time coordinate and the space coordinates. This is not to say that it is necessarily nonrelativistic, merely that the formulation is not manifestly covariant. We must imagine the Hamiltonian framework as constructed in terms of the time as seen by each particular observer. Providing the field quantities and derived functions have suitable transformation properties, this construction for each Lorentz frame is not in violation of special relativity.
+
+One further point needs to be made here. By allowing $\eta_\rho$ to stand for a set of covariant field quantities, we allow for the possibility that the system consists of two or more fields that interact with each other. The complete Lagrangian density may consist of a sum of Lagrangian densities representing the free fields plus terms that describe the interactions between the fields. It will be remembered that
+% Source PDF 592
+\origpage{583}%
+one of the difficulties of relativistic point mechanics was the problem of considering interactions between particles that necessarily implied action-at-a-distance. However, interactions between fields can be at a point and, therefore, consistent with special relativity. We can often go further and treat the interaction between a field and a particle at a given point in spacetime. There is thus the possibility of considering relativistically a system consisting of a continuous field, a discrete particle, and the interaction between them. How this can be done in a specific case will be shown in the next section, which provides illustrations of relativistic field theories.
+
+\sect{Examples of Relativistic Field Theories}{EXAMPLES OF RELATIVISTIC FIELD THEORIES}
+
+We shall consider three examples, of increasing complexity.
+
+A. \emph{Complex scalar field.} Any complex field will be described by two independent parts, which can be expressed either as the real and imaginary part of the field or as the complex field itself and its complex conjugate. We shall follow the latter alternative. Accordingly, the Lagrangian density and associated functions will here be given in terms of two independent field variables, $\phi$ and $\phi^*$, each of which are 4-scalars.* For this particular example, we choose the Lagrangian density
+\begin{equation}
+\mathcal{L} = c^2 \phi_{,\lambda} \phi^{*,\lambda} - \mu_0^2 c^2 \phi \phi^* \eqn{13.94}
+\end{equation}
+where $\mu_0$ is a constant and $\phi_{,\lambda} = \frac{\partial \phi}{\partial x^\lambda}$, $\phi^{,\lambda} = g^{\lambda\nu} \frac{\partial \phi}{\partial x^\nu}$ as given in Eq.~\er{13.17}. Notice, that as required, $\mathcal{L}$ is a world scalar. Expressed in terms of space and time variables, $\mathcal{L}$ is written as (where $\dot{\phi} = \partial \phi / \partial t$)
+\begin{equation}
+\mathcal{L} = \dot{\phi} \dot{\phi}^* - c^2 \nabla \phi \cdot \nabla \phi^* - \mu_0^2 c^2 \phi \phi^*. \eqn{13.95}
+\end{equation}
+To obtain the field equation for which $\eta_\rho = \phi^*$, note that
+\begin{equation}
+\frac{\partial \mathcal{L}}{\partial \phi^*_{,\nu}} = c^2 \phi^{,\nu}, \quad \frac{\partial \mathcal{L}}{\partial \phi^*} = -\mu_0^2 c^2 \phi. \eqn{13.96}
+\end{equation}
+Hence, the Lagrange-Euler field equation is
+\begin{equation}
+\phi_{,\nu} v + \mu_0^2 \phi = 0, \eqn{13.97}
+\end{equation}
+or, in equivalent form,
+\begin{equation}
+\sum_v \frac{\dd ^2 \phi}{(\dd x^\nu)^2} + \mu_0^2 \phi = 0 \eqn{13.98}
+\end{equation}
+\fn{As shall be seen in the next section, complex fields lead naturally to an associated charge and current density, and this is the main reason for their introduction in physical theories.}
+% Source PDF 593
+\origpage{584}%
+and
+\begin{equation}
+-\nabla^2 \phi + \frac{1}{c^2} \frac{\dd ^2 \phi}{\dd t^2} + \mu_0^2 \phi = 0. \eqn{13.97'}
+\end{equation}
+In terms of the D'Alembertian (cf.~Section~\sr{7.5}), the field equation can also be written covariantly as
+\begin{equation}
+(\square^2 + \mu_0^2)\phi = (\nabla^2 + \mu_0^2)\phi = 0. \eqn{13.99}
+\end{equation}
+Similarly, from the symmetry of $\mathcal{L}$, the field equation obtained when $\eta_\rho = \phi^*$ is
+\begin{equation}
+(\square^2 + \mu_0^2)\phi^* = (\nabla^2 + \mu_0^2)\phi^* = 0. \eqn{13.100}
+\end{equation}
+This basic field equation satisfied by both $\phi$ and $\phi^*$ is known as the Klein--Gordon equation and, as given here, represents the relativistic analog of the Schrödinger equation for a charged zero-spin particle of rest mass energy $\mu_0$.
+
+The stress-energy tensor defined by Eq.~\er{13.30} has components
+\begin{equation}
+T_{\mu\nu} = c^2 \phi,_\mu \phi^*,_\nu + c^2 \phi^*,_\mu \phi_\nu + c^2 (\phi,_\lambda \phi^*,^\lambda + \mu_0^2 \phi \phi^*)_{g_{\mu\nu}} \eqn{13.101}
+\end{equation}
+and is clearly symmetrical. As the Lagrangian density describes a free field, without interactions with the outside world, $\mathcal{L}$ does not contain $x$ explicitly and the conservation theorem \er{13.29} holds for $T_{\mu\nu}$, as can be verified directly. To introduce the Hamiltonian formulation, we must distinguish between the time and space coordinates in some particular Lorentz frame. The conjugate momenta, according to Eq.~\er{13.54}, are then (cf.~Eq.~\er{13.95})
+\begin{equation}
+\pi = \frac{\partial \mathcal{L}}{\partial \dot{\phi}} = \dot{\phi}^*, \quad \pi^* = \frac{\partial \mathcal{L}}{\partial \dot{\phi}^*} = \dot{\phi}. \eqn{13.102}
+\end{equation}
+It follows that the Hamiltonian density (which has the same magnitude as $T_{00}$) takes the form
+\begin{equation}
+\begin{aligned} \mathcal{H} &\equiv \pi \dot{\phi} + \pi^* \dot{\phi}^* - \mathcal{L}, \\ &= \pi \pi^* + c^2 \nabla \phi \cdot \nabla \phi^* + \mu_0^2 c^2 \phi \phi^*. \end{aligned} \eqn{13.103}
+\end{equation}
+For the moment, all that we shall do here is illustrate the transformation to the momentum representation. The expansions \er{13.67} and \er{13.70} can be introduced into the Hamiltonian density. Since the field is not real, we do \emph{not} have that $q_k^* = q_{-k}$. In effect, $q_k$ and $q_k^*$ now stand for two independent sets of discrete coordinates, one representing $\phi$ and the other $\phi^*$. The total Hamiltonian is a sum of volume integrals over the three terms in Eq.~\er{13.103}. As a typical example, let us consider
+\begin{equation}
+\mu_0^2 \int \phi \phi^* \dd V = \frac{\mu_0^2}{V} \sum_{k,k'} \int q_k q_{k'}^* e^{i(\vect{k}-\vect{k}') \cdot \vect{r}} \dd V, \eqn{13.104}
+\end{equation}
+% Source PDF 594
+\origpage{585}%
+which by Eq.~\er{13.68} reduces to
+\begin{equation*}
+\mu_0^2 q_k q_k^*.
+\end{equation*}
+The only other term requiring any special note at all is that involving the divergences, which introduce a factor $(i\vect{k}) \cdot (-i\vect{k}')$ in the integrand. The final form for $H$ can be written as
+\begin{equation}
+H = p_k p_k^* + \omega_k^2 q_k q_k^*, \eqn{13.105}
+\end{equation}
+where $\omega_k$ is related to $k$ through the dispersion relation
+\begin{equation}
+\omega_k^2 = c^2(k^2 + \mu_0^2). \eqn{13.106}
+\end{equation}
+Each term of the summation in Eq.~\er{13.105} is in the form of a harmonic oscillator of unit mass with frequency $\omega_k$. This can be seen explicitly by evaluating Hamilton's equations of motion. In the momentum or plane wave representations, the fields $\phi$ and $\phi^*$ are thus replaced by discrete systems of harmonic oscillators, much in the same manner that the sound field in a solid is looked on as a collection of "phonons." The discrete spectrum of "vibrations" of our scalar charged field is given by Eq.~\er{13.106}. Quantization of the field (that is, the so-called second quantization) is done most simply via the momentum representation. In effect, the motion of each harmonic oscillator is quantized as would be done for an actual harmonic oscillator. But this subject certainly lies outside our province.
+
+\textbf{B. The Sine-Gordon equation and associated field.} If the scalar field in the previous example were taken as real (that is, $\phi^* = \phi$) and to exist in only one spatial dimension, then the obvious corresponding Lagrangian density along the model of Eq.~\er{13.95} would be
+\begin{equation}
+\mathcal{L} = \frac{c^2}{2} \left[ \frac{\dot{\phi}^2}{c^2} - \left( \frac{\partial \phi}{\partial x} \right)^2 - \mu_0^2 \phi^2 \right]. \eqn{13.107}
+\end{equation}
+(The factor of $\frac{1}{2}$ is introduced for convenience; it clearly does not affect the form of the equations of motion.) The associated field equation (cf.~Eq.~\er{13.16})
+\begin{equation}
+\frac{\partial^2 \phi}{\partial x^2} - \frac{1}{c^2} \frac{\partial^2 \phi}{\partial t^2} = \mu_0^2 \phi, \eqn{13.108}
+\end{equation}
+is the one-dimensional Klein-Gordon equation. Note that it is linear in the field $\phi(x, t)$.
+
+We can look upon the Lagrangian density of Eq.~\er{13.107} as a small-field approximation to a Lagrangian density of the form
+\begin{equation}
+\mathcal{L} = \frac{c^2}{2} \left[ \frac{\dot{\phi}^2}{c^2} - \left( \frac{\partial \phi}{\partial x} \right)^2 \right] - \mu_0^2 c^2 (1 - \cos \phi), \eqn{13.109}
+\end{equation}
+% Source PDF 595
+\origpage{586}%
+which has the corresponding field equation
+\begin{equation}
+\frac{\partial^2 \phi}{\partial x^2} - \frac{1}{c^2} \frac{\partial^2 \phi}{\partial t^2} = \mu_0^2 \sin \phi. \eqn{13.110}
+\end{equation}
+Inevitably, if perhaps frivolously, Eq.~\er{13.110} has come to be known as the sine-Gordon equation. If the Klein--Gordon equation, Eq.~\er{13.99}, is reminiscent of the harmonic oscillator, then the ``potential'' term in the Lagrangian equation \er{13.109} recalls the potential term of the linear pendulum. Indeed, Eq.~\er{13.110} has also been called, perhaps more appropriately, the pendulum equation.
+
+In this one-dimensional world, the stress-energy tensor has only four components. As $x$ and $t$ again do not appear explicitly in $\mathcal{L}$, the elements of the tensor satisfy conservation equations, which are here two in number. Details will be left to the exercises, but of particular interest is the energy density $T_{00}$:
+\begin{equation}
+T_{00} = \frac{1}{2} \left[ \dot{\phi}^2 + c^2 \left( \frac{\partial \phi}{\partial x} \right)^2 \right] + \mu_0^2 c^2 (1 - \cos \phi), \eqn{13.111}
+\end{equation}
+which is of course the same in magnitude as the Hamiltonian density
+\begin{equation}
+\mathcal{H} = \frac{1}{2} \left[ \pi^2 + c^2 \left( \frac{\partial \phi}{\partial x} \right)^2 \right] + \mu_0^2 c^2 (1 - \cos \phi), \eqn{13.112}
+\end{equation}
+where the conjugate momentum is
+\begin{equation}
+\pi(x, t) = \dot{\phi}. \eqn{13.113}
+\end{equation}
+The momentum representation for the Klein--Gordon field as the sum over harmonic oscillators means that in the one-dimensional case the field can be built up as a superposition of plane waves of the form
+\begin{equation}
+q_k(t) e^{ikr} = A_0(k) e^{i(kr - \omega_k t)}, \eqn{13.114}
+\end{equation}
+where $k$ and $\omega_k$ are related by the \emph{dispersion relation}, Eq.~\er{13.106}. For the field obeying the sine-Gordon equation, it is much more difficult to apply a momentum representation, because of the presence of the $\cos \phi$ term in $\mathcal{H}$. But we can still solve the sine-Gordon equation by something resembling a traveling wave. A solution for $\phi$ in Eq.~\er{13.110} that has the form of a disturbance traveling with a speed $v$, but otherwise keeping its shape, must be a function only of $\tau = t - x/v$. In that case, Eq.~\er{13.110} reduces to
+\begin{equation}
+\frac{\dd ^2 \phi}{\dd \tau^2} - A \sin \phi = 0, \eqn{13.115}
+\end{equation}
+where
+\begin{equation}
+A = \frac{\mu_0^2 c^2 v^2}{c^2 - v^2}. \eqn{13.116}
+\end{equation}
+% Source PDF 596
+\origpage{587}%
+In terms of the variable $\tau$, the equation of motion is indeed that for a simple pendulum of finite amplitude. For very small amplitude, we know that $\phi$ is a simple harmonic motion in $\tau$ with $\omega$ given by Eq.~\er{13.106} for a wave number $k = \omega/v$, independent of the amplitude. With finite amplitude, we also know from our study of the pendulum, that while $\phi$ will still be periodic, the frequency $\omega$ will also depend upon the amplitude. That is to say, the dispersion relation will be amplitude dependent. This is a characteristic of course of nonlinear equations, of which the sine--Gordon equation is one example. The Klein--Gordon equation is linear, but the dispersion equation, Eq.~\er{13.106}, is said to be nonlinear; that is, $\omega_k$ is not a linear function of $k$. It becomes linear only when $\mu_0 \rightarrow 0$, reducing the Klein--Gordon equation the usual linear wave equation.
+
+We can thus describe the sine--Gordon equation as being nonlinear, with a nonlinear amplitude-dependent dispersion relation. Further examination reveals that it can have solutions with properties shared by only a few other nonlinear equations. These solutions are traveling wave disturbances that can interact with each other---pass through each other---and emerge with unchanged shape except perhaps for a phase shift. Such solutions are also found, for example, for the nonlinear Korteweg--deVries equation,
+\begin{equation}
+\frac{\partial \phi}{\partial t} + \alpha \phi \frac{\partial \phi}{\partial x} + \nu \frac{\partial^3 \phi}{\partial x^3} = 0, \eqn{13.117}
+\end{equation}
+where $\alpha$ and $\nu$ are constants. These solitary waves that preserve their shape even through interactions have been termed ``solitons'' and have found many applications throughout physics, from elementary particles through solid-state physics. The pendulum sine--Gordon equation, for example, has been used to describe families of elementary particles, and it also shows up in connection with the theory of the Josephson junction.
+
+\textbf{C. The Electromagnetic Field.*} The formalism and field equations for the electromagnetic field were developed in Section~\sr{7.5}. It remains to express these ideas in terms of the Lagrangian formalism. If the components $A^\mu$ of the electromagnetic potential are treated as the field quantities, then a suitable Lagrangian density for the electromagnetic field is
+\begin{equation}
+\mathcal{L} = -\frac{F_{\lambda\rho} F^{\lambda\rho}}{4} + j_\lambda A^\lambda. \eqn{13.118}
+\end{equation}
+To obtain the Euler--Lagrange equations, we note that
+\begin{equation*}
+\frac{\partial \mathcal{L}}{\partial A^\mu} = j_\mu; \quad \frac{\partial \mathcal{L}}{\partial A_{\mu,\nu}} = -\frac{F_{\lambda\rho}}{2} \frac{\partial F^{\lambda\rho}}{\partial A_{\mu,\nu}}
+\end{equation*}
+\fn{Part of the difficulty in handling the electromagnetic field arises from the fact that the components $A^\mu$ are not entirely independent; to be unique, they must be connected through some gauge condition, such as Eq.~\er{7.66}. However, it will be sufficient for our present purposes if we treat the gauge condition as a ``weak'' constraint.}
+% Source PDF 597
+\origpage{588}%
+Now, from the defining equations \er{7.71}, the derivative of $F_{\lambda\rho}$ vanishes except when $\lambda = \mu$, $\rho = \nu$ and $\lambda = \nu$, $\rho = \mu$. Hence,
+\begin{equation}
+\frac{\partial \mathcal{L}}{\partial A_{\mu,\nu}} = \frac{F_{\mu\nu}}{2} - \frac{F_{\nu\mu}}{2} = F_{\mu\nu}, \eqn{13.119}
+\end{equation}
+and the Euler--Lagrange equations are
+\begin{equation}
+\frac{\dd F^{\mu\nu}}{\dd x^\nu} - \sqrt{\frac{\mu_0}{\epsilon_0}} j^\mu = 0. \eqn{13.120}
+\end{equation}
+Finally, it has already been noted that $\mathcal{L}$ for an electromagnetic field consists of a free-field Lagrangian density plus a term describing the interaction of a continuous charge and current density with the field. It is tempting to see how far we can go toward introducing field--particle interactions, by localizing the charge to a point. This is most easily done by considering the physical situation in some particular Lorentz frame, that is, as seen by a particular observer. Manifest covariance is thereby abandoned, but the result still conforms to special relativity, as it derives from a clearly relativistic theory. The current density is a measure of the motion of the charges, and in any given system $\vect{j}$ is defined in terms of the charge density $\rho$ by the relation
+\begin{equation*}
+\vect{j}(\vect{r}, t) = \rho(\vect{r}, t)\vect{v}(\vect{r}, t).
+\end{equation*}
+Here $\vect{v}$ is the velocity ``field'' of the continuous charge distribution. The localization can be carried out through the use of the well-known Dirac $\delta$-function. In three-dimensional form, the $\delta$-function has the property that if $f(\vect{r})$ is any function of space, then
+\begin{equation}
+\int \dd V f(\vect{r})\delta(\vect{r} - \vect{s}(t)) = f(\vect{s}), \eqn{13.121}
+\end{equation}
+where $\vect{s}(t)$ is the spatial position, say, of a particle at time $t$ (so long as $\vect{s}$ is inside the volume of integration). Thus, the spatial charge and current density corresponding to a particle of charge $q$ at point $\vect{s}$ is
+\begin{equation}
+\rho = q\delta(\vect{r} - \vect{s}) \eqn{13.122}
+\end{equation}
+and
+\begin{equation}
+\vect{j} = q\delta(\vect{r} - \vect{s})\vect{v}(\vect{r}). \eqn{13.123}
+\end{equation}
+If we write $\mathcal{L}$ of Eq.~\er{13.118} as the sum of a free-field term $\mathcal{L}_0$ and an interaction term, the Lagrangian as seen in the given Lorentz frame is
+\begin{equation}
+L = \int \dd V \mathcal{L}_0 - \int \dd V \rho \phi + \int \dd V \vect{A} \cdot \vect{j} = \int \dd V \mathcal{L}_0 - q\phi + q\vect{A} \cdot \vect{v}. \eqn{13.124}
+\end{equation}
+% Source PDF 598
+\origpage{589}%
+The interaction terms in Eq.~\er{13.124} are exactly the same as those in Eq.~\er{7.141} for the Lagrangian of a single particle in an electromagnetic field. This suggests that a single Lagrangian can be formed for the complete system of particle and field that, analogous to Eq.~\er{7.141}, would look like
+\begin{equation}
+L = -mc^2 \sqrt{1 - \beta^2} - q\phi + q\vect{v} \cdot \vect{A} + \int \dd V \mathcal{L}_0. \eqn{13.125}
+\end{equation}
+Considered as a function of the field tensor or potentials, this Lagrangian implies the field equations; considered as a function of the particle coordinates, $L$ leads to the particle equations of motion. The mechanical descriptions of the continuous field and the discrete particle have in effect been put under one wing, expressed in a common formalism!
+
+An important branch of modern physics is concerned with the construction of fields to represent various types of elementary particles. Of course, all such theories are quantum-mechanical, but many features of quantum field theories will have concomitant or nearly corresponding classical analogs. There is little a priori physical guidance in the construction of possible Lagrangian densities and interaction terms for the various particles. Some constraint on the form of these functions comes from covariance limitations. For example, the terms in $\mathcal{L}$ must be combinations of field and other quantities in such a manner as to produce a 4-scalar. Usually, $\mathcal{L}$ is also restricted to the field quantities or their first derivatives, although Lagrangian densities with higher derivatives have also been explored. Additional requirements on the form of the terms are also provided, or suggested, by conservation and invariance properties, implicit in the Lagrangians. These properties go beyond the conservation conditions contained in the stress-energy tensor and are usually to be found by the application of a powerful procedure known as Noether's theorem, which forms the subject of the next and last section.
+
+\sect{Noether'S Theorem}{NOETHER'S THEOREM}
+
+A recurring theme throughout this text has been that symmetry properties of the Lagrangian (or Hamiltonian) imply the existence of conserved quantities. Thus, if the Lagrangian does not contain explicitly a particular coordinate of displacement, then the corresponding canonical momentum is conserved. The absence of explicit dependence on the coordinate means the Lagrangian is unaffected by a transformation that alters the value of that coordinate; it is said to be invariant, or symmetric, under the given transformation. Similarly, invariance of the Lagrangian under time displacement implies conservation of energy. The formal description of the connection between invariance or symmetry properties and conserved quantities is contained in Noether's theorem. It is in the 4-space of classical field theory that the theorem attains its most sophisticated and fertile form. For that reason, explicit discussion of the theorem has been reserved for the treatment of fields, although a discrete-system version can also be derived.
+% Source PDF 599
+\origpage{590}%
+Symmetry under coordinate transformation refers to the effects of an infinitesimal transformation of the form
+\begin{equation}
+x^\mu \rightarrow x'^\mu = x^\mu + \delta x^\mu, \eqn{13.126}
+\end{equation}
+where the infinitesimal change $\delta x^\mu$ may be a function of all the other $x^\nu$. Noether's theorem also considers the effect of a transformation in the field quantities themselves, which may be described by
+\begin{equation}
+\eta_\rho(x^\mu) \rightarrow \eta'_\rho(x'^\mu) = \eta_\rho(x^\mu) + \delta \eta_\rho(x^\mu). \eqn{13.127}
+\end{equation}
+Here $\delta \eta_\rho(x^\mu)$ measures the effect of both the changes in $x^\mu$ and in $\eta_\rho$ and may be a function of all the other field quantities $\eta_\lambda$. Note that the change in one of the field variables at a particular point in $x^\mu$ space is a different quantity $\bar{\delta} \eta_\rho$:
+\begin{equation}
+\eta'_\rho(x^\mu) = \eta_\rho(x^\mu) + \bar{\delta} \eta_\rho(x^\mu). \eqn{13.128}
+\end{equation}
+The description of the transformations in terms of infinitesimal changes from the untransformed quantities indicates we are dealing only with \emph{continuous} transformations. Thus, symmetry under inversion in three dimensions (parity symmetry) is not one of the symmetries for which Noether's theorem can be applied. As a consequence of the transformations of both the coordinates and the field quantities the Lagrangian appears, in general, as a different function of both the field variables and the spacetime coordinates:
+\begin{equation}
+\mathcal{L}(\eta_\rho(x^\mu), \eta_{\rho,\nu}(x^\mu), x^\mu) \rightarrow \mathcal{L}'(\eta'_\mu(x'^\mu), \eta'_{\rho,\nu}(x'^\mu), x'^\mu). \eqn{13.129}
+\end{equation}
+The version of Noether's theorem that we shall present here is not the most general form possible, but is such as to facilitate the derivation without significantly restricting the scope of the theorem or the usefulness of the conclusions. Three conditions will be assumed to hold. The first two are
+\begin{enumerate}
+\item The 4-space is flat; that is, either it is Euclidean, or in the form of Eq.~\er{7.171}, $R^\alpha_{\beta\gamma\sigma} = 0$.
+
+\item The Lagrangian density displays the same functional form in terms of the transformed quantities as it does of the original quantities, that is,
+\end{enumerate}
+\begin{equation}
+\mathcal{L}'(\eta'_\rho(x'^\mu), \eta'_{\rho,\nu}(x'^\mu), x'^\mu) = \mathcal{L}(\eta'_\rho(x'^\mu), \eta'_{\rho,\nu}(x'^\mu), x'^\mu). \eqn{13.130}
+\end{equation}
+This type of condition has not previously entered our discussions of conserved quantities, mainly because it has been automatically satisfied under the transformations considered. When cyclic coordinates are transformed by displacement, the functional dependence of the Lagrangian on the variables is unaltered by the implied shift in origin. But in our present extended types of transformation, it becomes a symmetry property that needs study. Thus, the \emph{free-field} version of the Lagrangian density for the electromagnetic field,
+% Source PDF 600
+\origpage{591}%
+Eq.~\er{13.118}, retains its functional form when $A^\mu$ is subject to a gauge transformation, while other forms may not. Note also that Eq.~\er{13.130} ensures that the equations of motion have the same form whether expressed in terms of the old or the new variables (form invariance). The condition of form-invariance is not the most general circumstance under which this is true; the original and transformed Lagrangian densities may also differ by a 4-divergence without modifying the equations of motion. Indeed, it is possible to carry out the derivation of Noether's theorem with such an extended version of form-invariance because the volume integral of the 4-divergence term vanishes. But for simplicity we shall restrict ourselves to Eq.~\er{13.130}. The third condition is
+
+3. The magnitude of the action integral is invariant under the transformation, that is to say, (cf.~Hamilton's principle Eq.~\er{2.1})
+\begin{equation}
+\begin{aligned} I' &= \int_{\Omega'} (\dd x'^4) \mathcal{L}'(\eta'_\rho(x'^\mu), \eta'_{\rho,v}(x'^\mu), x'^\mu) \\ &= \int_{\Omega} (\dd x^4) \mathcal{L}(\eta_\rho(x^\mu), \eta_{\rho,v}(x^\mu), x^\mu), \end{aligned} \eqn{13.131}
+\end{equation}
+where $\dd x^4$ is the invariant volume element is equal to $\sqrt{|g|} \dd x^0 \dd x^1 \dd x^2 \dd x^3$ and $\sqrt{|g|} = \sqrt{|\det(g)|}$ is the square root absolute value of the determinant of $g$.
+
+Again, Eq.~\er{13.131} represents an extension of, and includes, our previous symmetry properties such as cyclic coordinates. The Lagrangian does not change numerically under translation of a cyclic coordinate, nor does the value of the action integral. Equation \er{13.131} will be called the condition of \emph{scale-invariance}. Our second and third conditions thus represent generalizations of the symmetry or invariance conditions that led to the existence of conserved quantities for discrete systems.
+
+Combining Eqs. \er{13.130} and \er{13.131} gives the requirement
+\begin{equation}
+\int_{\Omega'} \mathcal{L}(\eta'_\rho(x'^\mu), \eta'_{\rho,v}(x'^\mu), x'^\mu) \dd x'^4 - \int_{\Omega} \mathcal{L}(\eta_\rho(x^\mu), \eta_{\rho,v}(x^\mu), x^\mu) \dd x^4 = 0. \eqn{13.132}
+\end{equation}
+In the first integral, $x'^\mu$ now represents merely a dummy variable of integration and can therefore be relabeled $x^\mu$. But of course there remains a change in the domain of integration, so the condition becomes
+\begin{equation}
+\int_{\Omega'} \mathcal{L}(\eta'_\rho(x^\mu), \eta'_{\rho,v}(x^\mu), x^\mu) \dd x^4 - \int_{\Omega} \mathcal{L}(\eta_\rho(x^\mu), \eta_{\rho,v}(x^\mu), x^\mu) \dd x^4 = 0. \eqn{13.133}
+\end{equation}
+The sequence of transformations of space and of integration region is illustrated in Fig.~\fr{13.6} for a space of two dimensions. Equation \er{13.133} says that if in the action integral over $(x^\mu)$ space we replace the original field variables by the
+% Source PDF 601
+\origpage{592}%
+\bookfig{13.6}{Schematic illustration of the transformation of the invariant action integral.}
+
+transformed quantities, and transform the region of integration, then the action integral remains unaltered.
+
+Under the infinitesimal transformations of Eqs. \er{13.126} and \er{13.127}, the first-order difference between the integrals in Eq.~\er{13.133} thus consists of two parts, one being an integral over $\Omega$ and the other an integral over the difference volume $\Omega' - \Omega$. An example in one-dimension will show how the terms are to be formed. Consider the difference of two integrals:
+\begin{equation}
+\begin{aligned}
+ \int_{a+\delta a}^{b+\delta b} (f(x) + \delta f(x)) \dd x - \int_a^b f(x) \dd x &= \int_a^b \delta f(x) \dd x \\
+ &+ \int_b^{b+\delta b} (f(x) + \delta f(x)) \dd x \\
+ &- \int_a^{a+\delta a} (f(x) + \delta f(x)) \dd x.
+ \end{aligned}
+ \eqn{13.134}
+\end{equation}
+To first order in small quantities, the last two terms on the right can be written as
+\begin{equation*}
+\int_b^{b+\delta b} f(x) \dd x - \int_a^{a+\delta a} f(x) \dd x = \delta b f(b) - \delta a f(a).
+\end{equation*}
+To this approximation, Eq.~\er{13.134} becomes
+\begin{equation}
+\int_{a+\delta a}^{b+\delta b} (f(x) + \delta f(x)) \dd x - \int_a^b f(x) \dd x = \int_a^b \delta f(x) \dd x + f(x) \delta x \Big|_a^b,
+ \eqn{13.135}
+\end{equation}
+or
+\begin{equation}
+= \int_a^b \left[ \delta f(x) + \frac{\dd}{\dd x} (\delta x f(x)) \right] \dd x.
+ \eqn{13.136}
+\end{equation}
+The multidimensional analog of Eq.~\er{13.135} then says that the invariance condition of Eq.~\er{13.133} takes the form
+% Source PDF 602
+\origpage{593}%
+\begin{equation}
+\begin{gathered} \int_{\Omega'} \mathcal{L}(\eta', x'^\mu) \dd x'^4 - \int_{\Omega} \mathcal{L}(\eta, x^\mu) \dd x^4 = \int_{\Omega} [\mathcal{L}(\eta', x^\mu) - \mathcal{L}(\eta, x^\mu)] \dd x^4 \\ + \int_S \mathcal{L}(\eta) \delta x^\mu dS_\mu = 0. \eqn{13.137} \end{gathered}
+\end{equation}
+Here, $\mathcal{L}(\eta, x^\mu)$ is shorthand for the full functional dependence, $S$ is the three-dimensional surface of the region $\Omega$ (corresponding to the end points $a$ and $b$ in the one-dimensional case), and $\delta x^\mu$ is in effect the difference vector between points on $S$ and corresponding points on the transformed surface $S'$ (cf.~Fig.~\fr{13.7}). Corresponding to Eq.~\er{13.136}, the last integral can be transformed by the four-dimensional divergence theorem, so for the invariance condition we have
+\begin{equation}
+0 = \int_{\Omega} \dd x^4 \left\{ [\mathcal{L}(\eta', x^\mu) - \mathcal{L}(\eta, x^\mu)] + \frac{\dd}{\dd x} (\mathcal{L}(\eta, x) \delta x^\nu) \right\}. \eqn{13.138}
+\end{equation}
+Now, by Eq.~\er{13.128}, the difference term in the square brackets can be written to first order as
+\begin{equation}
+\mathcal{L}(\eta'_\rho(x^\mu), \eta'_{\rho,\nu}(x^\mu), x^\mu) - \mathcal{L}(\eta(x^\mu), \eta_{\rho,\nu}(x^\mu), x^\mu) = \frac{\partial \mathcal{L}}{\partial \eta_\rho} \left| \bar{\delta} \eta_\rho + \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \right| \bar{\delta} \eta_{\rho,\nu}. \eqn{13.139}
+\end{equation}
+The important property of the $\bar{\delta}$ change is that it is a change of $\eta$ at a fixed point in $x^\mu$ space (unlike the $\delta$ variation, Eq.~\er{13.127}). Hence, it commutes with the spatial differentiation operator; that is, the order of the quantities
+\begin{equation*}
+\bar{\delta} \quad \text{and} \quad \frac{\dd}{\dd x^\nu}
+\end{equation*}
+can be interchanged. Symbolically,
+\begin{equation}
+\mathcal{L}(\eta', x^\mu) - \mathcal{L}(\eta, x^\mu) = \frac{\partial \mathcal{L}}{\partial \eta_\rho} \bar{\delta} \eta_\rho + \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \frac{\dd \bar{\delta} \eta_\rho}{\dd x^\mu}, \eqn{13.140}
+\end{equation}
+\bookfig{13.7}{The integration regions in two dimensions involved in the transformation of the action integral.}
+% Source PDF 603
+\origpage{594}%
+or, using the Lagrange field equations,
+\begin{equation}
+\mathcal{L}(\eta', x^\mu) - \mathcal{L}(\eta, x^\mu) = \frac{\dd}{\dd x^\nu} \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \bar{\delta} \eta_\rho \right). \eqn{13.141}
+\end{equation}
+Hence, the invariance condition, Eq.~\er{13.138}, appears as
+\begin{equation}
+\int (\dd x^\mu) \frac{\dd}{\dd x^\nu} \left\{ \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \bar{\delta} \eta_\rho + \mathcal{L} \delta x^\nu \right\} = 0, \eqn{13.142}
+\end{equation}
+which is a conserved current equation (cf. arguments on pg. 571).
+
+It is helpful however to develop the condition further by specifying the form of the infinitesimal transformation in terms of $R$ infinitesimal parameters $\epsilon_r$, $r = 1, 2, \dots$, $R$, such that the change in $x^\nu$ and $\eta_\rho$ is linear in the $\epsilon_r$:
+\begin{equation}
+\delta x^\nu = \epsilon_r X_r^\nu, \quad \delta \eta_\rho = \epsilon_r \Psi_{r\rho}. \eqn{13.143}
+\end{equation}
+The functions $X_r^\nu$ and $\Psi_{r\rho}$ may depend upon the other coordinates and field variables, respectively. If the transformation symmetry relates to the coordinates only, and corresponds to a displacement of a single coordinate $x^\nu$, then these functions are simply
+\begin{equation}
+X_r^\nu = \delta_r^\nu, \quad \Psi_{r\rho} = 0. \eqn{13.144}
+\end{equation}
+Thus, the transformations contained in the form of Eq.~\er{13.143} constitute a far more extensive test for symmetries than we have used thus far. From Eqs. \er{13.127} and \er{13.128}, it follows that to first order $\delta \eta$ and $\bar{\delta} \eta$ are related by
+\begin{equation}
+\delta \eta_\rho = \bar{\delta} \eta_\rho + \frac{\partial \eta_\rho}{\delta x^\sigma} \delta x^\sigma. \eqn{13.145}
+\end{equation}
+Hence,
+\begin{equation}
+\bar{\delta} \eta_\rho = \epsilon_r (\Psi_{r\rho} - \eta_{\rho,\sigma} X_r^\sigma). \eqn{13.146}
+\end{equation}
+Substituting Eqs. \er{13.143} and \er{13.146} in the invariance condition, Eq.~\er{13.128}, we have
+\begin{equation}
+\int \epsilon_r \frac{\dd}{\dd x^\nu} \left[ \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \eta_{\rho,\sigma} - \mathcal{L} \delta_\sigma^\nu \right) X_r^\sigma - \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \Psi_{r\rho} \right] \dd x^4 = 0. \eqn{13.147}
+\end{equation}
+Since the $\epsilon_r$ parameters are arbitrary, there exist in analogy with Eq.~\er{13.142}, $r$ conserved currents with differential conservation theorems: (integral of divergence = 0)
+\begin{equation}
+\frac{\dd}{\dd x^\nu} \left\{ \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \eta_{\rho,\sigma} - \mathcal{L} \delta_\sigma^\nu \right) X_r^\sigma - \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \Psi_{r\rho} \right\} = 0. \eqn{13.148}
+\end{equation}
+% Source PDF 604
+\origpage{595}%
+\textbf{Equations \er{13.148} form the main conclusion of Noether's theorem, which thus says that if the system (or the Lagrangian density) has symmetry properties such that conditions (2) and (3) above hold for transformations of the type of Eqs. \er{13.143}, then there exist $r$ conserved quantities.}
+
+The conservation of the stress-energy tensor is easily recovered as a special case of Eq.~\er{13.142}. If $\mathcal{L}$ does not contain any of the $x^\mu$, then it, and therefore the action integral, will be invariant under transformations such as Eq.~\er{13.144}, where $\lambda$ takes on all the values $\mu$. Equation \er{13.148} then reduces to
+\begin{equation}
+\frac{\dd}{\dd x^\nu} \left[ \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \eta_{\rho,\sigma} - \mathcal{L} \delta_\sigma^\nu \right) \delta_\mu^\sigma \right] = \frac{\dd}{\dd x^\nu} \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \eta_{\rho,\mu} - \mathcal{L} \delta_\mu^\nu \right), \eqn{13.149}
+\end{equation}
+which is identical with Eqs. \er{13.29} with $T_{\mu\nu}$ given by Eq.~\er{13.30}.
+
+A large number of other symmetries are covered by transformations of the form of Eq.~\er{13.142}. One of the most interesting is a family of transformations of the field variables only, called \emph{gauge transformations of the first kind},* such that
+\begin{equation}
+\delta x = 0, \quad \delta \eta_\rho = \epsilon c_\rho \eta_\rho \quad (\text{no summation on } \rho), \eqn{13.150}
+\end{equation}
+where the $c_\rho$ are constants. If the Lagrangian density, and therefore the action integral, is invariant under this transformation, then there is a conservation equation of the form
+\begin{equation}
+\frac{d\Theta^\nu}{\dd x^\nu} = 0, \eqn{13.151}
+\end{equation}
+where
+\begin{equation}
+\Theta^\nu = c_\rho \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \eta_\rho. \eqn{13.152}
+\end{equation}
+Equation \er{13.151} is in the form of an equation of continuity with $\Theta^\nu$ in the role of a current density $j^\nu$. Hence, invariance under a gauge transformation of the first kind leads to the identification of a conserved current that would be appropriate for an electric charge and current density to be associated with the field.
+
+As an illustration, let us consider the first example of Section~\sr{13.6}, the complex scalar field. A transformation of the type
+\begin{equation}
+\phi' = \phi e^{i\epsilon}, \quad \phi^{*'} = \phi^* e^{-i\epsilon} \eqn{13.153}
+\end{equation}
+corresponds in infinitesimal form to a gauge transformation of the first type, Eq.~\er{13.150}, with
+\begin{equation*}
+c = i, \quad c^* = -i.
+\end{equation*}
+\fn{The familiar gauge transformation of the electromagnetic field, which adds a 4-gradient $\Lambda_{,\mu}$ to $A_\mu$, is part of a gauge transformation of the second kind and is not considered here.}
+% Source PDF 605
+\origpage{596}%
+It is obvious that the Lagrangian density of Eq.~\er{13.94} is invariant under the transformation \er{13.153}. Hence, there is an associated current density for the Klein--Gordon field that can be given as
+\begin{equation}
+j_\mu = iq \left( \frac{\dd \phi}{\dd x^\mu} \phi^* - \phi \frac{\dd \phi^*}{\dd x^\mu} \right), \eqn{13.154}
+\end{equation}
+which is in agreement with the conventional quantum-mechanical current density. Note that the entire derivation of the conserved charge current density depends upon the fact that the field is complex. Thus, as mentioned above, a real field does not lead to a charge or current density associated with the field. To describe fields associated with charged particles, we must use a pair of complex fields such as $\phi$ and $\phi^*$ for the (spin-less) Klein--Gordon particle.
+
+Note that while Noether's theorem proves that a continuous symmetry property of the Lagrangian density leads to a conservation condition, the converse is not true. There appear to be conservation conditions that cannot correspond to any symmetry property. The most prominent examples at the moment are the fields that have soliton solutions, for example, are described by the sine--Gordon equation or the Korteweg--deVries equation.
+
+Consider, for example, the Lagrangian density for the sine--Gordon equation, Eq.~\er{13.107}. As $x$ and $t$ do not appear explicitly, the Lagrangian density is invariant under translations of space and time in the manner fulfilling the conditions of Noether's theorem. In addition, there is a symmetry under a Lorentz transformation (in $x$, $t$ space). No other symmetry is apparent. We would therefore expect no more than three conserved quantities from the application of Noether's theorem. Yet it has been demonstrated, by methods lying outside the Lagrangian description of fields, that there exists an infinite number of conserved quantities. That is to say, an infinite number of distinct functions $F_i$ and $G_i$ that are polynomials of $\phi$, and derivatives can be found for which
+\begin{equation}
+\frac{dF_i}{\dd t} + \frac{dG_i}{\dd x} = 0, \eqn{13.155}
+\end{equation}
+so that the volume integrals of the $F_i$ are constant in time. It appears that the presence of such an infinite set of conserved quantities is a necessary condition in order for the field to describe solitons.
+
+Finally, we can easily deduce the version of Noether's theorem that should apply to discrete systems. Here the four coordinates of spacetime are no longer parametric variables on equal footing---the space coordinates revert to their status as mechanical variables (or functions thereof), and only time remains to fill the role of a parameter. The action integral, instead of being a four-dimensional volume integral,
+\begin{equation*}
+I = \int \mathcal{L} \dd x^4,
+\end{equation*}
+% Source PDF 606
+\origpage{597}%
+is a one-dimensional integral in $t$ as in Eq.~\er{2.1} which is Hamilton's principle:
+\begin{equation*}
+I = \int L \dd t.
+\end{equation*}
+Instead of the continuously indexed field variables $\eta_\rho(x^\nu)$, we have the discrete generalized coordinates $q_k(t)$. It is straightforward enough to recapitulate with these translations the steps that led to Noether's theorem. We could repeat in this manner the arguments contained in Eqs. \er{13.126} through \er{13.148} as applied to discrete systems. But the effect of the conversion is sufficiently obvious and clear, that we can readily see the translation need be done directly only on the final result, Eq.~\er{13.148}.
+
+The rules for the translation can be summarized as
+\begin{equation}
+\begin{aligned} \mathcal{L} &\rightarrow L, \\ x^\mu \text{ or } x^\nu &\rightarrow t, \\ \eta_\rho &\rightarrow q_k, \\ \eta_{\rho,\nu} &\rightarrow \dot{q}_k. \end{aligned} \eqn{13.156}
+\end{equation}
+Further, all sums over 4-valued Greek indices reduce to one term, in $t$. As a result, the transformations, Eq.~\er{13.143}, under which the Lagrangian is to exhibit form and scale invariance become
+\begin{equation}
+\delta t = \epsilon_r X_r, \quad \delta q_k = \epsilon_r \Psi_{rk}. \eqn{13.157}
+\end{equation}
+Equation \er{13.148}, the statement of the conservation theorems resulting from the invariance, now becomes
+\begin{equation}
+\frac{\dd}{\dd t} \left[ \left( \frac{\partial L}{\partial \dot{q}_k} \dot{q}_k - L \right) X_r - \frac{\partial L}{\partial \dot{q}_k} \Psi_{rk} \right] = 0. \eqn{13.158}
+\end{equation}
+\textbf{Equation \er{13.158} is the statement of the conclusions of Noether's theorem for a discrete mechanical system.}
+
+The expression in the parentheses in Eq.~\er{13.158} is our old friend the Jacobi integral $h$ of Eq.~\er{2.53}, or equivalently in terms of $(q, p)$, the Hamiltonian. Indeed, we can recover the conservation of $h$ by considering a transformation that involves a displacement of time only:
+\begin{equation}
+X_r = \delta_{r1}, \quad \Psi_{rk} = 0. \eqn{13.159}
+\end{equation}
+If the Lagrangian is not an explicit function of time, then clearly the form of the Lagrangian and the value of the action integral are unaffected by this transformation. But Noether's theorem, Eq.~\er{13.148}, then says that as a result there is a conservation theorem
+% Source PDF 607
+\origpage{598}%
+\begin{equation*}
+\frac{\dd}{\dd t} \left( \frac{\partial L}{\partial \dot{q}_k} \dot{q}_k - L \right) = 0,
+\end{equation*}
+which is identical with the familiar conclusion of Section~\sr{2.6}.
+
+Let us suppose further that a particular coordinate $q_l$ is cyclic. Then the Lagrangian and the action are invariant under a transformation for which
+\begin{equation}
+X_r = 0, \quad \Psi_{rk} = \delta_{kl} \delta_{rl} \eqn{13.160}
+\end{equation}
+and Eq.~\er{13.158} immediately implies the single conservation statement
+\begin{equation*}
+\frac{\dd}{\dd t} \left( \frac{\partial L}{\partial \dot{q}_l} \right) = 0,
+\end{equation*}
+or
+\begin{equation*}
+\dot{p}_l = 0.
+\end{equation*}
+so the canonical momentum is conserved. Thus, the theorems on the conservation both of Jacobi's integral and of the generalized momentum conjugate to a cyclic coordinate are subsumed under Noether's theorem as stated in Eq.~\er{13.158}.
+
+The connection between symmetry properties of a mechanical system and conserved quantities has run as a thread throughout formulations of mechanics as presented here. Having come full circle, as it were, and rederived by sophisticated techniques symmetry theorems found in the first chapters, it seems an appropriate point at which to end our discussions.
+
+\exercises
+
+1. (a) The transverse vibrations of a stretched string can be approximated by a discrete system consisting of equally spaced mass points located on a weightless string. Show that if the spacing is allowed to go to zero, the Lagrangian approaches the limit
+\begin{equation*}
+L = \frac{1}{2} \int \left[ \mu \dot{\eta}^2 - T \left( \frac{\partial \eta}{\partial x} \right)^2 \right] \dd x
+\end{equation*}
+for the continuous string, where $T$ is the fixed tension. What is the equation of motion if the density $\mu$ is a function of position?
+
+(b) Obtain the Lagrangian for the continuous string by finding the kinetic and potential energies corresponding to transverse motion. The potential energy can be obtained from the work done by the tension force in stretching the string in the course of the transverse vibration.
+
+
+2. (a) Describe the field of sound vibrations in a gas in the Hamiltonian formalism and obtain the corresponding Hamilton equations of motion.
+
+
+(b) Generalizing the momentum expansion to a vector field, express the Hamiltonian for the acoustic modes of a gas in the momentum representation.
+% Source PDF 608
+\origpage{599}%
+3. Obtain Hamilton's equations of motion for a continuous system from the modified Hamilton's principle, following the procedure of Section~\sr{8.5}.
+
+
+4. Show that if $\psi$ and $\psi^*$ are taken as two independent field variables, the Lagrangian density
+\begin{equation*}
+\mathcal{L} = \frac{h^2}{8\pi^2 m} \nabla \psi \cdot \nabla \psi^* + V \psi^* \psi + \frac{h}{4\pi i} (\psi^* \dot{\psi} - \psi \dot{\psi}^*)
+\end{equation*}
+leads to the Schrödinger equation
+\begin{equation*}
+-\frac{h^2}{8\pi^2 m} \nabla^2 \psi + V \psi = \frac{ih}{2\pi} \frac{\partial \psi}{\partial t},
+\end{equation*}
+and its complex conjugate. What are the canonical momenta? Obtain the Hamiltonian density corresponding to $\mathcal{L}$.
+
+5. Show that
+\begin{equation*}
+G_i = - \int \pi^k \frac{\partial \eta_k}{\partial x^i} \dd V
+\end{equation*}
+is a constant of the motion if the Hamiltonian density is not an explicit function of position. The quantity $G_i$ can be identified as the total linear momentum of the field along the $x^i$ direction. The similarity of this theorem with the usual conservation theorem for linear momentum of discrete systems should be obvious.
+
+6. (a) In a 4-space that is not Euclidean, the D'Alembertian is defined as
+\begin{equation*}
+\square^2 = \nabla^2 = g^{\mu\nu} \frac{\partial^2}{\partial x^\mu \partial x^\nu}.
+\end{equation*}
+Here $g^{\mu\nu}$ is the contravariant metric tensor, which in the flat space of special relativity is indeed the same as $g_{\mu\nu}$. For the metric tensor of trace +2 instead of -2 used in Eq.~\er{7.33}, find the explicit form of the D'Alembertian so defined.
+
+(b) A suitable Lagrangian for the charged scalar meson field in this metric is
+\begin{equation*}
+\mathcal{L} = \frac{1}{2} \left( g^{\mu\nu} \frac{\partial \phi}{\partial x^\mu} \frac{\partial \phi^*}{\partial x^\nu} - \mu_0^2 \phi \phi^* \right).
+\end{equation*}
+Show that one of the corresponding field equations is
+\begin{equation*}
+(\square^2 - \mu_0^2) \phi = (\nabla^2 - \mu_0^2) \phi = 0.
+\end{equation*}
+Show also that in light of part (a) this equation is actually identical with Eq.~\er{13.99}.
+
+7. To the Lagrangian density for the scalar charged meson, Eq.~\er{13.94}, add the following term to represent the interaction with an electromagnetic field:
+\begin{equation*}
+j^\lambda A_\lambda
+\end{equation*}
+where
+\begin{equation*}
+j_\lambda = i(\phi \phi^*, \lambda - \phi, \lambda \phi^*).
+\end{equation*}
+% Source PDF 609
+\origpage{600}%
+What are the field equations for $\phi$ and $\phi^*$? What happens to the conserved currents and associated conservation theorems?
+
+8. Suppose the Lagrangian density in Hamilton's principle is a function of higher derivatives of the field quantities $\eta_\rho$:
+\begin{equation*}
+\mathcal{L} = \mathcal{L}(\eta_\rho; \eta_\rho, \mu; \eta_\rho, \mu\nu; x^\lambda).
+\end{equation*}
+Assuming the vanishing of the variation at the end points, what is the form of the field equations corresponding to such a Lagrangian density?
+
+9. Consider a scalar field quantity $\eta$ that, for simplicity, is a function only of $x$ and $t$. Suppose now that the Hamiltonian density is a function of higher spatial derivatives of $\eta$ and $\pi$, that is,
+\begin{equation*}
+\mathcal{H} = \mathcal{H}(\eta, \eta_{,x}, \pi, \pi_{,x}, \pi_{,xx}).
+\end{equation*}
+What are the corresponding Hamilton equations of motion?
+
+10. Show that the Korteweg-deVries equation corresponds to the field equation for a scalar field $\psi$ with Lagrangian density
+\begin{equation*}
+\mathcal{L} = \frac{1}{2}\psi_x\psi_t + \frac{\alpha}{6}\psi_x^3 - \frac{\nu}{2}\psi_{xx}^2,
+\end{equation*}
+where the subscripts indicate derivatives with respect to the variables indicated, provided $\psi$ is a potential function for the quantity $\phi$ of Eq.~\er{13.117}:
+\begin{equation*}
+\phi = \frac{\partial\psi}{\partial x}.
+\end{equation*}
+11. Consider a Hamiltonian density in $(x, t)$ space:
+\begin{equation*}
+\mathcal{H} = \eta^3 + \frac{1}{2}\eta^2_{,x} + \pi^3_{,x} + \frac{1}{2}\pi^2_{,xx}.
+\end{equation*}
+Show that the Hamilton equations of motion correspond to a form of the Korteweg-deVries equation, Eq.~\er{13.117}, if
+\begin{equation*}
+\eta = \phi(x, t)
+\end{equation*}
+\begin{equation*}
+\pi = \int_{-\infty}^{\infty} \phi(x', t) \dd x'.
+\end{equation*}
+12. Evaluate explicitly $T_J^0/c$ and $T_{ij}$ for the symmetrized stress-energy tensor of the free electromagnetic field as given by
+\begin{equation*}
+T_{\mu\nu sym} = T_{\mu\nu} - \frac{A_{\mu,\lambda}F^{\lambda\nu}}{4\pi} = -\frac{F_{\lambda\mu}F^{\lambda\nu}}{4\pi} + \mathcal{L}g_{\mu\nu}
+\end{equation*}
+What can be said about the physical meaning of these components?
+
+13. In a 4-space with metric $g_{\mu\nu}$ of trace +2, evaluate explicitly the elements of the covariant (mathematically speaking) tensor $F_{\mu\nu}$ of the electromagnetic field. Also give the elements of the matrix with one index lifted and with two indices lifted:
+\begin{equation*}
+F_\rho^\lambda = g^{\lambda\mu}F_{\mu\nu}; \quad F^{\lambda\rho} = g^{\lambda\mu}F_{\mu\nu}g^{\rho\nu}.
+\end{equation*}

@@ -1,0 +1,42 @@
+286 Image 513 97 717 283 
+286 Caption 290 291 950 310 FIGURE 7.1 Galilean transformation from $S$ to $S'$ by a velocity $\vect{v}$ in the $
+286 Section-Header \sect{Basic Postulates of the Special Theory}{BASIC POSTULATES OF THE SPECIAL THEORY}
+289 Image 447 100 783 290 
+289 Caption 281 317 951 421 \textbf{FIGURE 7.2} The three dimensions $(ct, x, \text{and } y)$ of the light cone. 
+289 Section-Header \sect{Lorentz Transformations}{LORENTZ TRANSFORMATIONS}
+291 Section-Header \sect{Velocity Addition and Thomas Precession}{VELOCITY ADDITION AND THOMAS PRECESSION}
+291 Footnote 279 920 589 938 *Group concepts are discussed in Appendix~B.
+295 Section-Header \sect{Vectors and the Metric Tensor}{VECTORS AND THE METRIC TENSOR}
+295 Footnote 288 905 954 938 *The choice of a coordinate basis is arbitrary but avoids some complications. For thi
+296 Caption 279 96 586 113 TABLE 7.1 Examples of Vector Fields
+296 Table 279 117 939 294 \begin{tabular}{ccccc}
+Name & Time Portion & Space Portion & (Magnitude)\textsuperscr
+296 Footnote 279 903 746 920 *A functional is a function whose arguments are themselves functions.
+296 Footnote 279 918 755 937 †We use the same notation for tensors in 4-space as we do for 4-vectors.
+297 Footnote 291 890 967 937 *The notation used for the display of a matrix is $[\ ]$, while for tensors ( ) will 
+298 Section-Header \sect{1-Forms and Tensors*}{1-FORMS AND TENSORS*}
+298 Footnote 276 902 946 936 *The material in Sections 7.5 and 7.6 is not needed for Section~7.7. The Section orde
+299 Image 466 97 758 260 
+299 Caption 280 269 953 320 \textbf{FIGURE 7.3} A vector $v$ between two neighboring points and a 1-form $\eta$. 
+299 Caption 280 618 637 636 \textbf{TABLE 7.2} Examples of Vectors and 1-forms
+299 Table 280 641 946 932 \begin{tabular}{cccccccccc}
+SYSTEM & Vectors: (Contravariant Components) & 1-forms. (
+306 Section-Header \sect{Forces in the Special Theory; Electromagnetism}{FORCES IN THE SPECIAL THEORY; ELECTR
+309 Section-Header \sect{Relativistic Kinematics of Collisions and Many-Particle Systems}{RELATIVISTIC KINEMA
+311 Footnote 286 872 956 904 *For a single particle, the energy has a minimum value, $mc^2$, in the rest frame. Th
+311 Footnote 286 902 956 937 \textsuperscript{†}Although it is customary in high-energy physics to use units in wh
+313 Footnote 294 873 763 890 *$Q$ here has the opposite sign to the convention adopted in Eq. (3.112).
+313 Footnote 294 889 958 937 †The square of the magnitude of the photon momentum four-vector is zero, so the vecto
+315 Image 293 94 959 295 
+315 Caption 295 303 960 337 \textbf{FIGURE 7.4} Momentum vectors for relativistic elastic scattering in C-O-M and
+318 Section-Header \sect{Relativistic Angular Momentum}{RELATIVISTIC ANGULAR MOMENTUM}
+321 Section-Header \sect{The Lagrangian Formulation of Relativistic Mechanics}{THE LAGRANGIAN FORMULATION OF 
+322 Footnote 284 897 953 937 *We do not choose $L = mc^2 \sqrt{1 - \sqrt{1 - \beta^2}} - V$ because we want $h$ in
+327 Section-Header \sect{Covariant Lagrangian Formulations}{COVARIANT LAGRANGIAN FORMULATIONS}
+327 Footnote 293 890 963 937 *The Larmor precession frequency $\omega_L$ of Eq. (5.104) has an extra factor of 2, 
+333 Section-Header \sect{Introduction to the General Theory of Relativity}{INTRODUCTION TO THE GENERAL THEORY
+335 Image 526 98 718 229 
+335 Caption 407 238 839 256 FIGURE 7.5 Tangent vector, $u$, and deviation vector, $\dot{\xi}$.
+337 Section-Header \derivations
+339 Section-Header \exercises
+7 through 342

@@ -1,0 +1,6 @@
+set -e
+P=/opt/homebrew/Caskroom/miniconda/base/envs/General/bin/python
+Q=tmp/pdfs
+$P $Q/c7.py 342 >$Q/gen7
+$P tools/chapter.py 7 >$Q/c7.log 2>&1 || { tail -26 $Q/c7.log;exit 1; }
+rg 'warning:|error:' $Q/c7.log |sort -u || true

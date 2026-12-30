@@ -1,0 +1,37 @@
+614 Section-Header \subsection*{PROPERTIES OF GROUPS}
+614 Footnote 287 904 954 937 *Mathematicians at this point will use a different terminology for infinite groups. W
+615 Caption 297 96 920 113 \textbf{TABLE B.1} Multiplication Table for the Four-Element Cyclic Abelian Group, $C
+615 Table 383 118 879 215 \begin{tabular}{ccccc}
+& 1 & -1 & i & -i \\
+1 & 1 & -1 & i & -i \\
+
+-1 & -1 & 1 & -i 
+616 Caption 284 770 787 789 \textbf{TABLE B.2} The Multiplication Table for the Dihedral Group, $D_3$
+616 Table 284 792 950 931 \begin{tabular}{ccccccc}
+& $I$ & $A$ & $B$ & $C$ & $D$ & $F$ \\
+$I$ & $I$ & $A$ & $B$
+617 Section-Header \subsection*{REPRESENTATIONS OF GROUPS}
+617 Footnote 286 903 953 937 *Mathematicians always mean matrices when they refer to representations. Some field t
+618 Image 487 707 743 901 
+618 Caption 350 914 884 933 \textbf{FIGURE B.1} Equilateral triangle showing the three mirror planes $m_i$.
+619 Caption 297 96 787 113 \textbf{TABLE B.3} The Multiplication Table for the Quaternion Group
+619 Table 297 117 966 283 \begin{tabular}{ccccccccc}
+& $I$ & $-I$ & $e_1$ & $-e_1$ & $e_2$ & $-e_2$ & $e_3$ & $
+620 Caption 281 95 599 113 \textbf{TABLE B.4} The Character Table for $D_3$
+620 Table 366 116 862 197 \begin{tabular}{cccc}
+$D_3$ & $C_1$ & $2C_2$ & $3C_3$ \\
+$\Gamma_1$ & 1 & 1 & 1 \\
+
+$
+620 Table 366 366 862 449 \begin{tabular}{ccc}
+Class $C_i$ & Elements & Character $\chi_i$ \\
+Class 1 & $I$ & +
+620 Section-Header \subsection*{LIE GROUPS AND ALGEBRAS}
+620 Footnote 281 872 947 935 *A continuous manifold is a manifold with the concept of nearness. That is, for every
+623 Section-Header \subsection*{CLIFFORD ALGEBRAS}
+624 Section-Header \subsection*{GROUP THEORY CLASSIFICATION OF ELEMENTARY PARTICLES}
+624 Diagram 479 724 750 872 
+624 Caption 286 882 954 934 \textbf{FIGURE B.2} Plot of strangeness ($s$) on the ordinate versus isotopic spin ($
+625 Diagram 139 102 950 412 
+625 Caption 280 421 950 490 \textbf{FIGURE B.3} Two of the 20-fold supermultiplets of the SU(4) classification of
+B through 625

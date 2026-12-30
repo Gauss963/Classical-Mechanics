@@ -1,0 +1,90 @@
+% Source PDF 610
+\chap{Euler Angles in Alternate Conventions and Cayley--Klein Parameters}{Euler Angles in Alternate Conventions and Cayley--Klein Parameters}
+\origpage{601}%
+The Euler angles as defined in Section~\sr{4.4} are specified by an initial rotation about the original $z$ axis through an angle $\phi$, a second rotation about the intermediate $x$ axis through an angle $\theta$, and a third rotation about the final $z$ axis through an angle $\psi$. This sequence is here denoted as the ``$x$ convention,'' referring to the choice of the second rotation. For the $x$ convention the Cayley--Klein parameters in terms of the Euler angles are
+\begin{equation*}
+\begin{aligned}\alpha &= e^{i(\psi+\phi)/2} \cos \frac{\theta}{2}, & \beta &= i e^{i(\psi-\phi)/2} \sin \frac{\theta}{2}, \\ \gamma &= i e^{-i(\psi-\phi)/2} \sin \frac{\theta}{2}, & \delta &= e^{-i(\psi-\phi)/2} \cos \frac{\theta}{2},\end{aligned}
+\end{equation*}
+Other conventions are possible, and two in particular have found frequent applications in particular fields. Formulas will be given here for properties of a general rotation in terms of the Euler angles of these two alternate conventions.
+
+\subsection*{y CONVENTION}
+
+The $y$ convention differs from the $x$ convention only in that the second rotation is about the intermediate $y$ axis. Transcription from the $x$ to the $y$ convention is particularly simple because $\theta$ retains its meaning in both conventions and the changes for the other angles are easily obtained. In the $x$ convention, $\phi$ is the angle between the line of nodes and the $x$ axis; in the $y$ convention, it is the same angle measure to the $y$ axis. Similarly in the $x$ convention, $\psi$ is the angle between the line of nodes and the $x'$ axis; while in the $y$ convention, it is the same angle relative to the $y'$ axis. Temporarily using subscripts to indicate the convention used, these relations imply the connection (cf.~Fig.~\fr{4.7})
+\begin{equation}
+\begin{aligned}\phi_x &= \phi_y + \frac{\pi}{2} \\ \psi_x &= \psi_y - \frac{\pi}{2},\end{aligned}\eqn{A.1y}
+\end{equation}
+or
+\begin{equation}
+\begin{aligned}\sin \phi_x &= \cos \phi_y & \sin \psi_x &= -\cos \psi_y \\ \cos \phi_x &= -\sin \phi_y & \cos \psi_x &= \sin \psi_y.\end{aligned}\eqn{A.2y}
+\end{equation}
+% Source PDF 611
+\origpage{602}%
+With this recipe we obtain the following formulas in terms of the Euler angles in the $y$ convention:
+
+\emph{Rotation matrix.}
+\begin{equation*}
+\vect{A} = \begin{pmatrix} -\sin \psi \sin \phi + \cos \theta \cos \phi \cos \psi & \sin \psi \cos \phi + \cos \theta \sin \phi \cos \psi & -\cos \psi \sin \theta \\ -\cos \psi \sin \phi - \cos \theta \cos \phi \sin \psi & \cos \psi \cos \phi - \cos \theta \sin \phi \sin \psi & \sin \psi \sin \theta \\ \sin \theta \cos \phi & \sin \theta \sin \phi & \cos \theta \end{pmatrix} \quad (\text{A.3y})
+\end{equation*}
+The same result can be obtained by noting that the exchange of $y$ for $x$ corresponds to a rotation of the reference frames about the $z$ axis through an angle of $-\pi/2$ or $3\pi/2$. We can therefore translate the $\vect{A}$ matrix from $x$ convention to $y$ convention by a similarity transformation by the orthogonal matrix $\vect{G}$:
+\begin{equation*}
+\vect{G} = \begin{pmatrix} 0 & -1 & 0 \\ 1 & 0 & 0 \\ 0 & 0 & 1 \end{pmatrix} \quad (\text{A.4y})
+\end{equation*}
+again leading to Eq.~\er{A.3y}.
+
+\emph{Cayley--Klein parameters.} For this convention the Cayley--Klein parameters are
+\begin{equation*}
+\begin{aligned} \alpha &= e^{i\left(\frac{\psi+\phi}{2}\right)} \cos \frac{\theta}{2} & \beta &= e^{i\left(\frac{\psi-\phi}{2}\right)} \sin \frac{\theta}{2} \\ \gamma &= -e^{-i\left(\frac{\psi-\phi}{2}\right)} \sin \frac{\theta}{2} & \delta &= e^{-i\left(\frac{\psi+\phi}{2}\right)} \cos \frac{\theta}{2}. \end{aligned} \quad (\text{A.5y})
+\end{equation*}
+\emph{Euler parameters.} It immediately follows from the definitions of $e_0 - e_x$ in Section~\sr{4.5} and Eq.~\er{A.4y} that in the $y$ convention the Euler parameters are given by
+\begin{equation*}
+\begin{aligned} e_0 &= \cos \frac{\psi + \phi}{2} \cos \frac{\theta}{2} & e_2 &= \cos \frac{\psi - \phi}{2} \sin \frac{\theta}{2} \\ e_1 &= \sin \frac{\psi - \phi}{2} \sin \frac{\theta}{2} & e_3 &= \sin \frac{\psi + \phi}{2} \cos \frac{\theta}{2}. \end{aligned} \quad (\text{A.6y})
+\end{equation*}
+\emph{Components of angular velocity.} Either by direct use of the translation equations, \er{A.2y}, or by following through the physical meanings of the component parts of $\omega$, we can obtain the following components of $\omega$ along the body axes in the $y$ convention:
+\begin{equation*}
+\begin{aligned} \omega_{x'} &= -\dot{\phi} \sin \theta \cos \psi + \dot{\theta} \sin \psi \\ \omega_{y'} &= \dot{\phi} \sin \theta \sin \psi + \dot{\theta} \cos \psi \\ \omega_{z'} &= \dot{\psi} \cos \theta + \dot{\psi}. \end{aligned} \quad (\text{A.7y})
+\end{equation*}
+% Source PDF 612
+\origpage{603}%
+Similarly, the components of $\omega$ along the space axes are
+\begin{equation*}
+\begin{aligned}\omega_x &= -\dot{\theta} \sin \phi + \dot{\psi} \sin \theta \cos \phi \\ \omega_y &= \dot{\theta} \cos \phi + \dot{\psi} \sin \theta \sin \phi \\ \omega_z &= \dot{\psi} \cos \theta + \dot{\phi}.\end{aligned}\quad (\text{A.8y})
+\end{equation*}
+Finally, note that
+\begin{equation*}
+\cos\left(\frac{\Phi}{2}\right) = e_0 = \cos \frac{\psi + \phi}{2} \cos \frac{\theta}{2} \quad (\text{A.9y})
+\end{equation*}
+which is the same as Eq.~\er{4.63} for the $x$ convention.
+
+\subsection*{xyz CONVENTION}
+
+In this convention each rotation is about a differently labeled axis. Obviously, various sequences of rotations are still possible. It appears that most U.S. and British aerodynamicists and pilots prefer the sequence in which the first rotation is the \emph{yaw} angle $\phi$ about a $z$ axis, the second is the \emph{pitch} angle $\theta$ about an intermediary $y$ axis, and the third is a \emph{bank} or \emph{roll} angle $\psi$ about the final $x$ axis (or figure axis of the vehicle). Of the three elementary rotation matrices $\mathbf{D}$ remains the same as Eq.~\er{4.43}, $\mathbf{C}$ appears as
+\begin{equation*}
+\vect{C} = \begin{pmatrix} \cos \theta & 0 & -\sin \theta \\ 0 & 1 & 0 \\ \sin \theta & 0 & \cos \theta \end{pmatrix}, \quad (\text{A.10xyz})
+\end{equation*}
+and $\mathbf{B}$ is the same as Eq.~\er{4.44} (with $\psi$ in place of $\theta$, of course). The product \textbf{BCD} gives the following formulas:
+
+\emph{Rotation matrix.}
+\begin{equation*}
+\vect{A} = \begin{pmatrix} \cos \theta \cos \phi & \cos \theta \sin \phi & -\sin \theta \\ \sin \psi \sin \theta \cos \phi - \cos \psi \sin \phi & \sin \psi \sin \theta \sin \phi + \cos \psi \cos \phi & \cos \theta \sin \psi \\ \cos \psi \sin \theta \cos \phi + \sin \psi \sin \theta & \cos \psi \sin \theta \sin \phi - \sin \psi \cos \phi & \cos \theta \cos \psi \end{pmatrix} \quad (\text{A.11xyz})
+\end{equation*}
+\emph{Cayley--Klein parameters.} These parameters have the form
+\begin{equation*}
+\begin{aligned}\alpha &= \delta^* = \left( \cos \frac{\psi}{2} \cos \frac{\theta}{2} - i \sin \frac{\psi}{2} \sin \frac{\theta}{2} \right) e^{i\phi/2} \\ \beta &= -\gamma^* = \left( \cos \frac{\psi}{2} \sin \frac{\theta}{2} + i \sin \frac{\psi}{2} \cos \frac{\theta}{2} \right) e^{-i\phi/2}.\end{aligned}\quad (\text{A.12xyz})
+\end{equation*}
+% Source PDF 613
+\origpage{604}%
+\emph{Euler parameters.} From Section~\sr{4.5} and Eqs. \er{A.12xyz}, it follows that the Euler parameters are
+\begin{equation*}
+\begin{aligned}\cos \frac{\Phi}{2} &= e_0 = \cos \frac{\psi}{2} \cos \frac{\theta}{2} \cos \frac{\phi}{2} + \sin \frac{\psi}{2} \sin \frac{\theta}{2} \sin \frac{\phi}{2} \\ e_1 &= \sin \frac{\psi}{2} \cos \frac{\theta}{2} \cos \frac{\phi}{2} - \cos \frac{\psi}{2} \sin \frac{\theta}{2} \sin \frac{\phi}{2} \\ e_2 &= \cos \frac{\psi}{2} \sin \frac{\theta}{2} \cos \frac{\phi}{2} + \sin \frac{\psi}{2} \cos \frac{\theta}{2} \sin \frac{\phi}{2} \\ e_3 &= -\sin \frac{\psi}{2} \sin \frac{\theta}{2} \cos \frac{\phi}{2} + \cos \frac{\psi}{2} \cos \frac{\theta}{2} \sin \frac{\phi}{2}.\end{aligned}\quad (\text{A.13xyz})
+\end{equation*}
+Note that the cosine of the total angle of rotation now has a different form from either the $x$ or the $y$ convention.
+
+\emph{Components of angular velocity.} Clearly $\omega_\psi$ lies along the body $x$ axis, $\omega_\phi$ along the space $z$ axis, and $\omega_\theta$ along the intermediate axis, and therefore in the final $yz$ plane. The resulting components along body axes are
+\begin{equation*}
+\begin{aligned}\omega_{x'} &= \dot{\psi} - \dot{\phi} \sin \theta \\ \omega_{y'} &= \dot{\theta} \cos \psi + \dot{\phi} \cos \theta \sin \psi \\ \omega_{z'} &= -\dot{\theta} \sin \psi + \dot{\phi} \cos \theta \cos \psi.\end{aligned}\quad (\text{A.14xyz})
+\end{equation*}
+Similarly, the components of $\omega$ along the space axes are
+\begin{equation*}
+\begin{aligned}\omega_x &= \dot{\psi} \cos \theta \cos \phi - \dot{\theta} \sin \phi \\ \omega_y &= \dot{\psi} \cos \theta \sin \phi + \dot{\theta} \cos \phi \\ \omega_z &= \dot{\phi} - \dot{\psi} \sin \theta.\end{aligned}\quad (\text{A.15xyz})
+\end{equation*}
+The previous editions of this work dealt with the Cayley--Klein parameters in more depth.
