@@ -1,0 +1,44 @@
+<div data-bbox="282 62 663 80" data-label="Page-Header">3.8 The Motion in Time in the Kepler Problem</div>
+<div data-bbox="918 62 949 78" data-label="Page-Header">99</div>
+<div data-bbox="282 99 950 174" data-label="Text">
+<p>the point of closest approach—a point most usually designated as the <i>perihelion</i>.* This convention corresponds to setting <math>\theta'</math> in the orbit equation (3.51) equal to zero. Correspondingly, time is measured from the moment, <math>T</math>, of perihelion passage. Using the trigonometric identity</p>
+</div>
+<div data-bbox="521 186 706 222" data-label="Equation-Block">
+<math display="block">1 + \cos \theta = 2 \cos^2 \frac{\theta}{2},</math>
+</div>
+<div data-bbox="282 232 746 251" data-label="Text">
+<p>Eq. (3.66) then reduces for parabolic motion to the form</p>
+</div>
+<div data-bbox="505 264 721 305" data-label="Equation-Block">
+<math display="block">t = \frac{l^3}{4mk^2} \int_0^\theta \sec^4 \frac{\theta}{2} d\theta.</math>
+</div>
+<div data-bbox="282 316 949 354" data-label="Text">
+<p>The integration is easily performed by a change of variable to <math>x = \tan(\theta/2)</math>, leading to the integral</p>
+</div>
+<div data-bbox="475 365 750 409" data-label="Equation-Block">
+<math display="block">t = \frac{l^3}{2mk^2} \int_0^{\tan(\theta/2)} (1 + x^2) dx,</math>
+</div>
+<div data-bbox="282 419 306 435" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="477 445 949 487" data-label="Equation-Block">
+<math display="block">t = \frac{l^3}{2mk^2} \left( \tan \frac{\theta}{2} + \frac{1}{3} \tan^3 \frac{\theta}{2} \right). \quad (3.67)</math>
+</div>
+<div data-bbox="282 500 950 629" data-label="Text">
+<p>In this equation, <math>-\pi &lt; \theta &lt; \pi</math>, where for <math>t \rightarrow -\infty</math> the particle starts approaching from infinitely far away located at <math>\theta = -\pi</math>. The time <math>t = 0</math> corresponds to <math>\theta = 0</math>, where the particle is at perihelion. Finally <math>t \rightarrow +\infty</math> corresponds to <math>\theta \rightarrow \pi</math> as the particle moves infinitely far away. This is a straightforward relation for <math>t</math> as a function of <math>\theta</math>; inversion to obtain <math>\theta</math> at a given time requires solving a cubic equation for <math>\tan(\theta/2)</math>, then finding the corresponding arctan. The radial distance at a given time is given through the orbital equation.</p>
+</div>
+<div data-bbox="282 629 950 684" data-label="Text">
+<p>For elliptical motion, Eq. (3.65) is most conveniently integrated through an auxiliary variable <math>\psi</math>, denoted as the <i>eccentric anomaly</i>,* and defined by the relation</p>
+</div>
+<div data-bbox="529 699 949 718" data-label="Equation-Block">
+<math display="block">r = a(1 - e \cos \psi). \quad (3.68)</math>
+</div>
+<div data-bbox="282 732 950 788" data-label="Text">
+<p>By comparison with the orbit equation, (3.64), it is clear that <math>\psi</math> also covers the interval <math>0</math> to <math>2\pi</math> as <math>\theta</math> goes through a complete revolution, and that the perihelion occurs at <math>\psi = 0</math> (where <math>\theta = 0</math> by convention) and the aphelion at <math>\psi = \pi = \theta</math>.</p>
+</div>
+<div data-bbox="282 798 950 860" data-label="Footnote">
+<p>*Laterally, the term should be restricted to orbits around the Sun, while the more general term should be <i>periapsis</i>. However, it has become customary to use perihelion no matter where the center of force is. Even for space craft orbiting the Moon, official descriptions of the orbital parameters refer to perihelion where pericynthion would be the pedantic term.</p>
+</div>
+<div data-bbox="282 858 950 937" data-label="Footnote">
+<p>*Medieval astronomers expected the angular motion to be constant. The angle calculated by multiplying this average angular velocity (<math>2\pi/\text{period}</math>) by the time since the last perihelion passage was called the mean anomaly. From the mean anomaly the eccentric anomaly could be calculated and then used to calculate the true anomaly. The angle <math>\theta</math> is called the true anomaly just as it was in medieval astronomy.</p>
+</div>
