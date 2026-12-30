@@ -28,7 +28,7 @@ H(q, p, t) + \frac{\partial F}{\partial t} = 0. \eqn{10.2}
 \end{equation}
 It is convenient to take $F$ as a function of the old coordinates $q_i$, the new constant momenta $P_i$, and the time; in the notation of the previous chapter we would designate the generating function as $F_2(q, P, t)$. To write the Hamiltonian in Eq.~\er{10.2} as a function of the same variables, use may be made of the equations of transformation (cf.~Eq.~\er{9.17a}),
 \begin{equation*}
-P_i = \frac{\partial F_2}{\partial q_i},
+p_i = \frac{\partial F_2}{\partial q_i},
 \end{equation*}
 so that Eq.~\er{10.2} becomes
 \begin{equation}
@@ -270,7 +270,7 @@ has its expected constant value.
 \origpage{439}%
 When this $p_\theta$ is substituted into Eqs.~\er{10.37} and \er{10.38}, $W_r(r, \alpha)$ satisfies
 \begin{equation}
-\frac{1}{2m} \left( \frac{\partial W_r}{\partial r} \right)^2 + \frac{\alpha^2}{2mr^2} + \frac{1}{2}m\omega^2 r^2 = \alpha. \eqn{10.39}
+\frac{1}{2m} \left( \frac{\partial W_r}{\partial r} \right)^2 + \frac{\alpha_\theta^2}{2mr^2} + \frac{1}{2}m\omega^2 r^2 = \alpha. \eqn{10.39}
 \end{equation}
 Rather than solving this equation directly for $W_r$, we shall write the Cartesian coordinate solution for these conditions as
 \begin{equation}
@@ -457,7 +457,7 @@ W = W' + \gamma q_1. \eqn{10.56}
 \end{equation}
 There is an obvious resemblance between Eq.~\er{10.56} and the form $S$ assumes when $H$ is not an explicit function of time, Eq.~\er{10.43}. Indeed, both equations can be considered as arising under similar circumstances. We have seen that $t$ may be considered in some sense as a generalized coordinate with $-H$ as its canonical momentum (cf.~Eq.~\er{8.58}). If $H$ is conserved, then $t$ may be treated as a cyclic coordinate.
 
-If $S$ of the $n$ coordinates are noncyclic (that is, they appear explicitly in the Hamiltonian), then the Hamiltonian is of the form $H(q_1, \dots, q_s; \alpha_1, \dots, \alpha_n; t)$. The characteristic function can then be written as
+If $s$ of the $n$ coordinates are noncyclic (that is, they appear explicitly in the Hamiltonian), then the Hamiltonian is of the form $H(q_1, \dots, q_s; \alpha_1, \dots, \alpha_n; t)$. The characteristic function can then be written as
 \begin{equation}
 W(q_1, \dots, q_s; \alpha_1, \dots, \alpha_n) = \sum_{i=1}^s W_i(q_i; \alpha_1, \dots, \alpha_n) + \sum_{i=s+1}^n q_i \alpha_i, \eqn{10.56'}
 \end{equation}
@@ -497,9 +497,9 @@ The Staeckel conditions for the separation of the Hamilton--Jacobi equations are
 
 \item The Lagrangian is no more than a quadratic function of the generalized velocities, so the Hamiltonian takes the form:
 \begin{equation}
-H = \frac{1}{2}(\vec{p} - \vec{a})T^{-1}(\vec{p} - \vec{a}) + V(q). \tag{8.27}
+H = \tfrac{1}{2}(\tilde{\vect p} - \tilde{\vect a})\mat T^{-1}(\vect p - \vect a) + V(q). \tag{8.27}
 \end{equation}
-\item The vector $\vec{a}$ has elements $a_i$ that are functions only of the corresponding coordinate, that is $a_i = a_i(q_i)$.
+\item The vector $\vect{a}$ has elements $a_i$ that are functions only of the corresponding coordinate, that is $a_i = a_i(q_i)$.
 
 \item the potential function can be written as a sum of the form
 \begin{equation}
@@ -515,7 +515,7 @@ where
 \begin{equation*}
 \left(\frac{\partial W_i}{\partial q_i} - a_i\right) = 2\delta_{ik}\phi_{kj}\gamma_j
 \end{equation*}
-with $\gamma$ a constant unspecified vector. If the diagonal elements of both $\phi$ and $\phi^{-1}$ depend only upon the associated coordinate, that is, $\phi^{-1}_{ii}$ and $\phi_{ii}$ are constants or a function of $q_i$ only, then provided 1--4 are true, the Hamiltonian--Jacobi equations separate.
+with $\gamma$ a constant unspecified vector. If the diagonal elements of both $\phi$ and $\phi^{-1}$ depend only upon the associated coordinate, that is, $\phi^{-1}_{ii}$ and $\phi_{ii}$ are constants or a function of $q_i$ only, then provided 1--4 are true, the Hamilton--Jacobi equations separate.
 \end{enumerate}
 
 Since we have assumed that the generalized coordinates $q_i$ form an orthogonal coordinate system, the matrix $\mat{T}$ (introduced in Section~\sr{8.1}) is diagonal. It follows that the inverse matrix $\mat{T}^{-1}$ is also diagonal and, if we are dealing with a particle in an external force field, the diagonal elements are:
@@ -621,7 +621,7 @@ Lastly, $\alpha_1$ is of course the total energy $E$. Indeed, the three differen
 
 In this simple example, some of the power and elegance of the Hamilton--Jacobi method begins to be apparent. A few short steps suffice to obtain the dependence of $r$ on $t$ and the orbit equation, Eqs. (10.69a and b), results derived earlier only with considerable labor. The conserved quantities of the central force problem also appear automatically. Separation of variables for the purely central force problem can also be performed in other coordinate systems, for example, parabolic coordinates, and the conserved quantities appear there in forms appropriate to the particular coordinates.
 
-Finally, we can employ the Staeckel conditions to find the most general form of a scalar potential $V$ for a single particle for which the Hamilton--Jacobi equation is separable in spherical polar coordinates. The matrix $\bvec{\phi}$ of the Staeckel conditions depends only on the coordinate system and not on the potential. Since the Hamilton--Jacobi equation is separable in spherical polar coordinates for at least one potential, that is, the central force potential, it follows that the matrix $\bvec{\phi}$ does exist. The specific form of $\bvec{\phi}$ is not needed to answer our question. Further, since a by hypothesis is zero, all we need do is apply Eq.~\er{10.62} to find the most general separable form of $V$. From the kinetic energy (Eq.~\er{8.28}'), the diagonal elements of $T$ are
+Finally, we can employ the Staeckel conditions to find the most general form of a scalar potential $V$ for a single particle for which the Hamilton--Jacobi equation is separable in spherical polar coordinates. The matrix $\bvec{\phi}$ of the Staeckel conditions depends only on the coordinate system and not on the potential. Since the Hamilton--Jacobi equation is separable in spherical polar coordinates for at least one potential, that is, the central force potential, it follows that the matrix $\bvec{\phi}$ does exist. The specific form of $\bvec{\phi}$ is not needed to answer our question. Further, since $\vect a$ by hypothesis is zero, all we need do is apply Eq.~\er{10.62} to find the most general separable form of $V$. From the kinetic energy (Eq.~\er{8.28'}), the diagonal elements of $T$ are
 \begin{equation*}
 T_{rr} = m, \quad T_{\theta\theta} = mr^2, \quad T_{\phi\phi} = mr^2 \sin^2 \theta.
 \end{equation*}
@@ -845,41 +845,41 @@ Further, note that if any $q_j$ does not go through a complete number of cycles,
 \end{equation}
 Suppose, first, that the separable motions are all of the libration type so that each $q_j$, as well as $p_j$, returns to its initial value on completion of a complete cycle. The result described by Eq.~\er{10.109'} could now be expressed somewhat as follows: $\bvec{\eta}$ (the vector of $q$'s and $p$'s) is such a function of $\vect{w}$ that a change $\Delta \bvec{\eta} = 0$ corresponds to a change $\Delta \vect{w} = \vect{m}$, a vector of integer values. Since the number of cycles in the chosen motions of $q_j$ are arbitrary, $\vect{m}$ can be taken as zero except for $m_i = 1$, and all the components of $\bvec{\eta}$ remain unchanged or return to their original values. Hence, in the most general case the components of $\bvec{\eta}$ must be periodic functions of each $w_i$ with period unity; that is, the $q$'s and $p$'s are multiply periodic functions of the $w$'s with unit periods. Such a multiply periodic function can always be represented by a multiple Fourier expansion, which for $q_k$, say, would appear as
 \begin{equation}
-q_k = \sum_{j_1=-\infty}^{\infty} \sum_{j_2=-\infty}^{\infty} \dots, \sum_{j_n=-\infty}^{\infty} a_{j_1, \dots, j_n}^{(k)} e^{2\pi i(j_1 w_1 + j_2 w_2 + j_3 w_3 + \dots + j_n w_n)}, \quad (\text{libration}) \eqn{10.110}
+q_k = \sum_{j_1=-\infty}^{\infty} \sum_{j_2=-\infty}^{\infty} \dots, \sum_{j_n=-\infty}^{\infty} a_{j_1, \dots, j_n}^{(k)} \ee^{2\pi \ii(j_1 w_1 + j_2 w_2 + j_3 w_3 + \dots + j_n w_n)}, \quad (\text{libration}) \eqn{10.110}
 \end{equation}
 where the $j$'s are $n$ integer indices running from $-\infty$ to $\infty$. By treating the set of $j$'s also as a vector in the same $n$-dimensional space with $\vect{w}$, the expansion can be written more compactly as
 \begin{equation}
-q_k = \sum_j a_j^{(k)} a^{2\pi i j \cdot \vect{w}}, \quad (\text{libration}). \eqn{10.110'}
+q_k = \sum_{\vect j} a_{\vect j}^{(k)} a^{2\pi \ii \vect j \cdot \vect{w}}, \quad (\text{libration}). \eqn{10.110'}
 \end{equation}
 If we similarly write Eq.~\er{10.109'} as a vector equation,
 \begin{equation}
-\vect{w} = \vect{\nu}t + \bvec{\beta}, \eqn{10.106'}
+\vect{w} = \bvec{\nu}t + \bvec{\beta}, \eqn{10.106'}
 \end{equation}
 % Source PDF 470
 \origpage{461}%
 then the time dependence of $q_k$ appears in the form
 \begin{equation}
-q_k(t) = \sum_j a_j^{(k)} e^{2\pi j \cdot (\nu_t + \beta)}, \quad (\text{libration}). \eqn{10.111}
+q_k(t) = \sum_{\vect j} a_{\vect j}^{(k)} \ee^{2\pi \vect j \cdot (\bvec{\nu} t + \bvec{\beta})}, \quad (\text{libration}). \eqn{10.111}
 \end{equation}
-Note that in general $q_k(t)$ is \emph{not} a periodic function of $t$. Unless the various $\nu_i$'s are commensurate (that is, rational multiples of each other), $q_k$ will not repeat its values at regular intervals of time. Considered as a function of $t$, $q_k$ is designated as a \emph{quasi-periodic} function. Finally it should be remembered that the coefficients $a_j^{(k)}$ can be found by the standard procedure for Fourier coefficients; that is, they are given by the multiple integral over the unit cell in $\vect{w}$ space:
+Note that in general $q_k(t)$ is \emph{not} a periodic function of $t$. Unless the various $\nu_i$'s are commensurate (that is, rational multiples of each other), $q_k$ will not repeat its values at regular intervals of time. Considered as a function of $t$, $q_k$ is designated as a \emph{quasi-periodic} function. Finally it should be remembered that the coefficients $a_{\vect j}^{(k)}$ can be found by the standard procedure for Fourier coefficients; that is, they are given by the multiple integral over the unit cell in $\vect{w}$ space:
 \begin{equation}
-a_j^{(k)} = \int_0^1 \dots, \int_0^1 q_k(\vect{w}) e^{-2\pi i j \cdot \vect{w}} (\dd \vect{w}). \eqn{10.112}
+a_{\vect j}^{(k)} = \int_0^1 \cdots \int_0^1 q_k(\vect{w}) \ee^{-2\pi \ii \vect j \cdot \vect{w}} (\dd \vect{w}). \eqn{10.112}
 \end{equation}
 Here $(\dd \vect{w})$ stands for the volume element in the $n$-dimensional space of the $w_i$'s.
 
 When the motion is in the nature of a rotation, then in a complete cycle of the separated variable pair $(q_k, p_k)$ the coordinate $q_k$ does not return to its original value, but instead increases by the value of its period $q_{0k}$. Such a rotation coordinate is therefore not itself even multiply periodic. However, during the cycle we have seen that $w_k$ increases by unity. Hence, the function $q_k - w_k q_{0k}$ does return to its initial value and, like the librational coordinates, is a multiply periodic function of all the $w$'s with unit periods. We can therefore expand the function in a multiple Fourier series analogous to Eq.~\er{10.110}
 \begin{equation}
-q_k - w_k q_{0k} = \sum_j a_j^{(k)} e^{2\pi i j \cdot \vect{w}}, \quad (\text{rotation}) \eqn{10.113}
+q_k - w_k q_{0k} = \sum_{\vect j} a_{\vect j}^{(k)} \ee^{2\pi \ii \vect j \cdot \vect{w}}, \quad (\text{rotation}) \eqn{10.113}
 \end{equation}
 or
 \begin{equation}
-q_k = q_{0k}(\nu_k t + \beta_k) + \sum_j a_j^{(k)} e^{2\pi i j \cdot (\nu_t + \beta)}, \quad (\text{rotation}). \eqn{10.114}
+q_k = q_{0k}(\nu_k t + \beta_k) + \sum_{\vect j} a_{\vect j}^{(k)} \ee^{2\pi \ii \vect j \cdot (\bvec{\nu} t + \bvec{\beta})}, \quad (\text{rotation}). \eqn{10.114}
 \end{equation}
 Thus, it is always possible to derive a multiply periodic function from a rotation coordinate, which can then be handled exactly like a libration coordinate. To simplify the further discussion, we shall therefore confine ourselves primarily to the libration type of motion.
 
 The separable momentum coordinates, $p_k$, are by the nature of the assumed motion also multiply periodic functions of the $w$'s and can be expanded in a multiple Fourier series similar to Eq.~\er{10.110}. It follows then that any function of the several variable pairs $(q_k, p_k)$ will also be multiply periodic functions of the $w$'s and can be written in the form
 \begin{equation}
-f(q, p) = \sum_j b_j e^{2\pi i j \cdot \vect{w}} = \sum_j b_j e^{2\pi i j \cdot (\nu_t + \beta)}. \eqn{10.115}
+f(q, p) = \sum_{\vect j} b_{\vect j} \ee^{2\pi \ii \vect j \cdot \vect{w}} = \sum_{\vect j} b_{\vect j} \ee^{2\pi \ii \vect j \cdot (\bvec{\nu} t + \bvec{\beta})}. \eqn{10.115}
 \end{equation}
 For example, where the Cartesian coordinate of particles in the system are not themselves the separation coordinates, they can still be written as functions of time in the fashion of Eq.~\er{10.115}.
 % Source PDF 471
@@ -890,7 +890,7 @@ w_i = \frac{\partial w_i}{\partial J_i}(q_i; J_1, \dots, J_n) \eqn{10.116}
 \end{equation}
 and each separation coordinate $q_i$ is a function only of its corresponding $w_k$. When this happens, $q_k$ is then a periodic function of $w_k$ (and therefore of time), and the multiple Fourier series reduces to a single Fourier series:
 \begin{equation}
-q_k = \sum_j a_j^{(k)} e^{2\pi i j w_k} = \sum_j a_j^{(k)} e^{2\pi i j (\nu_k t + \beta_k)}. \eqn{10.117}
+q_k = \sum_j a_j^{(k)} \ee^{2\pi \ii j w_k} = \sum_j a_j^{(k)} \ee^{2\pi \ii j (\nu_k t + \beta_k)}. \eqn{10.117}
 \end{equation}
 In the language of Chapter~\chr{6}, in such problems the $q_k$'s are in effect the normal coordinates of the system. However, even when the motion in the $q$'s can be so simplified, it frequently happens that functions of all the $q$'s, such as Cartesian coordinates, remain multiply periodic functions of the $w$'s and must be represented as in Eq.~\er{10.115}. If the various frequencies $\nu_k$ are incommensurate, then such functions are not periodic functions of time. The motion of a two-dimensional anisotropic harmonic oscillator provides a convenient and familiar example of these considerations.
 
@@ -949,7 +949,7 @@ Whenever this simple degeneracy is present, the fundamental frequencies are no l
 \begin{equation}
 \sum_{i=1}^n j_{ki} \nu_i = 0, \quad k = 1, \dots, m. \eqn{10.122}
 \end{equation}
-Consider now a point transformation from $(w, J)$ to $(w', J')$ defined by the generating function (cf.~Eq.~\er{9.26} where the summation convention is used):
+Consider now a point transformation from $(w, J)$ to $(w', J')$ defined by the generating function (cf.\ Eq.~\er{9.26} where the summation convention is used):
 \begin{equation}
 F_2 = \sum_{k=1}^m \sum_{i=1}^n J'_k j_{ki} w_i + \sum_{k=m+1}^n J'_k w_k. \eqn{10.123}
 \end{equation}
@@ -1069,9 +1069,9 @@ Expansion about $z = 0$ now furnishes the residue
 \begin{equation*}
 R_\infty = -\frac{B}{\sqrt{A}}.
 \end{equation*}
-The total integral is $-2\pi i$ times the sum of the residues:
+The total integral is $-2\pi \ii$ times the sum of the residues:
 \begin{equation}
-J_r = 2\pi i \left( \sqrt{-C} + \frac{B}{\sqrt{A}} \right), \eqn{10.138}
+J_r = 2\pi \ii \left( \sqrt{-C} + \frac{B}{\sqrt{A}} \right), \eqn{10.138}
 \end{equation}
 or, upon substituting the coefficients $A$, $B$, and $C$:
 \begin{equation}
@@ -1125,7 +1125,7 @@ p_i \dot{q}_i = 2L_2 \dot{q}_i \dot{q}_i = 2T.
 \end{equation*}
 Knowing that the motion is confined to a plane, we can express the kinetic energy $T$ either in spherical polar coordinates or in the plane polar coordinates $(r, \psi)$. It follows, then, that
 \begin{equation}
-2T = p_r \dot{r} + p_\theta \dot{\theta} + p_\phi \dot{\phi} = p_r \dot{r} + p_\psi \dot{\psi}, \eqn{10.147}
+2T = p_r \dot{r} + p_\theta \dot{\theta} + p_\phi \dot{\phi} = p_r \dot{r} + p \dot{\psi}, \eqn{10.147}
 \end{equation}
 % Source PDF 481
 \origpage{472}%
@@ -1414,7 +1414,7 @@ Find the frequencies of a three-dimensional harmonic oscillator with \emph{unequ
 % Source PDF 490
 \origpage{481}%
 \begin{problem}{21}
-(a) In the harmonic oscillator of Exercise 20, allow all the frequencies to become equal (isotropic oscillator) so that the motion is completely degenerate. Transform to the ``proper'' action-angle variables, expressing the energy in terms of only one of the action variables. (b) Solve the problem of the isotropic oscillator in action-angle variables using spherical polar coordinates. Transform again to proper action-angle variables and compare with the result of part (a). Are the two sets of proper variables the same? What are their physical significances? This problem illustrates the feasibility of separating a degenerate motion in more than one set of coordinates. The nondegenerate oscillator can be separated only in Cartesian coordinates, not in polar coordinates.
+(a) In the harmonic oscillator of Exercise 20, allow all the frequencies to become equal (isotropic oscillator) so that the motion is completely degenerate. Transform to the ``proper'' action-angle variables, expressing the energy in terms of only one of the action variables.\par (b) Solve the problem of the isotropic oscillator in action-angle variables using spherical polar coordinates. Transform again to proper action-angle variables and compare with the result of part (a). Are the two sets of proper variables the same? What are their physical significances? This problem illustrates the feasibility of separating a degenerate motion in more than one set of coordinates. The nondegenerate oscillator can be separated only in Cartesian coordinates, not in polar coordinates.
 \end{problem}
 
 \begin{problem}{22}
@@ -1422,7 +1422,7 @@ The motion of a degenerate plane harmonic oscillator can be separated in any Car
 \end{problem}
 
 \begin{problem}{23}
-(a) Evaluate the $J_\theta$ integral in the Kepler problem by the method of complex contour integration. To get the integral into a useful form, it is suggested that the substitution $\cos \theta = x \sin i$ might be made. (b) Verify the integration procedure used for $J_\theta$ in the text, carrying out the final integrations in Eq.~\er{10.134}. (c) Follow the consequences of the inclination being greater than $90^\circ$, that is, $\cos i$ negative. In particular, what are the changes in Eq.~\er{10.135}, in the canonical transformations to zero frequencies and therefore in Eqs.~\er{10.145}? Can you write these equations in such a form that they are valid whether $\cos i$ is positive or negative? Justify your answer.
+(a) Evaluate the $J_\theta$ integral in the Kepler problem by the method of complex contour integration. To get the integral into a useful form, it is suggested that the substitution $\cos \theta = x \sin i$ might be made.\par (b) Verify the integration procedure used for $J_\theta$ in the text, carrying out the final integrations in Eq.~\er{10.134}.\par (c) Follow the consequences of the inclination being greater than $90^\circ$, that is, $\cos i$ negative. In particular, what are the changes in Eq.~\er{10.135}, in the canonical transformations to zero frequencies and therefore in Eqs.~\er{10.145}? Can you write these equations in such a form that they are valid whether $\cos i$ is positive or negative? Justify your answer.
 \end{problem}
 
 \begin{problem}{24}
@@ -1442,11 +1442,11 @@ Describe the phenomenon of small radial oscillations about steady circular motio
 \end{problem}
 
 \begin{problem}{28}
-Set up the problem of the relativistic Kepler motion in action-angle variables, using the Hamiltonian in the form given by Eq.~\er{8.54}. Show in particular that the total energy (including rest mass) is given by
+\Needspace{10\baselineskip}Set up the problem of the relativistic Kepler motion in action-angle variables, using the Hamiltonian in the form given by Eq.~\er{8.54}. Show in particular that the total energy (including rest mass) is given by
 % Source PDF 491
 \origpage{482}%
 \begin{equation*}
-\frac{E}{mc^2} = \frac{1}{\sqrt{1 + \frac{4\pi^2 k^2}{[(J_3' - J_2')c + \sqrt{J_2'^2 c^2 - 4\pi^2 k^2}]^2}}}.
+\frac{E}{mc^2} = \frac{1}{\sqrt{1 + \dfrac{4\pi^2 k^2}{[(J_3' - J_2')c + \sqrt{J_2'^2 c^2 - 4\pi^2 k^2}]^2}}}.
 \end{equation*}
 Note that the degeneracy has been partly lifted, because the orbit is no longer closed, but is still confined to a plane. In the limit as $c$ approaches infinity, show that this reduces to Eq.~\er{10.146}.
 \end{problem}

@@ -1347,7 +1347,7 @@ LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/b/n' will be
 (Font)              scaled to size 10.0pt on input line 300.
  [8] [9] [10] [11] [12]
 LaTeX Font Info:    Font shape `TU/texgyreheros-bold.otf(0)/m/n' will be
-(Font)              scaled to size 10.18341pt on input line 521.
+(Font)              scaled to size 10.18341pt on input line 500.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `texgyreheros-bold.otf' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
@@ -1360,21 +1360,13 @@ LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/it' will be
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/b/n' will be
 (Font)              scaled to size 9.0pt on input line 910.
 
-(figures/fig10.4) [24] [25]
-Underfull \hbox (badness 1286) in paragraph at lines 951--953
-\TU/TeXGyreTermesX(0)/m/n/10.95 Consider now a point transformation from $\LMS/
-ntxsy/m/n/10.95 ¹\OML/ntxmi/m/it/10.95 w; J\LMS/ntxsy/m/n/10.95 º$ \TU/TeXGyreT
-ermesX(0)/m/n/10.95 to $\LMS/ntxsy/m/n/10.95 ¹\OML/ntxmi/m/it/10.95 w[]; J[]\LM
-S/ntxsy/m/n/10.95 º$ \TU/TeXGyreTermesX(0)/m/n/10.95 defined by the generating 
-function
- []
-
-[26] [27] [28] (figures/fig10.5) [29] [30] [31] (figures/fig10.6) [32] [33]
-(figures/fig10.7) [34]
+(figures/fig10.4) [24] [25] [26] [27] [28] (figures/fig10.5) [29] [30] [31]
+(figures/fig10.6) [32] [33] (figures/fig10.7) [34]
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/b/n' will be
 (Font)              scaled to size 10.95pt on input line 1271.
- [35] [36] [37] [38]) [39] (part-10.aux)
+ [35] [36] [37] [38])
+[39] (part-10.aux)
 Package rerunfilecheck Info: File `part-10.out' has not changed.
 (rerunfilecheck)             Checksum: DD47470109385517841CB50CE2C9CD73;3408.
  )
-Output written on part-10.xdv (39 pages, 1169684 bytes).
+Output written on part-10.xdv (39 pages, 1169648 bytes).

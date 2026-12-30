@@ -68,3 +68,28 @@ s=s.replace('Hamilton’S',"Hamilton's").replace("HAMILTON’S","HAMILTON'S").re
 s=s.replace(r'\eqn{8.27}',r'\tag{8.27}').replace(r'\vect{T}',r'\mat{T}').replace('there must be course be','there must of course be').replace('Show, but the method','Show, by the method').replace('when $a$ is increased by $q_0$','when $q$ is increased by $q_0$')
 s=s.replace('commensurate. corresponding','commensurate, corresponding')
 Path('chapter10.tex').write_text(s)
+t=['']+s.splitlines()
+def fix(i,a,b):
+ assert a in t[i],(i,a,t[i])
+ t[i]=t[i].replace(a,b)
+fix(31,'P_i','p_i')
+fix(273,r'\alpha^2',r'\alpha_\theta^2')
+fix(460,'$S$','$s$')
+t[500]=r'H = \tfrac{1}{2}(\tilde{\vect p} - \tilde{\vect a})\mat T^{-1}(\vect p - \vect a) + V(q). \tag{8.27}'
+fix(502,r'\vec{a}',r'\vect{a}')
+fix(518,'Hamiltonian--Jacobi','Hamilton--Jacobi')
+fix(624,"8.28}'","8.28'}")
+fix(624,'since a by',r'since $\vect a$ by')
+fix(856,r'\vect{\nu}',r'\bvec{\nu}')
+for i in [852,862,864,866,872,876,882]:
+ t[i]=t[i].replace('_j',r'_{\vect j}').replace(r' j \cdot',r' \vect j \cdot').replace(r'\nu_t + \beta',r'\bvec{\nu} t + \bvec{\beta}')
+for i in [848,852,862,866,872,876,882,893,1072,1074]:
+ t[i]=t[i].replace(' e^{',r' \ee^{').replace(r'\pi i',r'\pi \ii')
+fix(866,r'\dots,',r'\cdots')
+fix(952,'(cf.~Eq.',r'(cf.\ Eq.')
+fix(1128,r'p_\psi',r'p')
+fix(1449,r'\frac{4\pi',r'\dfrac{4\pi')
+t[1445]=r'\Needspace{10\baselineskip}'+t[1445]
+for i in [1414,1415,1416,1417,1418,1419,1420,1421,1422,1423,1424,1425,1426,1427,1428]:
+ t[i]=t[i].replace(' (b) ',r'\par (b) ').replace(' (c) ',r'\par (c) ')
+Path('chapter10.tex').write_text('\n'.join(t[1:])+'\n')
