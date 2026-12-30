@@ -1,0 +1,44 @@
+<div data-bbox="31 62 71 79" data-label="Page-Header">262</div>
+<div data-bbox="287 62 482 80" data-label="Page-Header">Chapter 6 Oscillations</div>
+<div data-bbox="285 99 957 320" data-label="Text">
+<p>The motion is therefore not a pure oscillation, for <math>\omega'</math> is complex. It is seen from Eq. (6.71) that the imaginary part of <math>\omega'_i</math> results in a factor <math>\exp(-\mathcal{F}_i t/2)</math>, and by reason of the nonnegative nature of the <math>\mathcal{F}_i</math>'s, this is always an exponentially decreasing function of time.* The presence of a damping factor due to the friction is hardly unexpected. As the particles vibrate, they do work against the frictional forces, and the energy of the system (and hence the vibration amplitudes) must decrease with time. The real part of Eq. (6.71) corresponds to the oscillatory factor in the motion; note that the presence of friction also affects the frequency of the vibration. However, if the dissipation is small, the squared term in <math>\mathcal{F}_i</math> may be neglected, and the frequency of oscillation reduces to the friction-free value. The complete motion is then simply an exponential damping of the free modes of vibration:</p>
+</div>
+<div data-bbox="525 336 954 358" data-label="Equation-Block">
+<math display="block">\zeta_i = C_i e^{-\mathcal{F}_i t/2} e^{-i\omega_i t}. \quad (6.72)</math>
+</div>
+<div data-bbox="285 376 954 468" data-label="Text">
+<p>If the dissipation function cannot be diagonalized along with <math>T</math> and <math>V</math>, the solution is much more difficult to obtain. The general nature of the solution remains pretty much the same, however: an exponential damping factor times an oscillatory exponential function. Suppose we seek a solution to Eqs. (6.68) of the form</p>
+</div>
+<div data-bbox="468 485 954 507" data-label="Equation-Block">
+<math display="block">\eta_j = C_j e^{-i\omega t} = C_j e^{-\kappa t} e^{-2\pi i v t}. \quad (6.73)</math>
+</div>
+<div data-bbox="285 523 917 543" data-label="Text">
+<p>With this solution, Eqs. (6.68) become a set of simultaneous linear equations</p>
+</div>
+<div data-bbox="479 560 954 581" data-label="Equation-Block">
+<math display="block">V_{ij} a_j - i\omega \mathcal{F}_{ij} a_j - \omega^2 T_{ij} a_j = 0. \quad (6.74)</math>
+</div>
+<div data-bbox="285 597 616 616" data-label="Text">
+<p>It is convenient to write <math>\omega</math> as <math>i\gamma</math>, so that</p>
+</div>
+<div data-bbox="511 634 954 652" data-label="Equation-Block">
+<math display="block">\gamma = -i\omega = -\kappa - 2\pi i v, \quad (6.75)</math>
+</div>
+<div data-bbox="285 670 953 708" data-label="Text">
+<p>and thus <math>-\kappa</math> is the real part of <math>\gamma</math>. In terms of the square tensors of <math>V</math>, <math>T</math>, and <math>\mathcal{F}</math>, the set of equations (6.74) become a column matrix equation involving <math>\gamma</math>:</p>
+</div>
+<div data-bbox="519 724 954 744" data-label="Equation-Block">
+<math display="block">\mathbf{Va} + \gamma \mathbf{Fa} + \gamma^2 \mathbf{Ta} = 0. \quad (6.76)</math>
+</div>
+<div data-bbox="285 761 953 798" data-label="Text">
+<p>The set of homogeneous equations (6.74) or (6.76) can be solved for the <math>a_j</math> only for certain values of <math>\omega</math> or <math>\gamma</math>.</p>
+</div>
+<div data-bbox="285 799 953 854" data-label="Text">
+<p>Without actually evaluating the corresponding secular equation, we can show that <math>\kappa</math> must always be nonnegative. Convert the matrix equation (6.76) into a scalar equation for <math>\gamma</math> by multiplying from the left with <math>\mathbf{a}^\dagger</math>:</p>
+</div>
+<div data-bbox="491 868 954 890" data-label="Equation-Block">
+<math display="block">\mathbf{a}^\dagger \mathbf{Va} + \gamma \mathbf{a}^\dagger \mathbf{Fa} + \gamma^2 \mathbf{a}^\dagger \mathbf{Ta} = 0. \quad (6.77)</math>
+</div>
+<div data-bbox="285 904 951 938" data-label="Footnote">
+<p>*Some (but not all) <math>\mathcal{F}_i</math>'s may be zero, which simply means there are no frictional effects in the corresponding normal modes. The important point is that the <math>\mathcal{F}_i</math>'s cannot be negative</p>
+</div>

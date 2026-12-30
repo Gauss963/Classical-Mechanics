@@ -1,0 +1,38 @@
+<div data-bbox="39 61 79 78" data-label="Page-Header">196</div>
+<div data-bbox="294 61 677 80" data-label="Page-Header">Chapter 5 The Rigid Body Equations of Motion</div>
+<div data-bbox="294 99 738 117" data-label="Text">
+<p>formed by a rotation matrix <math>\mathbf{R}</math> can be chosen such that</p>
+</div>
+<div data-bbox="577 132 954 153" data-label="Equation-Block">
+<math display="block">\mathbf{I}_D = \mathbf{R} \tilde{\mathbf{R}}. \quad (5.28)</math>
+</div>
+<div data-bbox="294 168 954 224" data-label="Text">
+<p>This rotation can be expressed in terms of the Euler angles <math>\phi</math>, <math>\theta</math>, and <math>\psi</math> as shown in Eqs. (4.46) and (4.47). A proper choice of these angles will transform <math>\mathbf{I}</math> into its diagonal form</p>
+</div>
+<div data-bbox="530 238 954 297" data-label="Equation-Block">
+<math display="block">\mathbf{I}_D = \begin{pmatrix} I_1 &amp; 0 &amp; 0 \\ 0 &amp; I_2 &amp; 0 \\ 0 &amp; 0 &amp; I_3 \end{pmatrix} \quad (5.29)</math>
+</div>
+<div data-bbox="294 310 954 402" data-label="Text">
+<p>where <math>I_1</math>, <math>I_2</math>, and <math>I_3</math>, which are the eigenvalues of <math>\mathbf{I}</math>, are referred to as the components of the <i>principal moment of inertia</i> tensor. The directions of <math>x'</math>, <math>y'</math>, and <math>z'</math> defined by the rotation matrix in Eq. (5.28) are called the <i>principal axes</i>, or <i>eigenvectors</i> of the inertia tensor. These eigenvectors lie along the directions <math>x'</math>, <math>y'</math>, and <math>z'</math>.</p>
+</div>
+<div data-bbox="294 402 954 478" data-label="Text">
+<p>Once the principal moments and their directions relative to the surface of a body are known, the inertia tensor relative to any other set of axis through the center of mass can be found by a similarity transformation defined by the Euler angles relating the two coordinate systems. If <math>\mathbf{S}</math> is that transformation, then</p>
+</div>
+<div data-bbox="577 491 954 512" data-label="Equation-Block">
+<math display="block">\mathbf{I} = \mathbf{S} \mathbf{I}_D \tilde{\mathbf{S}}, \quad (5.30)</math>
+</div>
+<div data-bbox="294 528 954 585" data-label="Text">
+<p>gives the moment of inertia in that frame. Equation (5.21) can then be used to transform the rotation center to any desired location. The principal values of <math>\mathbf{I}</math> can be determined by the methods of matrix algebra.</p>
+</div>
+<div data-bbox="294 584 954 621" data-label="Text">
+<p>The three principal values of the moment of inertia tensor in Eq. (5.29) can be found by solving the cubic equation for <math>\mathbf{I}</math> that arises from the determinant</p>
+</div>
+<div data-bbox="477 635 954 694" data-label="Equation-Block">
+<math display="block">\begin{vmatrix} I_{xx} - I &amp; I_{xy} &amp; I_{zx} \\ I_{xy} &amp; I_{yy} - I &amp; I_{yz} \\ I_{zx} &amp; I_{yz} &amp; I_{zz} - I \end{vmatrix} = 0, \quad (5.31)</math>
+</div>
+<div data-bbox="292 707 954 891" data-label="Text">
+<p>where the symmetry of <math>\mathbf{I}</math> has been displayed explicitly. Equation (5.31) is the secular equation, whose three roots are the desired principal moments. For each of these roots, Eqs. (5.28) can be solved to obtain the direction of the corresponding principal axis. In most of the easily soluble problems in rigid dynamics, the principal axes can be determined by inspection. For example, we often have to deal with rigid bodies that are solids of revolution about some axis, with the origin of the body system on the symmetry axis. All directions perpendicular to the axis of symmetry are then alike, which is the mark of a double root to the secular equation. The principal axes are then the symmetry axis and any two perpendicular axes in the plane normal to the symmetry axis.</p>
+</div>
+<div data-bbox="292 891 951 929" data-label="Text">
+<p>The principal moments of inertia cannot be negative, because as the diagonal elements in the principal axes system they have the form of sums of squares. Thus,</p>
+</div>

@@ -1,0 +1,23 @@
+<div data-bbox="292 64 617 82" data-label="Page-Header">5.6 Torque-free Motion of a Rigid Body</div>
+<div data-bbox="907 62 949 79" data-label="Page-Header">205</div>
+<div data-bbox="286 100 950 138" data-label="Text">
+<p>of such a body is possible only about one of the principal axes. From the Euler equations (5.40), all the components of <math>\omega</math> can be constant only if</p>
+</div>
+<div data-bbox="387 164 845 183" data-label="Equation-Block">
+<math display="block">\omega_1\omega_2(I_1 - I_2) = \omega_2\omega_3(I_2 - I_3) = \omega_3\omega_1(I_3 - I_1) - 0,</math>
+</div>
+<div data-bbox="286 208 952 356" data-label="Text">
+<p>which requires that at least two of the components <math>\omega_i</math> be zero; i.e., <math>\omega</math> is along only one of the principal axes. However, not all of these possible motions are stable—that is, not moving far from the principal axis under small perturbation. For example, steady motion about the <math>L_z</math> axis will occur when <math>L^2 = 2TI_3</math>. When there are slight deviations from this condition, the radius of the angular momentum sphere is just slightly smaller than this value, and the intersection with the kinetic energy ellipsoid is a small circle about the <math>L_z</math> axis. The motion is thus stable, the <math>\mathbf{L}</math> vector never being far from the axis.</p>
+</div>
+<div data-bbox="286 355 953 541" data-label="Text">
+<p>Similarly, at the other extreme, when the motion about the axis of smallest <math>I</math> is perturbed, the radius of the angular momentum sphere is just slightly larger than the smallest semimajor axis. The intersection is again a small closed figure around the principal axis, and the motion is stable. However, the motion about the intermediate axis is <i>unstable</i>. This is clearly shown in Fig. 5.5. For the intermediate <math>(L_y)</math> axis, the kinetic energy has two orbits that encircle the ellipsoid and cross each other where the <math>\pm L_y</math> pass through the ellipsoid. Hence, there are two different orbits with values slightly less than <math>\sqrt{2TI_2}</math> and two other distinctly different orbits with values slightly exceeding <math>\sqrt{2TI_2}</math>, all four of which have quite long paths on the surface.</p>
+</div>
+<div data-bbox="286 540 953 688" data-label="Text">
+<p>This behavior can be best understood by recognizing that at the intermediate axis the radius of curvature of the ellipsoid in one direction is greater than that of the contact sphere, and less in the perpendicular direction. At the other two extremes, the radii of curvature are either greater or smaller than the sphere radius in all directions. These conclusions on the stability of free-body motion have been known for a long time, but applications, e.g., to the stability of spinning spacecraft, have brought them out of the obscurity of old monographs on rigid body dynamics.<sup>*</sup></p>
+</div>
+<div data-bbox="286 687 953 763" data-label="Text">
+<p>For a symmetrical rigid body, the analytical solution for the force-free motion is not difficult to obtain, and we can directly confirm the precessing motion predicted by the Poinsot construction. Let the symmetry axis be taken as the <math>L_z</math> principal axis so that <math>I_1 = I_2</math>. Euler's equations (5.40) reduce then to</p>
+</div>
+<div data-bbox="289 793 954 934" data-label="Footnote">
+<p>*If there are dissipative mechanisms present, these stability arguments have to be modified. It is easy to see that for a body with constant <math>L</math>, but slowly decreasing <math>T</math>, the only stable rotation is about the principal axis with the largest moment of inertia. The kinetic energy of rotation about the <math>i</math>th principal axis for given <math>L</math> is <math>T = L^2/2I_i</math>, which is least for the axis with the largest <math>I_i</math>. If a body is set spinning about any other principal axis, the effect of a slowly decreasing kinetic energy is to cause the angular velocity vector to shift until the spinning is about the axis requiring the least value of <math>T</math> for the given <math>L</math>. Such dissipative effects are present in spacecraft because of the flexing of various members in the course of the motion, especially of the long booms carried by many of them. These facts were learned the hard way by the early designers of spacecraft!</p>
+</div>

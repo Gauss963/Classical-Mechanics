@@ -1,0 +1,41 @@
+<div data-bbox="39 63 78 80" data-label="Page-Header">240</div>
+<div data-bbox="292 64 486 82" data-label="Page-Header">Chapter 6 Oscillations</div>
+<div data-bbox="291 102 962 213" data-label="Text">
+<p>where the summation convention has been invoked, as usual. The terms linear in <math>\eta_i</math> vanish automatically in consequence of the equilibrium conditions (6.1). The first term in the series is the potential energy of the equilibrium position, and by shifting the arbitrary zero of potential to coincide with the equilibrium potential, this term may also be made to vanish. We are therefore left with the quadratic terms as the first approximation to <math>V</math>:</p>
+</div>
+<div data-bbox="460 225 962 274" data-label="Equation-Block">
+<math display="block">V = \frac{1}{2} \left( \frac{\partial^2 V}{\partial q_i \partial q_j} \right)_0 \eta_i \eta_j = \frac{1}{2} V_{ij} \eta_i \eta_j, \quad (6.4)</math>
+</div>
+<div data-bbox="289 283 962 450" data-label="Text">
+<p>where the second derivatives of <math>V</math> have been designated by the constants <math>V_{ij}</math> depending only upon the equilibrium values of the <math>q_i</math>'s. It is obvious from their definition that the <math>V_{ij}</math>'s are symmetrical, that is, that <math>V_{ij} = V_{ji}</math>. The <math>V_{ij}</math> coefficients can vanish under a variety of circumstances. Thus, the potential can simply be independent of a particular coordinate, so that equilibrium occurs at any arbitrary value of that coordinate. We speak of such cases as <i>neutral</i> or <i>indifferent</i> equilibrium. It may also happen, for example, that the potential behaves like a quadratic at that point, again causing one or more of the <math>V_{ij}</math>'s to vanish. Either situation calls for special treatment in the mathematical discussion that follows.</p>
+</div>
+<div data-bbox="289 449 962 505" data-label="Text">
+<p>A similar series expansion can be obtained for the kinetic energy. Since the generalized coordinates do not involve the time explicitly, the kinetic energy is a homogeneous quadratic function of the velocities (cf. Eq. (1.71)):</p>
+</div>
+<div data-bbox="500 514 962 538" data-label="Equation-Block">
+<math display="block">T = \frac{1}{2} m_{ij} \dot{q}_i \dot{q}_j = \frac{1}{2} m_{ij} \dot{\eta}_i \dot{\eta}_j. \quad (6.5)</math>
+</div>
+<div data-bbox="289 548 962 586" data-label="Text">
+<p>The coefficients <math>m_{ij}</math> are in general functions of the coordinates <math>q_k</math>, but they may be expanded in a Taylor series about the equilibrium configuration:</p>
+</div>
+<div data-bbox="369 596 869 636" data-label="Equation-Block">
+<math display="block">m_{ij}(q_1, \dots, q_n) = m_{ij}(q_{01}, \dots, q_{0n}) + \left( \frac{\partial m_{ij}}{\partial q_k} \right)_0 \eta_k + \dots</math>
+</div>
+<div data-bbox="287 644 962 720" data-label="Text">
+<p>As Eq (6.5) is already quadratic in the <math>\dot{\eta}_i</math>'s, the lowest nonvanishing approximation to <math>T</math> is obtained by dropping all but the first term in the expansions of <math>m_{ij}</math>. Denoting the constant values of the <math>m_{ij}</math> functions at equilibrium by <math>T_{ij}</math>, we can therefore write the kinetic energy as</p>
+</div>
+<div data-bbox="553 729 962 752" data-label="Equation-Block">
+<math display="block">T = \frac{1}{2} T_{ij} \dot{\eta}_i \dot{\eta}_j. \quad (6.6)</math>
+</div>
+<div data-bbox="287 762 962 818" data-label="Text">
+<p>It is again obvious that the constants <math>T_{ij}</math> must be symmetric, since the individual terms in Eq. (6.6) are unaffected by an interchange of indices. From Eqs. (6.4) and (6.6), the Lagrangian is given by</p>
+</div>
+<div data-bbox="501 827 962 851" data-label="Equation-Block">
+<math display="block">L = \frac{1}{2} (T_{ij} \dot{\eta}_i \dot{\eta}_j - V_{ij} \eta_i \eta_j). \quad (6.7)</math>
+</div>
+<div data-bbox="287 859 962 897" data-label="Text">
+<p>Taking the <math>\eta</math>'s as the general coordinates, the Lagrangian of Eq. (6.7) leads to the following <math>n</math> equations of motion:</p>
+</div>
+<div data-bbox="531 908 962 930" data-label="Equation-Block">
+<math display="block">T_{ij} \ddot{\eta}_{ij} + V_{ij} \eta_j = 0. \quad (6.8)</math>
+</div>

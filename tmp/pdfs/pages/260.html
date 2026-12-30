@@ -1,0 +1,59 @@
+<div data-bbox="298 61 780 80" data-label="Page-Header">6.3 Frequencies of Free Vibration, and Normal Coordinates</div>
+<div data-bbox="914 64 954 81" data-label="Page-Header">251</div>
+<div data-bbox="291 98 954 156" data-label="Text">
+<p>where <math>\text{Im } C_k</math> denotes the imaginary part of <math>C_k</math>. From these <math>2n</math> equations, the real and imaginary parts of the <math>n</math> constants <math>C_k</math> may be evaluated. To solve Eq. (6.37), for example, let us first write it in terms of column matrices <math>\boldsymbol{\eta}(0)</math> and <math>\mathbf{C}</math>:</p>
+</div>
+<div data-bbox="555 170 954 190" data-label="Equation-Block">
+<math display="block">\boldsymbol{\eta}(0) = \mathbf{A} \text{Re } \mathbf{C}. \quad (6.37')</math>
+</div>
+<div data-bbox="291 200 954 238" data-label="Text">
+<p>If we multiply by <math>\tilde{\mathbf{A}}\mathbf{T}</math> from the left and use Eq. (6.23), we immediately obtain a solution for <math>\text{Re } \mathbf{C}</math>:</p>
+</div>
+<div data-bbox="548 254 690 274" data-label="Equation-Block">
+<math display="block">\text{Re } \mathbf{C} = \tilde{\mathbf{A}}\mathbf{T}\boldsymbol{\eta}(0).</math>
+</div>
+<div data-bbox="291 288 529 307" data-label="Text">
+<p>or, taking the <math>l</math>th component,</p>
+</div>
+<div data-bbox="527 322 953 343" data-label="Equation-Block">
+<math display="block">\text{Re } C_l = a_{jl}T_{jk}\eta_k(0). \quad (6.39)</math>
+</div>
+<div data-bbox="291 355 867 376" data-label="Text">
+<p>A similar procedure leads to the imaginary part of the scale factors as*</p>
+</div>
+<div data-bbox="495 388 953 432" data-label="Equation-Block">
+<math display="block">\text{Im } C_l = \frac{1}{\omega_l} \sum_{j,k} a_{jl}T_{jk}\dot{\eta}_k(0). \quad (6.40)</math>
+</div>
+<div data-bbox="288 445 950 501" data-label="Text">
+<p>Equations (6.39) and (6.40) thus permit the direct computation of the complex factors <math>C_l</math> (and therefore the amplitudes and phases) in terms of the initial conditions and the matrices <math>\mathbf{T}</math> and <math>\mathbf{A}</math>.</p>
+</div>
+<div data-bbox="288 501 950 631" data-label="Text">
+<p>The solution for each coordinate, Eq. (6.35), is in general a sum of simple harmonic oscillations in all of the frequencies <math>\omega_k</math> satisfying the secular equation. Unless it happens that all of the frequencies are commensurable, that is, rational fractions of each other, <math>\eta_l</math> never repeats its initial value and is therefore not itself a periodic function of time. However, it is possible to transform from the <math>\eta_l</math> to a new set of generalized coordinates that are all simple periodic functions of time—a set of variables known as the <i>normal coordinates</i>.</p>
+</div>
+<div data-bbox="312 629 620 651" data-label="Text">
+<p>We define a new set of coordinates <math>\zeta_j</math></p>
+</div>
+<div data-bbox="565 667 950 686" data-label="Equation-Block">
+<math display="block">\eta_l = a_{il}\zeta_j, \quad (6.41)</math>
+</div>
+<div data-bbox="288 698 673 718" data-label="Text">
+<p>or, in terms of single column matrices <math>\boldsymbol{\eta}</math> and <math>\boldsymbol{\zeta}</math>,</p>
+</div>
+<div data-bbox="577 732 950 752" data-label="Equation-Block">
+<math display="block">\boldsymbol{\eta} = \mathbf{A}\boldsymbol{\zeta}. \quad (6.41')</math>
+</div>
+<div data-bbox="288 765 796 785" data-label="Text">
+<p>The potential energy, Eq. (6.4), is written in matrix notation as</p>
+</div>
+<div data-bbox="561 798 950 821" data-label="Equation-Block">
+<math display="block">\mathbf{V} = \frac{1}{2}\tilde{\boldsymbol{\eta}}\mathbf{V}\boldsymbol{\eta}. \quad (6.42)</math>
+</div>
+<div data-bbox="285 834 858 857" data-label="Text">
+<p>Now, the single-row transpose matrix <math>\tilde{\boldsymbol{\eta}}</math> is related to <math>\tilde{\boldsymbol{\zeta}}</math> by the equation</p>
+</div>
+<div data-bbox="549 865 678 888" data-label="Equation-Block">
+<math display="block">\tilde{\boldsymbol{\eta}} = \tilde{\mathbf{A}}\tilde{\boldsymbol{\zeta}} = \tilde{\boldsymbol{\zeta}}\tilde{\mathbf{A}},</math>
+</div>
+<div data-bbox="285 897 947 930" data-label="Footnote">
+<p>*The summation over <math>j</math> and <math>k</math> is shown explicitly because there is no summation over the repeated subscript <math>l</math></p>
+</div>

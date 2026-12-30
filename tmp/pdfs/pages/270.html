@@ -1,0 +1,44 @@
+<div data-bbox="289 63 757 81" data-label="Page-Header">6.5 Forced Vibrations and the Effect of Dissipative Forces</div>
+<div data-bbox="912 63 954 80" data-label="Page-Header">261</div>
+<div data-bbox="284 100 957 136" data-label="Text">
+<p>from a dissipation function <math>\mathcal{F}</math> (cf. Section 1.5). Let us first consider the effects of frictional forces on the free modes of vibration.</p>
+</div>
+<div data-bbox="284 138 954 173" data-label="Text">
+<p>From its definition, <math>\mathcal{F}</math> must be a homogeneous quadratic function of the velocities:</p>
+</div>
+<div data-bbox="548 188 954 212" data-label="Equation-Block">
+<math display="block">\mathcal{F} = \frac{1}{2} \mathcal{F}_{ij} \dot{\eta}_i \dot{\eta}_j. \quad (6.67)</math>
+</div>
+<div data-bbox="284 226 956 375" data-label="Text">
+<p>The coefficients <math>\mathcal{F}_{ij}</math> are clearly symmetric, <math>\mathcal{F}_{ii} = \mathcal{F}_{ji}</math>, and in general will be functions of the coordinates. Since we are concerned with only small vibrations about equilibrium, it is sufficient to expand the coefficients about equilibrium and retain only the first, constant term, exactly as was done for the kinetic energy. In future applications of Eq. (6.67), we shall take <math>\mathcal{F}_{ij}</math> as denoting these constant factors. Recall that <math>2\mathcal{F}</math> is the rate of energy dissipation due to the frictional forces (cf. Eq. (2.60)). The dissipation function <math>\mathcal{F}</math> therefore can never be negative. The complete set of Lagrange equations of motion now become (cf. Section 1.5)</p>
+</div>
+<div data-bbox="498 392 954 412" data-label="Equation-Block">
+<math display="block">T_{ij} \ddot{\eta}_j + \mathcal{F}_{ij} \dot{\eta}_j + V_{ij} \eta_j = 0. \quad (6.68)</math>
+</div>
+<div data-bbox="284 428 954 520" data-label="Text">
+<p>Clearly in order to find normal coordinates for which the equations of motion would be decoupled, it is necessary to find a principal axis transformation that simultaneously diagonalizes the three quadratic forms <math>T</math>, <math>V</math>, and <math>\mathcal{F}</math>. As was shown above, this is not in general possible; normal modes cannot usually be found for any arbitrary dissipation function.</p>
+</div>
+<div data-bbox="284 520 954 612" data-label="Text">
+<p>There are however some exceptional cases when simultaneous diagonalization is possible. For example, if the frictional force is proportional both to the particle's velocity <i>and</i> its mass, then <math>\mathcal{F}</math> will be diagonal whenever <math>T</math> is. When such simultaneous diagonalization is feasible, then the equations of motion are decoupled in the normal coordinates with the form</p>
+</div>
+<div data-bbox="447 626 954 649" data-label="Equation-Block">
+<math display="block">\ddot{\zeta}_i + \mathcal{F}_i \dot{\zeta}_i + \omega_i^2 \zeta_i = 0. \quad (\text{no summation}) \quad (6.69)</math>
+</div>
+<div data-bbox="284 665 954 722" data-label="Text">
+<p>Here the <math>\mathcal{F}_i</math>'s are the nonnegative coefficients in the diagonalized form of <math>\mathcal{F}</math> when expressed in terms of <math>\zeta_i</math>. Being a set of linear differential equations with constant coefficients, Eqs. (6.69) may be solved by functions of the form</p>
+</div>
+<div data-bbox="553 736 678 758" data-label="Equation-Block">
+<math display="block">\zeta_i = C_i e^{-i\omega_i' t},</math>
+</div>
+<div data-bbox="284 774 621 795" data-label="Text">
+<p>where <math>\omega_i'</math> satisfies the quadratic equation</p>
+</div>
+<div data-bbox="441 810 954 834" data-label="Equation-Block">
+<math display="block">\omega_i'^2 + i\omega_i' \mathcal{F}_i - \omega_i^2 = 0. \quad (\text{no summation}) \quad (6.70)</math>
+</div>
+<div data-bbox="308 850 619 868" data-label="Text">
+<p>Equation (6.70) has the two solutions</p>
+</div>
+<div data-bbox="500 883 954 932" data-label="Equation-Block">
+<math display="block">\omega_i' = \pm \sqrt{\omega_i^2 - \frac{\mathcal{F}_i^2}{4}} - i \frac{\mathcal{F}_i}{2}. \quad (6.71)</math>
+</div>

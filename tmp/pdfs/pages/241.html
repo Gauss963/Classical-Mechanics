@@ -1,0 +1,41 @@
+<div data-bbox="37 62 77 79" data-label="Page-Header">232</div>
+<div data-bbox="290 62 673 81" data-label="Page-Header">Chapter 5 The Rigid Body Equations of Motion</div>
+<div data-bbox="314 100 866 118" data-label="Text">
+<p>The two terms in the Lagrangian affected by the transformation are</p>
+</div>
+<div data-bbox="314 130 923 199" data-label="Equation-Block">
+<math display="block">\frac{m_i v_i^2}{2} = \frac{m_i v_i'^2}{2} + m_i v_i' \cdot (\omega_l \times \mathbf{r}_i) + \frac{m_i}{2} (\omega_l \times \mathbf{r}_i) \cdot (\omega_l \times \mathbf{r}_i),</math>
+<math display="block">-\omega_l \cdot \mathbf{r}_i \times m_i v_i = -\omega_l \cdot (\mathbf{r}_i \times m_i v_i') - \omega_l \cdot (\mathbf{r}_i \times m_i (\omega_l \times \mathbf{r}_i)).</math>
+</div>
+<div data-bbox="289 211 954 304" data-label="Text">
+<p>By permuting dot and cross product, we can see that the terms linear in <math>\omega_l</math> and <math>v_i'</math> are just equal and opposite and therefore cancel in the Lagrangian. A similar permutation in the terms quadratic in <math>\omega_l</math> show that they are of the same form and are related to the moment of inertia of the system about the axis defined by <math>\omega_l</math> (cf Section 5.3). The quadratic term in the Lagrangian can in fact be written as</p>
+</div>
+<div data-bbox="358 315 953 352" data-label="Equation-Block">
+<math display="block">-\frac{m_i}{2} (\omega_l \times \mathbf{r}_i) \cdot (\omega_l \times \mathbf{r}_i) = -\frac{1}{2} \omega_l \cdot \mathbf{l} \cdot \omega_l = -\frac{1}{2} I_l \omega_l^2, \quad (5.109)</math>
+</div>
+<div data-bbox="289 361 953 399" data-label="Text">
+<p>where <math>I_l</math> denotes the moment of inertia about the axis of <math>\omega_l</math>. In terms of coordinates in the rotating system, the Lagrangian thus has the simple form</p>
+</div>
+<div data-bbox="461 410 953 436" data-label="Equation-Block">
+<math display="block">L = \frac{1}{2} m_i v_i'^2 + V(|\mathbf{r}_i - \mathbf{r}_j|) - \frac{1}{2} I_l \omega_l^2. \quad (5.110)</math>
+</div>
+<div data-bbox="289 447 834 466" data-label="Text">
+<p>from which all linear terms in the magnetic field have disappeared.</p>
+</div>
+<div data-bbox="287 466 953 612" data-label="Text">
+<p>We can get an idea of the relative magnitude of the quadratic term by considering a situation in which the motion of the system consists of a rotation with some frequency <math>\omega</math>, e.g., an electron revolving around the atomic nucleus. Then for systems not too far from spherical symmetry, the kinetic energy is approximately <math>\frac{1}{2} I \omega^2</math> (without subscripts on the moment of inertia) and the linear term in <math>\omega_l</math> is on the order of <math>\omega_l \cdot \mathbf{L} \approx I \omega_l \omega</math>. Hence, the quadratic term in Eq. (5.110) is on the order of <math>(\omega_l/\omega)^2</math> compared to the kinetic energy, and on the order of <math>(\omega_l/\omega)</math> relative to the linear term.</p>
+</div>
+<div data-bbox="287 612 953 778" data-label="Text">
+<p>In most systems on the atomic or smaller scale, the natural frequencies are much larger than the Larmor frequency. Compare, for example, the frequency of a spectral line (which is a difference of natural frequencies) to the frequency shift in the simple Zeeman effect, which is proportional to the Larmor frequency. Thus, for such systems the motion in the rotating system is the same as in the laboratory system when there is no magnetic field. What we have is <i>Larmor's theorem</i>, which states that to first order in <math>\mathbf{B}</math>, the effect of a constant magnetic field on a classical system is to superimpose on its normal motion a uniform precession with angular frequency <math>\omega_l</math>.</p>
+</div>
+<div data-bbox="287 812 423 830" data-label="Section-Header">
+<h2>DERIVATIONS</h2>
+</div>
+<div data-bbox="299 849 953 899" data-label="List-Group">
+<ol>
+<li>1. If <math>\mathbf{R}_i</math> is an antisymmetric matrix associated with the coordinates of the <math>i</math>th mass point of a system, with elements <math>R_{mn} = \epsilon_{mnl} x_i</math> show that the matrix of the inertia tensor can be written as</li>
+</ol>
+</div>
+<div data-bbox="575 909 692 929" data-label="Equation-Block">
+<math display="block">\mathbf{l} = -m_i (\mathbf{R}_i)^2.</math>
+</div>

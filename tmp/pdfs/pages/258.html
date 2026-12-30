@@ -1,0 +1,35 @@
+<div data-bbox="298 62 840 81" data-label="Page-Header">6.2 The Eigenvalue Equation and the Principal Axis Transformation</div>
+<div data-bbox="914 62 957 79" data-label="Page-Header">249</div>
+<div data-bbox="293 100 711 118" data-label="Text">
+<p>where <math>a</math> and <math>b</math> are any pairs of numbers that satisfy</p>
+</div>
+<div data-bbox="564 129 678 149" data-label="Equation-Block">
+<math display="block">a^2 + b^2 = 1.</math>
+</div>
+<div data-bbox="293 163 957 199" data-label="Text">
+<p>This shows that there is an infinite set of possible eigenvectors in the case of degeneracy.</p>
+</div>
+<div data-bbox="293 200 957 310" data-label="Text">
+<p>There is another way to consider the significance of these results. The approximate eigenvectors in Eqs. (6.28) are for the case where the main potential energy terms are <math>V_{11}</math> and <math>V_{22}</math>, which are at diagonal positions, and the <math>V_{12}</math> are in the off-diagonal positions. If we take the eigenvectors of Eq. (6.30) in the limit <math>\epsilon \rightarrow 0</math> and let the eigenvectors of Eqs. (6.30) transform <math>V</math> as <math>\mathbf{V}' = \tilde{\mathbf{A}}\mathbf{V}\mathbf{A}</math>, we obtain the transformed potential energy tensor</p>
+</div>
+<div data-bbox="404 320 837 372" data-label="Equation-Block">
+<math display="block">\mathbf{V}' = \begin{pmatrix} \frac{1}{2}(V_{11} + V_{22}) + V_{12} &amp; \frac{1}{2}(V_{11} - V_{22}) \\ \frac{1}{2}(V_{11} - V_{22}) &amp; \frac{1}{2}(V_{11} + V_{22}) - V_{12} \end{pmatrix}</math>
+</div>
+<div data-bbox="291 381 955 437" data-label="Text">
+<p>in which the difference term <math>(V_{11} - V_{22})</math> is off-diagonal. Thus, the set of eigenvectors given by Eqs. (6.30) are for the physical situation in which the small energy term <math>(V_{11} - V_{22})</math> is off-diagonal.</p>
+</div>
+<div data-bbox="291 437 955 492" data-label="Text">
+<p>Returning to the main discussion, the requirement that <math>\mathbf{a}_l</math> of Eq. (6.32) be normalized provides another condition on the two coefficients, which in terms of <math>\tau_l</math> defined by Eq. (6.32) takes the form</p>
+</div>
+<div data-bbox="487 502 754 525" data-label="Equation-Block">
+<math display="block">\tilde{\mathbf{a}}_l \mathbf{T} \mathbf{a}_l = 1 = c_1^2 + c_2^2 + 2c_1c_2\tau_l.</math>
+</div>
+<div data-bbox="291 537 955 629" data-label="Text">
+<p>Together the two equations fix the coefficients <math>c_1</math> and <math>c_2</math>, and therefore the vector <math>\mathbf{a}_l</math>. Both <math>\mathbf{a}_l</math> and <math>\mathbf{a}_k \equiv \mathbf{a}'_k</math> are automatically orthogonal to the eigenvectors of the other distinct eigenvalues, for then the argument based on Eq. (6.17') remains valid. Hence, we have a set of <math>n</math> eigenvectors <math>\mathbf{a}_j</math> whose components form the matrix <math>\mathbf{A}</math> satisfying Eq. (6.23).</p>
+</div>
+<div data-bbox="289 629 955 800" data-label="Text">
+<p>A similar procedure is followed for a root of higher multiplicity. If <math>\lambda</math> is an <math>m</math>-fold root, then orthogonal normalized eigenvectors are formed out of linear combinations of any of the <math>m</math> corresponding eigenvectors <math>\mathbf{a}'_1, \dots, \mathbf{a}'_m</math>. The first of the "orthonormal" eigenvectors <math>\mathbf{a}_1</math> is then chosen as a multiple of <math>\mathbf{a}'_1</math>; <math>\mathbf{a}_2</math> is taken as a linear combination of <math>\mathbf{a}'_1</math> and <math>\mathbf{a}'_2</math>; and so on. In this manner, the number of constants to be determined is equal to the sum of the first <math>m</math> integers, or <math>\frac{1}{2}m(m-1)</math>. The normalization requirements provide <math>m</math> conditions, while there are <math>\frac{1}{2}m(m-1)</math> orthogonality conditions, and together these are just enough to fix the constants uniquely.</p>
+</div>
+<div data-bbox="289 800 955 929" data-label="Text">
+<p>This processes of constructing orthogonalized eigenvectors in the case of multiple roots is completely analogous to the Gram-Schmidt method of constructing a sequence of orthogonal functions out of any arbitrary set of functions. Phrased in geometrical language, it is also seen to be identical with the procedure followed in Chapter 5 for multiple eigenvalues of the inertia tensor. For example, the added indeterminacy in the eigenvector components for a double root means that all of the vectors in a <i>plane</i> are eigenvectors. We merely choose any two perpendicular</p>
+</div>

@@ -1,0 +1,53 @@
+<div data-bbox="28 61 67 77" data-label="Page-Header">246</div>
+<div data-bbox="282 61 476 78" data-label="Page-Header">Chapter 6 Oscillations</div>
+<div data-bbox="282 97 944 134" data-label="Text">
+<p>where the <math>V_{ij}</math> are constants. The congruence transformation (6.26) has solutions only when Eq. (6.26') is satisfied, so</p>
+</div>
+<div data-bbox="508 149 718 189" data-label="Equation-Block">
+<math display="block">\begin{vmatrix} V_{11} - \lambda &amp; V_{12} \\ V_{21} &amp; V_{22} - \lambda \end{vmatrix} = 0</math>
+</div>
+<div data-bbox="282 204 549 223" data-label="Text">
+<p>This equation has two solutions:</p>
+</div>
+<div data-bbox="397 238 814 269" data-label="Equation-Block">
+<math display="block">\lambda_1 = \frac{1}{2} \left( V_{11} + V_{22} + \sqrt{(V_{11} - V_{22})^2 + 4V_{12}V_{21}} \right)</math>
+</div>
+<div data-bbox="397 277 824 307" data-label="Equation-Block">
+<math display="block">\lambda_2 = \frac{1}{2} \left( V_{11} + V_{22} - \sqrt{(V_{11} - V_{22})^2 + 4V_{12}V_{21}} \right).</math>
+</div>
+<div data-bbox="282 321 857 342" data-label="Text">
+<p>Associated with the eigenvalues <math>\lambda_i</math> are the eigenvectors <math>a_{ij}</math> that satisfy</p>
+</div>
+<div data-bbox="369 356 854 380" data-label="Equation-Block">
+<math display="block">a_{ij}(V_{ij} - \lambda_i \delta_{ij}) = 0 \quad \text{and} \quad a_{i1}^2 + a_{i2}^2 = 1 \quad (\text{no sum on } i)</math>
+</div>
+<div data-bbox="282 395 944 452" data-label="Text">
+<p>We consider two limiting cases. The first case assumes <math>V_{11} &gt; V_{22} &gt; 0</math> and <math>0 \neq V_{21} = V_{12} \ll (V_{11} - V_{22})</math>. We write the small quantity <math>\delta = [V_{12}/(V_{11} - V_{22})]</math> then, to first order in <math>\delta</math>, the eigenvalues are</p>
+</div>
+<div data-bbox="539 469 944 509" data-label="Equation-Block">
+<math display="block">\begin{aligned} \lambda_1 &amp;= V_{11} + V_{12}\delta \\ \lambda_2 &amp;= V_{22} - V_{12}\delta \end{aligned} \quad (6.27)</math>
+</div>
+<div data-bbox="282 526 645 545" data-label="Text">
+<p>whose eigenvectors are, to lowest order in <math>\delta</math>,</p>
+</div>
+<div data-bbox="438 560 944 613" data-label="Equation-Block">
+<math display="block">\mathbf{a} = \begin{bmatrix} a_{11} &amp; a_{21} \\ a_{12} &amp; a_{22} \end{bmatrix} = \begin{bmatrix} 1 - \frac{\delta^2}{2} &amp; -\delta + \frac{\delta^3}{2} \\ \delta - \frac{\delta^3}{2} &amp; 1 - \frac{\delta^2}{2} \end{bmatrix}. \quad (6.28)</math>
+</div>
+<div data-bbox="308 628 581 647" data-label="Text">
+<p>These correspond to the relations</p>
+</div>
+<div data-bbox="483 665 739 683" data-label="Equation-Block">
+<math display="block">a_{11} = a_{22} \quad \text{and} \quad a_{12} = -a_{21}.</math>
+</div>
+<div data-bbox="282 700 944 756" data-label="Text">
+<p>The other limiting case assumes <math>V_{12} &gt; V_{22} &gt; 0</math> and <math>(V_{11} - V_{22}) \ll V_{12} = V_{21}</math>. We now write <math>\varepsilon = (V_{11} - V_{22})/8V_{12}</math>, which is a small quantity. To first order in <math>\varepsilon</math> the eigenvalues are</p>
+</div>
+<div data-bbox="438 771 944 821" data-label="Equation-Block">
+<math display="block">\begin{aligned} \lambda_1 &amp;= \frac{1}{2}(V_{11} + V_{22}) + V_{12} + (V_{11} - V_{22})\varepsilon \\ \lambda_2 &amp;= \frac{1}{2}(V_{11} + V_{22}) - V_{12} - (V_{11} - V_{22})\varepsilon \end{aligned} \quad (6.29)</math>
+</div>
+<div data-bbox="282 834 647 853" data-label="Text">
+<p>whose eigenvectors are, to lowest order in <math>\varepsilon</math>,</p>
+</div>
+<div data-bbox="394 866 944 926" data-label="Equation-Block">
+<math display="block">\mathbf{a} = \begin{bmatrix} a_{11} &amp; a_{21} \\ a_{12} &amp; a_{22} \end{bmatrix} = \begin{bmatrix} \frac{1}{\sqrt{2}}(1 + 2\varepsilon) &amp; -\frac{1}{\sqrt{2}}(1 - 2\varepsilon) \\ \frac{1}{\sqrt{2}}(1 - 2\varepsilon) &amp; \frac{1}{\sqrt{2}}(1 + 2\varepsilon) \end{bmatrix}. \quad (6.30)</math>
+</div>

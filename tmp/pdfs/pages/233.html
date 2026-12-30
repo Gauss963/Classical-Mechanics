@@ -1,0 +1,36 @@
+<div data-bbox="27 63 67 80" data-label="Page-Header">224</div>
+<div data-bbox="281 61 664 80" data-label="Page-Header">Chapter 5 The Rigid Body Equations of Motion</div>
+<div data-bbox="448 96 771 241" data-label="Image"><img/></div>
+<div data-bbox="281 249 946 284" data-label="Caption">
+<p><b>FIGURE 5.12</b> Geometry involved in gravitational potential between an extended body and a mass point.</p>
+</div>
+<div data-bbox="281 333 947 465" data-label="Text">
+<p>In this last expression the terminology of Fig. 5.12 is used: <math>\mathbf{r}'_i</math> is the radius vector to the <math>i</math>th particle from a particular point, which will later be taken to be the center of mass of the first body, <math>\mathbf{r}</math> is the corresponding radius vector to the mass point <math>M</math>, and <math>\psi_i</math> is the angle between the two vectors. It is well known that a simple expansion in terms of Legendre polynomials can be given for Eq. (5.83); in fact, the reciprocal of the square root in Eq. (5.83) is known as the <i>generating function</i> for Legendre polynomials, so that</p>
+</div>
+<div data-bbox="452 477 946 523" data-label="Equation-Block">
+<math display="block">V = -\frac{GM}{r} \sum_{n=0}^n m_i \left(\frac{r'_i}{r}\right)^n P_n(\cos \psi_i), \quad (5.84)</math>
+</div>
+<div data-bbox="281 537 947 577" data-label="Text">
+<p>providing <math>r</math>, the distance from the origin to <math>M</math>, is much greater than any <math>r'_i</math>. We shall make use of only the first three Legendre polynomials that, for reference, are</p>
+</div>
+<div data-bbox="390 588 946 612" data-label="Equation-Block">
+<math display="block">P_0(x) = 1, \quad P_1(x) = x, \quad P_2(x) = \frac{1}{2}(3x^2 - 1). \quad (5.85)</math>
+</div>
+<div data-bbox="281 624 947 701" data-label="Text">
+<p>For a continuous spherical body, with only a radial variation of density, all terms except the first in Eq. (5.84) can easily be shown to vanish. Thus, the <math>n</math>th term inside the summation, for a body with spherical symmetry and mass density <math>\rho(r')</math>, can be written</p>
+</div>
+<div data-bbox="467 712 765 753" data-label="Equation-Block">
+<math display="block">\iint \int dV' \rho(r') \left(\frac{r'}{r}\right)^n P_n(\cos \psi).</math>
+</div>
+<div data-bbox="281 766 903 786" data-label="Text">
+<p>Using spherical polar coordinates, with the polar axis along <math>\mathbf{r}</math>, this becomes</p>
+</div>
+<div data-bbox="416 799 815 841" data-label="Equation-Block">
+<math display="block">\int r'^2 dr' \rho(r') \left(\frac{r'}{r}\right)^n \int_{-1}^{+1} d(\cos \psi) P_n(\cos \psi).</math>
+</div>
+<div data-bbox="281 853 947 891" data-label="Text">
+<p>From the orthonormal properties of <math>P_n</math> with respect to <math>P_0</math>, the integral over <math>\cos \psi</math> vanishes except for <math>n = 0</math>, which proves the statement.</p>
+</div>
+<div data-bbox="281 890 947 928" data-label="Text">
+<p>If the body deviates only slightly from spherical symmetry, as is the case with Earth, we would expect the terms in Eq. (5.84) beyond <math>n = 0</math> to decrease rapidly</p>
+</div>

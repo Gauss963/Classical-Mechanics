@@ -1,0 +1,62 @@
+<div data-bbox="291 63 833 82" data-label="Page-Header">6.2 The Eigenvalue Equation and the Principal Axis Transformation</div>
+<div data-bbox="915 63 962 80" data-label="Page-Header">245</div>
+<div data-bbox="291 100 962 137" data-label="Text">
+<p>We now introduce the related concept of the <i>congruence</i> transformation of <math>\mathbf{C}</math> by <math>\mathbf{A}</math> according to the relation</p>
+</div>
+<div data-bbox="570 150 962 169" data-label="Equation-Block">
+<math display="block">\mathbf{C}' = \tilde{\mathbf{A}}\mathbf{C}\mathbf{A}. \quad (6.24)</math>
+</div>
+<div data-bbox="289 184 962 276" data-label="Text">
+<p>If <math>\mathbf{A}</math> is orthogonal, so that <math>\tilde{\mathbf{A}} = \mathbf{A}^{-1}</math>, there is no essential difference between the two types of transformation (as may be seen by denoting <math>\mathbf{A}^{-1}</math> by the matrix <math>\mathbf{B}</math>). Equation (6.23) can therefore be read as the statement that <math>\mathbf{A}</math> transforms <math>\mathbf{T}</math> by a congruence transformation into a diagonal matrix, in particular into the unit matrix.</p>
+</div>
+<div data-bbox="289 277 962 314" data-label="Text">
+<p>If a diagonal matrix <math>\boldsymbol{\lambda}</math> with elements <math>\lambda_{ik} = \lambda_k \delta_{ik}</math> is introduced, the eigenvalue equations (6.15) may be written</p>
+</div>
+<div data-bbox="536 329 701 349" data-label="Equation-Block">
+<math display="block">V_{ij}a_{jk} = T_{ij}a_{jl}\lambda_{lk},</math>
+</div>
+<div data-bbox="289 362 570 380" data-label="Text">
+<p>which becomes in matrix notation</p>
+</div>
+<div data-bbox="565 395 962 413" data-label="Equation-Block">
+<math display="block">\mathbf{V}\mathbf{A} = \mathbf{T}\mathbf{A}\boldsymbol{\lambda}. \quad (6.25)</math>
+</div>
+<div data-bbox="289 426 754 448" data-label="Text">
+<p>Multiplying by <math>\tilde{\mathbf{A}}</math> from the left, Eq. (6.25) takes the form</p>
+</div>
+<div data-bbox="552 460 681 479" data-label="Equation-Block">
+<math display="block">\tilde{\mathbf{A}}\mathbf{V}\mathbf{A} = \tilde{\mathbf{A}}\mathbf{T}\mathbf{A}\boldsymbol{\lambda},</math>
+</div>
+<div data-bbox="289 496 543 514" data-label="Text">
+<p>which by Eq. (6.23) reduces to</p>
+</div>
+<div data-bbox="570 526 962 546" data-label="Equation-Block">
+<math display="block">\tilde{\mathbf{A}}\mathbf{V}\mathbf{A} = \boldsymbol{\lambda}. \quad (6.26)</math>
+</div>
+<div data-bbox="289 562 962 618" data-label="Text">
+<p>Our final equation (6.26) states that a congruence transformation of <math>\mathbf{V}</math> by <math>\mathbf{A}</math> changes it into a diagonal matrix whose elements are the eigenvalues <math>\lambda_k</math>. Eq. (6.26) has solutions</p>
+</div>
+<div data-bbox="556 632 962 650" data-label="Equation-Block">
+<math display="block">|\mathbf{V} - \boldsymbol{\lambda}\mathbf{1}| = 0. \quad (6.26')</math>
+</div>
+<div data-bbox="289 665 962 703" data-label="Text">
+<p>In summary we can use normalized Cartesian coordinates so that <math>T_{ij} = \delta_{ij}</math> which reduces the physics to solving</p>
+</div>
+<div data-bbox="386 715 850 736" data-label="Equation-Block">
+<math display="block">\tilde{\mathbf{A}}\mathbf{A} = \mathbf{1} \quad (4.36) \quad \text{and} \quad \tilde{\mathbf{A}}\mathbf{V}\mathbf{A} = \mathbf{V}_{\text{diagonal}} \quad (6.26),</math>
+</div>
+<div data-bbox="287 751 962 789" data-label="Text">
+<p>or we may choose more general goordinates where <math>T_{ij} \neq \delta_{ij}</math>, even allowing <math>T_{ij} = T_{ji} \neq 0</math> for <math>i \neq j</math>, and use</p>
+</div>
+<div data-bbox="377 802 856 824" data-label="Equation-Block">
+<math display="block">\tilde{\mathbf{A}}\mathbf{T}\mathbf{A} = \mathbf{1} \quad (6.23) \quad \text{and} \quad \tilde{\mathbf{A}}\mathbf{V}\mathbf{A} = \mathbf{V}_{\text{diagonal}} \quad (6.26),</math>
+</div>
+<div data-bbox="287 839 527 856" data-label="Text">
+<p>to solve the general problem.</p>
+</div>
+<div data-bbox="287 856 962 894" data-label="Text">
+<p>As an example, we consider a particle of mass <math>m</math> with two degrees of freedom <math>(x_1, x_2)</math> that obeys the Lagrangian (cf. Eq. (6.9))</p>
+</div>
+<div data-bbox="487 904 743 929" data-label="Equation-Block">
+<math display="block">L = \frac{1}{2}m(\dot{x}_1^2 + \dot{x}_2^2) - \frac{1}{2}V_{ij}x_i x_j</math>
+</div>

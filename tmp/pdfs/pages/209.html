@@ -1,0 +1,41 @@
+<div data-bbox="31 62 71 79" data-label="Page-Header">200</div>
+<div data-bbox="285 62 667 81" data-label="Page-Header">Chapter 5 The Rigid Body Equations of Motion</div>
+<div data-bbox="285 100 592 118" data-label="Text">
+<p>or, by dropping the “body” subscript:</p>
+</div>
+<div data-bbox="533 129 950 166" data-label="Equation-Block">
+<math display="block">\frac{d\mathbf{L}}{dt} + \boldsymbol{\omega} \times \mathbf{L} = \mathbf{N}. \quad (5.37)</math>
+</div>
+<div data-bbox="285 177 950 213" data-label="Text">
+<p>Equation (5.37) is thus the appropriate form of the Newtonian equation of motion relative to body axes. The <math>i</math>th component of Eq. (5.37) can be written</p>
+</div>
+<div data-bbox="515 225 950 262" data-label="Equation-Block">
+<math display="block">\frac{dL_i}{dt} + \epsilon_{ijk}\omega_jL_k = N_i. \quad (5.38)</math>
+</div>
+<div data-bbox="285 272 950 327" data-label="Text">
+<p>If now the body axes are taken as the principal axes relative to the reference point, then the angular momentum components are <math>L_i = I_i\omega_i</math>. By Eq. (5.25), Eq. (5.38) takes the form (no summation on <math>i^*</math>)</p>
+</div>
+<div data-bbox="499 338 950 375" data-label="Equation-Block">
+<math display="block">I_i \frac{d\omega_i}{dt} + \epsilon_{ijk}\omega_j\omega_k I_k = N_i, \quad (5.39)</math>
+</div>
+<div data-bbox="285 386 950 422" data-label="Text">
+<p>since the principal moments of inertia are of course time independent. In expanded form, the three equations making up Eq. (5.39) look like</p>
+</div>
+<div data-bbox="492 436 950 510" data-label="Equation-Block">
+<math display="block">\begin{aligned} I_1\dot{\omega}_1 - \omega_2\omega_3(I_2 - I_3) &amp;= N_1 \\ I_2\dot{\omega}_2 - \omega_3\omega_1(I_3 - I_1) &amp;= N_2 \\ I_3\dot{\omega}_3 - \omega_1\omega_2(I_1 - I_2) &amp;= N_3. \end{aligned} \quad (5.39')</math>
+</div>
+<div data-bbox="285 523 950 634" data-label="Text">
+<p>Equations (5.39) or (5.39') are Euler's equations of motion for a rigid body with one point fixed. They can also be derived from Lagrange's equations in the form of Eq. (1.53) where the generalized forces <math>Q_j</math> are the torques, <math>N_j</math>, corresponding to the Euler angles of rotation. However, only one of the Euler angles has its associated torque along one of the body axes, and the remaining two Euler's equations must be obtained by cyclic permutation (cf. Derivation 4).</p>
+</div>
+<div data-bbox="285 634 950 709" data-label="Text">
+<p>Consider the case where <math>I_1 = I_2 \neq I_3</math>. A torque with components <math>N_1</math> or <math>N_2</math> will cause both <math>\omega_1</math> and <math>\omega_2</math> to change without affecting <math>\omega_3</math>. We shall return to a discussion of this in Section 5.7 when we consider the heavy symmetric top with one point fixed. Let us first consider the torque-free motion of a rigid body.</p>
+</div>
+<div data-bbox="220 742 688 761" data-label="Section-Header">
+<h2>5.6 ■ TORQUE-FREE MOTION OF A RIGID BODY</h2>
+</div>
+<div data-bbox="285 779 950 889" data-label="Text">
+<p>One problem in rigid dynamics where Euler's equations are applicable is in the motion of a rigid body not subject to any net forces or torques. The center of mass is then cited at rest of moving uniformly, and it does not decrease the generality of the solution to discuss the rotational motion in a reference frame in which the center of mass is stationary. In such a case, the angular momentum arises only from rotation about the center of mass, and Euler's equations are the equations of</p>
+</div>
+<div data-bbox="285 898 950 931" data-label="Footnote">
+<p>*It should be obvious that Eq. (5.39), as the <math>i</math>th component of a vector equation, does not involve a summation over <math>i</math>, although summation is implied over the repeated indices <math>j</math> and <math>k</math>.</p>
+</div>

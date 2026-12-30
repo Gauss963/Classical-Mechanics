@@ -1,0 +1,35 @@
+<div data-bbox="292 61 840 80" data-label="Page-Header">5.5 Solving Rigid Body Problems and the Euler Equations of Motion</div>
+<div data-bbox="908 61 949 78" data-label="Page-Header">199</div>
+<div data-bbox="287 98 950 136" data-label="Text">
+<p>motion of the center of mass and another involving rotation <i>about</i> the center of mass. Thus, Eq. (1.31) can now be written</p>
+</div>
+<div data-bbox="528 150 706 175" data-label="Equation-Block">
+<math display="block">T = \frac{1}{2}Mv^2 + \frac{1}{2}I\omega^2.</math>
+</div>
+<div data-bbox="287 190 950 301" data-label="Text">
+<p>For many problems (certainly all those that will be considered here), a similar sort of division can be made for the potential energy. We can then solve individually for the translational motion of the center of mass and for the rotational motion about the center of mass. For example, the Newtonian equations of motion can be used directly: Eq. (1.22) for the motion of the center of mass and Eq. (1.26) for the motion about that point.</p>
+</div>
+<div data-bbox="287 301 949 338" data-label="Text">
+<p>With holonomic conservative systems, the Lagrangian formulation is available, with the Lagrangian taking the form</p>
+</div>
+<div data-bbox="471 355 766 375" data-label="Equation-Block">
+<math display="block">L(q, \dot{q}) = L_c(q_c, \dot{q}_c) + L_b(q_b, \dot{q}_b).</math>
+</div>
+<div data-bbox="287 392 950 485" data-label="Text">
+<p>Here <math>L_c</math> is that part of the Lagrangian involving the generalized coordinates <math>q_c</math> (and velocities <math>\dot{q}_c</math>) of the center of mass, and <math>L_b</math> the part relating to the orientation of the body about the center of mass, as described by <math>q_b, \dot{q}_b</math>. In effect then, there are two distinct problems, one with Lagrangian <math>L_c</math> and the other with Lagrangian <math>L_b</math>.</p>
+</div>
+<div data-bbox="287 485 950 650" data-label="Text">
+<p>In both the Newtonian and Lagrangian formulations, it is convenient to work in terms of the principal axes system of the point of reference, so that the kinetic energy of rotation takes the simple form given in Eq. (5.26). So far, the only suitable generalized coordinates we have for the rotational motion of the rigid body are the Euler angles. Of course, the motion is often effectively confined to two dimensions, as in the motion of a rigid lamina in a plane. The axis of rotation is then fixed in the direction perpendicular to the plane; only one angle of rotation is necessary and we may dispense with the cumbersome machinery of the Euler angles.</p>
+</div>
+<div data-bbox="287 650 950 743" data-label="Text">
+<p>For the rotational motion about a fixed point or the center of mass, the direct Newtonian approach leads to a set of equations known as Euler's equations of motion. We consider either an inertial frame whose origin is at the fixed point of the rigid body, or a system of space axes with origin at the center of mass. In these two situations, Eq. (1.26) holds, which here appears simply as</p>
+</div>
+<div data-bbox="560 759 680 800" data-label="Equation-Block">
+<math display="block">\left(\frac{d\mathbf{L}}{dt}\right)_s = \mathbf{N}.</math>
+</div>
+<div data-bbox="287 814 950 870" data-label="Text">
+<p>The subscript <math>s</math> is used because the time derivative is with respect to axes that do not share the rotation of the body. However, Eq. (4.86) can be used to obtain the derivatives with respect to axes fixed in the body:</p>
+</div>
+<div data-bbox="493 885 745 927" data-label="Equation-Block">
+<math display="block">\left(\frac{d\mathbf{L}}{dt}\right)_s = \left(\frac{d\mathbf{L}}{dt}\right)_b + \omega \times \mathbf{L}.</math>
+</div>

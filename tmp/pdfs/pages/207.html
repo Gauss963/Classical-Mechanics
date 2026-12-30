@@ -1,0 +1,29 @@
+<div data-bbox="37 61 76 78" data-label="Page-Header">198</div>
+<div data-bbox="290 61 673 81" data-label="Page-Header">Chapter 5 The Rigid Body Equations of Motion</div>
+<div data-bbox="290 99 952 136" data-label="Text">
+<p>A quantity closely related to the moment of inertia is the <i>radius of gyration</i>, <math>R_0</math>, defined by the equation</p>
+</div>
+<div data-bbox="572 149 952 171" data-label="Equation-Block">
+<math display="block">I = MR_0^2. \quad (5.36)</math>
+</div>
+<div data-bbox="289 185 811 204" data-label="Text">
+<p>In terms of the radius of gyration, the vector <math>\rho</math> can be written as</p>
+</div>
+<div data-bbox="558 216 680 254" data-label="Equation-Block">
+<math display="block">\rho = \frac{n}{R_0\sqrt{M}}.</math>
+</div>
+<div data-bbox="289 266 950 303" data-label="Text">
+<p>The radius vector to a point on the inertia ellipsoid is thus inversely proportional to the radius of gyration about the direction of the vector.</p>
+</div>
+<div data-bbox="287 303 950 580" data-label="Text">
+<p>It is worth reemphasizing that the inertia tensor <math>\mathbf{I}</math> and all the quantities associated with it—principal axes, principal moments, inertia ellipsoid, etc.—are only relative to some particular point fixed in the body. If the point is shifted elsewhere in the body, all the quantities will in general be changed. Thus, Eq. (5.21) gives the effect of moving the reference point from the center of mass to some other point. The principal axis transformation that diagonalizes <math>\mathbf{I}'</math> at the center of mass will not necessarily diagonalize <math>\mathbf{I}</math> about another axis, and hence is not in general the principal axis transformation for the shifted tensor <math>\mathbf{I}</math>. Only if the shift vector <math>\mathbf{R}</math> is along one of the principal axes relative to the center of mass will the difference tensor be diagonal in that system. The new inertia tensor <math>\mathbf{I}</math> will in that special case have the same principal axes as at the center of mass. However, the principal moments of inertia are changed, except for that corresponding to the shift axis, where the diagonal element of the difference tensor is clearly zero. The “parallel axis” theorem for the diagonalized form of the inertia tensor thus has a rather specialized and restricted form.</p>
+</div>
+<div data-bbox="223 614 662 652" data-label="Section-Header">
+<h2>5.5 ■ SOLVING RIGID BODY PROBLEMS AND THE EULER EQUATIONS OF MOTION</h2>
+</div>
+<div data-bbox="285 671 950 874" data-label="Text">
+<p>Practically all the tools necessary for setting up and solving problems in rigid body dynamics have by now been assembled. If nonholonomic constraints are present, then special means must be taken to include the effects of these constraints in the equations of motion. For example, if there are “rolling constraints,” these must be introduced into the equations of motion by the method of Lagrange undetermined multipliers, as in Section 2.4. As discussed in Section 5.1, we usually seek a particular reference point in the body such that the problem can be split into two separate parts, one purely translational and the other purely rotational about the reference point. Of course, if one point of the rigid body is fixed in an inertial system, then that is the obvious reference point. All that has to be considered then is the rotational problem about the fixed point.</p>
+</div>
+<div data-bbox="285 874 949 930" data-label="Text">
+<p>For bodies without a fixed point, the most useful reference point is almost always the center of mass. We have already seen that the total kinetic energy and angular momentum then split neatly into one term relating to the translational</p>
+</div>

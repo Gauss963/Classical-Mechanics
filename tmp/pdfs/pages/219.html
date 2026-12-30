@@ -1,0 +1,56 @@
+<div data-bbox="28 62 68 79" data-label="Page-Header">210</div>
+<div data-bbox="281 62 664 80" data-label="Page-Header">Chapter 5 The Rigid Body Equations of Motion</div>
+<div data-bbox="487 99 731 117" data-label="Equation-Block">
+<math display="block">I_1 \dot{\omega}_1 + \omega_2 \omega_3 (I_3 - I_2) = N_1,</math>
+</div>
+<div data-bbox="487 126 731 145" data-label="Equation-Block">
+<math display="block">I_2 \dot{\omega}_2 + \omega_1 \omega_3 (I_1 - I_3) = N_2,</math>
+</div>
+<div data-bbox="281 155 318 171" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="629 173 731 190" data-label="Equation-Block">
+<math display="block">I_3 \dot{\omega}_3 = N_3.</math>
+</div>
+<div data-bbox="281 208 947 355" data-label="Text">
+<p>Let us consider the case where initially <math>N_3 = 0 = N_2</math>, <math>N_1 \neq 0</math>, and <math>\omega_1 = \omega_2 = 0</math>, <math>\omega_3 \neq 0</math>, then <math>\omega_3</math> will be constant. The torque <math>N_1</math> will cause <math>\omega_1</math> to change since <math>\omega_1 \neq 0</math>. Since <math>\omega_1</math> is no longer zero, the second equation requires that <math>\omega_2</math> begin to change also. What this means in terms of an observation is not obvious. We observe the changes in the Euler angles <math>\dot{\psi}</math>, <math>\dot{\phi}</math>, <math>\dot{\theta}</math> and their associated angles in the <math>x'</math>, <math>y'</math>, <math>z'</math> laboratory frame rather than the <math>\dot{\omega}_1</math>, <math>\dot{\omega}_2</math>, <math>\dot{\omega}_3</math> and their associated angles in the principal axis system. This suggests that the Euler equations may not provide the most useful description of the motion.</p>
+</div>
+<div data-bbox="281 355 947 411" data-label="Text">
+<p>The Lagrangian procedure, rather than Euler's equations, will be used to obtain a solution for the motion of the top. Since the body is symmetrical, the kinetic energy can be written as</p>
+</div>
+<div data-bbox="487 425 733 449" data-label="Equation-Block">
+<math display="block">T = \frac{1}{2} I_1 (\omega_1^2 + \omega_2^2) + \frac{1}{2} I_3 \omega_3^2,</math>
+</div>
+<div data-bbox="281 465 730 483" data-label="Text">
+<p>or, in terms of Euler's angles, and using Eqs. (4.87), as</p>
+</div>
+<div data-bbox="422 500 947 534" data-label="Equation-Block">
+<math display="block">T = \frac{I_1}{2} (\dot{\theta}^2 + \dot{\phi}^2 \sin^2 \theta) + \frac{I_3}{2} (\dot{\psi} + \dot{\phi} \cos \theta)^2, \quad (5.50)</math>
+</div>
+<div data-bbox="281 549 673 572" data-label="Text">
+<p>where the <math>\dot{\phi}</math>, <math>\dot{\theta}</math> cross terms in <math>\omega_1^2</math> and <math>\omega_2^2</math> cancel.</p>
+</div>
+<div data-bbox="281 570 947 643" data-label="Text">
+<p>It is a well-known elementary theorem that in a constant gravitational field the potential energy is the same as if the body were concentrated at the center of mass. We will however give a brief formal proof here. The potential energy of the body is the sum over all the particles:</p>
+</div>
+<div data-bbox="545 661 677 679" data-label="Equation-Block">
+<math display="block">V = -m_i \mathbf{r}_i \cdot \mathbf{g},</math>
+</div>
+<div data-bbox="281 697 947 733" data-label="Text">
+<p>where <math>\mathbf{g}</math> is the constant vector for the acceleration of gravity. By Eq. (1.21), defining the center of mass, this is equivalent to</p>
+</div>
+<div data-bbox="545 750 947 769" data-label="Equation-Block">
+<math display="block">V = -M\mathbf{R} \cdot \mathbf{g}, \quad (5.51)</math>
+</div>
+<div data-bbox="281 787 736 805" data-label="Text">
+<p>which proves the theorem. In terms of the Euler angles,</p>
+</div>
+<div data-bbox="545 822 947 840" data-label="Equation-Block">
+<math display="block">V = Mgl \cos \theta, \quad (5.51')</math>
+</div>
+<div data-bbox="281 857 487 876" data-label="Text">
+<p>so that the Lagrangian is</p>
+</div>
+<div data-bbox="346 891 947 927" data-label="Equation-Block">
+<math display="block">L = \frac{I_1}{2} (\dot{\theta}^2 + \dot{\phi}^2 \sin^2 \theta) + \frac{I_3}{2} (\dot{\psi} + \dot{\phi} \cos \theta)^2 - Mgl \cos \theta. \quad (5.52)</math>
+</div>

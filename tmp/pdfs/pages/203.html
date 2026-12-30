@@ -1,0 +1,44 @@
+<div data-bbox="39 62 78 79" data-label="Page-Header">194</div>
+<div data-bbox="292 62 674 82" data-label="Page-Header">Chapter 5 The Rigid Body Equations of Motion</div>
+<div data-bbox="291 99 957 138" data-label="Text">
+<p>By the definition of center of mass, the summation <math>m_i \mathbf{r}'_i</math> vanishes. Hence, <math>I_a</math> can be expressed in terms of the moment about the parallel axis <math>b</math> as</p>
+</div>
+<div data-bbox="525 147 956 194" data-label="Equation-Block">
+<math display="block">\begin{aligned} I_a &amp;= I_b + M(\mathbf{R} \times \mathbf{n})^2 \\ &amp;= I_b + MR^2 \sin^2 \theta. \end{aligned} \quad (5.21)</math>
+</div>
+<div data-bbox="291 207 957 317" data-label="Text">
+<p>The magnitude of <math>\mathbf{R} \times \mathbf{n}</math>, which has the value <math>R \sin \theta</math>, where <math>\theta</math> is the angle between <math>\mathbf{R}</math> and <math>\mathbf{n}</math>, is the perpendicular distance of the center of mass from the axis passing through <math>O</math>. Consequently, the moment of inertia about a given axis is equal to the moment of inertia about a parallel axis through the center of mass plus the moment of inertia of the body, as if concentrated at the center of mass, with respect to the original axis.</p>
+</div>
+<div data-bbox="291 317 956 354" data-label="Text">
+<p>The inertia tensor is defined in general from the kinetic energy of rotation about an axis, and is written as</p>
+</div>
+<div data-bbox="392 364 849 389" data-label="Equation-Block">
+<math display="block">T_{\text{rotation}} = \frac{1}{2} m_i (\boldsymbol{\omega} \times \mathbf{r}_i)^2 = \frac{1}{2} \omega_\alpha \omega_\beta m_i (\delta_{\alpha\beta} r_i^2 - r_{i\alpha} r_{i\beta}),</math>
+</div>
+<div data-bbox="291 397 956 471" data-label="Text">
+<p>where Greek letters indicate the components of <math>\boldsymbol{\omega}</math> and <math>\mathbf{r}_i</math>. In an inertial frame, the sum is over the particles in the body, and <math>r_{i\alpha}</math> is the <math>\alpha</math>th component of the position of the <math>i</math>th particle. Because <math>T_{\text{rotation}}</math> is a bilinear form in the components of <math>\boldsymbol{\omega}</math>, it can be written as</p>
+</div>
+<div data-bbox="525 482 712 505" data-label="Equation-Block">
+<math display="block">T_{\text{rotation}} = \frac{1}{2} I_{\alpha\beta} \omega_\alpha \omega_\beta,</math>
+</div>
+<div data-bbox="291 515 346 531" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="512 544 954 566" data-label="Equation-Block">
+<math display="block">I_{\alpha\beta} = m_i (\delta_{\alpha\beta} r_i^2 - r_{i\alpha} r_{i\beta}) \quad (5.22)</math>
+</div>
+<div data-bbox="289 577 954 650" data-label="Text">
+<p>is the moment of inertia tensor. To get the moment of inertia about an axis through the center of mass, choose the rotation about this axis. For a body with a continuous distribution of density <math>\rho(r)</math>, the sums in the components of the moment of inertia tensor in Eq. (5.22) reduce to</p>
+</div>
+<div data-bbox="477 660 954 698" data-label="Equation-Block">
+<math display="block">I_{\alpha\beta} = \int_V \rho(r) (\delta_{\alpha\beta} r^2 - r_\alpha r_\beta) dV. \quad (5.23)</math>
+</div>
+<div data-bbox="289 708 954 782" data-label="Text">
+<p>As an example, let us consider a homogeneous cube of density <math>\rho</math>, mass <math>M</math>, and side <math>a</math>. Choose the origin to be at one corner and the three edges adjacent to that corner to lie on the <math>+x</math>, <math>+y</math>, and <math>+z</math> axes. If we define <math>b = Ma^2</math>, then straightforward integration of Eq. (5.23) gives</p>
+</div>
+<div data-bbox="495 792 742 863" data-label="Equation-Block">
+<math display="block">\mathbf{I} = \begin{pmatrix} \frac{2}{3}b &amp; -\frac{1}{4}b &amp; -\frac{1}{4}b \\ -\frac{1}{4}b &amp; \frac{2}{3}b &amp; -\frac{1}{4}b \\ -\frac{1}{4}b &amp; -\frac{1}{4}b &amp; \frac{2}{3}b \end{pmatrix}.</math>
+</div>
+<div data-bbox="289 872 953 928" data-label="Text">
+<p>Thus, both the moment of inertia and the inertia tensor possess a type of revolution, relative to the center of mass, very similar to that found for the linear and angular momentum and the kinetic energy in Section (1.2).</p>
+</div>

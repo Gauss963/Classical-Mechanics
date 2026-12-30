@@ -1,0 +1,50 @@
+<div data-bbox="293 63 760 82" data-label="Page-Header">6.5 Forced Vibrations and the Effect of Dissipative Forces</div>
+<div data-bbox="918 63 963 81" data-label="Page-Header">263</div>
+<div data-bbox="286 100 964 231" data-label="Text">
+<p>Equation (6.77) is a quadratic equation for <math>\gamma</math> with coefficients that are matrix products of the same general type as those encountered in Eq. (6.19). By virtue of the symmetry of <math>\mathbf{V}</math>, <math>\mathbf{F}</math>, and <math>\mathbf{T}</math>, the matrix products are all real, as can be seen by expanding <math>\mathbf{a}</math> as <math>\alpha + i\beta</math> (cf. Eq. (6.19)). Hence, if <math>\gamma</math> is a solution of the quadratic equation, its complex conjugate <math>\gamma^*</math> must also be a solution. Now, the sum of the two roots of a quadratic equation is the negative of the coefficient of the linear term divided by the coefficient of the square term</p>
+</div>
+<div data-bbox="505 245 963 286" data-label="Equation-Block">
+<math display="block">\gamma + \gamma^* = -2\kappa = -\frac{\mathbf{a}^\dagger \mathbf{F} \mathbf{a}}{\mathbf{a}^\dagger \mathbf{T} \mathbf{a}}. \quad (6.78)</math>
+</div>
+<div data-bbox="310 297 939 318" data-label="Text">
+<p>Hence, <math>\kappa</math> can be expressed in terms of the real and imaginary parts of <math>a_j</math> as</p>
+</div>
+<div data-bbox="507 330 963 371" data-label="Equation-Block">
+<math display="block">\kappa = \frac{1}{2} \frac{\mathcal{F}_{ij}(\alpha_i \alpha_j + \beta_i \beta_j)}{T_{kl}(\alpha_k \alpha_l + \beta_k \beta_l)}. \quad (6.79)</math>
+</div>
+<div data-bbox="286 385 964 515" data-label="Text">
+<p>The dissipation function <math>\mathcal{F}</math> must always be positive, and <math>T</math> is positive definite; hence <math>\kappa</math> cannot be negative. The oscillations of the system may decrease exponentially with time, but they can never increase with time. Note that if <math>\mathcal{F}</math> is positive definite, <math>\kappa</math> <i>must</i> be different from zero (and positive), and all modes will have an exponential damping factor. The frequencies of oscillation, given by the real part of <math>\omega</math>, will of course be affected by the dissipative forces, but the change will be small if the damping is not very large during a period of oscillation.</p>
+</div>
+<div data-bbox="286 515 963 553" data-label="Text">
+<p>Finally, we may consider forced sinusoidal oscillations in the presence of dissipative forces. Representing the variation of the driving force with time by</p>
+</div>
+<div data-bbox="550 567 686 588" data-label="Equation-Block">
+<math display="block">F_j = F_{0j} e^{-i\omega t},</math>
+</div>
+<div data-bbox="286 602 750 623" data-label="Text">
+<p>where <math>F_{0j}</math> may be complex, the equations of motion are</p>
+</div>
+<div data-bbox="470 639 963 660" data-label="Equation-Block">
+<math display="block">V_{ij} \eta_j + \mathcal{F}_{ij} \dot{\eta}_j + T_{ij} \ddot{\eta}_j = F_{0i} e^{-i\omega t}. \quad (6.80)</math>
+</div>
+<div data-bbox="286 675 793 694" data-label="Text">
+<p>If we seek a particular solution to these equations of the form</p>
+</div>
+<div data-bbox="552 708 681 730" data-label="Equation-Block">
+<math display="block">\eta_j = A_j e^{-i\omega t},</math>
+</div>
+<div data-bbox="286 745 963 783" data-label="Text">
+<p>we obtain the following set of inhomogeneous linear equations for the amplitudes <math>A_j</math>:</p>
+</div>
+<div data-bbox="461 798 963 821" data-label="Equation-Block">
+<math display="block">(V_{ij} - i\omega \mathcal{F}_{ij} - \omega^2 T_{ij}) A_j - F_{0i} = 0. \quad (6.81)</math>
+</div>
+<div data-bbox="310 835 949 855" data-label="Text">
+<p>The solution to these equations* may easily be obtained from Cramer's rule:</p>
+</div>
+<div data-bbox="553 867 963 906" data-label="Equation-Block">
+<math display="block">A_j = \frac{D_j(\omega)}{D(\omega)}. \quad (6.82)</math>
+</div>
+<div data-bbox="286 919 748 937" data-label="Footnote">
+<p>*They are of course merely the inhomogeneous version of Eqs. (6.74)</p>
+</div>

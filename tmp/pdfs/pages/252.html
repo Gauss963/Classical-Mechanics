@@ -1,0 +1,38 @@
+<div data-bbox="292 62 833 81" data-label="Page-Header">6.2 The Eigenvalue Equation and the Principal Axis Transformation</div>
+<div data-bbox="909 62 950 79" data-label="Page-Header">243</div>
+<div data-bbox="311 99 582 117" data-label="Text">
+<p>When <math>l = k</math>, Eq. (6.17) becomes</p>
+</div>
+<div data-bbox="528 134 950 156" data-label="Equation-Block">
+<math display="block">(\lambda_k - \lambda_k^*)\mathbf{a}_k^\dagger\mathbf{T}\mathbf{a}_k = 0. \quad (6.18)</math>
+</div>
+<div data-bbox="286 171 950 245" data-label="Text">
+<p>That the matrix product in Eq. (6.18) is real can be shown immediately by taking its complex conjugate and using the symmetry property of <math>\mathbf{T}</math>. However, we want to prove that the matrix product is not only real but is positive definite. For this purpose, separate <math>\mathbf{a}_k</math> into its real and imaginary components,</p>
+</div>
+<div data-bbox="549 263 683 280" data-label="Equation-Block">
+<math display="block">\mathbf{a}_k = \alpha_k + i\beta_k.</math>
+</div>
+<div data-bbox="286 296 630 315" data-label="Text">
+<p>The matrix product can then be written as</p>
+</div>
+<div data-bbox="412 328 950 353" data-label="Equation-Block">
+<math display="block">\mathbf{a}_k^\dagger\mathbf{T}\mathbf{a}_k = \tilde{\alpha}_k\mathbf{T}\alpha_k + \tilde{\beta}_k\mathbf{T}\beta_k + i(\tilde{\alpha}_k\mathbf{T}\beta_k - \tilde{\beta}_k\mathbf{T}\alpha_k). \quad (6.19)</math>
+</div>
+<div data-bbox="286 367 950 424" data-label="Text">
+<p>The imaginary term vanishes by virtue of the symmetry of <math>\mathbf{T}</math> and therefore, as noted earlier, the matrix product is real. Further, the kinetic energy in Eq. (6.6) can be rewritten in terms of a column matrix <math>\dot{\eta}</math> as</p>
+</div>
+<div data-bbox="563 437 950 461" data-label="Equation-Block">
+<math display="block">T = \frac{1}{2}\tilde{\eta}\mathbf{T}\dot{\eta}. \quad (6.20)</math>
+</div>
+<div data-bbox="286 475 950 566" data-label="Text">
+<p>Hence, the first two terms in Eq. (6.18) are twice the kinetic energies when the velocity matrix <math>\dot{\eta}_k</math> has the values <math>\alpha_k</math> and <math>\beta_k</math>, respectively. Now, a kinetic energy by its physical nature must be positive definite for real velocities, and therefore the matrix product in Eq. (6.18) cannot be zero. It follows that the eigenvalues <math>\lambda_k</math> must be real.</p>
+</div>
+<div data-bbox="286 567 950 715" data-label="Text">
+<p>Since the eigenvalues are real, the ratios of the eigenvector components <math>a_{jk}</math> determined by Eqs. (6.15) must all be real. There is still some indeterminateness of course since the value of a particular one of the <math>a_{jk}</math>'s can still be chosen at will without violating Eqs. (6.15). We can require however that this component shall be real, and the reality of <math>\lambda_k</math> then ensures the reality of all the other components. (Any complex phase factor in the amplitude of the oscillation will be thrown into the factor <math>C</math>, Eq. (6.11).) Multiply now Eq. (6.15) by <math>\tilde{\mathbf{a}}_k</math> from the left and solve for <math>\lambda_k</math>:</p>
+</div>
+<div data-bbox="556 728 950 768" data-label="Equation-Block">
+<math display="block">\lambda_k = \frac{\tilde{\mathbf{a}}_k\mathbf{V}\mathbf{a}_k}{\tilde{\mathbf{a}}_k\mathbf{T}\mathbf{a}_k}. \quad (6.21)</math>
+</div>
+<div data-bbox="284 781 950 929" data-label="Text">
+<p>The denominator of this expression is equal to twice the kinetic energy for velocities <math>a_{ik}</math> and since the eigenvectors are all real, the sum must be positive definite. Similarly, the numerator is the potential energy for coordinates <math>a_{ik}</math>, and the condition that <math>V</math> be a minimum at equilibrium requires that the sum must be positive or zero. Neither numerator nor denominator can be negative, and the denominator cannot be zero, hence <math>\lambda</math> is always finite and positive. (It may however be zero.) Recall that <math>\lambda</math> stands for <math>\omega^2</math>, so that positive <math>\lambda</math> corresponds to real frequencies of oscillation. Were the potential not a local minimum, the numerator in Eq. (6.21)</p>
+</div>

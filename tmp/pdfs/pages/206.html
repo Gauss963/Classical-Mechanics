@@ -1,0 +1,44 @@
+<div data-bbox="287 64 622 83" data-label="Page-Header">5.4 The Eigenvalues of the Inertia Tensor</div>
+<div data-bbox="910 62 950 79" data-label="Page-Header">197</div>
+<div data-bbox="287 101 528 120" data-label="Text">
+<p><math>I_{xx}</math> is given by (cf. Eq. (5.6))</p>
+</div>
+<div data-bbox="534 131 700 153" data-label="Equation-Block">
+<math display="block">I_{xx} = m_i (y_i^2 + z_i^2).</math>
+</div>
+<div data-bbox="287 166 953 277" data-label="Text">
+<p>For one of the principal moments to vanish, all points of the body must be such that two coordinates of each particle are zero. Clearly this can happen only if all points of the body are collinear with the principal axis corresponding to the zero principal moment. Any two axes perpendicular to the line of the body will then be the other principal axes. Indeed, this is clearly a limiting case of a body with an axis of symmetry passing through the origin.</p>
+</div>
+<div data-bbox="287 276 953 350" data-label="Text">
+<p>We can also understand the concept of principal axes through some geometrical considerations that historically formed the first approach to the subject. The moment of inertia about a given axis has been defined as <math>I = \mathbf{n} \cdot \mathbf{l} \cdot \mathbf{n}</math>. Let the direction cosines of the axis be <math>\alpha</math>, <math>\beta</math>, and <math>\gamma</math> so that</p>
+</div>
+<div data-bbox="536 364 698 383" data-label="Equation-Block">
+<math display="block">\mathbf{n} = \alpha \mathbf{i} + \beta \mathbf{j} + \gamma \mathbf{k};</math>
+</div>
+<div data-bbox="289 397 486 414" data-label="Text">
+<p><math>I</math> then can be written as</p>
+</div>
+<div data-bbox="346 427 953 449" data-label="Equation-Block">
+<math display="block">I = I_{xx}\alpha^2 + I_{yy}\beta^2 + I_{zz}\gamma^2 + 2I_{xy}\alpha\beta + 2I_{yz}\beta\gamma + 2I_{zx}\gamma\alpha, \quad (5.32)</math>
+</div>
+<div data-bbox="289 462 953 500" data-label="Text">
+<p>using the symmetry of <math>\mathbf{l}</math> explicitly. It is convenient to define a vector <math>\boldsymbol{\rho}</math> by the equation</p>
+</div>
+<div data-bbox="575 510 953 546" data-label="Equation-Block">
+<math display="block">\boldsymbol{\rho} = \frac{\mathbf{n}}{\sqrt{I}}. \quad (5.33)</math>
+</div>
+<div data-bbox="289 559 953 613" data-label="Text">
+<p>The magnitude of <math>\boldsymbol{\rho}</math> is thus related to the moment of inertia about the axis whose direction is given by <math>\mathbf{n}</math>. In terms of the components of this new vector, Eq. (5.32) takes on the form</p>
+</div>
+<div data-bbox="328 624 953 647" data-label="Equation-Block">
+<math display="block">1 = I_{xx}\rho_1^2 + I_{yy}\rho_2^2 + I_{zz}\rho_3^2 + 2I_{xy}\rho_1\rho_2 + 2I_{yz}\rho_2\rho_3 - 2I_{zx}\rho_3\rho_1. \quad (5.34)</math>
+</div>
+<div data-bbox="289 659 955 733" data-label="Text">
+<p>Considered as a function of the three variables <math>\rho_1</math>, <math>\rho_2</math>, <math>\rho_3</math>, Eq. (5.34) is the equation of some surface in <math>\rho</math> space. In particular, Eq. (5.34) is the equation of an ellipsoid designated as the <i>inertial ellipsoid</i>. We can always transform to a set of Cartesian axes in which the equation of an ellipsoid takes on its normal form:</p>
+</div>
+<div data-bbox="506 745 953 769" data-label="Equation-Block">
+<math display="block">1 = I_1\rho'^2 + I_2\rho'^2 + I_3\rho'^2, \quad (5.35)</math>
+</div>
+<div data-bbox="289 782 955 930" data-label="Text">
+<p>with the principal axes of the ellipsoid along the new coordinate axes. But (5.35) is simply the form Eq. (5.34) has in a system of coordinates in which the inertia tensor <math>\mathbf{l}</math> is diagonal. Hence, the coordinate transformation that puts the equation of ellipsoid into its normal form is exactly the principal axis transformation previously discussed. The principal moments of inertia determine the lengths of the axes of the inertia ellipsoid. If two of the roots of the secular equation are equal, the inertia ellipsoid thus has two equal axes and is an ellipsoid of revolution. If all three principal moments are equal, the inertia ellipsoid is a sphere.</p>
+</div>

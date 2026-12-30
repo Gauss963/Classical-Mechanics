@@ -1,0 +1,44 @@
+<div data-bbox="35 61 74 78" data-label="Page-Header">250</div>
+<div data-bbox="289 62 484 80" data-label="Page-Header">Chapter 6 Oscillations</div>
+<div data-bbox="289 100 953 136" data-label="Text">
+<p>directions in the plane as being the new principal axes, with the eigenvectors in <math>\mathbf{A}</math> as unit vectors along these axes.</p>
+</div>
+<div data-bbox="225 175 916 194" data-label="Section-Header">
+<h3>6.3 ■ FREQUENCIES OF FREE VIBRATION, AND NORMAL COORDINATES</h3>
+</div>
+<div data-bbox="287 212 953 378" data-label="Text">
+<p>The somewhat lengthy arguments of the preceding section demonstrate that the equations of motion will be satisfied by an oscillatory solution of the form (6.11), not merely for one frequency but in general for a set of <math>n</math> frequencies <math>\omega_k</math>. A complete solution of the equations of motion therefore involves a superposition of oscillations with all the allowed frequencies. Thus, if the system is displaced slightly from equilibrium and then released, the system performs small oscillations about the equilibrium with the frequencies <math>\omega_1, \dots, \omega_n</math>. The solutions of the secular equation are therefore often designated as the frequencies of <i>free vibration</i> or as the <i>resonant frequencies</i> of the system.</p>
+</div>
+<div data-bbox="287 378 950 413" data-label="Text">
+<p>The general solution of the equations of motion may now be written as a summation over an index <math>k</math>:</p>
+</div>
+<div data-bbox="538 431 950 451" data-label="Equation-Block">
+<math display="block">\eta_t = C_k a_{ik} e^{-i\omega_k t}, \quad (6.35)</math>
+</div>
+<div data-bbox="286 466 950 559" data-label="Text">
+<p>there being a complex scale factor <math>C_k</math> for each resonant frequency. It might be objected that for each solution <math>\lambda_k</math> of the secular equation there are two resonant frequencies <math>+\omega_k</math> and <math>-\omega_k</math>. The eigenvector <math>\mathbf{a}_k</math> would be the same for the two frequencies, but the scale factors <math>C_k^+</math> and <math>C_k^-</math> could conceivably be different. On this basis, the general solution should appear as</p>
+</div>
+<div data-bbox="477 574 950 596" data-label="Equation-Block">
+<math display="block">\eta_t = a_{ik} (C_k^+ e^{+i\omega_k t} + C_k^- e^{-i\omega_k t}). \quad (6.35')</math>
+</div>
+<div data-bbox="285 607 949 646" data-label="Text">
+<p>Recall however that the actual motion is the real part of the complex solution, and the real part of either (6.35) or (6.35') can be written in the form</p>
+</div>
+<div data-bbox="506 664 949 683" data-label="Equation-Block">
+<math display="block">\eta_t = f_k a_{ik} \cos(\omega_k t + \delta_k), \quad (6.36)</math>
+</div>
+<div data-bbox="285 697 947 752" data-label="Text">
+<p>where the amplitude <math>f_k</math> and the phase <math>\delta_k</math> are determined from the initial conditions. Either of the solutions ((6.35) and (6.36)) will therefore represent the actual motion, and the former of course is the more convenient.</p>
+</div>
+<div data-bbox="285 752 949 808" data-label="Text">
+<p>The orthogonality properties of <math>\mathbf{A}</math> greatly facilitate the determination of the scale factors <math>C_k</math> in terms of the initial conditions. At <math>t = 0</math>, the real part of Eq. (6.35) reduces to</p>
+</div>
+<div data-bbox="536 824 947 843" data-label="Equation-Block">
+<math display="block">\eta_t(0) = \text{Re } C_k a_{ik}, \quad (6.37)</math>
+</div>
+<div data-bbox="283 857 946 892" data-label="Text">
+<p>where <math>\text{Re}</math> stands for “real part of.” Similarly, the initial value of the velocities is obtained as</p>
+</div>
+<div data-bbox="525 911 946 931" data-label="Equation-Block">
+<math display="block">\dot{\eta}_t(0) = \text{Im } C_k a_{ik} \omega_k, \quad (6.38)</math>
+</div>

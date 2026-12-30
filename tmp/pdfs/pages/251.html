@@ -1,0 +1,38 @@
+<div data-bbox="27 62 67 78" data-label="Page-Header">242</div>
+<div data-bbox="281 62 476 81" data-label="Page-Header">Chapter 6 Oscillations</div>
+<div data-bbox="444 96 943 185" data-label="Equation-Block">
+<math display="block">\begin{vmatrix} V_{11} - \omega^2 T_{11} &amp; V_{12} - \omega^2 T_{12} &amp; \dots \\ V_{21} - \omega^2 T_{21} &amp; V_{22} - \omega^2 T_{22} &amp; \dots \\ V_{31} - \omega^2 T_{31} &amp; \dots &amp; \\ \vdots &amp; &amp; \end{vmatrix} = 0. \quad (6.13)</math>
+</div>
+<div data-bbox="278 196 943 290" data-label="Text">
+<p>This determinantal condition is in effect an algebraic equation of the <math>n</math>th degree for <math>\omega^2</math>, and the roots of the determinant provide the frequencies for which Eq. (6.11) represents a correct solution to the equations of motion. For each of these values of <math>\omega^2</math>, Eqs. (6.12) may be solved for the amplitudes of <math>a_i</math>, or more precisely, for <math>n - 1</math> of the amplitudes in terms of the remaining <math>a_i</math>.</p>
+</div>
+<div data-bbox="278 288 941 326" data-label="Text">
+<p>Equations (6.12) represent a type of eigenvalue equation, for writing <math>T_{ij}</math> as an element of the matrix <math>\mathbf{T}</math>, the equations may be written</p>
+</div>
+<div data-bbox="561 340 940 359" data-label="Equation-Block">
+<math display="block">\mathbf{Va} = \lambda \mathbf{Ta}. \quad (6.14)</math>
+</div>
+<div data-bbox="276 371 941 554" data-label="Text">
+<p>Here the effect of <math>\mathbf{V}</math> on the eigenvector <math>\mathbf{a}</math> is not merely to reproduce the vector times the factor <math>\lambda</math>, as in the ordinary eigenvalue problem. Instead, the eigenvector is such that <math>\mathbf{V}</math> acting on <math>\mathbf{a}</math> produces a multiple of the result of <math>\mathbf{T}</math> acting on <math>\mathbf{a}</math>. We shall show that the eigenvalues <math>\lambda</math> for which Eq. (6.14) can be satisfied are all real in consequence of the symmetric and reality properties of <math>\mathbf{T}</math> and <math>\mathbf{V}</math>, and, in fact, must be positive. It will also be shown that the eigenvectors <math>\mathbf{a}</math> are orthogonal—in a sense. In addition, the matrix of the eigenvectors, <math>\mathbf{A}</math>, diagonalizes <i>both</i> <math>\mathbf{T}</math> and <math>\mathbf{V}</math>, the former to the unit matrix <math>\mathbf{I}</math> and the latter to a matrix whose diagonal elements are the eigenvalues <math>\lambda</math>. Most importantly it is necessary to show that <math>\mathbf{a}</math> and <math>\lambda</math> are real.</p>
+</div>
+<div data-bbox="276 557 940 595" data-label="Text">
+<p>Proceeding as in Section 5.4, let <math>\mathbf{a}_k</math> be a column matrix representing the <math>k</math>th eigenvector, satisfying the eigenvalue equation*</p>
+</div>
+<div data-bbox="546 608 938 627" data-label="Equation-Block">
+<math display="block">\mathbf{Va}_k = \lambda_k \mathbf{Ta}_k. \quad (6.15)</math>
+</div>
+<div data-bbox="276 640 938 694" data-label="Text">
+<p>Assume now that the only solution to Eq. (6.15) involves complex <math>\lambda</math> and <math>\mathbf{a}_k</math>. The adjoint equation, i.e., the transposed complex conjugate equation, for <math>\lambda_i</math> has the form</p>
+</div>
+<div data-bbox="545 707 938 730" data-label="Equation-Block">
+<math display="block">\mathbf{a}_i^\dagger \mathbf{V} = \lambda_i^* \mathbf{a}_i^\dagger \mathbf{T}. \quad (6.16)</math>
+</div>
+<div data-bbox="274 741 938 840" data-label="Text">
+<p>Here <math>\mathbf{a}_i^\dagger</math> stands for the adjoint vector—the complex conjugate row matrix—and explicit use has been made of the fact that the <math>\mathbf{V}</math> and <math>\mathbf{T}</math> matrices are real and symmetric. Multiply Eq. (6.16) from the right by <math>\mathbf{a}_k</math> and subtract the result of the similar product of Eq. (6.15) from the left with <math>\mathbf{a}_i^\dagger</math>. The left-hand side of the difference equation vanishes, leaving only</p>
+</div>
+<div data-bbox="515 853 936 876" data-label="Equation-Block">
+<math display="block">0 = (\lambda_k - \lambda_i^*) \mathbf{a}_i^\dagger \mathbf{Ta}_k. \quad (6.17)</math>
+</div>
+<div data-bbox="274 885 936 931" data-label="Footnote">
+<p>*It hardly need be added that there is <i>no</i> summation over <math>k</math> in Eq. (6.15). Indeed, in this chapter the summation convention will apply only to the components of matrices or tensors (of any rank) and <i>not</i> to the matrices and tensors themselves.</p>
+</div>

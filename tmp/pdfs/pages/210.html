@@ -1,0 +1,38 @@
+<div data-bbox="295 64 620 83" data-label="Page-Header">5.6 Torque-free Motion of a Rigid Body</div>
+<div data-bbox="914 63 959 80" data-label="Page-Header">201</div>
+<div data-bbox="289 101 959 120" data-label="Text">
+<p>motion for the complete system. In the absence of any net torques, they reduce to</p>
+</div>
+<div data-bbox="520 135 959 208" data-label="Equation-Block">
+<math display="block">\begin{aligned} I_1 \dot{\omega}_1 &amp;= \omega_2 \omega_3 (I_2 - I_3) \\ I_2 \dot{\omega}_2 &amp;= \omega_3 \omega_1 (I_3 - I_1) \\ I_3 \dot{\omega}_3 &amp;= \omega_1 \omega_2 (I_1 - I_2). \end{aligned} \quad (5.40)</math>
+</div>
+<div data-bbox="289 223 962 370" data-label="Text">
+<p>The same equations, of course, will also describe the motion of a rigid body when one point is fixed and there are no net applied torques. We know two immediate integrals of the motion, for both the kinetic energy and the total angular momentum vector must be constant in time. With these two integrals it is possible to integrate (5.40) completely in terms of elliptic functions, but such a treatment is not very illuminating. However, it is also possible to derive an elegant geometrical description of the motion, known as Poinsot's construction, without requiring a complete solution to the problem.</p>
+</div>
+<div data-bbox="289 369 962 462" data-label="Text">
+<p>Let us consider a coordinate system oriented along the principal axes of the body but whose axes measure the components of a vector <math>\boldsymbol{\rho}</math> along the instantaneous axis of rotation as defined by Eq. (5.33). For our purposes, it is convenient to make use of Eq. (5.17) for the kinetic energy (here constant) and write the definition of <math>\boldsymbol{\rho}</math> in the form</p>
+</div>
+<div data-bbox="531 472 959 509" data-label="Equation-Block">
+<math display="block">\boldsymbol{\rho} = \frac{\boldsymbol{\omega}}{\omega\sqrt{I}} = \frac{\boldsymbol{\omega}}{\sqrt{2T}}. \quad (5.41)</math>
+</div>
+<div data-bbox="314 521 614 540" data-label="Text">
+<p>In this <math>\boldsymbol{\rho}</math> space, we define a function</p>
+</div>
+<div data-bbox="516 551 959 573" data-label="Equation-Block">
+<math display="block">F(\rho) = \boldsymbol{\rho} \cdot \mathbf{l} \cdot \boldsymbol{\rho} = \rho_i^2 I_i, \quad (5.42)</math>
+</div>
+<div data-bbox="289 587 962 698" data-label="Text">
+<p>where the surfaces of constant <math>F</math> are ellipsoids, the particular surface <math>F = 1</math> being the inertia ellipsoid. As the direction of the axis of rotation changes in time, the parallel vector <math>\boldsymbol{\rho}</math> moves accordingly, its tip always defining a point on the inertia ellipsoid. The gradient of <math>F</math>, evaluated at this point, furnishes the direction of the corresponding normal to the inertia ellipsoid. From Eq. (5.42) for <math>F(\rho)</math>, the gradient of <math>F</math> with respect to <math>\rho</math> has the form</p>
+</div>
+<div data-bbox="516 708 726 748" data-label="Equation-Block">
+<math display="block">\nabla_{\rho} F = 2\mathbf{l} \cdot \boldsymbol{\rho} = \frac{2\mathbf{l} \cdot \boldsymbol{\omega}}{\sqrt{2T}},</math>
+</div>
+<div data-bbox="291 759 315 774" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="555 784 959 824" data-label="Equation-Block">
+<math display="block">\nabla_{\rho} F = \sqrt{\frac{2}{T}} \mathbf{L}. \quad (5.43)</math>
+</div>
+<div data-bbox="291 835 962 928" data-label="Text">
+<p>Thus, the <math>\boldsymbol{\omega}</math> vector will always move such that the corresponding normal to the inertia ellipsoid is in the direction of the angular momentum. In the particular case under discussion, the direction of <math>\mathbf{L}</math> is fixed in space, and it is the inertia ellipsoid (fixed with respect to the body) that must move in space in order to preserve this connection between <math>\boldsymbol{\omega}</math> and <math>\mathbf{L}</math> (cf. Fig. 5.4).</p>
+</div>
