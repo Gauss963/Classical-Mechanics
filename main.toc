@@ -1,0 +1,104 @@
+\contentsline {chapter}{Preface to the Third Edition}{viii}{chapter*.2}%
+\contentsline {chapter}{\numberline {1}Survey of the Elementary Principles}{1}{chapter.3}%
+\contentsline {section}{\numberline {1.1}Mechanics of a Particle}{1}{section.4}%
+\contentsline {section}{\numberline {1.2}Mechanics of a System of Particles}{4}{section.42}%
+\contentsline {section}{\numberline {1.3}Constraints}{9}{section.84}%
+\contentsline {section}{\numberline {1.4}D'Alembert's Principle and Lagrange's Equations}{12}{section.96}%
+\contentsline {section}{\numberline {1.5}Velocity-Dependent Potentials and the Dissipation Function}{16}{section.139}%
+\contentsline {section}{\numberline {1.6}Simple Applications of the Lagrangian Formulation}{18}{section.170}%
+\contentsline {section}{\numberline {}Derivations}{22}{section*.192}%
+\contentsline {section}{\numberline {}Exercises}{23}{section*.203}%
+\contentsline {chapter}{\numberline {2}Variational Principles and Lagrange's Equations}{26}{chapter.232}%
+\contentsline {section}{\numberline {2.1}Hamilton's Principle}{26}{section.233}%
+\contentsline {section}{\numberline {2.2}Some Techniques of the Calculus of Variations}{27}{section.239}%
+\contentsline {section}{\numberline {2.3}Derivation of Lagrange's Equations from Hamilton's Principle}{33}{section.269}%
+\contentsline {section}{\numberline {2.4}Extension of Hamilton's Principle to Nonholonomic Systems}{35}{section.283}%
+\contentsline {section}{\numberline {2.5}Advantages of a Variational Principle Formulation}{38}{section.331}%
+\contentsline {section}{\numberline {2.6}Conservation Theorems and Symmetry Properties}{41}{section.342}%
+\contentsline {section}{\numberline {2.7}Energy Function and the Conservation of Energy}{46}{section.363}%
+\contentsline {section}{\numberline {}Derivations}{48}{section*.388}%
+\contentsline {section}{\numberline {}Exercises}{48}{section*.393}%
+\contentsline {chapter}{\numberline {3}The Central Force Problem}{53}{chapter.433}%
+\contentsline {section}{\numberline {3.1}Reduction to the Equivalent One-Body Problem}{53}{section.434}%
+\contentsline {section}{\numberline {3.2}The Equations of Motion and First Integrals}{54}{section.446}%
+\contentsline {section}{\numberline {3.3}The Equivalent One-Dimensional Problem, and Classification of Orbits}{57}{section.479}%
+\contentsline {section}{\numberline {3.4}The Virial Theorem}{62}{section.499}%
+\contentsline {section}{\numberline {3.5}The Differential Equation for the Orbit, and Integrable Power-Law Potentials}{65}{section.518}%
+\contentsline {section}{\numberline {3.6}Conditions for Closed Orbits (Bertrand's Theorem)}{67}{section.540}%
+\contentsline {section}{\numberline {3.7}The Kepler Problem: Inverse-Square Law of Force}{69}{section.564}%
+\contentsline {section}{\numberline {3.8}The Motion in Time in the Kepler Problem}{72}{section.604}%
+\contentsline {section}{\numberline {3.9}The Laplace--Runge--Lenz Vector}{77}{section.637}%
+\contentsline {section}{\numberline {3.10}Scattering in a Central Force Field}{79}{section.658}%
+\contentsline {section}{\numberline {3.11}Transformation of the Scattering Problem to Laboratory Coordinates}{85}{section.703}%
+\contentsline {section}{\numberline {3.12}The Three-Body Problem}{90}{section.744}%
+\contentsline {section}{\numberline {}Derivations}{94}{section*.771}%
+\contentsline {section}{\numberline {}Exercises}{95}{section*.787}%
+\contentsline {chapter}{\numberline {4}The Kinematics of Rigid Body Motion}{100}{chapter.831}%
+\contentsline {section}{\numberline {4.1}The Independent Coordinates of a Rigid Body}{100}{section.832}%
+\contentsline {section}{\numberline {4.2}Orthogonal Transformations}{103}{section.855}%
+\contentsline {section}{\numberline {4.3}Formal Properties of the Transformation Matrix}{107}{section.884}%
+\contentsline {section}{\numberline {4.4}The Euler Angles}{111}{section.936}%
+\contentsline {section}{\numberline {4.5}The Cayley--Klein Parameters and Related Quantities}{115}{section.950}%
+\contentsline {section}{\numberline {4.6}Euler's Theorem on the Motion of a Rigid Body}{116}{section.953}%
+\contentsline {section}{\numberline {4.7}Finite Rotations}{120}{section.990}%
+\contentsline {section}{\numberline {4.8}Infinitesimal Rotations}{121}{section.996}%
+\contentsline {section}{\numberline {4.9}Rate of Change of a Vector}{127}{section.1050}%
+\contentsline {section}{\numberline {4.10}The Coriolis Effect}{129}{section.1066}%
+\contentsline {section}{\numberline {}Derivations}{133}{section*.1086}%
+\contentsline {section}{\numberline {}Exercises}{136}{section*.1127}%
+\contentsline {chapter}{\numberline {5}The Rigid Body Equations of Motion}{137}{chapter.1133}%
+\contentsline {section}{\numberline {5.1}Angular Momentum and Kinetic Energy of Motion about a Point}{137}{section.1134}%
+\contentsline {section}{\numberline {5.2}Tensors}{140}{section.1162}%
+\contentsline {section}{\numberline {5.3}The Inertia Tensor and the Moment of Inertia}{142}{section.1179}%
+\contentsline {section}{\numberline {5.4}The Eigenvalues of the Inertia Tensor and the Principal Axis Transformation}{145}{section.1199}%
+\contentsline {section}{\numberline {5.5}Solving Rigid Body Problems and the Euler Equations of Motion}{147}{section.1228}%
+\contentsline {section}{\numberline {5.6}Torque-free Motion of a Rigid Body}{149}{section.1238}%
+\contentsline {section}{\numberline {5.7}The Heavy Symmetrical Top with One Point Fixed}{155}{section.1273}%
+\contentsline {section}{\numberline {5.8}Precession of the Equinoxes and of Satellite Orbits}{165}{section.1356}%
+\contentsline {section}{\numberline {5.9}Precession of Systems of Charges in a Magnetic Field}{170}{section.1397}%
+\contentsline {section}{\numberline {}Derivations}{172}{section*.1425}%
+\contentsline {section}{\numberline {}Exercises}{174}{section*.1444}%
+\contentsline {chapter}{\numberline {6}Oscillations}{177}{chapter.1472}%
+\contentsline {section}{\numberline {6.1}Formulation of the Problem}{177}{section.1473}%
+\contentsline {section}{\numberline {6.2}The Eigenvalue Equation and the Principal Axis Transformation}{179}{section.1499}%
+\contentsline {section}{\numberline {6.3}Frequencies of Free Vibration, and Normal Coordinates}{185}{section.1566}%
+\contentsline {section}{\numberline {6.4}Free Vibrations of a Linear Triatomic Molecule}{188}{section.1604}%
+\contentsline {section}{\numberline {6.5}Forced Vibrations and the Effect of Dissipative Forces}{192}{section.1641}%
+\contentsline {section}{\numberline {6.6}Beyond Small Oscillations: The Damped Driven Pendulum and the Josephson Junction}{197}{section.1695}%
+\contentsline {section}{\numberline {}Derivations}{202}{section*.1756}%
+\contentsline {section}{\numberline {}Exercises}{202}{section*.1759}%
+\contentsline {chapter}{\numberline {7}The Classical Mechanics of the Special Theory of Relativity}{206}{chapter.1795}%
+\contentsline {section}{\numberline {7.1}Basic Postulates of the Special Theory}{207}{section.1803}%
+\contentsline {section}{\numberline {7.2}Lorentz Transformations}{209}{section.1816}%
+\contentsline {section}{\numberline {7.3}Velocity Addition and Thomas Precession}{210}{section.1837}%
+\contentsline {section}{\numberline {7.4}Vectors and the Metric Tensor}{213}{section.1867}%
+\contentsline {section}{\numberline {7.5}1-Forms and Tensors}{216}{section.1909}%
+\contentsline {section}{\numberline {7.6}Forces in the Special Theory; Electromagnetism}{221}{section.1973}%
+\contentsline {section}{\numberline {7.7}Relativistic Kinematics of Collisions and Many-Particle Systems}{224}{section.2006}%
+\contentsline {section}{\numberline {7.8}Relativistic Angular Momentum}{230}{section.2100}%
+\contentsline {section}{\numberline {7.9}The Lagrangian Formulation of Relativistic Mechanics}{232}{section.2133}%
+\contentsline {section}{\numberline {7.10}Covariant Lagrangian Formulations}{236}{section.2178}%
+\contentsline {section}{\numberline {7.11}Introduction to the General Theory of Relativity}{240}{section.2208}%
+\contentsline {section}{\numberline {}Derivations}{243}{section*.2235}%
+\contentsline {section}{\numberline {}Exercises}{245}{section*.2248}%
+\contentsline {chapter}{\numberline {8}The Hamilton Equations of Motion}{248}{chapter.2269}%
+\contentsline {section}{\numberline {8.1}Legendre Transformations and the Hamilton Equations of Motion}{248}{section.2270}%
+\contentsline {section}{\numberline {8.2}Cyclic Coordinates and Conservation Theorems}{255}{section.2379}%
+\contentsline {section}{\numberline {8.3}Routh's Procedure}{257}{section.2399}%
+\contentsline {section}{\numberline {8.4}The Hamiltonian Formulation of Relativistic Mechanics}{259}{section.2412}%
+\contentsline {section}{\numberline {8.5}Derivation of Hamilton's Equations from a Variational Principle}{262}{section.2440}%
+\contentsline {section}{\numberline {8.6}The Principle of Least Action}{264}{section.2458}%
+\contentsline {section}{\numberline {}Derivations}{268}{section*.2503}%
+\contentsline {section}{\numberline {}Exercises}{269}{section*.2514}%
+\contentsline {chapter}{\numberline {9}Canonical Transformations}{274}{chapter.2547}%
+\contentsline {section}{\numberline {9.1}The Equations of Canonical Transformation}{274}{section.2548}%
+\contentsline {section}{\numberline {9.2}Examples of Canonical Transformations}{279}{section.2605}%
+\contentsline {section}{\numberline {9.3}The Harmonic Oscillator}{281}{section.2630}%
+\contentsline {section}{\numberline {9.4}The Symplectic Approach to Canonical Transformations}{282}{section.2663}%
+\contentsline {section}{\numberline {9.5}Poisson Brackets and Other Canonical Invariants}{288}{section.2732}%
+\contentsline {section}{\numberline {9.6}Equations of Motion, Infinitesimal Canonical Transformations, and Conservation Theorems in the Poisson Bracket Formulation}{294}{section.2801}%
+\contentsline {section}{\numberline {9.7}The Angular Momentum Poisson Bracket Relations}{303}{section.2864}%
+\contentsline {section}{\numberline {9.8}Symmetry Groups of Mechanical Systems}{305}{section.2886}%
+\contentsline {section}{\numberline {9.9}Liouville's Theorem}{310}{section.2938}%
+\contentsline {section}{\numberline {}Derivations}{312}{section*.2944}%
+\contentsline {section}{\numberline {}Exercises}{314}{section*.2965}%

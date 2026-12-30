@@ -35,4 +35,4 @@ def tidy(s):
  s=re.sub(r'(% Source PDF \d+\n\\origpage\{\d+\}%\n)\\end\{problem\}\n+',r'\\end{problem}\n\n\1',s)
  s=re.sub(r'\n\n+(?=\\begin\{equation)', '\n',s)
  s=re.sub(r'(?<![\\a-zA-Z])d([A-Za-z])(?=_)',r'\\dd \1',s)
- return joinpages(s)
+ return joinpages(s).replace(' % Source PDF','\n% Source PDF')

@@ -146,11 +146,11 @@ The corresponding procedures for the remaining two basic types of generating fun
 \setlength{\tabcolsep}{3pt}
 \begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lccccc@{}}
 \toprule
-Generating function & \multicolumn{2}{c}{Generating function derivatives} & \multicolumn{3}{c}{Trivial special case}\\
+Generating Function & \multicolumn{2}{c}{Generating Function Derivatives} & \multicolumn{3}{c}{Trivial Special Case}\\
 \midrule
-$F=F_1(q,Q,t)$ & $p_i=\dfrac{\partial F_1}{\partial q_i}$ & $P_i=-\dfrac{\partial F_1}{\partial Q_i}$ & $F_1=q_iQ_i$ & $Q_i=p_i$ & $P_i=-q_i$\\[1.6ex]
-$F=F_2(q,P,t)-Q_i P_i$ & $p_i=\dfrac{\partial F_2}{\partial q_i}$ & $Q_i=\dfrac{\partial F_2}{\partial P_i}$ & $F_2=q_iP_i$ & $Q_i=q_i$ & $P_i=p_i$\\[1.6ex]
-$F=F_3(p,Q,t)+q_i p_i$ & $q_i=-\dfrac{\partial F_3}{\partial p_i}$ & $P_i=-\dfrac{\partial F_3}{\partial Q_i}$ & $F_3=p_iQ_i$ & $Q_i=-q_i$ & $P_i=-p_i$\\[1.6ex]
+$F=F_1(q,Q,t)$ & $p_i=\dfrac{\partial F_1}{\partial q_i}$ & $P_i=-\dfrac{\partial F_1}{\partial Q_i}$ & $F_1=q_iQ_i$ & $Q_i=p_i$ & $P_i=-q_i$\\\addlinespace[1.1ex]
+$F=F_2(q,P,t)-Q_i P_i$ & $p_i=\dfrac{\partial F_2}{\partial q_i}$ & $Q_i=\dfrac{\partial F_2}{\partial P_i}$ & $F_2=q_iP_i$ & $Q_i=q_i$ & $P_i=p_i$\\\addlinespace[1.1ex]
+$F=F_3(p,Q,t)+q_i p_i$ & $q_i=-\dfrac{\partial F_3}{\partial p_i}$ & $P_i=-\dfrac{\partial F_3}{\partial Q_i}$ & $F_3=p_iQ_i$ & $Q_i=-q_i$ & $P_i=-p_i$\\\addlinespace[1.1ex]
 $F=F_4(p,P,t)+q_i p_i-Q_iP_i$ & $q_i=-\dfrac{\partial F_4}{\partial p_i}$ & $Q_i=\dfrac{\partial F_4}{\partial P_i}$ & $F_4=p_iP_i$ & $Q_i=p_i$ & $P_i=-q_i$\\
 \bottomrule
 \end{tabular*}
@@ -165,7 +165,7 @@ transition from $F_1$ to $F_2$ is equivalent to going from the variables $q$, $Q
 \end{equation}
 This is just the form required for a Legendre transformation of the basis variables, as described in Section~\sr{8.1}, and in analogy to Eq.~\er{8.5} we would set
 \begin{equation}
-F_2(q, P, t) = F_1(q, Q, t) + P_1 Q_t, \eqn{9.19}
+F_2(q, P, t) = F_1(q, Q, t) + P_i Q_i, \eqn{9.19}
 \end{equation}
 which is equivalent to Eq.~\er{9.15} combined with Eq.~\er{9.12}. All the other defining equations for the generating functions can similarly be looked on, in combination with Eq.~\er{9.12} as Legendre transformations from $F_1$, with the last entry in Table~\tr{9.1} describing a double Legendre transformation. The only drawback to this picture is that it might erroneously lead us to believe that any given canonical transformation can be expressed in terms of the four basic types of Legendre transformations listed in Table~\tr{9.1}. This is not always possible. Some transformations are just not suitable for description in terms of these or other elementary forms of generating functions, as has been noted above and as will be illustrated in the next section with specific examples. If we try to apply the Legendre transformation process, we are then led to generating functions that are identically zero or are indeterminate. For this reason, we have preferred to define each type of generating function relative to $F$, which is some unspecified function of $2n$ independent coordinates and momenta.
 
@@ -197,9 +197,9 @@ F_2 = q_i P_i \eqn{9.24}
 \end{equation}
 found in column 3 of Table~\tr{9.1}. From Eqs.~\er{9.17}, the transformation equations are
 \begin{equation}
-\begin{aligned} p_t &= \frac{\partial F_2}{\partial q_i} = P_i, \\ Q_t &= \frac{\partial F_2}{\partial P_i} = q_i, \\ K &= H. \end{aligned} \eqn{9.25}
+\begin{aligned} p_i &= \frac{\partial F_2}{\partial q_i} = P_i, \\ Q_i &= \frac{\partial F_2}{\partial P_i} = q_i, \\ K &= H. \end{aligned} \eqn{9.25}
 \end{equation}
-The new and old coordinates are the same; hence $F_2$ merely generates the \emph{identity transformation} (cf.~Table~\tr{9.1}). We also note, referring to Table~\tr{9.1}, that the particular generating function $F_3 = p_t Q_t$ generates an identity transformation with negative signs; that is, $Q_t = -q_i$, $P_i = -p_t$.
+The new and old coordinates are the same; hence $F_2$ merely generates the \emph{identity transformation} (cf.~Table~\tr{9.1}). We also note, referring to Table~\tr{9.1}, that the particular generating function $F_3 = p_i Q_i$ generates an identity transformation with negative signs; that is, $Q_i = -q_i$, $P_i = -p_i$.
 
 A more general type of transformation is described by the generating function
 \begin{equation}
@@ -207,7 +207,7 @@ F_2 = f_i(q_1, \dots, q_n; t) P_i, \eqn{9.26}
 \end{equation}
 where the $f_i$ may be any desired set of independent functions. By Eqs.~\er{9.17b}, the new coordinates $Q_i$ are given by
 \begin{equation}
-Q_t = \frac{\partial F_2}{\partial P_i} = f_i(q_1, \dots, q_n; t) \eqn{9.27}
+Q_i = \frac{\partial F_2}{\partial P_i} = f_i(q_1, \dots, q_n; t) \eqn{9.27}
 \end{equation}
 Thus, with this generating function the new coordinates depend only upon the old coordinates and the time and do not involve the old momenta. Such a transformation is therefore an example of the class of point transformations defined by Eqs.~\er{9.3}. In order to define a point transformation, the functions $f_i$ must be independent and invertible, so that the $q_j$ can be expressed in terms of the $Q_i$. Since the $f_i$ are otherwise completely arbitrary, we may conclude that \emph{all point transformations are canonical}. Equation~\er{9.17c} furnishes the new Hamiltonian in terms of the old and of the time derivatives of the $f_i$ functions.
 % Source PDF 385
@@ -226,7 +226,7 @@ using the form of $F_2$ given by Eq.~\er{9.28}. These equations may be inverted 
 \end{equation}
 Here $\vect{p}$, $\vect{P}$, and $\partial g / \partial \vect{q}$ are $n$-elements of single-column matrices, and $\partial \vect{f} / \partial \vect{q}$ is a square matrix whose $ij$th element is $\partial f_i / \partial q_j$. In two dimensions, Eq.~\er{9.29'} can be written as
 \begin{equation*}
-\begin{bmatrix} p_1 \\ p_2 \end{bmatrix} = \begin{bmatrix} \frac{\partial f_1}{\partial q_1} & \frac{\partial f_1}{\partial q_2} \\ \frac{\partial f_2}{\partial q_1} & \frac{\partial f_2}{\partial q_2} \end{bmatrix} \begin{bmatrix} P_1 \\ P_2 \end{bmatrix} + \begin{bmatrix} \frac{\partial g}{\partial q_1} \\ \frac{\partial g}{\partial q_2} \end{bmatrix}.
+\begin{bmatrix} p_1 \\[.7ex] p_2 \end{bmatrix} = \begin{bmatrix} \dfrac{\partial f_1}{\partial q_1} & \dfrac{\partial f_1}{\partial q_2} \\[.7ex] \dfrac{\partial f_2}{\partial q_1} & \dfrac{\partial f_2}{\partial q_2} \end{bmatrix} \begin{bmatrix} P_1 \\[.7ex] P_2 \end{bmatrix} + \begin{bmatrix} \dfrac{\partial g}{\partial q_1} \\[.7ex] \dfrac{\partial g}{\partial q_2} \end{bmatrix}.
 \end{equation*}
 It follows that $\vect{P}$ is a linear function of $\vect{p}$ given by
 \begin{equation}
@@ -234,7 +234,7 @@ It follows that $\vect{P}$ is a linear function of $\vect{p}$ given by
 \end{equation}
 In two dimensions, \er{9.30} becomes
 \begin{equation}
-\begin{bmatrix} P_1 \\ P_2 \end{bmatrix} = \begin{bmatrix} \frac{\partial f_1}{\partial q_1} & \frac{\partial f_1}{\partial q_2} \\ \frac{\partial f_2}{\partial q_1} & \frac{\partial f_2}{\partial q_2} \end{bmatrix}^{-1} \begin{bmatrix} p_1 \\ p_2 \end{bmatrix} - \begin{bmatrix} \frac{\partial g}{\partial q_1} \\ \frac{\partial g}{\partial q_2} \end{bmatrix}. \eqn{9.31}
+\begin{bmatrix} P_1 \\[.7ex] P_2 \end{bmatrix} = \begin{bmatrix} \dfrac{\partial f_1}{\partial q_1} & \dfrac{\partial f_1}{\partial q_2} \\[.7ex] \dfrac{\partial f_2}{\partial q_1} & \dfrac{\partial f_2}{\partial q_2} \end{bmatrix}^{-1} \left[ \begin{bmatrix} p_1 \\[.7ex] p_2 \end{bmatrix} - \begin{bmatrix} \dfrac{\partial g}{\partial q_1} \\[.7ex] \dfrac{\partial g}{\partial q_2} \end{bmatrix} \right]. \eqn{9.31}
 \end{equation}
 Thus, the transformation equations \er{9.27} for $Q$ are independent of $g$ and depend only upon the $f_i(q, t)$, but the transformation equations \er{9.29} for $P$ do depend upon the form of $g$ and are in general functions of both the old coordinates and momenta. The generating function given by Eq.~\er{9.26} is only a special case of Eq.~\er{9.28} for which $g = 0$, with correspondingly specialized transformation equations for $P$.
 % Source PDF 386
@@ -426,11 +426,11 @@ Now, by the inverse transformation $H$ can be considered as a function of $\bvec
 \end{equation*}
 % Source PDF 392
 \origpage{383}%
-or, in matrix notation\fn{Readers of Section~\sr{7.5} will have recognized that Eq.~\er{9.50} is the statement that $\eta$ transforms contravariantly (as a vector) under the transformation, and Eq.~\er{9.53} says that the partial derivative of $H$ with respect to the elements of $\eta$ transforms \emph{covariantly} (or as a 1-form) (cf.~Eqs.~\er{7.50} and \er{7.54}).}
+or, in matrix notation\fn{Readers of Section~\sr{7.5} will have recognized that Eq.~\er{9.50} is the statement that $\bvec{\eta}$ transforms contravariantly (as a vector) under the transformation, and Eq.~\er{9.53} says that the partial derivative of $H$ with respect to the elements of $\bvec{\eta}$ transforms \emph{covariantly} (or as a 1-form) (cf.~Eqs.~\er{7.50} and \er{7.54}).}
 \begin{equation}
 \frac{\partial H}{\partial \bvec{\eta}} = \tilde{\mat{M}} \frac{\partial H}{\partial \bvec{\zeta}}. \eqn{9.53}
 \end{equation}
-The combination of Eqs.~\er{9.52} and \er{9.53} leads to the form of the equations of motion for any set of variables $\zeta$ transforming, independently of time, from the canonical set $\eta$:
+The combination of Eqs.~\er{9.52} and \er{9.53} leads to the form of the equations of motion for any set of variables $\bvec{\zeta}$ transforming, independently of time, from the canonical set $\bvec{\eta}$:
 \begin{equation}
 \dot{\bvec{\zeta}} = \mat{M}\mat{J}\tilde{\mat{M}} \frac{\partial H}{\partial \bvec{\zeta}}. \eqn{9.54}
 \end{equation}
@@ -446,7 +446,7 @@ That Eq.~\er{9.55} is also a necessary condition for a restricted canonical tran
 \begin{equation}
 \mat{M}\mat{J}\tilde{\mat{M}} = \lambda \mat{J}. \eqn{9.56}
 \end{equation}
-Equation~\er{9.55} may be expressed in various forms. \mat{M}ultiplying from the right by the matrix inverse to $\tilde{\mat{M}}$ leads to
+Equation~\er{9.55} may be expressed in various forms. Multiplying from the right by the matrix inverse to $\tilde{\mat{M}}$ leads to
 \begin{equation}
 \mat{M}\mat{J} = \mat{J}\tilde{\mat{M}}^{-1}, \eqn{9.57}
 \end{equation}
@@ -467,7 +467,7 @@ These concepts may become more obvious if we display the details of the $\mat{J}
 \begin{equation*}
 \bvec{\eta} = \begin{bmatrix} q_1 \\ q_2 \\ p_1 \\ p_2 \end{bmatrix} \quad \text{and} \quad \bvec{\zeta} = \begin{bmatrix} Q_1 \\ Q_2 \\ P_1 \\ P_2 \end{bmatrix}.
 \end{equation*}
-The transformation $\dot{\bvec{\zeta}} = \mat{M}\bvec{\eta}$ (cf.~Eq.~\er{9.50}) is made by the following $\mat{M}$ matrix:
+The transformation $\dot{\bvec{\zeta}} = \mat{M}\dot{\bvec{\eta}}$ (cf.~Eq.~\er{9.50}) is made by the following $\mat{M}$ matrix:
 \begin{equation*}
 \begin{bmatrix} \dot{Q}_1 \\ \dot{Q}_2 \\ \dot{P}_1 \\ \dot{P}_2 \end{bmatrix} = \begin{bmatrix} 1 & 0 & 0 & 0 \\ 0 & 0 & 0 & 1 \\ 0 & 0 & 1 & 0 \\ 0 & -1 & 0 & 0 \end{bmatrix} \begin{bmatrix} \dot{q}_1 \\ \dot{q}_2 \\ \dot{p}_1 \\ \dot{p}_2 \end{bmatrix} = \begin{bmatrix} \dot{q}_1 \\ \dot{p}_2 \\ \dot{p}_1 \\ -\dot{q}_2 \end{bmatrix},
 \end{equation*}
@@ -475,7 +475,7 @@ in agreement with the expressions obtained by differentiating the results of the
 \begin{equation*}
 \begin{bmatrix} \dot{Q}_1 \\ \dot{Q}_2 \\ \dot{P}_1 \\ \dot{P}_2 \end{bmatrix} = \begin{bmatrix} 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \\ -1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \end{bmatrix} \begin{bmatrix} -\dot{P}_1 \\ -\dot{P}_2 \\ \dot{Q}_1 \\ \dot{Q}_2 \end{bmatrix}
 \end{equation*}
-where $-\dot{P}_i = \partial H / \partial \zeta_i$ for $\zeta_1$ and $\zeta_2$ and $\dot{Q}_i = \partial H / \partial \zeta_i$ for $\zeta_3$ and $\zeta_4$. Note that $\mat{M}$ depends on $F$ whereas $J$ does not (cf.~Eq.~\er{8.38a}). This formalism is not applicable to all cases. For example, a simple $\mat{M}$ matrix cannot be written for the harmonic oscillator example discussed in Section~\sr{9.3}.
+where $-\dot{P}_i = \partial H / \partial \zeta_i$ for $\zeta_1$ and $\zeta_2$ and $\dot{Q}_i = \partial H / \partial \zeta_i$ for $\zeta_3$ and $\zeta_4$. Note that $\mat{M}$ depends on $F$ whereas $\mat J$ does not (cf.~Eq.~\er{8.38a}). This formalism is not applicable to all cases. For example, a simple $\mat{M}$ matrix cannot be written for the harmonic oscillator example discussed in Section~\sr{9.3}.
 
 For a canonical transformation that contains the time as a parameter, the simple derivation given for the symplectic condition no longer holds. Nonetheless, the symplectic condition remains a necessary and sufficient condition for a canonical transformation even if it involves the time. It is possible to prove the general validity of the symplectic conditions for all canonical transformations by straightforward, albeit lengthy, procedures resembling those employed for restricted canonical transformations. Instead we shall take a different tack, one that takes
 % Source PDF 394
@@ -541,7 +541,7 @@ An obvious example of an infinitesimal canonical transformation would be the tra
 \begin{equation}
 \bvec{\zeta}(t_0) \rightarrow \bvec{\zeta}(t_0 + \dd t), \eqn{9.64}
 \end{equation}
-with $\dd t$ as the infinitesimal parameter $\epsilon$. The continuous evolution of the transformation $\bvec{\zeta}(\eta, t)$ from $\bvec{\zeta}(\eta, t_0)$ means that the transformation $\bvec{\zeta}(t_0) \rightarrow \bvec{\zeta}(t)$ can be built up as a succession of such I.C.T.'s in steps of $\dd t$. It will therefore suffice to show that the infinitesimal transformation, Eq.~\er{9.64}, satisfies the symplectic condition \er{9.58}. But it follows from the transformation equations \er{9.63} that the Jacobian matrix of any I.C.T. is a symplectic matrix. By definition the Jacobian matrix \er{9.51} for an infinitesimal transformation is
+with $\dd t$ as the infinitesimal parameter $\epsilon$. The continuous evolution of the transformation $\bvec{\zeta}(\bvec{\eta}, t)$ from $\bvec{\zeta}(\bvec{\eta}, t_0)$ means that the transformation $\bvec{\zeta}(t_0) \rightarrow \bvec{\zeta}(t)$ can be built up as a succession of such I.C.T.'s in steps of $\dd t$. It will therefore suffice to show that the infinitesimal transformation, Eq.~\er{9.64}, satisfies the symplectic condition \er{9.58}. But it follows from the transformation equations \er{9.63} that the Jacobian matrix of any I.C.T. is a symplectic matrix. By definition the Jacobian matrix \er{9.51} for an infinitesimal transformation is
 \begin{equation*}
 \mat{M} \equiv \frac{\partial \bvec{\zeta}}{\partial \bvec{\eta}} = \mat{1} + \frac{\partial \delta \bvec{\eta}}{\partial \bvec{\eta}},
 \end{equation*}
@@ -591,7 +591,7 @@ The \emph{Poisson bracket} of two functions $u, v$ with respect to the canonical
 \end{equation}
 In this bilinear expression we have a typical symplectic structure, as in Hamilton's equations, where $q$ is coupled with $p$, and $p$ with $-q$. The Poisson bracket thus lends itself readily to being written in matrix form, where it appears as
 \begin{equation}
-[u, v]_{\eta} = \frac{\widetilde{\partial u}}{\partial \eta} \vect{I} \frac{\partial v}{\partial \eta}. \eqn{9.68}
+[u, v]_{\bvec{\eta}} = \frac{\widetilde{\partial u}}{\partial \bvec{\eta}} \mat{J} \frac{\partial v}{\partial \bvec{\eta}}. \eqn{9.68}
 \end{equation}
 The transpose sign is used on the first matrix on the right-hand side to indicate explicitly that this matrix must be treated as a single-row matrix in the multiplication. On most occasions this specific reminder will not be needed and the transpose sign may be omitted.
 
@@ -603,47 +603,47 @@ and
 \begin{equation}
 [q_j, p_k]_{q,p} = \delta_{jk} = -[p_j, q_k]_{q,p}. \eqn{9.69}
 \end{equation}
-We can summarize the relations of Eqs.~\er{9.69} in one equation by introducing a \emph{square matrix Poisson bracket}, $[\eta, \eta]$, whose $lm$ element is $[\eta_l, \eta_m]$. Equations~\er{9.69} can then be written as
+We can summarize the relations of Eqs.~\er{9.69} in one equation by introducing a \emph{square matrix Poisson bracket}, $[\bvec{\eta}, \bvec{\eta}]$, whose $lm$ element is $[\eta_l, \eta_m]$. Equations~\er{9.69} can then be written as
 \begin{equation}
-[\eta, \eta]_{\eta} = \vect{I}. \eqn{9.70}
+[\bvec{\eta}, \bvec{\eta}]_{\bvec{\eta}} = \mat{J}. \eqn{9.70}
 \end{equation}
-Now let us take for $u, v$ the members of the transformed variables $(Q, P)$, or $\xi$, defined in terms of $(q, p)$ by the transformation equations \er{9.59}. The set of all the Poisson brackets that can be formed out of $(Q, P)$ comprise the matrix Poisson bracket defined as
+Now let us take for $u, v$ the members of the transformed variables $(Q, P)$, or $\bvec{\zeta}$, defined in terms of $(q, p)$ by the transformation equations \er{9.59}. The set of all the Poisson brackets that can be formed out of $(Q, P)$ comprise the matrix Poisson bracket defined as
 \begin{equation*}
-[\xi, \xi]_{\eta} = \frac{\widetilde{\partial \xi}}{\partial \eta} \vect{I} \frac{\partial \xi}{\partial \eta}.
+[\bvec{\zeta}, \bvec{\zeta}]_{\bvec{\eta}} = \frac{\widetilde{\partial \bvec{\zeta}}}{\partial \bvec{\eta}} \mat{J} \frac{\partial \bvec{\zeta}}{\partial \bvec{\eta}}.
 \end{equation*}
 % Source PDF 398
 \origpage{389}%
 But we recognize the partial derivatives as defining the square Jacobian matrix of the transformation, so that the Poisson bracket relation is equivalent to
 \begin{equation}
-[\zeta, \zeta]_\eta = \tilde{\mat{M}}\mat{J}\mat{M}. \eqn{9.71}
+[\bvec{\zeta}, \bvec{\zeta}]_{\bvec{\eta}} = \tilde{\mat{M}}\mat{J}\mat{M}. \eqn{9.71}
 \end{equation}
-If the transformation $\eta \rightarrow \zeta$ is canonical, then the symplectic condition holds and Eq.~\er{9.71} reduces to (cf.~Eq.~\er{9.58})
+If the transformation $\bvec{\eta} \rightarrow \bvec{\zeta}$ is canonical, then the symplectic condition holds and Eq.~\er{9.71} reduces to (cf.~Eq.~\er{9.58})
 \begin{equation}
-[\zeta, \zeta]_\eta = \mat{J}, \eqn{9.72}
+[\bvec{\zeta}, \bvec{\zeta}]_{\bvec{\eta}} = \mat{J}, \eqn{9.72}
 \end{equation}
 and conversely, if Eq.~\er{9.72} is valid, then the transformation is canonical.
 
 Poisson brackets of the canonical variables themselves, such as Eqs.~\er{9.70} or \er{9.72}, are referred to as the \emph{fundamental Poisson brackets}. Since we have from Eq.~\er{9.70} that
 \begin{equation}
-[\zeta, \zeta]_\zeta = \mat{J}, \eqn{9.73}
+[\bvec{\zeta}, \bvec{\zeta}]_{\bvec{\zeta}} = \mat{J}, \eqn{9.73}
 \end{equation}
-Eq.~\er{9.72} states that the fundamental Poisson brackets of the $\zeta$ variables have the same value when evaluated with respect to \emph{any} canonical coordinate set. In other words, the \emph{fundamental Poisson brackets are invariant under canonical transformation}. We have seen from Eq.~\er{9.71} that the invariance is a necessary and sufficient condition for the transformation matrix to be symplectic. The invariance of the fundamental Poisson brackets is thus in all ways equivalent to the symplectic condition for a canonical transformation.
+Eq.~\er{9.72} states that the fundamental Poisson brackets of the $\bvec{\zeta}$ variables have the same value when evaluated with respect to \emph{any} canonical coordinate set. In other words, the \emph{fundamental Poisson brackets are invariant under canonical transformation}. We have seen from Eq.~\er{9.71} that the invariance is a necessary and sufficient condition for the transformation matrix to be symplectic. The invariance of the fundamental Poisson brackets is thus in all ways equivalent to the symplectic condition for a canonical transformation.
 
-It does not take many more steps to show that \emph{all} Poisson brackets are invariant under canonical transformation. Consider the Poisson bracket of two functions $u, v$ with respect to the $\eta$ set of coordinates, Eq.~\er{9.68}. In analogy to Eq.~\er{9.53}, the partial derivative of $v$ with respect to $\eta$ can be expressed in terms of partial derivatives with respect to $\zeta$ as
+It does not take many more steps to show that \emph{all} Poisson brackets are invariant under canonical transformation. Consider the Poisson bracket of two functions $u, v$ with respect to the $\bvec{\eta}$ set of coordinates, Eq.~\er{9.68}. In analogy to Eq.~\er{9.53}, the partial derivative of $v$ with respect to $\bvec{\eta}$ can be expressed in terms of partial derivatives with respect to $\bvec{\zeta}$ as
 \begin{equation*}
-\frac{\partial v}{\partial \eta} = \tilde{\mat{M}} \frac{\partial v}{\partial \zeta}
+\frac{\partial v}{\partial \bvec{\eta}} = \tilde{\mat{M}} \frac{\partial v}{\partial \bvec{\zeta}}
 \end{equation*}
 (that is, the partial derivative transforms as a 1-form). In a similar fashion,
 \begin{equation*}
-\widetilde{\frac{\partial u}{\partial \eta}} = \tilde{\mat{M}} \widetilde{\frac{\partial u}{\partial \zeta}} = \widetilde{\frac{\partial u}{\partial \zeta}} \mat{M}.
+\widetilde{\frac{\partial u}{\partial \bvec{\eta}}} = \widetilde{\tilde{\mat{M}} \frac{\partial u}{\partial \bvec{\zeta}}} = \widetilde{\frac{\partial u}{\partial \bvec{\zeta}}} \mat{M}.
 \end{equation*}
 Hence the Poisson bracket Eq.~\er{9.68} can be written
 \begin{equation*}
-[u, v]_\eta = \widetilde{\frac{\partial u}{\partial \eta}} \mat{J} \frac{\partial v}{\partial \eta} = \widetilde{\frac{\partial u}{\partial \zeta}} \mat{M} \widetilde{\frac{\partial u}{\partial \zeta}}.
+[u, v]_{\bvec{\eta}} = \widetilde{\frac{\partial u}{\partial \bvec{\eta}}} \mat{J} \frac{\partial v}{\partial \bvec{\eta}} = \widetilde{\frac{\partial u}{\partial \bvec{\zeta}}} \mat{M}\mat{J}\tilde{\mat{M}} \frac{\partial u}{\partial \bvec{\zeta}}.
 \end{equation*}
 If the transformation is canonical, the symplectic condition in the form of Eq.~\er{9.55} holds, and we then have
 \begin{equation}
-[u, v]_\eta = \widetilde{\frac{\partial u}{\partial \zeta}} \mat{J} \frac{\partial v}{\partial \zeta} \equiv [u, v]_\zeta. \eqn{9.74}
+[u, v]_{\bvec{\eta}} = \widetilde{\frac{\partial u}{\partial \bvec{\zeta}}} \mat{J} \frac{\partial v}{\partial \bvec{\zeta}} \equiv [u, v]_{\bvec{\zeta}}. \eqn{9.74}
 \end{equation}
 % Source PDF 399
 \origpage{390}%
@@ -687,21 +687,21 @@ Now let us consider the first double Poisson bracket in Eq.~\er{9.75e}:
 \begin{equation*}
 [u, [v, w]] = u_i J_{ij} [v, w]_j = u_i J_{ij} (v_k J_{kl} w_l)_j.
 \end{equation*}
-Because the elements $J_{kl}$ are constants, the derivative with resect to $\eta$ doesn't act on them, and we have
+Because the elements $J_{kl}$ are constants, the derivative with respect to $\bvec{\eta}$ doesn't act on them, and we have
 \begin{equation}
-[u, [v, w]] = u_i J_{ij} (v_k J_{kl} w_l)_j + v_{kj} J_{kl} w_l. \eqn{9.76}
+[u, [v, w]] = u_i J_{ij} (v_k J_{kl} w_{lj} + v_{kj} J_{kl} w_l). \eqn{9.76}
 \end{equation}
 The other double Poisson brackets can be obtained from Eq.~\er{9.76} by cyclic permutation of $u$, $v$, $w$. There are thus six terms in all, each being a fourfold sum over dummy indices $i$, $j$, $k$, and $l$. Consider the term in Eq.~\er{9.76} involving a second derivative of $w$:
 \begin{equation*}
 J_{ij} J_{kl} u_i v_k w_{lj}.
 \end{equation*}
-The only other second derivative of $w$ will appear in evaluating the second double Poisson bracket in (Eq.~\er{9.75}e):
+The only other second derivative of $w$ will appear in evaluating the second double Poisson bracket in (Eq.~\er{9.75e}):
 \begin{equation*}
-[v, [w, u]] = v_k J_{kl} (w_j J_{jl} u_i)_l.
+[v, [w, u]] = v_k J_{kl} (w_j J_{ji} u_i)_l.
 \end{equation*}
 Here the term in the second derivative in $w$ is
 \begin{equation*}
-J_{jl} J_{kl} u_i v_k w_{jl}.
+J_{ji} J_{kl} u_i v_k w_{jl}.
 \end{equation*}
 Since the order of differentiation is immaterial, $w_{lj} = w_{jl}$, and the sum of the two terms is given by
 \begin{equation*}
@@ -722,13 +722,13 @@ Jacobi's identity says that the bracket ``product'' is not associative and gives
 \end{equation}
 constitute a generally noncommutive algebra called a Lie algebra. For Poisson brackets in three-dimensional space, either the structure constants $c_{ij}^k$ are all zero or only one term in the right-hand side of Eq.~\er{9.77} exists for any pair of indices. Examples of this will be given later, and a more detailed discussion of Lie algebras is given in Appendix~B.
 
-Poisson bracket operation is not the only type of ``product'' familiar to physicists that satisfies the conditions for a Lie algebra. It will be left to the exercises to show that that vector product of two vectors,
+Poisson bracket operation is not the only type of ``product'' familiar to physicists that satisfies the conditions for a Lie algebra. It will be left to the exercises to show that the vector product of two vectors,
 \begin{equation}
-v[A, B] \rightarrow A \times B, \eqn{9.78a}
+\mathrm{V}[\vect A, \vect B] \rightarrow \vect A \times \vect B, \eqn{9.78a}
 \end{equation}
 and the commutator of two matrices,
 \begin{equation}
-M[A, B] \rightarrow AB - BA, \eqn{9.78b}
+\mathrm{M}[\mat A, \mat B] \rightarrow \mat{AB} - \mat{BA}, \eqn{9.78b}
 \end{equation}
 satisfy the same Lie algebra conditions as the Poisson bracket. It is this last that makes it feasible to replace the classical Poisson bracket by the commutator of the quantum mechanical operators. In other words, the ``correspondence principle'' can work only because both the Poisson bracket and commutator are representations of a Lie algebra ``product.''\fn{Of course, we must not mistake the mathematical acceptability of this version of the correspondence principle with its physical necessity. The introduction of the quantum commutation relations was a great act of physical discovery by the pioneers of quantum mechanics. All we show here is that there is a similarity in the mathematical structure of the Poisson bracket formulation of classical mechanics and the commutation relation version of quantum mechanics. The formal correspondence is that\[[u, v] \rightarrow \frac{1}{\ii\hbar} (uv - vu)\] where on the left $u, v$ are classical functions and on the right they are quantum operators.}
 
@@ -741,7 +741,7 @@ There are other canonical invariants besides the Poisson bracket. One, mainly of
 \end{equation}
 or, in matrix notation,
 \begin{equation}
-\{u, v\}_{\eta} = \frac{\partial \tilde{\eta}}{\partial u} \mat{J} \frac{\partial \eta}{\partial v}. \eqn{9.80}
+\{u, v\}_{\bvec{\eta}} = \frac{\partial \tilde{\bvec{\eta}}}{\partial u} \mat{J} \frac{\partial \bvec{\eta}}{\partial v}. \eqn{9.80}
 \end{equation}
 Proof of the canonical invariance of the Lagrange bracket parallels that for the Poisson bracket.
 
@@ -751,31 +751,31 @@ If for $u$ and $v$ we take two members of the set of canonical variables, then w
 \end{equation}
 or, in matrix notation,
 \begin{equation}
-\{\eta, \eta\} = \mat{J}. \eqn{9.82}
+\{\bvec{\eta}, \bvec{\eta}\} = \mat{J}. \eqn{9.82}
 \end{equation}
 The Lagrange and Poisson brackets clearly stand in some kind of inverse relationship to each other, but the precise form of this relation is somewhat complicated to express. Let $u_i$, $i = 1, \dots, 2n$, be a set of $2n$ independent functions of the canonical variables, to be represented by a column (or row) matrix $\vect{u}$. Then $\{\vect{u}, \vect{u}\}$ is the $2n \times 2n$ matrix whose $ij$th element is $\{u_i, u_j\}$, with a similar description for $[\vect{u}, \vect{u}]$. The reciprocal character of the two brackets manifests itself in the relation
 \begin{equation}
-\{\vect{u}, \vect{u}\}[\vect{u}, \vect{u}] = -1. \eqn{9.83}
+\{\vect{u}, \vect{u}\}[\vect{u}, \vect{u}] = -\mat{1}. \eqn{9.83}
 \end{equation}
-If for $u$ we choose the canonical set itself, $\eta$, then Eq.~\er{9.83} obviously follows from the fundamental bracket formulas, Eqs.~\er{9.70} and \er{9.82}, and the properties of $\mat{J}$. The proof for arbitrary $u$ is not difficult if written in terms of the matrix definitions of the brackets and is reserved for the exercises. While the properties of the Lagrange and Poisson brackets parallel each other in many aspects, note that the Lagrange brackets do \emph{not} obey Jacobi's identity. Lagrange brackets therefore do not qualify as a ``product'' operation in a Lie algebra.
+If for $\vect{u}$ we choose the canonical set itself, $\bvec{\eta}$, then Eq.~\er{9.83} obviously follows from the fundamental bracket formulas, Eqs.~\er{9.70} and \er{9.82}, and the properties of $\mat{J}$. The proof for arbitrary $\vect{u}$ is not difficult if written in terms of the matrix definitions of the brackets and is reserved for the exercises. While the properties of the Lagrange and Poisson brackets parallel each other in many aspects, note that the Lagrange brackets do \emph{not} obey Jacobi's identity. Lagrange brackets therefore do not qualify as a ``product'' operation in a Lie algebra.
 
-Another important canonical invariant is the magnitude of a volume element in phase space. A canonical transformation $\eta \rightarrow \zeta$ transforms the $2n$-dimensional phase space with coordinates $\eta_i$ to another phase space with coordinates $\zeta_i$. The volume element
+Another important canonical invariant is the magnitude of a volume element in phase space. A canonical transformation $\bvec{\eta} \rightarrow \bvec{\zeta}$ transforms the $2n$-dimensional phase space with coordinates $\eta_i$ to another phase space with coordinates $\zeta_i$. The volume element
 \begin{equation*}
-(\dd \eta) = \dd q_1 \dd q_2 \dots \dd q_n \dd p_1 \dots \dd p_n
+(\dd \bvec{\eta}) = \dd q_1 \dd q_2 \dots \dd q_n \dd p_1 \dots \dd p_n
 \end{equation*}
 transforms to a new volume element
 \begin{equation*}
-(\dd \zeta) = \dd Q_1 \dd Q_2 \dots \dd Q_n \dd P_1 \dots \dd P_n.
+(\dd \bvec{\zeta}) = \dd Q_1 \dd Q_2 \dots \dd Q_n \dd P_1 \dots \dd P_n.
 \end{equation*}
 % Source PDF 403
 \origpage{394}%
 As is well known, the sizes of the two volume elements are related by the absolute value of the Jacobian determinant $\|\mat{M}\|$;
 \begin{equation*}
-(\dd \zeta) = \|\mat{M}\|(\dd \eta).
+(\dd \bvec{\zeta}) = \|\mat{M}\|(\dd \bvec{\eta}).
 \end{equation*}
 For example, in the two-dimensional transformation from $\eta_i = q$, $p$ to $\zeta_i = Q$, $P$, this expression becomes
 \begin{equation}
-\dd Q \dd P = \begin{vmatrix} \frac{\partial q}{\partial Q} & \frac{\partial q}{\partial P} \\ \frac{\partial p}{\partial Q} & \frac{\partial p}{\partial P} \end{vmatrix} \dd q \dd p = [q, p]_\zeta \dd q \dd p. \eqn{9.84}
+\dd Q \dd P = \begin{vmatrix} \dfrac{\partial q}{\partial Q} & \dfrac{\partial q}{\partial P} \\[.65ex] \dfrac{\partial p}{\partial Q} & \dfrac{\partial p}{\partial P} \end{vmatrix} \dd q \dd p = [q, p]_{\bvec{\zeta}} \dd q \dd p. \eqn{9.84}
 \end{equation}
 But, by taking the determinant of both sides of the symplectic condition, Eq.~\er{9.58}, we have
 \begin{equation}
@@ -783,9 +783,9 @@ But, by taking the determinant of both sides of the symplectic condition, Eq.~\e
 \end{equation}
 Thus, in a real canonical transformation the Jacobian determinant is $\pm 1$, and the absolute value is always unity, proving the canonical invariance of the volume element in phase space. It follows, also, that the volume of any arbitrary region in phase space,
 \begin{equation}
-J_n = \int \cdots \int (\dd \eta), \eqn{9.86}
+J_n = \int \cdots \int (\dd \bvec{\eta}), \eqn{9.86}
 \end{equation}
-is a canonical invariant. In our two-dimensional example, the invariant is $\dd \eta = \dd q \dd p$ and $J_1 = \int \dd q \dd p$.
+is a canonical invariant. In our two-dimensional example, the invariant is $\dd \bvec{\eta} = \dd q \dd p$ and $J_1 = \int \dd q \dd p$.
 
 The volume integral in Eq.~\er{9.86} is the final member of a sequence of canonical invariants known as the \emph{integral invariants of Poincaré}, comprising integrals over subspaces of phase space of different dimensions. The other members of the sequence cannot be stated as simply as $J_n$, and because they are not needed for the further development of the theory, they will not be discussed here.
 
@@ -869,7 +869,7 @@ or
 \origpage{397}%
 In terms of the symplectic notation, the derivation of Eq.~\er{9.94} would run
 \begin{equation*}
-\frac{\dd u}{\dd t} = \frac{\partial u}{\partial \eta} \dot{\eta} + \frac{\partial u}{\partial t} = \frac{\partial u}{\partial \eta} \frac{\partial H}{\partial \eta} + \frac{\partial u}{\partial t},
+\frac{\dd u}{\dd t} = \frac{\partial u}{\partial \bvec{\eta}} \dot{\bvec{\eta}} + \frac{\partial u}{\partial t} = \frac{\partial u}{\partial \bvec{\eta}} \mat{J} \frac{\partial H}{\partial \bvec{\eta}} + \frac{\partial u}{\partial t},
 \end{equation*}
 from whence Eq.~\er{9.94} follows, by virtue of \er{9.68}. Equation~\er{9.94} may be looked on as the generalized equation of motion for an arbitrary function $u$ in the Poisson bracket formulation. It contains Hamilton's equations as a special case when for $u$ we substitute one of the canonical variables
 \begin{equation}
@@ -877,11 +877,11 @@ from whence Eq.~\er{9.94} follows, by virtue of \er{9.68}. Equation~\er{9.94} ma
 \end{equation}
 or, in symplectic notation,
 \begin{equation}
-\dot{\eta} = [\eta, H]. \eqn{9.95b}
+\dot{\bvec{\eta}} = [\bvec{\eta}, H]. \eqn{9.95b}
 \end{equation}
 That Eq.~\er{9.95b} is identical with Hamilton's equations of motion may be seen directly from the observation that by the definition of the Poisson bracket, Eq.~\er{8.39}, we have
 \begin{equation}
-[\eta, H] = \frac{\partial H}{\partial \eta}, \eqn{9.96}
+[\bvec{\eta}, H] = \mat{J} \frac{\partial H}{\partial \bvec{\eta}}, \eqn{9.96}
 \end{equation}
 so that Eq.~\er{9.95b} is simply another way of writing Eq.~\er{8.31}. Another familiar property may be obtained from Eq.~\er{9.94} by taking $u$ as $H$ itself. Equation~\er{9.94} then says that
 \begin{equation*}
@@ -908,32 +908,32 @@ that is, the Poisson bracket of $u$ and $v$ is also a constant in time. Even whe
 
 The Poisson bracket notation can also be used to reformulate the basic equations of an infinitesimal canonical transformation. As discussed above (Section~\sr{9.4}), such a transformation is a special case of a transformation that is a continuous function of a parameter, starting from the identity transformation at some initial value of the parameter (which may, for convenience, be set equal to zero). If the parameter is small enough to be treated as a first-order infinitesimal, then the transformed canonical variables differ only infinitesimally from the initial coordinates:
 \begin{equation}
-\xi = \eta + \delta\eta \eqn{9.98}
+\bvec{\zeta} = \bvec{\eta} + \delta\bvec{\eta} \eqn{9.98}
 \end{equation}
 with the change being given in terms of the generator $G$ through Eq.~\er{9.63c}:
 \begin{equation*}
-\delta\eta = \epsilon | \frac{\partial G(\eta)}{\partial \eta} |.
+\delta\bvec{\eta} = \epsilon \mat{J} \frac{\partial G(\bvec{\eta})}{\partial \bvec{\eta}}.
 \end{equation*}
 Now, by the definition \er{9.68} of the Poisson bracket, it follows that
 \begin{equation}
-[\eta, u] = | \frac{\partial u}{\partial \eta} | \eqn{9.99}
+[\bvec{\eta}, u] = \mat{J} \frac{\partial u}{\partial \bvec{\eta}} \eqn{9.99}
 \end{equation}
 (cf.~Eq.~\er{9.96}), a relation that remains valid when the Poisson bracket is evaluated in terms of any other canonical variables. If $u$ is taken to be $G$, it is seen that the equations of transformation for an infinitesimal canonical transformation can be
 % Source PDF 408
 \origpage{399}%
 written as
 \begin{equation}
-\delta\eta = \epsilon[\eta, G]. \eqn{9.100}
+\delta\bvec{\eta} = \epsilon[\bvec{\eta}, G]. \eqn{9.100}
 \end{equation}
 Consider now an infinitesimal canonical transformation in which the continuous parameter is $t$ (as was done in proving the symplectic condition) so that $\epsilon = \dd t$, and let the generating function $G$ be the Hamiltonian. Then the equations of transformation for this I.C.T. become, by Eq.~\er{9.100},
 \begin{equation}
-\delta\eta = \dd t[\eta, H] = \dot{\eta} \dd t = \dd \eta. \eqn{9.101}
+\delta\bvec{\eta} = \dd t[\bvec{\eta}, H] = \dot{\bvec{\eta}} \dd t = \dd \bvec{\eta}. \eqn{9.101}
 \end{equation}
 These equations state that the transformation changes the coordinates and momenta at the time $t$ to the values they have at the time $t + \dd t$. Thus, the motion of the system in a time interval $\dd t$ can be described by an infinitesimal contact transformation generated by the Hamiltonian. Correspondingly, the system motion in a finite time interval from $t_0$ to $t$ is represented by a succession of infinitesimal contact transformations, which, as we have seen, is equivalent to a single finite canonical transformation. Thus, the values of $q$ and $p$ at any time $t$ can be obtained from their initial values by a canonical transformation that is a continuous function of time. According to this view, the motion of a mechanical system corresponds to the continuous evolution or unfolding of a canonical transformation. In a very literal sense, the \emph{Hamiltonian is the generator of the system motion with time}.
 
 Conversely, there must exist a canonical transformation from the values of the coordinates and momenta at any time $t$ to their constant initial values. Obtaining such a transformation is obviously equivalent to solving the problem of the system motion. At the beginning of the chapter it was pointed out that a mechanical problem could be reduced to finding the canonical transformation for which all momenta are constants of the motion. The present considerations indicate the possibility of an alternative solution by means of the canonical transformation for which \emph{both} the momenta and coordinates are constants of the motion. These two suggestions will be elaborated in the next chapter in order to show how formal solutions may be obtained for any mechanical problem.
 
-Implicit to this discussion has been an altered way of looking at a canonical transformation and the effect it produces. The notion of a canonical transformation was introduced as a change of the coordinates used to characterize phase space. In effect, we switched from one phase space $\eta$ with coordinates $(q, p)$ to another, $\zeta$, with coordinates $(Q, P)$. If the state of the system at a given time was described by a point $\mathcal{A}$ in one system, it could also be described equally well by the transformed point $\mathcal{A}'$ (cf.~Fig.~\fr{9.2}). Any function of the system variables would have the same value for a given system configuration whether it was described by the $(q, p)$ set or by the $(Q, P)$ set. In other words, the function would have the same value at $\mathcal{A}'$ as at $\mathcal{A}$. In analogy to the corresponding description of orthogonal transformations, we may call this the \emph{passive} view of a canonical transformation.
+Implicit to this discussion has been an altered way of looking at a canonical transformation and the effect it produces. The notion of a canonical transformation was introduced as a change of the coordinates used to characterize phase space. In effect, we switched from one phase space $\bvec{\eta}$ with coordinates $(q, p)$ to another, $\bvec{\zeta}$, with coordinates $(Q, P)$. If the state of the system at a given time was described by a point $\mathcal{A}$ in one system, it could also be described equally well by the transformed point $\mathcal{A}'$ (cf.~Fig.~\fr{9.2}). Any function of the system variables would have the same value for a given system configuration whether it was described by the $(q, p)$ set or by the $(Q, P)$ set. In other words, the function would have the same value at $\mathcal{A}'$ as at $\mathcal{A}$. In analogy to the corresponding description of orthogonal transformations, we may call this the \emph{passive} view of a canonical transformation.
 % Source PDF 409
 \origpage{400}%
 \bookfig{9.2}{The passive view of a canonical transformation.}
@@ -947,19 +947,19 @@ The active viewpoint is particularly useful for transformations depending contin
 \origpage{401}%
 If we pose the question, How does a function change under a canonical transformation? the answer depends on whether we should take an active or a passive point of view. From the passive point of view, the function changes in form, or in functional dependence, but it does not change in value. This is because in general the function, call it $U$, has a different functional dependence on $(Q, P)$ than it does on $(q, p)$. Its value however remains the same at the corresponding points $U(q_0, p_0)$ and $U(Q_0, P_0)$ since $Q_0 = Q(q_0, p_0)$ and $P_0 = P(q_0, p_0)$, so both sets of coordinates refer to the same physical location in phase space but use different coordinates to describe the phase space.
 
-In contrast to this, if we consider the canonical transformation from an active point of view, then we are talking about a translation of the system from point $A$ to point $B$, from position $(q_A, p_A)$ to position $(q_B, p_B)$. From this point of view, the function $U(q, p)$ does not change its functional dependence upon position and momentum, rather it changes its values as a result of replacing the values $(q_A, p_A)$ by $(q_B, p_B)$ in the function $U(q, p)$. There are then two distinct phase spaces, one using $(q, p)$ and the other using $(Q, P)$. The transformation formalism uses the notation $(q, p)$ for the variables at point $A$ and $(Q, P)$ for the variables at point $B$. This is analogous to a passive rotation in coordinate space corresponding to the rotation of the coordinate axes relative to a stationary object, and an active rotation corresponding to rotating an object relative to a fixed coordinate system.
+In contrast to this, if we consider the canonical transformation from an active point of view, then we are talking about a translation of the system from point $\mathcal{A}$ to point $\mathcal{B}$, from position $(q_{\mathcal{A}}, p_{\mathcal{A}})$ to position $(q_{\mathcal{B}}, p_{\mathcal{B}})$. From this point of view, the function $U(q, p)$ does not change its functional dependence upon position and momentum, rather it changes its values as a result of replacing the values $(q_{\mathcal{A}}, p_{\mathcal{A}})$ by $(q_{\mathcal{B}}, p_{\mathcal{B}})$ in the function $U(q, p)$. There are then two distinct phase spaces, one using $(q, p)$ and the other using $(Q, P)$. The transformation formalism uses the notation $(q, p)$ for the variables at point $\mathcal{A}$ and $(Q, P)$ for the variables at point $\mathcal{B}$. This is analogous to a passive rotation in coordinate space corresponding to the rotation of the coordinate axes relative to a stationary object, and an active rotation corresponding to rotating an object relative to a fixed coordinate system.
 
 We shall use the symbol $\partial$ to denote a change in the value of a function under an ``active'' infinitesimal canonical transformation:
 \begin{equation}
-\partial u = u(B) - u(A), \eqn{9.102}
+\partial u = u(\mathcal{B}) - u(\mathcal{A}), \eqn{9.102}
 \end{equation}
-where of course $A$ and $B$ will be infinitesimally close. Using the matrix notation for the canonical variables, the change in the function value under an I.C.T. would be defined as
+where of course $\mathcal{A}$ and $\mathcal{B}$ will be infinitesimally close. Using the matrix notation for the canonical variables, the change in the function value under an I.C.T. would be defined as
 \begin{equation*}
 \partial u = u(\bvec{\eta} + \delta\bvec{\eta}) - u(\bvec{\eta}).
 \end{equation*}
 Expanding in a Taylor series and retaining terms in first-order infinitesimals, we have, by virtue of Eq.~\er{9.63c},
 \begin{equation*}
-\partial u = \frac{\partial u}{\partial \bvec{\eta}} \delta\bvec{\eta} = \epsilon \frac{\partial \tilde{u}}{\partial \bvec{\eta}} \frac{\partial G}{\partial \bvec{\eta}}.
+\partial u = \frac{\partial u}{\partial \bvec{\eta}} \delta\bvec{\eta} = \epsilon \frac{\widetilde{\partial u}}{\partial \bvec{\eta}} \mat{J} \frac{\partial G}{\partial \bvec{\eta}}.
 \end{equation*}
 Recalling the definition of the Poisson bracket, Eq.~\er{9.68}, we see that the change can be written as
 \begin{equation}
@@ -1044,7 +1044,7 @@ with $\dd \theta$ as the infinitesimal parameter $\epsilon$. For a direct check,
 \end{equation*}
 agreeing with Eqs.~\er{9.112}. The generating function \er{9.113} in addition has the physical significance of being the $z$-component of the total canonical angular momentum:
 \begin{equation}
-G = L_z \equiv (r_i \times p_i)_z. \eqn{9.114}
+G = L_z \equiv (\vect r_i \times \vect p_i)_z. \eqn{9.114}
 \end{equation}
 Since the $z$ axis was arbitrarily chosen, we can state that the generating function corresponding to an infinitesimal rotation about an axis denoted by the unit vector
 
@@ -1090,7 +1090,7 @@ It is not difficult to find specific examples showing that this procedure actual
 \end{equation}
 where capital letters have been used to denote the coordinates after some rotation $\theta$, that is, the final coordinate. The initial coordinates, that is, before rotation, are as usual represented by lowercase letters. It follows then that
 \begin{equation*}
-\begin{aligned} [X_i, L_z]_0 &= -y_i, \\ [[X_i, L_z], L_z]_0 &= -[Y_i, L_z]_0 = -x_i, \\ [[[X_i, L_z], L_z], L_z]_0 &= -[X_i, L_z]_0 = y_i, \end{aligned}
+\begin{aligned} {}[X_i, L_z]_0 &= -y_i, \\ {}[[X_i, L_z], L_z]_0 &= -[Y_i, L_z]_0 = -x_i, \\ {}[[[X_i, L_z], L_z], L_z]_0 &= -[X_i, L_z]_0 = y_i, \end{aligned}
 \end{equation*}
 and so on. The series representation for $X_i$ thus becomes
 \begin{equation*}
@@ -1110,7 +1110,7 @@ For another example, let us consider the situation when $G = H$ and the paramete
 \end{equation*}
 with the formal solution
 \begin{equation}
-u(t) = u_0 + t[u, H]_0 + \frac{t^2}{2!}[[u, H], H]_0 + \frac{t^3}{3!}[[u, H], H]_0 + \dots \eqn{9.119}
+u(t) = u_0 + t[u, H]_0 + \frac{t^2}{2!}[[u, H], H]_0 + \frac{t^3}{3!}[[[u, H], H], H]_0 + \dots \eqn{9.119}
 \end{equation}
 Here the subscript zero refers to the initial conditions at $t = 0$.
 
@@ -1120,7 +1120,7 @@ H = \frac{p^2}{2m} - max,
 \end{equation*}
 with $u$ as the position coordinate $x$. The Poisson brackets needed in Eq.~\er{9.119} are easy to evaluate directly or from the fundamental brackets:
 \begin{equation*}
-\begin{aligned} [x, H] &= \frac{p}{m}, \\ [[x, H], H] &= \frac{1}{m}[p, H] = a. \end{aligned}
+\begin{aligned} {}[x, H] &= \frac{p}{m}, \\ {}[[x, H], H] &= \frac{1}{m}[p, H] = a. \end{aligned}
 \end{equation*}
 Because this last Poisson bracket is a constant, all higher-order brackets vanish identically and the series terminates, with the complete solution being given by
 \begin{equation*}
@@ -1135,7 +1135,7 @@ canonical transformations can generate finite canonical transformations, dependi
 \begin{equation}
 u(t) = u e^{\hat{H}t} \Big|_0. \eqn{9.120}
 \end{equation}
-The exponential here means no more than its series representations and the symbol $\hat{H}$ is used to indicate the operator $[\ , H]$. What we have here is very reminiscent of the Heisenberg picture in quantum mechanics where the $u(t)$ become time-varying operators, whose time dependence is given in terms of $\exp[iHt/\hbar]$ in such a manner as to lead to the same equation of motion, Eq.~\er{9.94}. (The additional factor $i/\hbar$ arises out of the correspondence between the classical Poisson bracket and the quantum commutator.) The Poisson bracket formulation of mechanics is thus the classical analog of the Heisenberg picture of quantum mechanics.
+The exponential here means no more than its series representations and the symbol $\hat{H}$ is used to indicate the operator $[\ , H]$. What we have here is very reminiscent of the Heisenberg picture in quantum mechanics where the $u(t)$ become time-varying operators, whose time dependence is given in terms of $\exp[\ii Ht/\hbar]$ in such a manner as to lead to the same equation of motion, Eq.~\er{9.94}. (The additional factor $\ii/\hbar$ arises out of the correspondence between the classical Poisson bracket and the quantum commutator.) The Poisson bracket formulation of mechanics is thus the classical analog of the Heisenberg picture of quantum mechanics.
 
 \sect{The Angular Momentum Poisson Bracket Relations}{THE ANGULAR MOMENTUM POISSON BRACKET RELATIONS}
 
@@ -1178,7 +1178,7 @@ On the other hand, suppose that in the same problem we tried to use for $\vect{F
 % Source PDF 419
 \origpage{410}%
 \begin{equation*}
-\begin{aligned}[0, xp_y - yp_x] &= 0, \\ \left[ \frac{1}{2}zB, xp_y - yp_x \right] &= 0, \\ \left[ -\frac{1}{2}yB, xp_y - yp_x \right] &= -\frac{1}{2}Bx,\end{aligned}
+\begin{aligned}{}[0, xp_y - yp_x] &= 0, \\ \left[ \frac{1}{2}zB, xp_y - yp_x \right] &= 0, \\ \left[ -\frac{1}{2}yB, xp_y - yp_x \right] &= -\frac{1}{2}Bx,\end{aligned}
 \end{equation*}
 whereas the vector $\vect{n} \times \vect{A}$ has instead the components $(-\frac{1}{2}Bz, 0, 0)$.
 
@@ -1196,7 +1196,7 @@ An alternative statement of Eq.~\er{9.125} is to note that if $l, m, n$ are thre
 \end{equation}
 Another consequence of Eq.~\er{9.123} relates to the dot product of two system vectors: $\vect{F} \cdot \vect{G}$. Being a scalar, such a dot product should be invariant under rotation, and indeed the Poisson bracket of the dot product with $\vect{L} \cdot \vect{n}$ is easily shown to vanish:
 \begin{equation}
-\begin{aligned}[\vect{F} \cdot \vect{G}, \vect{L} \cdot \vect{n}] &= \vect{F} \cdot [\vect{G}, \vect{L} \cdot \vect{n}] + \vect{G} \cdot [\vect{F}, \vect{L} \cdot \vect{n}] \\ &= \vect{F} \cdot \vect{n} \times \vect{G} + \vect{G} \cdot \vect{n} \times \vect{F} \\ &= \vect{F} \cdot \vect{n} \times \vect{G} + \vect{F} \cdot \vect{G} \times \vect{n} \\ &= 0.\end{aligned} \eqn{9.126}
+\begin{aligned}{}[\vect{F} \cdot \vect{G}, \vect{L} \cdot \vect{n}] &= \vect{F} \cdot [\vect{G}, \vect{L} \cdot \vect{n}] + \vect{G} \cdot [\vect{F}, \vect{L} \cdot \vect{n}] \\ &= \vect{F} \cdot \vect{n} \times \vect{G} + \vect{G} \cdot \vect{n} \times \vect{F} \\ &= \vect{F} \cdot \vect{n} \times \vect{G} + \vect{F} \cdot \vect{G} \times \vect{n} \\ &= 0.\end{aligned} \eqn{9.126}
 \end{equation}
 The magnitude of any system vector therefore has a vanishing Poisson bracket with any component of $\vect{L}$.
 
@@ -1252,28 +1252,28 @@ It has already been pointed out that canonical transformations form a group. Can
 \end{equation}
 The elements, $Q(\theta_i)$, of the associated Lie group are related to the elements of the Lie algebra by
 \begin{equation}
-Q(\theta_i) = \exp\left(\frac{i}{2} \sum \theta_i u_i\right). \eqn{9.130}
+Q(\theta_i) = \exp\left(\frac{\ii}{2} \sum \theta_i u_i\right). \eqn{9.130}
 \end{equation}
 The definitions of Lie groups and Lie algebras are considered in more detail in Appendix~B.
 
 In Chapter~\chr{4} of the first two editions of this text, an extensive discussion was given of the Pauli matrix representation of the rotational group in three dimensions where the Pauli matrices that form the basis,
 \begin{equation*}
-\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \quad \sigma_y = \begin{pmatrix} 0 & -i \\ i & 0 \end{pmatrix}, \quad \sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}
+\sigma_x = \begin{pmatrix} 0 & 1 \\ 1 & 0 \end{pmatrix}, \quad \sigma_y = \begin{pmatrix} 0 & -\ii \\ \ii & 0 \end{pmatrix}, \quad \sigma_z = \begin{pmatrix} 1 & 0 \\ 0 & -1 \end{pmatrix}
 \end{equation*}
-are both hermitian (the matrix is equal to its own transpose complex conjugate) and unitary (the transpose complex conjugate of the matrix is the inverse). These matrices have the properties\fn{Some physicists define a Lie algebra with the expression $[u_i, u_j] = i \sum_k c_{ij} {}^k u_k$ instead of Eq.~\er{9.77}. This makes the structure constants in the following discussion real. Many mathematicians omit the $i = \sqrt{-1}$ in the definition. The present text follows the latter convention.}
+are both hermitian (the matrix is equal to its own transpose complex conjugate) and unitary (the transpose complex conjugate of the matrix is the inverse). These matrices have the properties\fn{Some physicists define a Lie algebra with the expression $[u_i, u_j] = \ii \sum_k c_{ij} {}^k u_k$ instead of Eq.~\er{9.77}. This makes the structure constants in the following discussion real. Many mathematicians omit the $\ii = \sqrt{-1}$ in the definition. The present text follows the latter convention.}
 \begin{equation*}
-[\sigma_i, \sigma_j] = 2i\sigma_k
+[\sigma_i, \sigma_j] = 2\ii\sigma_k
 \end{equation*}
-for $i$, $j$, and $k$ a cyclic permutation of $x$, $y$, and $z$. The structure constants are thus $c_{ij} {}^k = 2i\epsilon_{ijk}$ and $\sigma_i^2 = 1$, the unit $2 \times 2$ matrix. The Euler angles can be used as the parameters that generate the group elements. For a rotation in the $y$-$z$ plane we have, for example,
+for $i$, $j$, and $k$ a cyclic permutation of $x$, $y$, and $z$. The structure constants are thus $c_{ij} {}^k = 2\ii\epsilon_{ijk}$ and $\sigma_i^2 = 1$, the unit $2 \times 2$ matrix. The Euler angles can be used as the parameters that generate the group elements. For a rotation in the $y$-$z$ plane we have, for example,
 \begin{equation*}
-Q(\theta) = 1 \cos \frac{\theta}{2} + i \sigma_x \sin \frac{\theta}{2} = \begin{pmatrix} \cos \frac{\theta}{2} & i \sin \frac{\theta}{2} \\ i \sin \frac{\theta}{2} & \cos \frac{\theta}{2} \end{pmatrix}.
+Q(\theta) = 1 \cos \frac{\theta}{2} + \ii \sigma_x \sin \frac{\theta}{2} = \begin{pmatrix} \cos \frac{\theta}{2} & \ii \sin \frac{\theta}{2} \\ \ii \sin \frac{\theta}{2} & \cos \frac{\theta}{2} \end{pmatrix}.
 \end{equation*}
 
 % Source PDF 422
 \origpage{413}%
 In this formalism, vectors are represented by $2 \times 2$ matrices of the form
 \begin{equation*}
-V_{(x,y,z)} = \begin{pmatrix} V_z & V_x - iV_y \\ V_x + iV_y & -V_z \end{pmatrix},
+V_{(x,y,z)} = \begin{pmatrix} V_z & V_x - \ii V_y \\ V_x + \ii V_y & -V_z \end{pmatrix},
 \end{equation*}
 and a rotation is performed by a similarity transformation
 \begin{equation*}
@@ -1289,7 +1289,7 @@ A system with spherical symmetry is invariant under rotation about any axis, so 
 \end{equation}
 that is, with the same structure constants as for $L_i$. The quantities $L_i$ and $\mat{M}_i$ are different physically; the brackets in Eqs.~\er{9.125} and \er{4.80} refer to different operations (although they share the same significant algebraic properties). But the identity of the structure constants for $L_i$ and $\mat{M}_i$ (cf.~Eqs.~\er{9.128} and \er{4.80}) shows that they have the same group structure, that of $SO(3)$.
 
-For the bound Kepler problem, we have seen (Section~\sr{3.9}) that there exists in addition to $\vect{L}$ another conserved vector quantity, $\vect{A}$, the Laplace-Runge-Lenz vector defined by Eq.~\er{3.82}
+For the bound Kepler problem, we have seen (Section~\sr{3.9}) that there exists in addition to $\vect{L}$ another conserved vector quantity, $\vect{A}$, the Laplace--Runge--Lenz vector defined by Eq.~\er{3.82}
 \begin{equation}
 \vect{A} = \vect{p} \times \vect{L} - \frac{mk\vect{r}}{r}. \tag{3.82}
 \end{equation}
@@ -1322,21 +1322,22 @@ and
 \begin{equation}
 [D_i, D_j] = \epsilon_{ijk} L_k. \eqn{9.135}
 \end{equation}
-An examination of the fundamental matrices for rotation will show that the symmetry group for the bound Kepler problem is to be identified with the group of four-dimensional real proper rotations, called the special orthogonal group of dimension 4, which is usually designated as $\text{SO}(4)$ or $\text{R}(4)$. Such a transformation preserves the value of the scalar quadratic form $x_\mu x_\mu$, where all the $x_\mu$ are real. An orthogonal transformation in four dimensions has 10 conditions on the 16 % Source PDF 424
+An examination of the fundamental matrices for rotation will show that the symmetry group for the bound Kepler problem is to be identified with the group of four-dimensional real proper rotations, called the special orthogonal group of dimension 4, which is usually designated as $\text{SO}(4)$ or $\text{R}(4)$. Such a transformation preserves the value of the scalar quadratic form $x_\mu x_\mu$, where all the $x_\mu$ are real. An orthogonal transformation in four dimensions has 10 conditions on the 16
+% Source PDF 424
 \origpage{415}%
 elements of the matrix with determinant $\pm 1$, so only 6 are independent. By looking on the infinitesimal transformation as being made up of a sequence of rotations in the various planes, we can easily obtain the corresponding six generators. Three of them are rotations in the three distinct $x_i$-$x_j$ planes and so correspond to the $\mat{M}_i$ generators of Eqs.~\er{4.79}, except that there are added zeros in the zeroth row and column. The remaining three generate infinitesimal rotations in the $x_0$-$x_1$ planes. Thus, the generator matrix for an infinitesimal rotation in the $x_0$-$x_1$ plane would be
 \begin{equation}
-\vect{N}_1 = \begin{bmatrix} 0 & -1 & 0 & 0 \\ 1 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \end{bmatrix}, \eqn{9.136}
+\mat{N}_1 = \begin{bmatrix} 0 & -1 & 0 & 0 \\ 1 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \\ 0 & 0 & 0 & 0 \end{bmatrix}, \eqn{9.136}
 \end{equation}
-with $\vect{N}_2$ and $\vect{N}_3$ given in corresponding fashion. Direct matrix multiplication shows that these six matrices satisfy the commutator (or Lie bracket) relations
+with $\mat{N}_2$ and $\mat{N}_3$ given in corresponding fashion. Direct matrix multiplication shows that these six matrices satisfy the commutator (or Lie bracket) relations
 \begin{equation*}
 [\mat{M}_i, \mat{M}_j] = \epsilon_{ijk} \mat{M}_k,
 \end{equation*}
 \begin{equation*}
-[\vect{N}_i, \mat{M}_j] = \epsilon_{ijk} \vect{N}_k,
+[\mat{N}_i, \mat{M}_j] = \epsilon_{ijk} \mat{N}_k,
 \end{equation*}
 \begin{equation*}
-[\vect{N}_i, \vect{N}_j] = \epsilon_{ijk} \mat{M}_k,
+[\mat{N}_i, \mat{N}_j] = \epsilon_{ijk} \mat{M}_k,
 \end{equation*}
 with structure constants $c_{ij}^k = \epsilon_{ijk}$. Since these are the same as the Poisson bracket relations, Eqs.~\er{9.128}, \er{9.134}, and \er{9.135}, the identification of the symmetry group of the bound Kepler problem with R(4) is thus proven.
 
@@ -1451,11 +1452,11 @@ must also be constant in time, that is,
 \end{equation*}
 which proves Liouville's theorem. An alternative statement of the theorem follows from Eq.~\er{9.149} as
 \begin{equation}
-\frac{\partial D}{\partial t} = -[D \cdot H]. \eqn{9.150}
+\frac{\partial D}{\partial t} = -[D,H]. \eqn{9.150}
 \end{equation}
 When the ensemble of systems is in statistical equilibrium, the number of systems in a given state must be constant in time, which is to say that the density of system points at a given spot in phase space does not change with time. The variation of $D$ with time at a fixed point corresponds to the partial derivative with respect to $t$, which therefore must vanish in statistical equilibrium. By Eq.~\er{9.150}, it follows that the equilibrium condition can be expressed as
 \begin{equation*}
-[D \cdot H] = 0.
+[D,H] = 0.
 \end{equation*}
 We can ensure equilibrium therefore by choosing the density $D$ to be a function of those constants of the motion of the system not involving time explicitly, for then the Poisson bracket with $H$ must vanish. Thus, for conservative systems $D$ can be any function of the energy, and the equilibrium condition is automatically satisfied. The characteristics of the ensemble will be determined by the choice of function for $D$. As an example, one well-known ensemble, the \emph{microcanonical} ensemble, occurs if $D$ is constant for systems having a given narrow energy range and zero outside the range.
 
@@ -1465,7 +1466,7 @@ The considerations have been presented here to illustrate the usefulness of the 
 \begin{problem}{1}
 One of the attempts at combining the two sets of Hamilton's equations into one tries to take $q$ and $p$ as forming a complex quantity. Show directly from Hamilton's equations of motion that for a system of one degree of freedom the transformation
 \begin{equation*}
-Q = q + ip, \quad P = Q^*
+Q = q + \ii p, \quad P = Q^*
 \end{equation*}
 is not canonical if the Hamiltonian is left unaltered. Can you find another set of coordinates $Q', P'$ that are related to $Q, P$ by a change of scale only, and that are canonical?
 \end{problem}
@@ -1577,7 +1578,7 @@ is canonical.
 \begin{problem}{12}
 Show that the direct conditions for a canonical condition are given immediately by the symplectic condition expressed in the form
 \begin{equation*}
-\vect{JM} = \mat{M}^{-1} \mat{J}.
+\mat{JM} = \mat{M}^{-1} \mat{J}.
 \end{equation*}
 \end{problem}
 
@@ -1702,7 +1703,7 @@ From this Hamiltonian, obtain the motion of the particle as a function of time.
 \begin{problem}{24}
 (a) Show that the transformation
 \begin{equation*}
-Q = p + iaq, \quad P = \frac{p - iaq}{2ia}
+Q = p + \ii aq, \quad P = \frac{p - \ii aq}{2\ii a}
 \end{equation*}
 is canonical and find a generating function.
 
@@ -1730,24 +1731,24 @@ A system of $n$ particles moves in a plane under the influence of interaction fo
 \end{problem}
 
 \begin{problem}{27}
-(a) In the problem of small oscillations about steady motion, show that at the point of steady motion all the Hamiltonian variables $\bvec{\eta}$ are constant. If the values for steady motion are $\bvec{\eta}_0 = \bvec{\eta}_0 + \bvec{\xi}$, show that to the lowest nonvanishing approximation the effective Hamiltonian for small oscillation can be expressed as
+(a) In the problem of small oscillations about steady motion, show that at the point of steady motion all the Hamiltonian variables $\bvec{\eta}$ are constant. If the values for steady motion are $\bvec{\eta}_0$ so that $\bvec{\eta} = \bvec{\eta}_0 + \bvec{\xi}$, show that to the lowest nonvanishing approximation the effective Hamiltonian for small oscillation can be expressed as
 \begin{equation*}
-H(\bvec{\eta}_0, \bvec{\xi}) = \frac{1}{2} \bvec{\xi} S \bvec{\xi},
+H(\bvec{\eta}_0, \bvec{\xi}) = \frac{1}{2} \bvec{\xi} \mat{S} \bvec{\xi},
 \end{equation*}
-where $S$ is a square matrix with components that are functions of $\bvec{\eta}_0$ only.
+where $\mat{S}$ is a square matrix with components that are functions of $\bvec{\eta}_0$ only.
 
 (b) Assuming all frequencies of small oscillation are distinct, let $\mat{M}$ be a square $2n \times 2n$ matrix formed by the components of a possible set of eigenvectors (for both positive and negative frequencies). Only the directions of the eigenvectors are fixed, not their magnitudes. Show that it is possible to apply conditions to the eigenvectors (in effect fixing their magnitudes) that make $\mat{M}$ the Jacobian matrix of a canonical transformation.
 
 (c) Show that the canonical transformation so found transforms the effective Hamiltonian to the form
 \begin{equation*}
-H = i\omega_j q_j p_j,
+H = \ii\omega_j q_j p_j,
 \end{equation*}
 where $\omega_j$ is the magnitude of the normal frequencies. What are the equations of motion in this set of canonical coordinates?
 % Source PDF 436
 \origpage{427}%
 (d) Finally, show that
 \begin{equation*}
-F_2 = q_j P_j + \frac{i}{2} \frac{P_j^2}{\omega_j} - \frac{i}{4} \omega_j q_j^2
+F_2 = q_j P_j + \frac{\ii}{2} \frac{P_j^2}{\omega_j} - \frac{\ii}{4} \omega_j q_j^2
 \end{equation*}
 leads to a canonical transformation that decomposes $H$ into the Hamiltonians for a set of uncoupled linear harmonic oscillators that oscillate in the normal modes.
 \end{problem}
@@ -1791,7 +1792,7 @@ Show by direct computation that the partial derivative of $F$ with $t$, which is
 \begin{problem}{31}
 Show by the use of Poisson brackets that for a one-dimensional harmonic oscillator there is a constant of the motion $u$ defined as
 \begin{equation*}
-u(q, p, t) = \ln(p + im\omega q) - i\omega t, \quad \omega = \sqrt{\frac{k}{m}}.
+u(q, p, t) = \ln(p + \ii m\omega q) - \ii\omega t, \quad \omega = \sqrt{\frac{k}{m}}.
 \end{equation*}
 % Source PDF 437
 \origpage{428}%
@@ -1869,9 +1870,9 @@ Consider a system that consists of a rigid body in three-space with one point fi
 \end{problem}
 
 \begin{problem}{41}
-We start with a time independent Hamiltonian $H_\phi(q, p)$ and impose an external oscillating field making the Hamiltonian
+We start with a time independent Hamiltonian $H_o(q, p)$ and impose an external oscillating field making the Hamiltonian
 \begin{equation*}
-H = H_\phi(q, p) - \varepsilon \sin \omega t
+H = H_o(q, p) - \varepsilon \sin \omega t
 \end{equation*}
 where $\varepsilon$ and $\omega$ are given constants.
 
