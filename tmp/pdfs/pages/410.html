@@ -1,0 +1,38 @@
+<div data-bbox="286 63 495 81" data-label="Page-Header">9.6 Equations of Motion</div>
+<div data-bbox="908 63 950 80" data-label="Page-Header">401</div>
+<div data-bbox="279 101 953 268" data-label="Text">
+<p>If we pose the question, How does a function change under a canonical transformation? the answer depends on whether we should take an active or a passive point of view. From the passive point of view, the function changes in form, or in functional dependence, but it does not change in value. This is because in general the function, call it <math>U</math>, has a different functional dependence on <math>(Q, P)</math> than it does on <math>(q, p)</math>. Its value however remains the same at the corresponding points <math>U(q_0, p_0)</math> and <math>U(Q_0, P_0)</math> since <math>Q_0 = Q(q_0, p_0)</math> and <math>P_0 = P(q_0, p_0)</math>, so both sets of coordinates refer to the same physical location in phase space but use different coordinates to describe the phase space.</p>
+</div>
+<div data-bbox="279 268 953 489" data-label="Text">
+<p>In contrast to this, if we consider the canonical transformation from an active point of view, then we are talking about a translation of the system from point <math>A</math> to point <math>B</math>, from position <math>(q_A, p_A)</math> to position <math>(q_B, p_B)</math>. From this point of view, the function <math>U(q, p)</math> does not change its functional dependence upon position and momentum, rather it changes its values as a result of replacing the values <math>(q_A, p_A)</math> by <math>(q_B, p_B)</math> in the function <math>U(q, p)</math>. There are then two distinct phase spaces, one using <math>(q, p)</math> and the other using <math>(Q, P)</math>. The transformation formalism uses the notation <math>(q, p)</math> for the variables at point <math>A</math> and <math>(Q, P)</math> for the variables at point <math>B</math>. This is analogous to a passive rotation in coordinate space corresponding to the rotation of the coordinate axes relative to a stationary object, and an active rotation corresponding to rotating an object relative to a fixed coordinate system.</p>
+</div>
+<div data-bbox="279 490 951 526" data-label="Text">
+<p>We shall use the symbol <math>\partial</math> to denote a change in the value of a function under an “active” infinitesimal canonical transformation:</p>
+</div>
+<div data-bbox="526 539 951 558" data-label="Equation-Block">
+<math display="block">\partial u = u(B) - u(A), \quad (9.102)</math>
+</div>
+<div data-bbox="279 570 951 624" data-label="Text">
+<p>where of course <math>A</math> and <math>B</math> will be infinitesimally close. Using the matrix notation for the canonical variables, the change in the function value under an I.C.T. would be defined as</p>
+</div>
+<div data-bbox="504 638 720 656" data-label="Equation-Block">
+<math display="block">\partial u = u(\boldsymbol{\eta} + \delta\boldsymbol{\eta}) - u(\boldsymbol{\eta}).</math>
+</div>
+<div data-bbox="279 669 951 706" data-label="Text">
+<p>Expanding in a Taylor series and retaining terms in first-order infinitesimals, we have, by virtue of Eq. (9.63c),</p>
+</div>
+<div data-bbox="499 715 727 758" data-label="Equation-Block">
+<math display="block">\partial u = \frac{\partial u}{\partial \boldsymbol{\eta}} \delta\boldsymbol{\eta} = \epsilon \frac{\partial \tilde{u}}{\partial \boldsymbol{\eta}} \frac{\partial G}{\partial \boldsymbol{\eta}}.</math>
+</div>
+<div data-bbox="279 768 951 803" data-label="Text">
+<p>Recalling the definition of the Poisson bracket, Eq. (9.68), we see that the change can be written as</p>
+</div>
+<div data-bbox="551 816 951 835" data-label="Equation-Block">
+<math display="block">\partial u = \epsilon[u, G]. \quad (9.103)</math>
+</div>
+<div data-bbox="279 847 951 902" data-label="Text">
+<p>An immediate application of Eq. (9.103) is to take for <math>u</math> one of the phase space coordinates themselves (or the matrix of the coordinates). We then have, by Eq. (9.100),</p>
+</div>
+<div data-bbox="522 914 700 934" data-label="Equation-Block">
+<math display="block">\partial \boldsymbol{\eta} = \epsilon[\boldsymbol{\eta}, G] = \delta\boldsymbol{\eta}.</math>
+</div>

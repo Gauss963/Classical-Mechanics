@@ -1,0 +1,53 @@
+<div data-bbox="38 62 78 79" data-label="Page-Header">436</div>
+<div data-bbox="293 62 818 80" data-label="Page-Header">Chapter 10 Hamilton–Jacobi Theory and Action-Angle Variables</div>
+<div data-bbox="293 99 963 136" data-label="Text">
+<p>Equation (10.24) can be immediately “turned inside out” to furnish <math>q</math> as a function of <math>t</math> and the two constants of integration <math>\alpha</math> and <math>\beta = \beta'\omega</math>:</p>
+</div>
+<div data-bbox="517 153 963 194" data-label="Equation-Block">
+<math display="block">q = \sqrt{\frac{2\alpha}{m\omega^2}} \sin(\omega t + \beta), \quad (10.25)</math>
+</div>
+<div data-bbox="293 211 963 267" data-label="Text">
+<p>which is the familiar solution for a harmonic oscillator. Formally, the solution for the momentum comes from the transformation equation (10.7), which, using Eq. (10.22), can be written</p>
+</div>
+<div data-bbox="465 283 963 322" data-label="Equation-Block">
+<math display="block">p = \frac{\partial S}{\partial q} = \frac{\partial W}{\partial q} = \sqrt{2m\alpha - m^2\omega^2q^2}. \quad (10.26)</math>
+</div>
+<div data-bbox="293 338 824 357" data-label="Text">
+<p>In conjunction with the solution for <math>q</math>, Eq. (10.25), this becomes</p>
+</div>
+<div data-bbox="492 374 758 404" data-label="Equation-Block">
+<math display="block">p = \sqrt{2m\alpha(1 - \sin^2(\omega t + \beta))},</math>
+</div>
+<div data-bbox="293 424 317 439" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="522 456 963 478" data-label="Equation-Block">
+<math display="block">p = \sqrt{2m\alpha} \cos(\omega t + \beta) \quad (10.27)</math>
+</div>
+<div data-bbox="293 496 874 515" data-label="Text">
+<p>Of course, this result checks with the simple identification of <math>p</math> as <math>m\dot{q}</math>.</p>
+</div>
+<div data-bbox="293 515 963 571" data-label="Text">
+<p>To complete the story, the constants <math>\alpha</math> and <math>\beta</math> must be connected with the initial conditions <math>q_0</math> and <math>p_0</math> at time <math>t = 0</math>. By squaring Eqs. (10.25) and (10.27), it is clearly seen that <math>\alpha</math> is given in terms of <math>q_0</math> and <math>p_0</math> by the equation</p>
+</div>
+<div data-bbox="529 588 963 609" data-label="Equation-Block">
+<math display="block">2m\alpha = p_0^2 + m^2\omega^2q_0^2. \quad (10.28)</math>
+</div>
+<div data-bbox="293 627 963 684" data-label="Text">
+<p>The same result follows immediately of course from the previous identification of <math>\alpha</math> as the conserved total energy <math>E</math>. Finally, the phase constant <math>\beta</math> is related to <math>q_0</math> and <math>p_0</math> by</p>
+</div>
+<div data-bbox="557 700 963 736" data-label="Equation-Block">
+<math display="block">\tan \beta = m\omega \frac{q_0}{p_0}. \quad (10.29)</math>
+</div>
+<div data-bbox="293 752 963 789" data-label="Text">
+<p>The choice <math>q_0 = 0</math> and hence <math>\beta = 0</math> corresponds to starting the motion with the oscillator at its equilibrium position <math>q = 0</math>.</p>
+</div>
+<div data-bbox="293 789 963 845" data-label="Text">
+<p>Thus, Hamilton’s principle function is the generator of a canonical transformation to a new coordinate that measures the phase angle of the oscillation and to a new canonical momentum identified as the total energy.</p>
+</div>
+<div data-bbox="293 845 963 880" data-label="Text">
+<p>If the solution for <math>q</math> is substituted into Eq. (10.23), Hamilton’s principal function can be written as</p>
+</div>
+<div data-bbox="328 895 963 932" data-label="Equation-Block">
+<math display="block">S = 2\alpha \int \cos^2(\omega t + \beta) dt - \alpha t = 2\alpha \int (\cos^2(\omega t + \beta) - \frac{1}{2}) dt. \quad (10.30)</math>
+</div>

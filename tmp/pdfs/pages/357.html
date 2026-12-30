@@ -1,0 +1,41 @@
+<div data-bbox="39 62 79 79" data-label="Page-Header">348</div>
+<div data-bbox="294 62 667 81" data-label="Page-Header">Chapter 8 The Hamilton Equations of Motion</div>
+<div data-bbox="293 100 964 211" data-label="Text">
+<p>All the generalized velocities still occur in the Lagrangian and in general will be functions of the time. We still have to solve a problem of <math>n</math> degrees of freedom, even though one degree of freedom corresponds to a cyclic coordinate. A cyclic coordinate in the Hamiltonian formulation, on the other hand, truly deserves its alternative description as “ignorable,” for in the same situation <math>p_n</math> is some constant <math>\alpha</math>, and <math>H</math> has the form</p>
+</div>
+<div data-bbox="441 226 810 245" data-label="Equation-Block">
+<math display="block">H = H(q_1, \dots, q_{n-1}; p_1, \dots, p_{n-1}; \alpha; t).</math>
+</div>
+<div data-bbox="293 258 963 351" data-label="Text">
+<p>In effect, the Hamiltonian now describes a problem involving only <math>n - 1</math> coordinates, which may be solved completely ignoring the cyclic coordinate except as it is manifested in the constant of integration <math>\alpha</math>, to be determined from the initial conditions. The behavior of the cyclic coordinate itself with time is then found by integrating the equation of motion</p>
+</div>
+<div data-bbox="576 362 672 399" data-label="Equation-Block">
+<math display="block">\dot{q}_n = \frac{\partial H}{\partial \alpha}.</math>
+</div>
+<div data-bbox="291 409 962 557" data-label="Text">
+<p>The advantages of the Hamiltonian formulation in handling cyclic coordinates may be combined with the Lagrangian conveniences for noncyclic coordinates by a method devised by Routh. Essentially, we carry out a mathematical transformation from the <math>q, \dot{q}</math> basis to the <math>q, p</math> basis only for those coordinates that are cyclic, obtaining their equations of motion in the Hamiltonian form, while the remaining coordinates are governed by Lagrange equations. If the cyclic coordinates are labeled <math>q_{s+1}, \dots, q_n</math>, then a new function <math>R</math> (known as the Routhian) may be introduced, defined as</p>
+</div>
+<div data-bbox="335 570 960 617" data-label="Equation-Block">
+<math display="block">R(q_1, \dots, q_n; \dot{q}_1, \dots, \dot{q}_s; p_{s+1}, \dots, p_n; t) = \sum_{i=s+1}^n p_i \dot{q}_i - L, \quad (8.48)</math>
+</div>
+<div data-bbox="293 628 540 646" data-label="Text">
+<p>which is equivalent to writing</p>
+</div>
+<div data-bbox="388 660 960 709" data-label="Equation-Block">
+<math display="block">\begin{aligned} R(q_1, \dots, q_n; \dot{q}_1, \dots, \dot{q}_s; p_{s+1}, \dots, p_n; t) &amp;= \\ H_{\text{cycl}}(p_{s+1}, \dots, p_n) - L_{\text{noncycl}}(q_1, \dots, q_s; \dot{q}_1, \dots, \dot{q}_s). \end{aligned} \quad (8.49)</math>
+</div>
+<div data-bbox="291 721 924 740" data-label="Text">
+<p>It is easy to show for the <math>s</math> nonignorable coordinates, the Lagrange equations</p>
+</div>
+<div data-bbox="438 750 960 791" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \frac{\partial R}{\partial \dot{q}_i} \right) - \frac{\partial R}{\partial q_i} = 0, \quad i = 1, \dots, s, \quad (8.50)</math>
+</div>
+<div data-bbox="291 803 960 838" data-label="Text">
+<p>are satisfied, while for the <math>n - s</math> ignorable coordinates, Hamilton’s equations apply as</p>
+</div>
+<div data-bbox="333 847 960 886" data-label="Equation-Block">
+<math display="block">\frac{\partial R}{\partial q_i} = -\dot{p}_i = 0, \quad \text{and} \quad \frac{\partial R}{\partial p_i} = \dot{q}_i, \quad i = s + 1, \dots, n. \quad (8.51)</math>
+</div>
+<div data-bbox="291 896 960 935" data-label="Text">
+<p>A simple, almost trivial, example may clarify Routh’s procedure and the physical significance of the quantities involved. Consider the Kepler problem investi-</p>
+</div>

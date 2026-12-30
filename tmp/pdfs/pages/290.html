@@ -1,0 +1,44 @@
+<div data-bbox="286 64 525 81" data-label="Page-Header">7.2 Lorentz Transformations</div>
+<div data-bbox="911 64 953 81" data-label="Page-Header">281</div>
+<div data-bbox="491 101 955 120" data-label="Equation-Block">
+<math display="block">y' = y \quad (7.8c)</math>
+</div>
+<div data-bbox="491 128 955 147" data-label="Equation-Block">
+<math display="block">z' = z. \quad (7.8d)</math>
+</div>
+<div data-bbox="280 166 955 203" data-label="Text">
+<p>Here we are only interested in transformations for which <math>t' \rightarrow t</math> and <math>x' \rightarrow x</math> as <math>\beta \rightarrow 0</math>. As matrices, these transformations appear as</p>
+</div>
+<div data-bbox="444 218 955 296" data-label="Equation-Block">
+<math display="block">\begin{bmatrix} ct' \\ x' \\ y' \\ z' \end{bmatrix} = \begin{bmatrix} \gamma &amp; -\gamma\beta &amp; 0 &amp; 0 \\ -\gamma\beta &amp; \gamma &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 1 \end{bmatrix} \begin{bmatrix} ct \\ x \\ y \\ z \end{bmatrix}. \quad (7.8')</math>
+</div>
+<div data-bbox="280 310 955 348" data-label="Text">
+<p>In the limit of <math>\beta \ll 1</math>, Eqs. (7.8) reduce to the Galilean transformations as expected.</p>
+</div>
+<div data-bbox="280 348 956 441" data-label="Text">
+<p>The generalization to arbitrary orientation of the velocity relative to the axes is straightforward. Since we are considering spacetime a four-dimensional entity, we would expect to deal with four-dimensional vectors. Using the notation <math>(ct, x, y, z) = (ct, r)</math> allows the writing of the generalization of Eqs. (7.8') to the case where <math>\mathbf{v}</math> is not parallel to an axis, as</p>
+</div>
+<div data-bbox="460 458 955 522" data-label="Equation-Block">
+<math display="block">\begin{aligned} ct' &amp;= \gamma(ct - \beta \cdot \mathbf{r}) \\ \mathbf{r}' &amp;= \mathbf{r} + \frac{(\beta \cdot \mathbf{r})\beta(\gamma - 1)}{\beta^2} - \beta\gamma ct, \end{aligned} \quad (7.9)</math>
+</div>
+<div data-bbox="280 539 956 613" data-label="Text">
+<p>provided the two sets of axes are aligned. Another way to express this arbitrary velocity is to consider the Lorentz transformation between two inertial coordinate systems with aligned axes, as a matrix transformation relating the two 4-quantities, <math>\mathbf{x} = (ct, r)</math> and <math>\mathbf{x}' = (ct', r')</math>, where</p>
+</div>
+<div data-bbox="577 629 955 648" data-label="Equation-Block">
+<math display="block">\mathbf{x}' = \mathbf{L}\mathbf{x} \quad (7.10)</math>
+</div>
+<div data-bbox="280 666 840 685" data-label="Text">
+<p>We treat <math>\mathbf{x}'</math> and <math>\mathbf{x}</math> as column matrices and <math>\mathbf{l}</math> as the symmetric matrix</p>
+</div>
+<div data-bbox="307 701 955 808" data-label="Equation-Block">
+<math display="block">\mathbf{l} = \begin{bmatrix} \gamma &amp; -\gamma\beta_x &amp; -\gamma\beta_y &amp; -\gamma\beta_z \\ -\gamma\beta_x &amp; 1 + (\gamma - 1)\frac{\beta_x^2}{\beta^2} &amp; (\gamma - 1)\frac{\beta_x\beta_y}{\beta^2} &amp; (\gamma - 1)\frac{\beta_x\beta_z}{\beta^2} \\ -\gamma\beta_y &amp; (\gamma - 1)\frac{\beta_x\beta_y}{\beta^2} &amp; 1 + (\gamma - 1)\frac{\beta_y^2}{\beta^2} &amp; (\gamma - 1)\frac{\beta_y\beta_z}{\beta^2} \\ -\gamma\beta_z &amp; (\gamma - 1)\frac{\beta_x\beta_z}{\beta^2} &amp; (\gamma - 1)\frac{\beta_z\beta_y}{\beta^2} &amp; 1 + (\gamma - 1)\frac{\beta_z^2}{\beta^2} \end{bmatrix}. \quad (7.11)</math>
+</div>
+<div data-bbox="280 824 901 845" data-label="Text">
+<p>This reduces to the results given in Eqs. (7.8') when <math>\beta_x = \beta</math>, <math>\beta_y = \beta_z = 0</math>.</p>
+</div>
+<div data-bbox="280 843 955 898" data-label="Text">
+<p>These transformations map the origin of <math>S</math> and the origin of <math>S'</math> to <math>(0, 0, 0, 0)</math>. Hence the coordinates of both origins correspond to the same location in spacetime. If this is not desired, there is a more general transformation of the form</p>
+</div>
+<div data-bbox="560 915 955 935" data-label="Equation-Block">
+<math display="block">\mathbf{x}' = \mathbf{L}\mathbf{x} + \mathbf{a} \quad (7.12)</math>
+</div>

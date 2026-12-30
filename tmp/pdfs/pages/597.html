@@ -1,0 +1,44 @@
+<div data-bbox="31 65 71 82" data-label="Page-Header">588</div>
+<div data-bbox="283 66 773 85" data-label="Page-Header">Chapter 13 Formulations for Continuous Systems and Fields</div>
+<div data-bbox="283 103 962 141" data-label="Text">
+<p>Now, from the defining equations (7.71), the derivative of <math>F_{\lambda\rho}</math> vanishes except when <math>\lambda = \mu</math>, <math>\rho = \nu</math> and <math>\lambda = \nu</math>, <math>\rho = \mu</math>. Hence,</p>
+</div>
+<div data-bbox="486 155 962 195" data-label="Equation-Block">
+<math display="block">\frac{\partial \mathcal{L}}{\partial A_{\mu,\nu}} = \frac{F_{\mu\nu}}{2} - \frac{F_{\nu\mu}}{2} = F_{\mu\nu}, \quad (13.119)</math>
+</div>
+<div data-bbox="283 209 596 228" data-label="Text">
+<p>and the Euler–Lagrange equations are</p>
+</div>
+<div data-bbox="516 242 962 282" data-label="Equation-Block">
+<math display="block">\frac{dF^{\mu\nu}}{dx^\nu} - \sqrt{\frac{\mu_0}{\epsilon_0}} j^\mu = 0. \quad (13.120)</math>
+</div>
+<div data-bbox="281 296 962 481" data-label="Text">
+<p>Finally, it has already been noted that <math>\mathcal{L}</math> for an electromagnetic field consists of a free-field Lagrangian density plus a term describing the interaction of a continuous charge and current density with the field. It is tempting to see how far we can go toward introducing field–particle interactions, by localizing the charge to a point. This is most easily done by considering the physical situation in some particular Lorentz frame, that is, as seen by a particular observer. Manifest covariance is thereby abandoned, but the result still conforms to special relativity, as it derives from a clearly relativistic theory. The current density is a measure of the motion of the charges, and in any given system <math>\mathbf{j}</math> is defined in terms of the charge density <math>\rho</math> by the relation</p>
+</div>
+<div data-bbox="512 500 709 517" data-label="Equation-Block">
+<math display="block">\mathbf{j}(\mathbf{r}, t) = \rho(\mathbf{r}, t)\mathbf{v}(\mathbf{r}, t).</math>
+</div>
+<div data-bbox="280 532 962 606" data-label="Text">
+<p>Here <math>\mathbf{v}</math> is the velocity “field” of the continuous charge distribution. The localization can be carried out through the use of the well-known Dirac <math>\delta</math>-function. In three-dimensional form, the <math>\delta</math>-function has the property that if <math>f(\mathbf{r})</math> is any function of space, then</p>
+</div>
+<div data-bbox="481 620 962 657" data-label="Equation-Block">
+<math display="block">\int dV f(\mathbf{r})\delta(\mathbf{r} - \mathbf{s}(t)) = f(\mathbf{s}), \quad (13.121)</math>
+</div>
+<div data-bbox="280 672 962 728" data-label="Text">
+<p>where <math>\mathbf{s}(t)</math> is the spatial position, say, of a particle at time <math>t</math> (so long as <math>\mathbf{s}</math> is inside the volume of integration). Thus, the spatial charge and current density corresponding to a particle of charge <math>q</math> at point <math>\mathbf{s}</math> is</p>
+</div>
+<div data-bbox="548 745 962 762" data-label="Equation-Block">
+<math display="block">\rho = q\delta(\mathbf{r} - \mathbf{s}) \quad (13.122)</math>
+</div>
+<div data-bbox="280 778 314 794" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="528 813 962 832" data-label="Equation-Block">
+<math display="block">\mathbf{j} = q\delta(\mathbf{r} - \mathbf{s})\mathbf{v}(\mathbf{r}). \quad (13.123)</math>
+</div>
+<div data-bbox="278 847 962 884" data-label="Text">
+<p>If we write <math>\mathcal{L}</math> of Eq. (13.118) as the sum of a free-field term <math>\mathcal{L}_0</math> and an interaction term, the Lagrangian as seen in the given Lorentz frame is</p>
+</div>
+<div data-bbox="283 896 962 935" data-label="Equation-Block">
+<math display="block">L = \int dV \mathcal{L}_0 - \int dV \rho \phi + \int dV \mathbf{A} \cdot \mathbf{j} = \int dV \mathcal{L}_0 - q\phi + q\mathbf{A} \cdot \mathbf{v}. \quad (13.124)</math>
+</div>

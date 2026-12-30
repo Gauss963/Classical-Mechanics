@@ -1,0 +1,41 @@
+<div data-bbox="283 63 495 80" data-label="Page-Header">7.5 1-Forms and Tensors</div>
+<div data-bbox="911 63 953 79" data-label="Page-Header">295</div>
+<div data-bbox="523 96 709 136" data-label="Equation-Block">
+<math display="block">(T^{\alpha\beta}) = \begin{pmatrix} ac &amp; ad \\ bc &amp; bd \end{pmatrix}.</math>
+</div>
+<div data-bbox="283 153 953 190" data-label="Text">
+<p>This process can be continued and could include 1-forms as well as vectors; for example, two vectors <math>(\mathbf{u}, \mathbf{v})</math> and a 1-form <math>(\boldsymbol{\sigma})</math> would be written as <math>\mathbf{u} \otimes \mathbf{v} \otimes \boldsymbol{\sigma}</math>.</p>
+</div>
+<div data-bbox="283 190 953 264" data-label="Text">
+<p>Other useful operations include the <i>gradient</i>, <i>contraction</i>, the <i>divergence</i>, and the <i>wedge product</i>. First, let us consider the gradient operation. We used <math>\mathbf{d}</math> for the gradient operation on scalars. For a higher-rank tensor, the gradient is often denoted by <math>\nabla</math>. In three-dimensional Cartesian space, <math>\nabla</math> is the operator</p>
+</div>
+<div data-bbox="512 280 719 317" data-label="Equation-Block">
+<math display="block">\nabla = i \frac{\partial}{\partial x} + j \frac{\partial}{\partial y} + k \frac{\partial}{\partial z},</math>
+</div>
+<div data-bbox="283 334 527 353" data-label="Text">
+<p>which may also be written as</p>
+</div>
+<div data-bbox="482 368 750 405" data-label="Equation-Block">
+<math display="block">\partial_r = e_1 \frac{\partial}{\partial x^1} + e_2 \frac{\partial}{\partial x^2} + e_3 \frac{\partial}{\partial x^3}.</math>
+</div>
+<div data-bbox="283 422 953 481" data-label="Text">
+<p>Returning to 4-dimensions, an example of a more general case, let <math>\mathbf{S}</math> be a <math>\binom{0}{3}</math> rank tensor, then by definition, <math>\nabla \mathbf{S}(\mathbf{u}, \mathbf{v}, \mathbf{w}, \boldsymbol{\xi}) = \partial_{\boldsymbol{\xi}} \mathbf{S}(\mathbf{u}, \mathbf{v}, \mathbf{w})</math> with the vectors <math>\mathbf{u}, \mathbf{v}, \mathbf{w}</math> held fixed, and</p>
+</div>
+<div data-bbox="294 496 953 547" data-label="Equation-Block">
+<math display="block">\nabla \mathbf{S}(\mathbf{u}, \mathbf{v}, \mathbf{w}, \boldsymbol{\xi}) = \partial_{\boldsymbol{\xi}} (S_{\alpha\beta\gamma} u^\alpha v^\beta w^\gamma) = \frac{\partial S_{\alpha\beta\gamma}}{\partial x^\delta} \xi^\delta u^\alpha v^\beta w^\gamma = S_{\alpha\beta\gamma} \xi^\delta u^\alpha v^\beta w^\gamma. \quad (7.60)</math>
+</div>
+<div data-bbox="283 549 953 604" data-label="Text">
+<p>That is, the gradient operates only on the coefficients in the definition of the tensor, not on the included vector fields. Since the vectors and 1-forms in Eq. (7.60) are arbitrary and constant, we can rewrite the preceding as</p>
+</div>
+<div data-bbox="472 620 953 656" data-label="Equation-Block">
+<math display="block">\partial_{\boldsymbol{\xi}} (S_{\alpha\beta\gamma}) = \frac{\partial S_{\alpha\beta\gamma}}{\partial x^\delta} \xi^\delta = S_{\alpha\beta\gamma} \xi^\delta, \quad (7.60')</math>
+</div>
+<div data-bbox="283 674 953 713" data-label="Text">
+<p>where the <math>\xi^\delta</math> define the direction of the gradient, and the last equality shows clearly that the derivative does not operate on the vector given by <math>\xi^\delta</math>.</p>
+</div>
+<div data-bbox="283 713 953 897" data-label="Text">
+<p>In Minkowski spacetime, contracting the energy momentum vector <math>(\mathbf{E}/c, \mathbf{p})</math> with the charge-current 1-form <math>(\mathbf{p}c, -\mathbf{J})</math> produces the scalar <math>(E\rho - \mathbf{p} \cdot \mathbf{J})</math>. This idea can be extended to reduce the rank of a tensor by a process called contraction. The contraction operation can be performed on any tensor whose total rank (sum of vector and 1-form indices) is equal to or greater than 2. To do this, enter a basis vector in one slot and the corresponding 1-form basis in another slot and sum over the basis, thereby producing a lower-rank tensor. For example, consider the 4-index tensor whose components are <math>R_{\alpha\mu}{}^\beta{}_v</math>. We can form a two-index tensor by the inserting a basis 1-form into the first slot of the tensor definition, and the related basis vector in the third slot, and summing over the basis set. Formally,</p>
+</div>
+<div data-bbox="501 913 953 934" data-label="Equation-Block">
+<math display="block">R(\mathbf{e}_\alpha, \mathbf{u}, \mathbf{w}^\alpha, \mathbf{v}) = M(\mathbf{u}, \mathbf{v}), \quad (7.61)</math>
+</div>

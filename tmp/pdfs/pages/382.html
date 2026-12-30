@@ -1,0 +1,86 @@
+<div data-bbox="287 61 676 79" data-label="Page-Header">
+<p>9.1 The Equations of Canonical Transformation</p>
+</div>
+<div data-bbox="907 61 950 79" data-label="Page-Header">
+<p>373</p>
+</div>
+<div data-bbox="281 98 950 174" data-label="Text">
+<p>rather will be functions of <math>q</math>, <math>P</math>, and <math>t</math>. We would then seek a generating function that is a function of the old coordinates <math>q</math> and the new momenta <math>P</math>. Clearly Eq. (9.13) must then be replaced by an equivalent relation involving <math>\dot{P}_i</math> rather than <math>\dot{Q}_i</math>. This can be accomplished by writing <math>F</math> in Eq. (9.11) as</p>
+</div>
+<div data-bbox="508 188 950 208" data-label="Equation-Block">
+<math display="block">F = F_2(q, P, t) - Q_i P_i. \quad (9.15)</math>
+</div>
+<div data-bbox="281 223 617 242" data-label="Text">
+<p>Substituting this <math>F</math> in Eq. (9.11) leads to</p>
+</div>
+<div data-bbox="432 256 950 292" data-label="Equation-Block">
+<math display="block">p_i \dot{q}_i - H = -Q_i \dot{P}_i - K + \frac{d}{dt} F_2(q, P, t). \quad (9.16)</math>
+</div>
+<div data-bbox="281 304 947 342" data-label="Text">
+<p>Again, the total derivative of <math>F_2</math> is expanded and the coefficients of <math>\dot{q}_i</math> and <math>P_i</math> collected, leading to the equations</p>
+</div>
+<div data-bbox="564 354 950 395" data-label="Equation-Block">
+<math display="block">p_i = \frac{\partial F_2}{\partial q_i}, \quad (9.17a)</math>
+</div>
+<div data-bbox="561 401 950 440" data-label="Equation-Block">
+<math display="block">Q_i = \frac{\partial F_2}{\partial P_i}, \quad (9.17b)</math>
+</div>
+<div data-bbox="281 453 323 471" data-label="Text">
+<p>with</p>
+</div>
+<div data-bbox="544 482 950 520" data-label="Equation-Block">
+<math display="block">K = H + \frac{\partial F_2}{\partial t}. \quad (9.17c)</math>
+</div>
+<div data-bbox="281 531 950 589" data-label="Text">
+<p>As before, Eqs. (9.17a) are to be solved for <math>P_i</math> as functions of <math>q_j</math>, <math>p_j</math>, and <math>t</math> to correspond to the second half of the transformation equations (9.4). The remaining half of the transformation equations is then provided by Eqs. (9.17b).</p>
+</div>
+<div data-bbox="281 588 950 625" data-label="Text">
+<p>The corresponding procedures for the remaining two basic types of generating functions are obvious, and the general results are displayed in Table 9.1.</p>
+</div>
+<div data-bbox="281 624 950 662" data-label="Text">
+<p>It is tempting to look upon the four basic types of generating functions as being related to each other through Legendre transformations. For example, the</p>
+</div>
+<div data-bbox="91 698 612 716" data-label="Caption">
+<p><b>TABLE 9.1</b> Properties of the Four Basic Canonical Transformations</p>
+</div>
+<div data-bbox="91 721 942 931" data-label="Table">
+<table border="1">
+<thead>
+<tr>
+<th data-bbox="95 726 362 750">Generating Function</th>
+<th data-bbox="362 726 625 750">Generating Function Derivatives</th>
+<th colspan="3" data-bbox="625 726 942 750">Trivial Special Case</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td data-bbox="95 750 362 796"><math>F = F_1(q, Q, t)</math></td>
+<td data-bbox="362 750 505 796"><math>p_i = \frac{\partial F_1}{\partial q_i}</math></td>
+<td data-bbox="505 750 625 796"><math>P_i = -\frac{\partial F_1}{\partial Q_i}</math></td>
+<td data-bbox="625 750 745 796"><math>F_1 = q_i Q_i</math>, <math>Q_i = p_i</math>, <math>P_i = -q_i</math></td>
+<td data-bbox="745 750 942 796"></td>
+</tr>
+<tr>
+<td data-bbox="95 796 362 842"><math>F = F_2(q, P, t) - Q_i P_i</math></td>
+<td data-bbox="362 796 505 842"><math>p_i = \frac{\partial F_2}{\partial q_i}</math></td>
+<td data-bbox="505 796 625 842"><math>Q_i = \frac{\partial F_2}{\partial P_i}</math></td>
+<td data-bbox="625 796 745 842"><math>F_2 = q_i P_i</math>, <math>Q_i = q_i</math>, <math>P_i = p_i</math></td>
+<td data-bbox="745 796 942 842"></td>
+</tr>
+<tr>
+<td data-bbox="95 842 362 888"><math>F = F_3(p, Q, t) + q_i P_i</math></td>
+<td data-bbox="362 842 505 888"><math>q_i = -\frac{\partial F_3}{\partial p_i}</math></td>
+<td data-bbox="505 842 625 888"><math>P_i = -\frac{\partial F_3}{\partial Q_i}</math></td>
+<td data-bbox="625 842 745 888"><math>F_3 = p_i Q_i</math>, <math>Q_i = -q_i</math>, <math>P_i = -p_i</math></td>
+<td data-bbox="745 842 942 888"></td>
+</tr>
+<tr>
+<td data-bbox="95 888 362 931"><math>F = F_4(p, P, t) + q_i p_i - Q_i P_i</math></td>
+<td data-bbox="362 888 505 931"><math>q_i = -\frac{\partial F_4}{\partial p_i}</math></td>
+<td data-bbox="505 888 625 931"><math>Q_i = \frac{\partial F_4}{\partial P_i}</math></td>
+<td data-bbox="625 888 745 931"><math>F_4 = p_i P_i</math>, <math>Q_i = p_i</math>, <math>P_i = -q_i</math></td>
+<td data-bbox="745 888 942 931"></td>
+</tr>
+</tbody>
+</table>
+</div>

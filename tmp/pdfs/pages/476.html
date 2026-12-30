@@ -1,0 +1,44 @@
+<div data-bbox="291 61 710 80" data-label="Page-Header">10.8 The Kepler Problem in Action-angle Variables</div>
+<div data-bbox="911 61 953 79" data-label="Page-Header">467</div>
+<div data-bbox="284 98 953 229" data-label="Text">
+<p>Since the potential <math>V(r)</math> depends only upon one of the three coordinates, it follows that the Hamilton-Jacobi equation is completely separable in spherical polar coordinates. We shall confine our discussion to the bound case, that is, <math>E &lt; 0</math>. Hence, the motion in each of the coordinates will be periodic—libration in <math>r</math> and <math>\theta</math>, and rotation in <math>\phi</math>. The conditions for the application of action-angle variables are thus satisfied, and we can proceed to construct the action variables on the basis of the defining equation (10.102). From Eq. (10.72), it follows that</p>
+</div>
+<div data-bbox="492 239 953 278" data-label="Equation-Block">
+<math display="block">J_\phi = \oint \frac{\partial W}{\partial \phi} d\phi = \oint \alpha_\phi d\phi. \quad (10.129a)</math>
+</div>
+<div data-bbox="284 289 714 310" data-label="Text">
+<p>Similarly, on the basis of Eq. (10.74), <math>J_\theta</math> is given by</p>
+</div>
+<div data-bbox="448 320 953 370" data-label="Equation-Block">
+<math display="block">J_\theta = \oint \frac{\partial W}{\partial \theta} d\theta = \oint \sqrt{\alpha_\theta^2 - \frac{\alpha_\phi^2}{\sin^2 \theta}} d\theta. \quad (10.129b)</math>
+</div>
+<div data-bbox="284 381 663 401" data-label="Text">
+<p>Finally the integral for <math>J_r</math> from Eq. (10.75), is</p>
+</div>
+<div data-bbox="381 413 953 462" data-label="Equation-Block">
+<math display="block">J_r = \oint \frac{\partial W}{\partial r} dr = \oint \sqrt{2mE + \frac{2mk}{r} - \frac{\alpha_\theta^2}{r^2}} dr. \quad (10.129c)</math>
+</div>
+<div data-bbox="284 473 953 509" data-label="Text">
+<p>The first integral is trivial; <math>\phi</math> goes through <math>2\pi</math> radians in a complete revolution and therefore</p>
+</div>
+<div data-bbox="527 525 953 545" data-label="Equation-Block">
+<math display="block">J_\phi = 2\pi\alpha_\phi = 2\pi p_\phi. \quad (10.130)</math>
+</div>
+<div data-bbox="284 557 953 669" data-label="Text">
+<p>This result could have been predicted beforehand, for <math>\phi</math> is a cyclic coordinate in <math>H</math>, and Eq. (10.130) is merely a special case of Eq. (10.101) for the action variables corresponding to cyclic coordinates. Integration of Eq. (10.129b) can be performed in various ways; a procedure involving only elementary rules of integration will be sketched here. If the polar angle of the total angular momentum vector is denoted by <math>i</math>, so that</p>
+</div>
+<div data-bbox="561 680 953 716" data-label="Equation-Block">
+<math display="block">\cos i = \frac{\alpha_\phi}{\alpha_\theta}, \quad (10.131)</math>
+</div>
+<div data-bbox="284 726 622 745" data-label="Text">
+<p>then Eq. (10.129b) can also be written as</p>
+</div>
+<div data-bbox="473 757 953 794" data-label="Equation-Block">
+<math display="block">J_\theta = \alpha_\theta \oint \sqrt{1 - \cos^2 i \csc^2 \theta} d\theta. \quad (10.132)</math>
+</div>
+<div data-bbox="282 805 953 879" data-label="Text">
+<p>The complete circuital path of integration is for <math>\theta</math> going from a limit <math>-\theta_0</math> to <math>+\theta_0</math> and back again, where <math>\sin \theta_0 = \cos i</math>, or <math>\theta_0 = (\pi/2) - i</math>. Hence, the circuital integral can be written as 4 times the integral over from 0 to <math>\theta_0</math>, or after some manipulation,</p>
+</div>
+<div data-bbox="447 891 783 933" data-label="Equation-Block">
+<math display="block">J_\theta = 4\alpha_\theta \int_0^{\theta_0} \csc \theta \sqrt{\sin^2 i - \cos^2 \theta} d\theta.</math>
+</div>

@@ -1,0 +1,53 @@
+<div data-bbox="296 64 813 83" data-label="Page-Header">1.5 Velocity-Dependent Potentials and the Dissipation Function</div>
+<div data-bbox="924 63 956 80" data-label="Page-Header">23</div>
+<div data-bbox="290 102 818 120" data-label="Text">
+<p>Considering just the <math>x</math>-component of Lagrange's equations gives</p>
+</div>
+<div data-bbox="344 134 956 174" data-label="Equation-Block">
+<math display="block">m\ddot{x} = q \left( v_x \frac{\partial A_x}{\partial x} + v_y \frac{\partial A_y}{\partial x} + v_z \frac{\partial A_z}{\partial x} \right) - q \left( \frac{\partial \phi}{\partial x} + \frac{dA_x}{dt} \right). \quad (1.64)</math>
+</div>
+<div data-bbox="290 187 939 206" data-label="Text">
+<p>The total time derivative of <math>A_x</math> is related to the particle time derivative through</p>
+</div>
+<div data-bbox="436 220 956 300" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{dA_x}{dt} &amp;= \frac{\partial A_x}{\partial t} + \mathbf{v} \cdot \nabla A_x \\ &amp;= \frac{\partial A_x}{\partial t} + v_x \frac{\partial A_x}{\partial x} + v_y \frac{\partial A_x}{\partial y} + v_z \frac{\partial A_x}{\partial z}. \end{aligned} \quad (1.65)</math>
+</div>
+<div data-bbox="290 314 480 333" data-label="Text">
+<p>Equation (1.61b) gives</p>
+</div>
+<div data-bbox="397 346 846 387" data-label="Equation-Block">
+<math display="block">(\mathbf{v} \times \mathbf{B})_x = v_y \left( \frac{\partial A_y}{\partial x} - \frac{\partial A_x}{\partial y} \right) + v_z \left( \frac{\partial A_z}{\partial x} - \frac{\partial A_x}{\partial z} \right).</math>
+</div>
+<div data-bbox="290 400 920 419" data-label="Text">
+<p>Combining these expressions gives the equation of motion in the <math>x</math>-direction</p>
+</div>
+<div data-bbox="511 435 956 454" data-label="Equation-Block">
+<math display="block">m\ddot{x} = q [E_x + (\mathbf{v} \times \mathbf{B})_x]. \quad (1.66)</math>
+</div>
+<div data-bbox="290 470 956 506" data-label="Text">
+<p>On a component-by-component comparison, Eqs. (1.66) and (1.60) are identical, showing that the Lorentz force equation is derivable from Eqs. (1.61) and (1.62).</p>
+</div>
+<div data-bbox="290 507 956 544" data-label="Text">
+<p>Note that if not all the forces acting on the system are derivable from a potential, then Lagrange's equations can always be written in the form</p>
+</div>
+<div data-bbox="513 558 730 598" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \frac{\partial L}{\partial \dot{q}_j} \right) - \frac{\partial L}{\partial q_j} = Q_j,</math>
+</div>
+<div data-bbox="290 610 956 687" data-label="Text">
+<p>where <math>L</math> contains the potential of the conservative forces as before, and <math>Q_j</math> represents the forces <i>not</i> arising from a potential. Such a situation often occurs when frictional forces are present. It frequently happens that the frictional force is proportional to the velocity of the particle, so that its <math>x</math>-component has the form</p>
+</div>
+<div data-bbox="560 703 684 721" data-label="Equation-Block">
+<math display="block">F_{f_x} = -k_x v_x.</math>
+</div>
+<div data-bbox="290 736 956 773" data-label="Text">
+<p>Frictional forces of this type may be derived in terms of a function <math>\mathcal{F}</math>, known as <i>Rayleigh's dissipation function</i>, and defined as</p>
+</div>
+<div data-bbox="466 787 956 828" data-label="Equation-Block">
+<math display="block">\mathcal{F} = \frac{1}{2} \sum_i \left( k_x v_{ix}^2 + k_y v_{iy}^2 + k_z v_{iz}^2 \right), \quad (1.67)</math>
+</div>
+<div data-bbox="290 844 956 879" data-label="Text">
+<p>where the summation is over the particles of the system. From this definition it is clear that</p>
+</div>
+<div data-bbox="562 891 683 929" data-label="Equation-Block">
+<math display="block">F_{fx} = -\frac{\partial \mathcal{F}}{\partial v_x}.</math>
+</div>

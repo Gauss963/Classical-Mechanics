@@ -1,0 +1,20 @@
+% Fig. 2.3a: surface of revolution about the y axis, with a strip. Coordinates: pixels of PDF p. 49.
+% The silhouette touches the four ellipses (contact points computed).
+\begin{tikzpicture}[scan]
+  \fill[Dark!75] (676.5,1159.5) ellipse [x radius=79.5,y radius=21]; \fill[Dark!75] (676.5,1182.7) ellipse [x radius=57.5,y radius=14.7];
+  \fill[Dark!75] (753.2,1165) .. controls (746,1172) and (738.6,1178.9) .. (732.7,1185.8) -- (620.3,1185.8) .. controls (614.4,1178.9) and (607,1172) .. (599.8,1165) -- cycle;
+  \begin{scope} \clip (676.5,1159.5) ellipse [x radius=79.5,y radius=21]; \fill[white] (676.5,1182.7) ellipse [x radius=57.5,y radius=14.7]; \end{scope}
+  \draw[curve] (682.5,1068) arc[start angle=-87.2,delta angle=354.3,x radius=121,y radius=30.5];
+  \draw (680.5,1138.5) arc[start angle=-87.1,delta angle=354.2,x radius=79.5,y radius=21];
+  \draw (680.5,1168) arc[start angle=-86.0,delta angle=352.0,x radius=57.5,y radius=14.7];
+  \draw[curve] (680.5,1216.1) arc[start angle=-82.6,delta angle=345.2,x radius=31,y radius=7.5];
+  \draw[line width=.9pt] (555.6,1099.4) .. controls (557,1111.3) and (563,1123.1) .. (572,1135) .. controls (579.6,1145) and (589.5,1155) .. (599.8,1165) .. controls (607,1172) and (614.4,1178.9) .. (620.3,1185.8) .. controls (624.7,1190.9) and (628.2,1195.9) .. (631.5,1201) .. controls (636.6,1208.8) and (641.2,1216.7) .. (645.8,1224.5);
+  \draw[line width=.9pt] (797.4,1099.4) .. controls (796,1111.3) and (790,1123.1) .. (781,1135) .. controls (773.4,1145) and (763.5,1155) .. (753.2,1165) .. controls (746,1172) and (738.6,1178.9) .. (732.7,1185.8) .. controls (728.3,1190.9) and (724.8,1195.9) .. (721.5,1201) .. controls (716.4,1208.8) and (711.8,1216.7) .. (707.2,1224.5);
+  \draw (676.5,1022) -- (676.5,1126); \draw (676.5,1134) -- (676.5,1175);
+  \draw (676.5,1184) -- (676.5,1193); \draw (676.5,1202) -- (676.5,1227);
+  \draw (676.5,1236) -- (676.5,1258.5) -- (626,1318);
+  \draw (676.5,1258.5) -- (714,1258.5) (720,1258.5) -- (841,1258.5) (848,1258.5) -- (867,1258.5);
+  \draw[dashes] (676.5,1159.5) -- (756,1159.5); \node[lab] at (697,1149.5) {$x$};
+  \node[lab] at (666,1018) {$y$}; \node[lab] at (877,1258.5) {$x$}; \node[lab] at (617,1319) {$z$};
+  \node[lab] at (842,1100.5) {$(x_2,y_2)$}; \node[lab] at (755,1225) {$(x_1,y_1)$};
+\end{tikzpicture}

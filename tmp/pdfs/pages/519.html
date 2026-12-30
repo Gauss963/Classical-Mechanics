@@ -1,0 +1,45 @@
+<div data-bbox="25 61 67 78" data-label="Page-Header">
+<p>510</p>
+</div>
+<div data-bbox="281 61 517 80" data-label="Page-Header">
+<p>Chapter 11 Classical Chaos</p>
+</div>
+<div data-bbox="281 98 950 155" data-label="Text">
+<p>Since <math>x_n</math> is limited to the range given by Eq. (11.32), the control parameter must be positive with the limit <math>1 \leq a</math>. Equation (11.33) does not set any upper limit on the control parameter, and ordinarily the range <math>1 \leq a \leq 4</math> is studied.</p>
+</div>
+<div data-bbox="281 155 950 229" data-label="Text">
+<p>It is of interest to know the conditions for the fixed point to be stable. For stability, a value of <math>x_n</math> near the fixed point will iterate to a value <math>x_{n+1}</math>, which is closer to <math>x_\infty</math> than <math>x_n</math> was. To check this, we can select a value of <math>x_n</math> that is close to the fixed-point value by writing</p>
+</div>
+<div data-bbox="538 243 950 280" data-label="Equation-Block">
+<math display="block">x_n = \frac{a-1}{a} \pm \delta, \quad (11.34a)</math>
+</div>
+<div data-bbox="281 292 912 312" data-label="Text">
+<p>where <math>\delta \ll 1</math>. We shall show in Derivation 4 that this gives, to first order in <math>\delta</math></p>
+</div>
+<div data-bbox="499 324 950 361" data-label="Equation-Block">
+<math display="block">x_{n+1} = \frac{a-1}{a} \pm \delta(2-a). \quad (11.34b)</math>
+</div>
+<div data-bbox="281 374 950 412" data-label="Text">
+<p>For convergence to <math>x_\infty</math>, we require the coefficient <math>(2-a)</math> of <math>\delta</math> to have an absolute value less than 1, which means that this stable fixed point has the condition</p>
+</div>
+<div data-bbox="564 428 950 447" data-label="Equation-Block">
+<math display="block">1 &lt; a &lt; 3. \quad (11.35)</math>
+</div>
+<div data-bbox="281 462 950 539" data-label="Text">
+<p>Such a fixed point constitutes an attractor since values of <math>x_n</math> are attracted to it; that is, they iterate toward it. We see from a left-hand column of Table 11.1 that for the choice <math>a = 2</math> and the initial value <math>x_0 = 0.3</math>, less than half a dozen iterations are needed to reach the fixed point <math>x_\infty = \frac{1}{2}</math> obtained from Eq. (11.33).</p>
+</div>
+<div data-bbox="281 537 950 609" data-label="Text">
+<p>It is of interest to find out what happens when we iterate the logistic equation for control parameters beyond the value <math>a = 3</math>. For <math>a = 3.2</math> then, we find that after two dozen iterations the value of <math>x_n</math> alternates between two final values or attractors as follows:</p>
+</div>
+<div data-bbox="538 626 950 674" data-label="Equation-Block">
+<math display="block">\begin{aligned} x_n &amp;= 0.51304 \\ x_{n+1} &amp;= 0.79946, \end{aligned} \quad (11.36)</math>
+</div>
+<div data-bbox="281 689 950 743" data-label="Text">
+<p>as shown in the center columns of Table 11.1, and for the control parameter <math>a = 3.5</math>, a double bifurcation corresponds to a fourfold cycle involving the four attractors</p>
+</div>
+<div data-bbox="548 761 950 863" data-label="Equation-Block">
+<math display="block">\begin{aligned} x_n &amp;= 0.501 \\ x_{n+1} &amp;= 0.875 \\ x_{n+2} &amp;= 0.383 \\ x_{n+3} &amp;= 0.827. \end{aligned} \quad (11.37)</math>
+</div>
+<div data-bbox="281 877 950 935" data-label="Text">
+<p>There is an eightfold cycle for <math>a = 3.55</math>, a sixteenfold cycle for <math>a = 3.566, \dots</math>. Figures 11.13(a) and Fig. 11.14 illustrate the bifurcations. These Feigenbaum diagrams, which plot <math>x_\infty</math> against <math>a</math>, show how the number of values of <math>x_\infty</math> succes-</p>
+</div>

@@ -1,0 +1,44 @@
+<div data-bbox="288 61 500 78" data-label="Page-Header">7.5 1-Forms and Tensors</div>
+<div data-bbox="912 63 954 80" data-label="Page-Header">293</div>
+<div data-bbox="287 98 957 171" data-label="Text">
+<p>The Lorentz transformations can be expressed in terms of the basis vectors. If we let <math>x^0, x^1, x^2, x^3</math> be the coordinates in a frame <math>S</math> and <math>x^{\alpha'} = x^{\alpha'}(x^0, x^1, x^2, x^3)</math> be the transformed coordinates in the frame <math>S'</math>, then the Lorentz transformation can be written as</p>
+</div>
+<div data-bbox="445 186 954 210" data-label="Equation-Block">
+<math display="block">x^{\alpha'} = \mathbf{L}^{\alpha'} {}_{\beta} x^{\beta} \quad \text{and} \quad x^{\alpha} = \mathbf{L}^{\alpha} {}_{\beta'} x^{\beta'}, \quad (7.50)</math>
+</div>
+<div data-bbox="287 226 943 249" data-label="Text">
+<p>where <math>\mathbf{L}^{\alpha} {}_{\beta'}</math> is the inverse transformation of <math>\mathbf{L}^{\alpha'} {}_{\beta}</math>. The basis vectors transform as</p>
+</div>
+<div data-bbox="450 265 954 288" data-label="Equation-Block">
+<math display="block">\mathbf{e}_{\alpha'} = \mathbf{L}^{\beta} {}_{\alpha'} \mathbf{e}_{\beta} \quad \text{and} \quad \mathbf{e}_{\alpha} = \mathbf{L}^{\beta'} {}_{\alpha} \mathbf{e}_{\beta'}. \quad (7.51)</math>
+</div>
+<div data-bbox="287 304 954 347" data-label="Text">
+<p>Any vector transforms as <math>v = v^{\alpha} \mathbf{e}_{\alpha} = v^{\beta'} \mathbf{e}_{\beta'}</math>, so <math>\langle \eta, v \rangle = \eta_{\alpha} v^{\alpha} = \eta_{\alpha'} v^{\alpha'}</math>. This means that 1-forms transform as <math>\eta = \eta_{\alpha} \omega^{\alpha} = \eta_{\alpha'} \omega^{\alpha'}</math>, and it follows that</p>
+</div>
+<div data-bbox="433 360 954 385" data-label="Equation-Block">
+<math display="block">\omega^{\alpha'} = \mathbf{L}^{\alpha'} {}_{\beta} \omega^{\beta} \quad \text{and} \quad \omega^{\alpha} = \mathbf{L}^{\alpha} {}_{\beta'} \omega^{\beta'}, \quad (7.52)</math>
+</div>
+<div data-bbox="287 401 310 416" data-label="Text">
+<p>so</p>
+</div>
+<div data-bbox="438 432 954 456" data-label="Equation-Block">
+<math display="block">v^{\alpha'} = \mathbf{L}^{\alpha'} {}_{\beta} v^{\beta} \quad \text{and} \quad v^{\alpha} = \mathbf{L}^{\alpha} {}_{\beta'} v^{\beta'}, \quad (7.53)</math>
+</div>
+<div data-bbox="287 471 320 487" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="437 504 954 528" data-label="Equation-Block">
+<math display="block">\eta_{\alpha'} = \mathbf{L}^{\beta} {}_{\alpha'} \eta_{\beta} \quad \text{and} \quad \eta_{\alpha} = \mathbf{L}^{\beta'} {}_{\alpha} \eta_{\beta'}. \quad (7.54)</math>
+</div>
+<div data-bbox="285 542 951 597" data-label="Text">
+<p>To convert vectors, sum on the second (lowered) index of the transformation matrix. To convert 1-forms, sum on the first (raised) index. In tensor notation, vectors are columns. while 1-forms are rows.</p>
+</div>
+<div data-bbox="282 598 951 808" data-label="Text">
+<p>Scalars, vectors and 1-forms are simple examples of geometric objects called <i>tensors</i>. A tensor is a functional into which we insert <math>p</math> vectors and <math>n</math> 1-forms to produce a mapping onto a scalar. We describe a tensor by saying that it has a rank given by the numbers <math>n</math> and <math>p</math>, where <math>n</math> is the number of 1-forms insertions possible and <math>p</math> is the number of possible vector insertions. A tensor, <math>Q</math>, with <math>n</math> 1-form slots and <math>p</math> vector slots is written as <math>Q</math> of rank <math>\binom{n}{p}</math>. A tensor <math>H</math> of rank <math>\binom{n}{p}</math> is a functional into which we can insert <math>n</math> 1-forms <math>\sigma, \lambda, \dots, \beta</math> and <math>p</math> vectors <math>u, v, \dots, w</math> to produce a scalar. For example, the energy momentum vector <math>(\mathbf{E}/c, \mathbf{p})</math> is a tensor of rank <math>\binom{1}{0}</math>, since contracting it with a 1-form produces a scalar. An example of an ordinary second-rank tensor is the quadrupole tensor of rank <math>\binom{2}{0}</math>.</p>
+</div>
+<div data-bbox="282 807 951 900" data-label="Text">
+<p>Although the components of 1-forms are written with their indices down, the number of 1-form slots is written as the upper of the two numbers used to give the rank of a tensor. This is because in component notation the object generated will have that number of indices to be contracted with 1-forms. For example, if <math>S</math> is a tensor of rank <math>\binom{2}{1}</math>,</p>
+</div>
+<div data-bbox="321 915 950 939" data-label="Equation-Block">
+<math display="block">S(\sigma_{\alpha} \omega^{\alpha}, \lambda_{\beta} \omega^{\beta}, v^{\gamma} e_{\gamma}) = \sigma_{\alpha} \lambda_{\beta} v^{\gamma} S(\omega^{\alpha}, \omega^{\beta}, e_{\gamma}) = S^{\alpha\beta} {}_{\gamma} \sigma_{\alpha} \lambda_{\beta} v^{\gamma}, \quad (7.55)</math>
+</div>

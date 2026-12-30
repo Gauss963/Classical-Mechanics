@@ -1,0 +1,54 @@
+<div data-bbox="38 61 78 78" data-label="Page-Header">340</div>
+<div data-bbox="293 61 667 79" data-label="Page-Header">Chapter 8 The Hamilton Equations of Motion</div>
+<div data-bbox="317 94 783 117" data-label="Text">
+<p>In this notation the Hamiltonian, <math>H = \tilde{\mathbf{q}}\mathbf{p} - L</math>, becomes</p>
+</div>
+<div data-bbox="502 130 963 154" data-label="Equation-Block">
+<math display="block">H = \tilde{\mathbf{q}}(\mathbf{p} - \mathbf{a}) - \frac{1}{2}\tilde{\mathbf{q}}\mathbf{T}\mathbf{q} - L_0. \quad (8.24c)</math>
+</div>
+<div data-bbox="293 167 960 204" data-label="Text">
+<p>The conjugate momenta, considered as a column matrix <math>\mathbf{p}</math>, is then, by Eq. (8.2), given as</p>
+</div>
+<div data-bbox="570 220 960 238" data-label="Equation-Block">
+<math display="block">\mathbf{p} = \mathbf{T}\dot{\mathbf{q}} + \mathbf{a}, \quad (8.25)</math>
+</div>
+<div data-bbox="293 253 734 272" data-label="Text">
+<p>which can be inverted (step 4) to the column vector <math>\dot{\mathbf{q}}</math></p>
+</div>
+<div data-bbox="553 286 960 308" data-label="Equation-Block">
+<math display="block">\dot{\mathbf{q}} = \mathbf{T}^{-1}(\mathbf{p} - \mathbf{a}). \quad (8.26a)</math>
+</div>
+<div data-bbox="293 320 960 360" data-label="Text">
+<p>This step presupposes that <math>\mathbf{T}^{-1}</math> exists, which it normally does by virtue of the positive definite property of kinetic energy.</p>
+</div>
+<div data-bbox="317 356 616 379" data-label="Text">
+<p>The corresponding equation for <math>\tilde{\mathbf{q}}</math> is</p>
+</div>
+<div data-bbox="553 392 960 414" data-label="Equation-Block">
+<math display="block">\tilde{\mathbf{q}} = (\tilde{\mathbf{p}} - \tilde{\mathbf{a}})\mathbf{T}^{-1}. \quad (8.26b)</math>
+</div>
+<div data-bbox="293 428 960 467" data-label="Text">
+<p>To obtain the correct functional form for the Hamiltonian, Eqs. (8.26) must be used to replace <math>\dot{\mathbf{q}}</math> and <math>\tilde{\mathbf{q}}</math>, yielding the final form for the Hamiltonian:</p>
+</div>
+<div data-bbox="434 479 960 503" data-label="Equation-Block">
+<math display="block">H(q, p, t) = \frac{1}{2}(\tilde{\mathbf{p}} - \tilde{\mathbf{a}})\mathbf{T}^{-1}(\mathbf{p} - \mathbf{a}) - L_0(q, t). \quad (8.27)</math>
+</div>
+<div data-bbox="293 516 960 573" data-label="Text">
+<p>If the Lagrangian can be written in the form of Eq. (8.23), then we can immediately skip the intervening steps and write the Hamiltonian as Eq. (8.27). The inverse matrix <math>\mathbf{T}^{-1}</math> can usually most easily be obtained straightforwardly as</p>
+</div>
+<div data-bbox="574 586 960 627" data-label="Equation-Block">
+<math display="block">\mathbf{T}^{-1} = \frac{\tilde{\mathbf{T}}_c}{|\mathbf{T}|}, \quad (8.28)</math>
+</div>
+<div data-bbox="293 641 960 698" data-label="Text">
+<p>where <math>\mathbf{T}_c</math> is the cofactor matrix whose elements <math>(\mathbf{T}_c)_{jk}</math> are <math>(-1)^{j+k}</math> times the determinant of the matrix obtained by striking out the <math>j</math>th row and the <math>k</math>th column of <math>\mathbf{T}</math>.</p>
+</div>
+<div data-bbox="317 699 900 718" data-label="Text">
+<p>In the example Eq. (8.24a), these three matrices are given explicitly by</p>
+</div>
+<div data-bbox="377 730 874 860" data-label="Equation-Block">
+<math display="block">\mathbf{T} = \begin{bmatrix} m &amp; 0 &amp; 0 \\ 0 &amp; m &amp; 0 \\ 0 &amp; 0 &amp; m \end{bmatrix}, \quad \mathbf{T}^{-1} = \begin{bmatrix} \frac{1}{m} &amp; 0 &amp; 0 \\ 0 &amp; \frac{1}{m} &amp; 0 \\ 0 &amp; 0 &amp; \frac{1}{m} \end{bmatrix}, \quad \text{and}</math>
+<math display="block">\tilde{\mathbf{T}}_c = \begin{bmatrix} m^2 &amp; 0 &amp; 0 \\ 0 &amp; m^2 &amp; 0 \\ 0 &amp; 0 &amp; m^2 \end{bmatrix},</math>
+</div>
+<div data-bbox="293 875 960 933" data-label="Text">
+<p>and the determinant <math>|\mathbf{T}| = m^3</math>. It is easy to see that for the usual case when <math>\mathbf{T}</math> is diagonal, then <math>\mathbf{T}^{-1}</math> is also diagonal with elements that are just the reciprocals of the corresponding elements of <math>\mathbf{T}</math>.</p>
+</div>

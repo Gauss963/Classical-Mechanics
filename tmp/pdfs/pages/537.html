@@ -1,0 +1,38 @@
+<div data-bbox="25 62 66 79" data-label="Page-Header">528</div>
+<div data-bbox="280 62 633 80" data-label="Page-Header">Chapter 12 Canonical Perturbation Theory</div>
+<div data-bbox="280 99 950 136" data-label="Text">
+<p>Eqs. (12.3) as an alternative approach to the rigorous solution is therefore not particularly fruitful.</p>
+</div>
+<div data-bbox="280 137 950 229" data-label="Text">
+<p>In the perturbation technique, however, advantage is taken of the fact that <math>\Delta H</math> is small. The quantities <math>(\alpha, \beta)</math>, while no longer constant, therefore do not change rapidly, at least compared to the explicit dependence of <math>\Delta H</math> on time. A first-order approximation to the time variation of <math>(\alpha, \beta)</math> is obtained by replacing <math>\alpha</math> and <math>\beta</math> on the <i>right-hand side</i> of Eqs. (12.3) by their <i>constant</i> unperturbed values:</p>
+</div>
+<div data-bbox="379 243 950 285" data-label="Equation-Block">
+<math display="block">\dot{\alpha}_{1i} = -\frac{\partial \Delta H(\alpha, \beta, t)}{\partial \beta_i} \Big|_0, \quad \dot{\beta}_{1i} = \frac{\partial \Delta H(\alpha, \beta, t)}{\partial \alpha_i} \Big|_0. \quad (12.4)</math>
+</div>
+<div data-bbox="280 299 950 392" data-label="Text">
+<p>Here <math>\alpha_{1i}</math> and <math>\beta_{1i}</math> stand for the first-order perturbation solutions for <math>\alpha_i</math> and <math>\beta_i</math>, respectively, and the vertical lines with subscript 0 indicate that after differentiation <math>\alpha</math> and <math>\beta</math> are to be replaced by their unperturbed forms; that is, the constants <math>(\alpha_0, \beta_0)</math>. Equations (12.4) can be placed in matrix form by designating <math>\boldsymbol{\gamma}</math> as the column matrix of the <math>\beta</math> and <math>\alpha</math> canonical variables, so that</p>
+</div>
+<div data-bbox="519 407 950 448" data-label="Equation-Block">
+<math display="block">\dot{\boldsymbol{\gamma}}_i = \mathbf{J} \frac{\partial \Delta H(\boldsymbol{\gamma}, t)}{\partial \boldsymbol{\gamma}} \Big|_0, \quad (12.5)</math>
+</div>
+<div data-bbox="280 462 950 593" data-label="Text">
+<p>where <math>\mathbf{J}</math> is the matrix given by Eq. (8.38a). Equations (12.4) can now be integrated directly to yield the <math>\alpha_1</math> and <math>\beta_1</math> as functions of time. Through the transformation equations, we then obtain <math>(q, p)</math> as functions of time to first order in the perturbation. Clearly, the second-order perturbation is obtained by using the first-order dependence of <math>\alpha</math> and <math>\beta</math> on time in the right-hand sides of Eqs. (12.4), and so on. In general, the <math>n</math>th-order perturbation solution is obtained by integrating the equations (in matrix form) for <math>\boldsymbol{\gamma}_n</math> given by</p>
+</div>
+<div data-bbox="507 606 950 648" data-label="Equation-Block">
+<math display="block">\dot{\boldsymbol{\gamma}}_n = \mathbf{J} \frac{\partial \Delta H(\boldsymbol{\gamma}, t)}{\partial \boldsymbol{\gamma}} \Big|_{n-1}. \quad (12.6)</math>
+</div>
+<div data-bbox="280 663 950 719" data-label="Text">
+<p>As a trivial example of these procedures, let us consider as the unperturbed system the force-free motion in one dimension of a particle of mass <math>m</math>. The unperturbed Hamiltonian is</p>
+</div>
+<div data-bbox="564 734 661 773" data-label="Equation-Block">
+<math display="block">H_0 = \frac{p^2}{2m}.</math>
+</div>
+<div data-bbox="280 787 950 824" data-label="Text">
+<p>The momentum <math>p</math> is clearly conserved; call its constant value <math>\alpha</math>. For this system the Hamilton-Jacobi equation is</p>
+</div>
+<div data-bbox="512 839 950 881" data-label="Equation-Block">
+<math display="block">\frac{1}{2m} \left( \frac{\partial S}{\partial x} \right)^2 + \frac{\partial S}{\partial t} = 0. \quad (12.7)</math>
+</div>
+<div data-bbox="280 895 950 933" data-label="Text">
+<p>Because the system is conservative and <math>x</math> is cyclic, we know immediately that the solution for Hamilton's principal function is</p>
+</div>

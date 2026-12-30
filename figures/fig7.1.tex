@@ -1,0 +1,11 @@
+% p. 277. Both frames have parallel axes, the boost is along +x.
+\begin{tikzpicture}[font=\small,line width=.65pt]
+\foreach \h/\ppp/\shadecol in {0/'/Orbit,2.8/{}/black}{
+ \begin{scope}[shift={(0,\h)},color=\shadecol]
+   \draw[axis] (0,0)--(3.25,0) node[below] {$x\ppp$};
+   \draw[axis] (0,0)--(2.54,1.14) node[right] {$y\ppp$};
+   \draw[axis] (0,0)--(0,2.08) node[left] {$z\ppp$};
+   \node at (1.12,1.65) {$S\ppp$};
+ \end{scope}}
+\draw[vector] (3.02,0.95)--(4.16,0.95) node[midway,above,text=Spin] {$\vect v$};
+\end{tikzpicture}

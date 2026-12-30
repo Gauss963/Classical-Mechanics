@@ -1,0 +1,51 @@
+<div data-bbox="291 65 718 83" data-label="Page-Header">
+    1.4 D'Alembert's Principle and Lagrange's Equations
+</div>
+<div data-bbox="925 65 960 81" data-label="Page-Header">
+    19
+</div>
+<div data-bbox="286 102 960 140" data-label="Text">
+<p>Similarly, the arbitrary virtual displacement <math>\delta \mathbf{r}_i</math> can be connected with the virtual displacements <math>\delta q_i</math> by</p>
+</div>
+<div data-bbox="532 157 960 199" data-label="Equation-Block">
+<math display="block">\delta \mathbf{r}_i = \sum_j \frac{\partial \mathbf{r}_i}{\partial q_j} \delta q_j \quad (1.47)</math>
+</div>
+<div data-bbox="286 217 962 290" data-label="Text">
+<p>Note that no variation of time, <math>\delta t</math>, is involved here, since a virtual displacement by definition considers only displacements of the coordinates. (Only then is the virtual displacement perpendicular to the force of constraint if the constraint itself is changing in time.)</p>
+</div>
+<div data-bbox="310 290 936 308" data-label="Text">
+<p>In terms of the generalized coordinates, the virtual work of the <math>\mathbf{F}_i</math> becomes</p>
+</div>
+<div data-bbox="485 324 960 415" data-label="Equation-Block">
+<math display="block">\begin{aligned} \sum_i \mathbf{F}_i \cdot \delta \mathbf{r}_i &amp;= \sum_{i,j} \mathbf{F}_i \cdot \frac{\partial \mathbf{r}_i}{\partial q_j} \delta q_j \\ &amp;= \sum_j Q_j \delta q_j, \end{aligned} \quad (1.48)</math>
+</div>
+<div data-bbox="286 432 916 452" data-label="Text">
+<p>where the <math>Q_j</math> are called the components of the <i>generalized force</i>, defined as</p>
+</div>
+<div data-bbox="531 468 960 509" data-label="Equation-Block">
+<math display="block">Q_j = \sum_i \mathbf{F}_i \cdot \frac{\partial \mathbf{r}_i}{\partial q_j}. \quad (1.49)</math>
+</div>
+<div data-bbox="286 526 962 602" data-label="Text">
+<p>Note that just as the <math>q</math>'s need not have the dimensions of length, so the <math>Q</math>'s do not necessarily have the dimensions of force, but <math>Q_j \delta q_j</math> must always have the dimensions of work. For example, <math>Q_j</math> might be a torque <math>N_j</math> and <math>dq_j</math> a differential angle <math>d\theta_j</math>, which makes <math>N_j d\theta_j</math> a differential of work.</p>
+</div>
+<div data-bbox="286 600 962 635" data-label="Text">
+<p>We turn now to the other other term involved in Eq. (1.45), which may be written as</p>
+</div>
+<div data-bbox="494 650 738 688" data-label="Equation-Block">
+<math display="block">\sum_i \dot{\mathbf{p}}_i \cdot \delta \mathbf{r}_i = \sum_i m_i \ddot{\mathbf{r}}_i \cdot \delta \mathbf{r}_i.</math>
+</div>
+<div data-bbox="286 705 606 725" data-label="Text">
+<p>Expressing <math>\delta \mathbf{r}_i</math> by (1.47), this becomes</p>
+</div>
+<div data-bbox="534 739 698 782" data-label="Equation-Block">
+<math display="block">\sum_{i,j} m_i \ddot{\mathbf{r}}_i \cdot \frac{\partial \mathbf{r}_i}{\partial q_j} \delta q_j.</math>
+</div>
+<div data-bbox="286 800 501 817" data-label="Text">
+<p>Consider now the relation</p>
+</div>
+<div data-bbox="327 829 960 873" data-label="Equation-Block">
+<math display="block">\sum_i m_i \ddot{\mathbf{r}}_i \cdot \frac{\partial \mathbf{r}_i}{\partial q_j} = \sum_i \left[ \frac{d}{dt} \left( m_i \dot{\mathbf{r}}_i \cdot \frac{\partial \mathbf{r}_i}{\partial q_j} \right) - m_i \dot{\mathbf{r}}_i \cdot \frac{d}{dt} \left( \frac{\partial \mathbf{r}_i}{\partial q_j} \right) \right]. \quad (1.50)</math>
+</div>
+<div data-bbox="286 890 962 928" data-label="Text">
+<p>In the last term of Eq. (1.50) we can interchange the differentiation with respect to <math>t</math> and <math>q_j</math>, for, in analogy to (1.46).</p>
+</div>

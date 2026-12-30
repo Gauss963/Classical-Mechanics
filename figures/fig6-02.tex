@@ -1,0 +1,65 @@
+% Fig. 6.2: eigenvalues and eigenvector components against t = V_12/(V_11-V_22). Coordinates: pixels of PDF p. 256.
+% (a) x = 328+105.1t, y = 754.8-52.857*lambda; exact curves lambda = 3/2 +- sqrt(1+4t^2)/2 (V_11 = 2, V_22 = 1), which
+% differ from the scan by at most 3.5 px. (b) x = 767.5+105.17t, y = 648-212a; the printed curves are not those of
+% cos and sin of arctan(2t)/2 but only qualitative: they are traced from the scan (polynomials in sqrt t).
+\begin{tikzpicture}[scan]
+  % (a)
+  \draw[line width=1pt] (328,490.5) rectangle (643.3,860.5);
+  \draw[line width=.9pt] (328,754.8) -- (643.3,754.8);
+  \foreach \y in {543.4,596.2,807.7} \draw (328,\y) -- (335,\y);
+  \foreach \x in {433.1,538.2} \draw (\x,860.5) -- (\x,853.5);
+  \draw[curve] (328.0,649.1)
+    .. controls (345.5,649.1) and (363.0,644.4) .. (380.6,638.1)
+    .. controls (398.1,631.9) and (415.6,624.3) .. (433.1,616.4)
+    .. controls (468.1,600.7) and (503.2,583.6) .. (538.2,566.5)
+    .. controls (573.2,549.5) and (608.3,532.1) .. (643.3,514.8);
+  \draw[curve] (328.0,701.9)
+    .. controls (345.5,701.9) and (363.0,706.7) .. (380.6,712.9)
+    .. controls (398.1,719.1) and (415.6,726.7) .. (433.1,734.6)
+    .. controls (468.1,750.4) and (503.2,767.4) .. (538.2,784.5)
+    .. controls (573.2,801.6) and (608.3,818.9) .. (643.3,836.3);
+  \foreach \v/\y in {5/491,4/544,3/597,2/650,1/702.5,0/755.5,-1/808,-2/861}
+    \node[lab,anchor=east] at (323,\y) {$\v$};
+  \node[lab] at (293,652) {$V_{11}$}; \node[lab] at (293,702) {$V_{22}$};
+  \node[lab] at (263,678) {$\lambda_i$};
+  \node[lab] at (463,586) {$\lambda_1$}; \node[lab] at (469,731) {$\lambda_2$};
+  \node[lab] at (433,874) {$1$}; \node[lab] at (538.5,874) {$2$}; \node[lab] at (643,874) {$3$};
+  \node[lab] at (486,907) {$\dfrac{V_{12}}{V_{11}-V_{22}}$};
+  \node[lab] at (486,948) {(a)};
+  % (b)
+  \draw[line width=1pt] (767.5,436) rectangle (1083,860);
+  \draw[line width=.9pt] (767.5,648) -- (1083,648);
+  \draw[dashes] (767.5,498.1) -- (1083,498.1);
+  \draw[dashes] (767.5,797.9) -- (1083,797.9);
+  \foreach \y in {542,754} \draw (767.5,\y) -- (775,\y);
+  \foreach \x in {872.7,977.8} \draw (\x,860) -- (\x,853);
+  \draw[curve] (767.5,436.0)
+    .. controls (767.5,436.9) and (771.7,439.6) .. (780.1,442.9)
+    .. controls (788.5,446.1) and (801.2,450.0) .. (818.0,454.2)
+    .. controls (834.8,458.4) and (855.8,462.9) .. (881.1,467.7)
+    .. controls (906.3,472.5) and (935.8,477.6) .. (969.4,482.3)
+    .. controls (1003.1,487.0) and (1040.9,491.4) .. (1083.0,493.4);
+  \draw[curve] (1083,502.9) .. controls (1040.9,503.0) and (1003.1,506.2) .. (969.4,511.9)
+    .. controls (935.8,517.6) and (906.3,525.9) .. (881.1,536.0)
+    .. controls (855.8,546.1) and (834.8,558.0) .. (818.0,570.8)
+    .. controls (801.2,583.5) and (788.5,597.1) .. (780.1,610.4)
+    .. controls (771.7,623.7) and (767.5,636.6) .. (767.5,648.0)
+    .. controls (767.5,659.4) and (771.7,672.3) .. (780.1,685.6)
+    .. controls (788.5,698.9) and (801.2,712.5) .. (818.0,725.2)
+    .. controls (834.8,738.0) and (855.8,749.9) .. (881.1,760.0)
+    .. controls (906.3,770.1) and (935.8,778.4) .. (969.4,784.1)
+    .. controls (1003.1,789.8) and (1040.9,793.0) .. (1083.0,793.1);
+  \node[lab,anchor=east] at (762,437) {$1$};
+  \node[lab,anchor=east] at (762,649) {$0$};
+  \node[lab,anchor=east] at (762,861) {$-1$};
+  \begin{scope}[every node/.append style={font=\fontsize{7.5}{9}\selectfont}]
+    \node[lab,anchor=east] at (761,499) {$\dfrac{1}{\sqrt2}$}; \node[lab,anchor=east] at (761,543) {$\dfrac12$};
+    \node[lab,anchor=east] at (761,754.5) {$-\dfrac12$}; \node[lab,anchor=east] at (761,798.5) {$-\dfrac{1}{\sqrt2}$};
+  \end{scope}
+  \node[lab] at (726,652) {$a_{ij}$};
+  \node[lab] at (915,458) {$a_{11},a_{22}$};
+  \node[lab] at (903,545) {$a_{12}$}; \node[lab] at (914,757) {$a_{21}$};
+  \node[lab] at (873,874) {$1$}; \node[lab] at (978.5,874) {$2$}; \node[lab] at (1083,874) {$3$};
+  \node[lab] at (926,907) {$\dfrac{V_{12}}{V_{11}-V_{22}}$};
+  \node[lab] at (926,948) {(b)};
+\end{tikzpicture}

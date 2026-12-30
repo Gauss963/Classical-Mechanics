@@ -1,0 +1,50 @@
+<div data-bbox="286 63 730 81" data-label="Page-Header">10.2 The Harmonic Oscillator Problem as an Example</div>
+<div data-bbox="908 63 953 80" data-label="Page-Header">437</div>
+<div data-bbox="279 101 475 119" data-label="Text">
+<p>Now, the Lagrangian is</p>
+</div>
+<div data-bbox="453 133 770 228" data-label="Equation-Block">
+<math display="block">\begin{aligned} L &amp;= \frac{1}{2m}(p^2 - m^2\omega^2q^2) \\ &amp;= \alpha(\cos^2(\omega t + \beta) - \sin^2(\omega t + \beta)) \\ &amp;= 2\alpha(\cos^2(\omega t + \beta) - \frac{1}{2}), \end{aligned}</math>
+</div>
+<div data-bbox="279 241 955 297" data-label="Text">
+<p>so that <math>S</math> is the time integral of the Lagrangian, in agreement with the general relation (10.13). Note that the identity could not be proved until <i>after</i> the solution to the problem had been obtained.</p>
+</div>
+<div data-bbox="279 297 955 371" data-label="Text">
+<p>As another illustration for the Hamilton–Jacobi method, it is instructive to consider the two-dimensional anisotropic harmonic oscillator. If we let <math>m</math> be the mass of the oscillating body and <math>k_x</math> and <math>k_y</math> be the spring constants in the <math>x</math>- and <math>y</math>-directions, respectively, the Hamiltonian is</p>
+</div>
+<div data-bbox="433 385 790 421" data-label="Equation-Block">
+<math display="block">E = \frac{1}{2m}(p_x^2 + p_y^2 + m^2\omega_x^2x^2 + m^2\omega_y^2y^2),</math>
+</div>
+<div data-bbox="279 434 337 450" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="477 463 746 503" data-label="Equation-Block">
+<math display="block">\omega_x = \sqrt{\frac{k_x}{m}} \quad \text{and} \quad \omega_y = \sqrt{\frac{k_y}{m}}.</math>
+</div>
+<div data-bbox="279 516 955 572" data-label="Text">
+<p>Since the coordinates and momenta separate into two distinct sets, the principal function can be written as a sum of the characteristic function for each pair. Assuming that we solve the <math>y</math>-functional dependency first, this means</p>
+</div>
+<div data-bbox="416 587 955 606" data-label="Equation-Block">
+<math display="block">S(x, y, \alpha, \alpha_y, t) = F_x(x, \alpha) + F_y(y, \alpha_y) - \alpha t, \quad (10.31)</math>
+</div>
+<div data-bbox="279 621 713 640" data-label="Text">
+<p>and the Hamilton–Jacobi equation assumes the form</p>
+</div>
+<div data-bbox="352 653 955 702" data-label="Equation-Block">
+<math display="block">\frac{1}{2m} \left[ \left( \frac{\partial W}{\partial x} \right)^2 + m^2\omega_x^2x^2 + \left( \frac{\partial W}{\partial y} \right)^2 + m^2\omega_y^2y^2 \right] = \alpha \quad (10.32)</math>
+</div>
+<div data-bbox="279 716 955 753" data-label="Text">
+<p>in analogy with Eq. (10.18). Since the variables are separated, the <math>y</math>-part of the Eq. (10.32) must be equal to a constant, which we call <math>\alpha_y</math>, so</p>
+</div>
+<div data-bbox="478 768 955 811" data-label="Equation-Block">
+<math display="block">\frac{1}{2m} \left( \frac{\partial W}{\partial y} \right)^2 + \frac{1}{2}m\omega_y^2y^2 = \alpha_y, \quad (10.33)</math>
+</div>
+<div data-bbox="279 824 840 844" data-label="Text">
+<p>and we replace the <math>y</math>-term in (10.32) with <math>\alpha_y</math> from (10.33), yielding</p>
+</div>
+<div data-bbox="478 857 955 899" data-label="Equation-Block">
+<math display="block">\frac{1}{2m} \left( \frac{\partial W}{\partial x} \right)^2 + \frac{1}{2}m\omega_x^2x^2 = \alpha_x, \quad (10.34)</math>
+</div>
+<div data-bbox="279 912 953 933" data-label="Text">
+<p>where we write <math>\alpha - \alpha_y = \alpha_x</math> showing the symmetry of Eqs. (10.33) and (10.34).</p>
+</div>

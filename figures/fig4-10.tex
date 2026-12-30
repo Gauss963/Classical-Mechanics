@@ -1,0 +1,28 @@
+% Fig. 4.10: the rotations of Fig. 4.9 in reverse order. Coordinates: pixels of PDF p. 173.
+% Every block is an exact parallelepiped: front face plus one depth vector fitted to the scan.
+\begin{tikzpicture}[scan]
+  \tikzset{edge/.style={line width=1.1pt}}
+  % (a) front face 167.5 x 100, depth (16.5,-13.3)
+  \draw[edge] (391,695) -- (379,695) -- (379,595) -- (546.5,595) -- (546.5,695) -- (398,695);
+  \draw[edge] (379,595) -- (395.5,581.7) -- (467,581.7) (475,581.7) -- (563,581.7) -- (546.5,595);
+  \draw[edge] (563,581.7) -- (563,641) (563,651.5) -- (563,681.7) -- (546.5,695);
+  \draw (471,521) -- (471,589) (555,646.3) -- (602.5,646.3) (381,704.5) -- (461.5,645);
+  \node[lab] at (459,525) {$z'$}; \node[lab] at (597,662) {$y'$}; \node[lab] at (400,706) {$x'$};
+  % (b) front face 168 x 32, depth (54,-37)
+  \draw[edge] (688,680.5) -- (630.5,680.5) -- (630.5,648.5) -- (798.5,648.5) -- (798.5,680.5) -- (698,680.5);
+  \draw[edge] (630.5,648.5) -- (684.5,611.5) -- (852.5,611.5) -- (798.5,648.5);
+  \draw[edge] (852.5,611.5) -- (852.5,643.5) (798.5,680.5) -- ($(798.5,680.5)!.84!(852.5,643.5)$);
+  \draw (826,647) -- (873,647) (662,703) -- (714.5,665) (739,680.5) -- (739,722);
+  \node[lab] at (681.5,706) {$z'$}; \node[lab] at (755,715.5) {$x'$}; \node[lab] at (868,663) {$y'$};
+  % (c) front face 31.3 x 168.7, depth (49.7,-38)
+  \draw[edge] (928.7,674) -- (928.7,584) -- (960,584) -- (960,752.7) -- (928.7,752.7) -- (928.7,686);
+  \draw[edge] (928.7,584) -- (978.4,546) -- (1009.7,546) -- (960,584);
+  \draw[edge] (1009.7,546) -- (1009.7,644.5) (1009.7,653) -- (1009.7,714.7) -- (960,752.7);
+  \draw (970,522.5) -- (970,564) (985,649.3) -- (1047,649.3) (892,707.5) -- (943,669);
+  \node[lab] at (956.5,535.5) {$y'$}; \node[lab] at (1041.5,663) {$x'$}; \node[lab] at (911,708.5) {$z'$};
+  \begin{scope}[font=\fontsize{9.5}{9.5}\selectfont]
+    \node[lab] at (490,783) {(a) Vertical position};
+    \node[lab] at (750,783) {(b) Rotated $90^\circ$ about $y'$};
+    \node[lab] at (968,784) {(c) Rotated $90^\circ$ about}; \node[lab] at (967,806) {intermediate $z'$};
+  \end{scope}
+\end{tikzpicture}

@@ -1,0 +1,32 @@
+<div data-bbox="39 62 79 78" data-label="Page-Header">488</div>
+<div data-bbox="294 62 528 80" data-label="Page-Header">Chapter 11 Classical Chaos</div>
+<div data-bbox="294 99 963 154" data-label="Text">
+<p>discussed in Section 12.2 is sufficient for the consideration of chaos. References are given to the equations in Chapter 12 but reading the chapter is not necessary to follow the arguments, so we have placed this chapter first.</p>
+</div>
+<div data-bbox="294 155 963 210" data-label="Text">
+<p>We assume a Hamiltonian <math>\mathcal{H}</math> involving a dominant interaction arising from an integrable Hamiltonian <math>\mathcal{H}_0</math> for which the solution is known, plus an additional interaction arising from a small perturbation term <math>\Delta\mathcal{H}</math></p>
+</div>
+<div data-bbox="555 222 963 239" data-label="Equation-Block">
+<math display="block">\mathcal{H} = \mathcal{H}_0 + \Delta\mathcal{H}. \quad (11.8)</math>
+</div>
+<div data-bbox="294 251 963 437" data-label="Text">
+<p>It is convenient to use the generating function <math>S(q, P, t) = F_2(q, P, t)</math> introduced in Section 9.1 to transform the dominant Hamiltonian term <math>\mathcal{H}_0</math> from the phase space coordinates <math>p, q</math> to new coordinates <math>P, Q</math> of a transformed Hamiltonian <math>K_0(Q, P)</math>, that is identically zero, as was illustrated in the Hamilton–Jacobi approach of Chapter 10. Hamilton’s equations (10.1) for <math>K_0 = 0</math> provide new coordinates and momenta, <math>Q_0</math> and <math>P_0</math>, which are constants of the motion. The same transformation carried out for the total Hamiltonian, <math>\mathcal{H} = \mathcal{H}_0 + \Delta\mathcal{H}_0</math>, provides a transformed Hamiltonian <math>\Delta K_0</math>, which can be used to obtain first-order corrections <math>P_1, Q_1</math> to the time derivatives of the coordinates and momenta via Hamilton’s equations (cf. Equation (12.4))</p>
+</div>
+<div data-bbox="398 445 963 483" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial P} \Delta K_0(P, Q) = \dot{Q}_1 \quad \frac{\partial}{\partial Q} \Delta K_0(P, Q) = -\dot{P}_1. \quad (11.9)</math>
+</div>
+<div data-bbox="294 492 963 638" data-label="Text">
+<p>After differentiation, <math>Q</math> and <math>P</math> are replaced in <math>\Delta K_0</math> by their unperturbed forms, that is, by <math>q = Q_0</math> and <math>p = P_0</math>. These expressions (11.9) can be integrated over time to give the first-order determination of <math>Q = Q_1</math> and <math>P = P_1</math>. The procedure provides us with a new generating function <math>S(Q_1, P_1, t)</math>, and hence a new perturbed Hamiltonian <math>\Delta K_1</math>, which can be iterated to give the next higher-order terms <math>Q_2</math> and <math>P_2</math>, and so on. Further cycles of perturbation are obtained by iteration with the aid of the following relations (cf. Eq. (12.6)) with no summation intended:</p>
+</div>
+<div data-bbox="333 646 963 685" data-label="Equation-Block">
+<math display="block">\frac{\partial}{\partial P_1} \Delta K_1(P_1, Q_1) = \dot{Q}_{1+1}, \quad \frac{\partial}{\partial Q_i} \Delta K_i(P_i, Q_i) = -\dot{P}_{i+1}. \quad (11.10)</math>
+</div>
+<div data-bbox="294 693 963 748" data-label="Text">
+<p>Thus, we have a systematic canonical iteration technique for obtaining better and better approximations to the solution when the perturbation <math>\Delta\mathcal{H}</math> is present. This method can be continued to higher order, as discussed in Chapter 12.</p>
+</div>
+<div data-bbox="294 749 963 859" data-label="Text">
+<p>We have seen that perturbation theory provides us with a solution when <math>\Delta\mathcal{H}</math> is small relative to <math>\mathcal{H}_0</math>, but the question arises as to whether the perturbed solution is stable, and whether or not the orbits will remain close to the unperturbed ones over long periods of time. Large perturbations can clearly disturb the regular motion. A theorem known as the <i>Kolmogorov–Arnold–Moser (KAM) theorem</i> provides the conditions for the breakdown of regularity. This theorem tells us that</p>
+</div>
+<div data-bbox="294 877 963 933" data-label="Text">
+<p><i>If the bounded motion of an integrable Hamiltonian <math>\mathcal{H}_0</math> is disturbed by a small perturbation, <math>\Delta\mathcal{H}</math>, that makes the total Hamiltonian, <math>\mathcal{H} = \mathcal{H}_0 + \Delta\mathcal{H}</math>, nonintegrable and if two conditions are satisfied:</i></p>
+</div>

@@ -1,0 +1,44 @@
+<div data-bbox="290 63 846 81" data-label="Page-Header">8.1 Legendre Transformations and the Hamilton Equations of Motion</div>
+<div data-bbox="912 63 953 79" data-label="Page-Header">341</div>
+<div data-bbox="285 100 956 211" data-label="Text">
+<p>A number of exercises in applying this formalism to various mechanical systems will be found in the problems at the end of the chapter. Two very simple examples are considered here because they illustrate some important aspects of the technique. First consider the spatial motion of a particle in a central force field, using spherical polar coordinates <math>(r, \theta, \phi)</math> for the generalized coordinates. The potential energy is some function <math>V(r)</math> and the kinetic energy is</p>
+</div>
+<div data-bbox="440 223 955 261" data-label="Equation-Block">
+<math display="block">T = \frac{mv^2}{2} = \frac{m}{2}(\dot{r}^2 + r^2 \sin^2 \theta \dot{\phi}^2 + r^2 \dot{\theta}^2). \quad (8.28')</math>
+</div>
+<div data-bbox="285 270 955 308" data-label="Text">
+<p>Clearly the Hamiltonian has the form of Eq. (8.21) and corresponds to the total energy <math>T + V</math>. Since <math>\mathbf{T}</math> is diagonal the form of <math>H</math> is, by inspection,</p>
+</div>
+<div data-bbox="344 317 955 366" data-label="Equation-Block">
+<math display="block">H(r, \theta, p_r, p_\theta, p_\phi) = \frac{1}{2m} \left( p_r^2 + \frac{p_\theta^2}{r^2} + \frac{p_\phi^2}{r^2 \sin^2 \theta} \right) + V(r). \quad (8.29)</math>
+</div>
+<div data-bbox="285 377 955 434" data-label="Text">
+<p>Note that the Hamiltonian would have a different functional form if the generalized coordinates were chosen to be the Cartesian coordinates <math>x_i</math> of the particle. If we make that choice, then the kinetic energy has the form</p>
+</div>
+<div data-bbox="528 445 706 483" data-label="Equation-Block">
+<math display="block">T = \frac{mv^2}{2} = \frac{m\dot{x}_i \dot{x}_i}{2},</math>
+</div>
+<div data-bbox="285 493 540 510" data-label="Text">
+<p>so that the Hamiltonian is now</p>
+</div>
+<div data-bbox="504 518 955 551" data-label="Equation-Block">
+<math display="block">H(x_i, p_i) = \frac{p_i p_i}{2m} + V(r). \quad (8.30)</math>
+</div>
+<div data-bbox="285 560 955 597" data-label="Text">
+<p>It is sometimes convenient to form the canonical momenta <math>p_i</math> conjugate to <math>x_i</math> into a vector <math>\mathbf{p}</math> such that the Hamiltonian can be written as</p>
+</div>
+<div data-bbox="483 606 955 640" data-label="Equation-Block">
+<math display="block">H(x_i, p_i) = \frac{\mathbf{p} \cdot \mathbf{p}}{2m} + V(\sqrt{x_i x'_i}). \quad (8.31)</math>
+</div>
+<div data-bbox="285 649 956 798" data-label="Text">
+<p>We can of course take the components of <math>\mathbf{p}</math> relative to any coordinate system we desire, curvilinear spherical coordinates, for example. But it is important not to confuse, say, <math>p_\theta</math> with the <math>\theta</math> component of <math>\mathbf{p}</math>, designated as <math>(\mathbf{p})_\theta</math>. The former is the canonical momentum conjugate to the coordinate <math>\theta</math>; the latter is the <math>\theta</math> component of the momentum vector conjugate to the Cartesian coordinates. Dimensionally, it is clear they are quite separate quantities; <math>p_\theta</math> is an angular momentum, <math>(\mathbf{p})_\theta</math> is a linear momentum. Whenever a vector is used from here on to represent canonical momenta it will refer to the momenta conjugate to Cartesian position coordinates.</p>
+</div>
+<div data-bbox="285 798 955 853" data-label="Text">
+<p>For a second example, let us consider a single (nonrelativistic) particle of mass <math>m</math> and charge <math>q</math> moving in an electromagnetic field. By Eq. (1.63), the Lagrangian for this system is</p>
+</div>
+<div data-bbox="464 862 773 886" data-label="Equation-Block">
+<math display="block">L = T - V = \frac{1}{2}mv^2 - q\phi + q\mathbf{A} \cdot \mathbf{v}.</math>
+</div>
+<div data-bbox="285 896 955 934" data-label="Text">
+<p>where the scalar potential term, <math>-q\phi</math>, is the <math>L_0</math> term of the Lagrangian as expressed in Eq. (8.22) and the vector potential term, <math>q\mathbf{A} \cdot \mathbf{v}</math>, is the <math>L_1</math> term.</p>
+</div>

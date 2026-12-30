@@ -1,0 +1,51 @@
+<div data-bbox="27 63 67 80" data-label="Page-Header">
+<p>542</p>
+</div>
+<div data-bbox="281 64 633 83" data-label="Page-Header">
+<p>Chapter 12 Canonical Perturbation Theory</p>
+</div>
+<div data-bbox="281 102 959 158" data-label="Text">
+<p>In the perturbed system, <math>(\mathbf{w}_0, \mathbf{J}_0)</math> remain a valid canonical set of variables. When expressed in terms of the set <math>(\mathbf{w}_0, \mathbf{J}_0)</math>, the perturbed Hamiltonian can be expanded in powers of a small perturbation parameter <math>\epsilon</math>:</p>
+</div>
+<div data-bbox="325 175 959 196" data-label="Equation-Block">
+<math display="block">H(\mathbf{w}_0, \mathbf{J}_0, \epsilon) = H_0(\mathbf{J}_0) + \epsilon H_1(\mathbf{w}_0, \mathbf{J}_0) + \epsilon^2 H_2(\mathbf{w}_0, \mathbf{J}_0) + \dots \quad (12.62)</math>
+</div>
+<div data-bbox="281 213 959 285" data-label="Text">
+<p>We seek a canonical transformation from <math>(\mathbf{w}_0, \mathbf{J}_0)</math> to a new set <math>(\mathbf{w}, \mathbf{J})</math>, such that the <math>\mathbf{J}</math> are all constants and the <math>\mathbf{w}</math> therefore linear functions of time. In this set, <math>H</math> is a function only of <math>\mathbf{J}</math> (and <math>\epsilon</math>) and, in its functional form with respect to <math>\mathbf{J}</math>, will be written as</p>
+</div>
+<div data-bbox="429 304 959 325" data-label="Equation-Block">
+<math display="block">\alpha(\mathbf{J}, \epsilon) = \alpha_0(\mathbf{J}) + \epsilon \alpha_1(\mathbf{J}) + \epsilon^2 \alpha_2(\mathbf{J}) + \dots \quad (12.63)</math>
+</div>
+<div data-bbox="281 342 959 396" data-label="Text">
+<p>To obtain the perturbed frequencies through a given order in <math>\epsilon</math>, it suffices to find the appropriate functions <math>\alpha_0, \alpha_1, \dots</math>, for then the vector representing the frequencies is</p>
+</div>
+<div data-bbox="471 411 959 448" data-label="Equation-Block">
+<math display="block">\boldsymbol{\nu} = \boldsymbol{\nu}_0 + \epsilon \frac{\partial \alpha_1}{\partial \mathbf{J}} + \epsilon_2 \frac{\partial \alpha_2}{\partial \mathbf{J}} + \dots \quad (12.64)</math>
+</div>
+<div data-bbox="281 464 959 501" data-label="Text">
+<p>The generator of the canonical transformation from <math>(\mathbf{w}_0, \mathbf{J}_0)</math> to <math>(\mathbf{w}, \mathbf{J})</math> is <math>Y(\mathbf{w}_0, \mathbf{J}, \epsilon)</math>, with a corresponding expansion in <math>\epsilon</math>:</p>
+</div>
+<div data-bbox="347 517 959 538" data-label="Equation-Block">
+<math display="block">Y(\mathbf{w}_0, \mathbf{J}, \epsilon) = \mathbf{w}_0 \cdot \mathbf{J} + \epsilon Y_1(\mathbf{w}_0, \mathbf{J}) + \epsilon^2 Y_2(\mathbf{w}_0, \mathbf{J}) + \dots \quad (12.65)</math>
+</div>
+<div data-bbox="281 556 939 575" data-label="Text">
+<p>We seek to find <math>Y</math> as the solution of the appropriate Hamilton-Jacobi equation:</p>
+</div>
+<div data-bbox="490 591 959 629" data-label="Equation-Block">
+<math display="block">H\left(\mathbf{w}_0, \frac{\partial Y}{\partial \mathbf{w}_0}, \epsilon\right) = \alpha(\mathbf{J}, \epsilon). \quad (12.66)</math>
+</div>
+<div data-bbox="278 645 959 720" data-label="Text">
+<p>As before, the terms in <math>a</math> to a given order in <math>\epsilon</math> are found by expanding both sides in powers of <math>\epsilon</math> and collecting coefficients of the same order on both sides. We shall illustrate the process for a second-order calculation, where the Hamilton-Jacobi equation reduces to</p>
+</div>
+<div data-bbox="277 735 959 792" data-label="Equation-Block">
+<math display="block">H_0\left(\frac{\partial Y}{\partial \mathbf{w}_0}\right) + \epsilon H_1\left(\mathbf{w}_0, \frac{\partial Y}{\partial \mathbf{w}_0}\right) + \epsilon^2 H_2\left(\mathbf{w}_0, \frac{\partial Y}{\partial \mathbf{w}_0}\right) = \alpha_0(\mathbf{J}) + \epsilon \alpha_1(\mathbf{J}) + \epsilon^2 \alpha_2(\mathbf{J}). \quad (12.67)</math>
+</div>
+<div data-bbox="278 792 899 811" data-label="Text">
+<p>Each of the terms on the left are functions of <math>\epsilon</math> through the derivative of <math>Y</math>:</p>
+</div>
+<div data-bbox="458 826 959 865" data-label="Equation-Block">
+<math display="block">\mathbf{J}_0 = \frac{\partial Y}{\partial \mathbf{w}_0} = \mathbf{J} + \epsilon \frac{\partial Y_1}{\partial \mathbf{w}_0} + \epsilon^2 \frac{\partial Y_2}{\partial \mathbf{w}_0}. \quad (12.68)</math>
+</div>
+<div data-bbox="278 879 959 936" data-label="Text">
+<p>We again expand the terms <math>H_i</math> in a Taylor series around <math>\mathbf{J}_0 = \mathbf{J}</math>, retaining terms of order <math>\epsilon^2</math> in <math>H_0</math> and of order <math>\epsilon</math> in <math>H_i</math>, with <math>\mathbf{J}_0</math> replaced directly by <math>\mathbf{J}</math> in <math>H_2</math>. The expansions for <math>H_0</math> and <math>H_1</math>, in matrix notation, are then</p>
+</div>

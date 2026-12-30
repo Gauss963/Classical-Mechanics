@@ -1,0 +1,32 @@
+<div data-bbox="291 61 520 79" data-label="Page-Header">11.8 The Logistic Equation</div>
+<div data-bbox="911 61 953 79" data-label="Page-Header">509</div>
+<div data-bbox="283 98 953 321" data-label="Text">
+<p>where <math>G(t, \tau)</math> is the parameter of the oscillator, and the term <math>k(t) = k(t + \tau)</math> is a perturbation periodic in the time <math>\tau</math>. Many functions <math>k(t)</math> produce what is called <i>parametric resonance</i>, and we give an example of one. Recall that for a simple rigid rod pendulum of length <math>L</math>, corresponding to <math>k = 0</math> in Eq. (11.30), the resonant frequency <math>\omega_0 = (g/L)^{1/2}</math> and the oscillations can be perturbed by changing the length of the bob. Parametric resonance can be induced in a simple pendulum by shortening the length <math>L</math> by a small amount <math>\Delta L</math> when the mass is at its lowest point with the maximum kinetic energy, and increasing the length by the same amount <math>\Delta L</math> at the top of the motion where the mass is instantaneously at rest, with the kinetic energy zero and the potential energy a maximum. More energy is added at the bottom than is subtracted at the top, so there is a continual increase in energy every cycle.</p>
+</div>
+<div data-bbox="283 321 953 375" data-label="Text">
+<p>In general, the evolution in time of the solution of Eq. (11.30) can be highly sensitive to small changes in the initial conditions and the nature of <math>k(t)</math>. This is a condition for chaos.</p>
+</div>
+<div data-bbox="208 397 534 417" data-label="Section-Header">
+<h2>11.8 ■ THE LOGISTIC EQUATION</h2>
+</div>
+<div data-bbox="281 436 953 696" data-label="Text">
+<p>Since the driven-damped harmonic oscillator and the parametric resonance oscillator solutions can only be calculated with the aid of sophisticated numerical techniques, we shall consider the detailed analysis of a much simpler mathematical equation called the <i>logistic equation</i> or <i>quadratic iterator</i>, which lends itself to elementary calculations and exemplifies most of the characteristics of chaos. Its solutions exhibit regularities as well as chaotic behavior. The properties of this equation, using successive iterations, are easy to carry out on a small calculator, and the description of chaos that the calculations provide has much in common with many realistic physical situations. This ubiquitous equation describes behavior in various disciplines such as physics, engineering and economics. For example, in biology it describes population dynamics, or the rise and decline of populations interacting with each other through predator–prey relationships. Other simple functions with a quadratic term also give qualitative and quantitative results similar to those of the quadratic iterator.</p>
+</div>
+<div data-bbox="306 696 716 715" data-label="Text">
+<p>The logistic equation is defined by the expression</p>
+</div>
+<div data-bbox="523 727 950 745" data-label="Equation-Block">
+<math display="block">x_{n+1} = ax_n(1 - x_n), \quad (11.31)</math>
+</div>
+<div data-bbox="281 755 933 773" data-label="Text">
+<p>where <math>a</math> is the control parameter, with the variable <math>x</math> is restricted to the domain</p>
+</div>
+<div data-bbox="563 785 950 804" data-label="Equation-Block">
+<math display="block">0 \leq x \leq 1. \quad (11.32)</math>
+</div>
+<div data-bbox="280 813 950 888" data-label="Text">
+<p>Successive iterations of this equation are expected to bring <math>x_{n+1}</math> closer and closer to a limiting value, <math>x_\infty</math>, so that further iterations produce no additional change in <math>x_n</math>. This limiting value <math>x_\infty</math> is called a fixed point, and it is obtained by setting <math>x_{n+1} = x_n</math> in the logistic equation (11.31), which gives</p>
+</div>
+<div data-bbox="552 896 950 934" data-label="Equation-Block">
+<math display="block">x_\infty = \frac{a - 1}{a}. \quad (11.33)</math>
+</div>

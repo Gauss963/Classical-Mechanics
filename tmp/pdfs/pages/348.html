@@ -1,0 +1,44 @@
+<div data-bbox="287 63 850 81" data-label="Page-Header">8.1 Legendre Transformations and the Hamilton Equations of Motion</div>
+<div data-bbox="915 63 960 79" data-label="Page-Header">339</div>
+<div data-bbox="287 100 962 138" data-label="Text">
+<p>ities of degree 0, 1, and 2, respectively. In that case, <math>H</math> by the prescription of Eq. (8.15) is given by (cf. Eqs. (2.53) and (2.55))</p>
+</div>
+<div data-bbox="317 154 960 173" data-label="Equation-Block">
+<math display="block">H = \dot{q}_i p_i - L = \dot{q}_i p_i - [L_0(q_i, t) + L_1(q_i, t)\dot{q}_k + L_2(q_i, t)\dot{q}_k\dot{q}_m] \quad (8.20)</math>
+</div>
+<div data-bbox="287 189 962 338" data-label="Text">
+<p>(no sum on <math>i</math> in the square brackets) where <math>L_0</math> is the part of the Lagrangian that is independent of the generalized velocities, <math>L_1</math> represents the coefficients of the part of the Lagrangian that is homogeneous in <math>\dot{q}_i</math> in the first degree, and <math>L_2</math> is the part that is homogeneous in <math>\dot{q}_i</math> in the second degree. Further, if the equations defining the generalized coordinates don't depend on time explicitly, then <math>L_2\dot{q}_k\dot{q}_m = T</math> (the kinetic energy), and if the forces are derivable from a conservative potential <math>V</math> (that is, work is independent of the path), then <math>L_0 = -V</math>. When both these conditions are satisfied, the Hamiltonian is <i>automatically</i> the total energy:</p>
+</div>
+<div data-bbox="541 354 960 372" data-label="Equation-Block">
+<math display="block">H = T + V = E. \quad (8.21)</math>
+</div>
+<div data-bbox="287 390 960 426" data-label="Text">
+<p>If either Eq. (8.20) or (8.21) holds, then much of the algebra in steps 3 and 4 above is eliminated.</p>
+</div>
+<div data-bbox="287 427 962 482" data-label="Text">
+<p>We can at times go further. In large classes of problems, it happens that <math>L_2</math> is a quadratic function of the generalized velocities and <math>L_1</math> is a linear function of the same variables with the following specific functional dependencies:</p>
+</div>
+<div data-bbox="415 497 960 519" data-label="Equation-Block">
+<math display="block">L(q_i, \dot{q}_i, t) = L_0(q, t) + \dot{q}_i a_i(q, t) + \dot{q}_i^2 T_i(q, t), \quad (8.22)</math>
+</div>
+<div data-bbox="287 535 754 553" data-label="Text">
+<p>where the <math>a_i</math>'s and the <math>T_i</math>'s are functions of the <math>q</math>'s and <math>t</math>.</p>
+</div>
+<div data-bbox="287 554 962 608" data-label="Text">
+<p>The algebraic manipulations required in steps 2–5 can then be carried out, at least formally, once and for all. To show this, let us form the <math>\dot{q}_i</math>'s into a single column matrix <math>\dot{\mathbf{q}}</math>. Under the given assumptions the Lagrangian can be written as</p>
+</div>
+<div data-bbox="466 624 960 647" data-label="Equation-Block">
+<math display="block">L(q, \dot{q}, t) = L_0(q, t) + \tilde{\mathbf{q}}\mathbf{a} + \frac{1}{2}\tilde{\mathbf{q}}\mathbf{T}\dot{\mathbf{q}}, \quad (8.23)</math>
+</div>
+<div data-bbox="287 663 962 759" data-label="Text">
+<p>where the single row matrix <math>\tilde{\mathbf{q}}</math> has been written explicitly as the transpose of a single column matrix, <math>\dot{\mathbf{q}}</math>. Here <math>\mathbf{a}</math> is a column matrix, and <math>\mathbf{T}</math> is a square <math>n \times n</math> matrix (much like the corresponding matrix introduced in Section 6.2). The elements of both are in general functions of <math>q</math> and <math>t</math>. To illustrate this formalism, let us consider the special case where <math>q_i = \{x, y, z\}</math> and <math>\mathbf{T}</math> is diagonal. We would then write</p>
+</div>
+<div data-bbox="348 772 960 832" data-label="Equation-Block">
+<math display="block">\frac{1}{2}\tilde{\mathbf{q}}\mathbf{T}\dot{\mathbf{q}} = \frac{1}{2}(\dot{x}\dot{y}\dot{z}) \begin{bmatrix} m &amp; 0 &amp; 0 \\ 0 &amp; m &amp; 0 \\ 0 &amp; 0 &amp; m \end{bmatrix} \begin{bmatrix} \dot{x} \\ \dot{y} \\ \dot{z} \end{bmatrix} = \frac{m}{2}(\dot{x}^2 + \dot{y}^2 + \dot{z}^2) \quad (8.24a)</math>
+</div>
+<div data-bbox="287 846 323 862" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="423 875 960 933" data-label="Equation-Block">
+<math display="block">\tilde{\mathbf{q}}\mathbf{a} = (\dot{x}\dot{y}\dot{z}) \begin{bmatrix} a_x \\ a_y \\ a_z \end{bmatrix} = a_x\dot{x} + a_y\dot{y} + a_z\dot{z} = \mathbf{a} \cdot \dot{\mathbf{r}}. \quad (8.24b)</math>
+</div>

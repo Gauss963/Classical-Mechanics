@@ -1,0 +1,59 @@
+<div data-bbox="290 61 723 79" data-label="Page-Header">9.5 Poisson Brackets and Other Canonical Invariants</div>
+<div data-bbox="914 63 954 80" data-label="Page-Header">391</div>
+<div data-bbox="290 98 957 136" data-label="Text">
+<p>shall use subscripts on <math>u</math>, <math>v</math>, <math>w</math> (or functions of them) to denote partial derivatives by the corresponding canonical variable. Thus,</p>
+</div>
+<div data-bbox="454 148 789 189" data-label="Equation-Block">
+<math display="block">u_i \equiv \frac{\partial u}{\partial \eta_i}, \quad \text{and} \quad v_{ij} \equiv \frac{\partial v}{\partial \eta_i \partial \eta_j}.</math>
+</div>
+<div data-bbox="290 200 835 221" data-label="Text">
+<p>In this notation the Poisson bracket of <math>u</math> and <math>v</math> can be expressed as</p>
+</div>
+<div data-bbox="548 235 693 254" data-label="Equation-Block">
+<math display="block">[u, v] = u_i J_{ij} v_j.</math>
+</div>
+<div data-bbox="289 268 954 306" data-label="Text">
+<p>Here <math>J_{ij}</math>, as usual, is simply the <math>ij</math>th element of <math>\mathbf{J}</math>. In the proof, the only property of <math>\mathbf{J}</math> that we shall need is its antisymmetry.</p>
+</div>
+<div data-bbox="313 306 863 325" data-label="Text">
+<p>Now let us consider the first double Poisson bracket in Eq. (9.75e):</p>
+</div>
+<div data-bbox="429 339 811 360" data-label="Equation-Block">
+<math display="block">[u, [v, w]] = u_i J_{ij} [v, w]_j = u_i J_{ij} (v_k J_{kl} w_l)_j.</math>
+</div>
+<div data-bbox="288 372 954 409" data-label="Text">
+<p>Because the elements <math>J_{kl}</math> are constants, the derivative with resect to <math>\eta</math> doesn't act on them, and we have</p>
+</div>
+<div data-bbox="446 426 953 446" data-label="Equation-Block">
+<math display="block">[u, [v, w]] = u_i J_{ij} (v_k J_{kl} w_l)_j + v_{kj} J_{kl} w_l. \quad (9.76)</math>
+</div>
+<div data-bbox="287 459 954 532" data-label="Text">
+<p>The other double Poisson brackets can be obtained from Eq. (9.76) by cyclic permutation of <math>u</math>, <math>v</math>, <math>w</math>. There are thus six terms in all, each being a fourfold sum over dummy indices <math>i</math>, <math>j</math>, <math>k</math>, and <math>l</math>. Consider the term in Eq. (9.76) involving a second derivative of <math>w</math>:</p>
+</div>
+<div data-bbox="558 550 680 569" data-label="Equation-Block">
+<math display="block">J_{ij} J_{kl} u_i v_k w_{lj}.</math>
+</div>
+<div data-bbox="287 582 953 620" data-label="Text">
+<p>The only other second derivative of <math>w</math> will appear in evaluating the second double Poisson bracket in (Eq. 9.75e):</p>
+</div>
+<div data-bbox="490 635 746 655" data-label="Equation-Block">
+<math display="block">[v, [w, u]] = v_k J_{kl} (w_j J_{jl} u_i)_l.</math>
+</div>
+<div data-bbox="287 668 661 687" data-label="Text">
+<p>Here the term in the second derivative in <math>w</math> is</p>
+</div>
+<div data-bbox="555 703 681 723" data-label="Equation-Block">
+<math display="block">J_{jl} J_{kl} u_i v_k w_{jl}.</math>
+</div>
+<div data-bbox="287 735 953 773" data-label="Text">
+<p>Since the order of differentiation is immaterial, <math>w_{lj} = w_{jl}</math>, and the sum of the two terms is given by</p>
+</div>
+<div data-bbox="504 788 730 809" data-label="Equation-Block">
+<math display="block">(J_{ij} + J_{ji}) J_{kl} u_i v_k w_{lj} = 0,</math>
+</div>
+<div data-bbox="285 821 953 895" data-label="Text">
+<p>by virtue of the antisymmetry of <math>J</math>. The remaining four terms are cyclic permutations and can similarly be divided in two pairs, one involving second derivatives of <math>u</math> and the other of <math>v</math>. By the same reasoning, each of these pairs sums to zero, and Jacobi's identity is thus verified.</p>
+</div>
+<div data-bbox="285 895 953 934" data-label="Text">
+<p>If the Poisson bracket of <math>u</math>, <math>v</math> is looked on as defining a "product" operation of the two functions, then Jacobi's identity is the replacement for the associa-</p>
+</div>

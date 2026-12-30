@@ -1,0 +1,36 @@
+<div data-bbox="28 62 69 78" data-label="Page-Header">
+<p>514</p>
+</div>
+<div data-bbox="284 62 520 80" data-label="Page-Header">
+<p>Chapter 11 Classical Chaos</p>
+</div>
+<div data-bbox="284 100 954 173" data-label="Text">
+<p>self-similar to each other, but on successively smaller scales. This is illustrated graphically in the sequence of enlargements, Figs. 11.14(a–d). The ratio of the horizontal spacing between successive bifurcations converges to a limit called the Feigenbaum number <math>\delta</math></p>
+</div>
+<div data-bbox="452 188 953 224" data-label="Equation-Block">
+<math display="block">\delta = \lim_{n \rightarrow \infty} \frac{a_n - a_{n-1}}{a_{n+1} - a_n} = 4.6692016 \dots, \quad (11.39)</math>
+</div>
+<div data-bbox="284 237 870 255" data-label="Text">
+<p>and the ratio of successive vertical spacings also converges to a limit <math>\alpha</math>:</p>
+</div>
+<div data-bbox="446 270 953 306" data-label="Equation-Block">
+<math display="block">\alpha = \lim_{n \rightarrow \infty} \frac{x_n - x_{n-1}}{x_{n+1} - x_n} = 2.50290787 \dots \quad (11.40)</math>
+</div>
+<div data-bbox="284 318 953 467" data-label="Text">
+<p>The Feigenbaum number <math>\delta</math> is a universal constant found with many chaotic systems, but the numbers <math>\alpha</math> and <math>a_\infty</math> depend upon the specific model, which in the present case is the logistic equation. Another interesting property of a Feigenbaum diagram is the presence of regions of normality embedded in the chaos. This is evident in Fig. 11.13(a), and is more prominent in the expanded diagrams of Fig. 11.15, which display bifurcations for three levels of enlargements. Each enlargement displays more bifurcations and new regions of normality within the chaos. The fractal property of self-similarity is evident.</p>
+</div>
+<div data-bbox="284 468 953 542" data-label="Text">
+<p>In Section 11.4, we discussed how the rate of approach to a normal-state fixed point or to randomization in the chaotic region is determined by the value of the associated Liapunov exponent <math>\lambda</math>. This exponent <math>\lambda</math> from Eq. (11.13) is dimensionless, and we write for the normal and chaotic regions, respectively, as</p>
+</div>
+<div data-bbox="420 555 953 576" data-label="Equation-Block">
+<math display="block">|x_n - x_\infty| = e^{n\lambda} = e^{-n|\lambda|} \quad (\text{normal region}) \quad (11.41a)</math>
+</div>
+<div data-bbox="426 582 953 604" data-label="Equation-Block">
+<math display="block">|x_n - x'_n| = e^{n\lambda} = e^{n|\lambda|} \quad (\text{chaotic region}). \quad (11.41b)</math>
+</div>
+<div data-bbox="282 617 953 896" data-label="Text">
+<p>Note that the exponent <math>n\lambda</math> is written as <math>-n|\lambda|</math> for the normal region because <math>\lambda</math> is negative there. In the normal region <math>x_n \Rightarrow x_\infty</math> for large <math>n</math>, so the difference <math>|x_n - x_\infty|</math> goes to zero. In the chaotic region, the difference <math>|x_n - x'_n|</math> grows exponentially until it becomes comparable to the overall range of values, namely <math>0 &lt; x &lt; 1</math>, which means exponential growth in separation until perhaps <math>|x_n - x'_n| &gt; 0.2</math>. Further iterations keep this separation <math>x_n - x'_n</math> in the approximate range <math>0.2 &lt; x &lt; 1</math>. These behaviors are clear from the data in the right-hand columns of Table 11.1. Figure 11.13 shows how the Liapunov exponent depends upon the control parameter. We see from the figure that <math>\lambda</math> is negative in the normal range <math>a &lt; a_\infty</math>, and rises to zero at bifurcation points, as can be seen by comparing Figs. 11.13(a) and (b). It is positive in the chaotic region where <math>a &gt; a_\infty</math>, except where regions of normal behavior that appear white in Fig. 11.13(a) are embedded in the chaos. Near control parameter <math>a = 3.83</math>, we see three successive minima of <math>\lambda</math> in the region of negative values that correspond to the period doublings visible in Fig. 11.13(a), and that appear considerably enlarged in Fig. 11.15.</p>
+</div>
+<div data-bbox="284 896 953 934" data-label="Text">
+<p>We must remember when studying systems such as the logistic equation that values of <math>x_n</math> obtained from the iterative process of Eq. (11.31) do not correspond</p>
+</div>

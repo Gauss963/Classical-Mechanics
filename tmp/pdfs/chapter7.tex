@@ -1,0 +1,428 @@
+% Source PDF 285
+\chap{The Classical Mechanics of the Special Theory of Relativity}{The Classical Mechanics of the Special Theory of Relativity}
+\origpage{276}%
+At the end of the nineteenth century, the physics community had two incompatible descriptions of phenomena, Newtonian mechanics and Maxwellian electromagnetic theory. Newtonian mechanics assumed that all inertial frames were equivalent, while Maxwell's wave equations gave a universal speed of light that was the same in all inertial frames. Albert Einstein developed the special theory of relativity to replace Newtonian mechanics with a theory that was consistent with electromagnetic theory. After a brief historical survey, we shall review the assumptions of the special theory and the consequences of these assumptions. We shall then examine the formalism of the geometric picture of spacetime that results. Lastly, we develop a Lagrangian formalism and study attempts to express the results in a proper relativistic form.
+
+In Newtonian mechanics, a set of well-verified laws applies in an inertial frame of reference defined by the first law. Any frame moving at constant velocity with respect to an inertial frame is also an inertial frame. Consider two frames denoted by $S$ and $S'$ with $(t, x, y, z)$ and $(t', x', y', z')$ the coordinates in $S$ and $S'$, respectively. Without loss of generality, we assume the coordinate axes are aligned, $x$ along $x'$, and so on. Let $S'$ be moving relative to $S$ in the $+x$-direction at a speed $v$, as shown in Figure~\fr{7.1}.
+
+Newtonian mechanics assumes the spacetime coordinates in $S$ are related to those in $S'$ by the simple expressions
+\begin{equation}
+\begin{aligned} t' &= t \\ x' &= x - vt \\ y' &= y \\ z' &= z. \end{aligned} \eqn{7.1}
+\end{equation}
+Transformations of this type are called \emph{Galilean transformations}. Under this assumption, it follows that Newton's second law,
+\begin{equation*}
+\vect{F} = \frac{\dd}{\dd t} \vect{p},
+\end{equation*}
+relating the applied force, $\vect{F}$, and the momentum, $\vect{p}$, remains invariant, and
+\begin{equation}
+\vect{F} = \vect{F}', \quad t = t', \quad \text{and} \quad \vect{p} = \vect{p}'. \eqn{7.2}
+\end{equation}
+% Source PDF 286
+\origpage{277}%
+\bookfig{7.1}{Galilean transformation from $S$ to $S'$ by a velocity $\vect{v}$ in the $+x$-direction.}
+
+The time in both the $S$ and $S'$ frames is assumed to be ($t = t'$). The Newtonian world view is that the universe consists of three spatial directions and one time direction. All observers agree on the time direction up to a possible choice of units. Under these assumptions, there are no universal velocities. If $\vect{u}$ and $\vect{u}'$ are the velocities of a particle as measured in two frames moving with relative velocity $\vect{v}$ as defined by Figure~\fr{7.1}, then
+\begin{equation}
+\vect{u}' = \vect{u} - \vect{v}. \eqn{7.3}
+\end{equation}
+Maxwell's electromagnetic equations, on the other hand, have a universal constant (denoted by $c$), which is interpreted as the speed of light. Since this is inconsistent with Newtonian mechanics, either Newtonian or Maxwellian mechanics would have to be modified. After carefully thinking about how the universe would appear to an observer traveling at the speed of light, Albert Einstein decided that Maxwell's equations are correct to all inertial observers and the assumed transformations for Newtonian mechanics are incorrect. The correct transformations make the speed of light the same to all inertial observers.
+
+\sect{Basic Postulates of the Special Theory}{BASIC POSTULATES OF THE SPECIAL THEORY}
+
+Einstein used two postulates to develop what became known as the special theory:
+\begin{enumerate}
+\item The laws of physics are the same to all inertial observers.
+
+\item The speed of light is the same to all inertial observers.
+\end{enumerate}
+
+A formulation of physics that explicitly incorporates these two postulates is said to be \emph{covariant}. Since the speed of light, $c$, is the same in all coordinate systems, it is reasonable to consider the numerical value of $c$ as a conversion factor between the units used in measuring space and the units used in measuring time. So, $c \dd t$ is the time interval measured in the same units used to measure space units. In the SI system of units, $c \dd t$ has dimensions of meters. Many books
+% Source PDF 287
+\origpage{278}%
+and articles on relativity set $c = 1$ and measure time and space in meters. In the material that follows, we shall show the explicit dependence upon $c$.
+
+To satisfy the two postulates, the space and time of the special theory consist of a single entity that we refer to as \emph{spacetime}. This spacetime is the geometric framework within which we perform physics. We cannot assume that all observers make the same division into time and space in the same way. The separation is unique to each inertial frame. The square of the distance in that spacetime, $\Delta s^2$, between two points $A$ and $B$ is given by
+\begin{equation}
+(\Delta s)^2 = c^2(\text{time interval})^2 - (\text{space interval})^2, \eqn{7.4}
+\end{equation}
+where the interval is between the two points $A$ and $B$. If the separation of the interval is assumed to be infinitesimal, the $\Delta$ is replaced by the differential symbol $d$. Since a point in spacetime consists of a specification of three spatial coordinate values and one time value, the usual convention is to refer to a point in spacetime as an \textbf{event}. The term \emph{event} is used because such a point has a definite location and a definite time in any frame.
+
+The choice of opposite signs for the time and space intervals is intrinsic to the theory; however, the choice of a positive sign for $(c \dd t)^2$ is arbitrary. Some authors define a $(\dd s)^2$, which is the negative of the choice given in Eq.~\er{7.4}. All sign choices makes $(\dd s)^2 = 0$ according to the definition in Eq.~\er{7.4} for light, since the space interval is $\pm(c \times \text{time interval})$. The choice made here for the relative signs used for space and time is such that real bodies moving at a velocity less than light have $(\dd s)^2 > 0$. This makes $\dd s$ real for bodies moving slower than light speed. If $(\dd s)^2 > 0$, the interval is called \emph{timelike}. If $(\dd s)^2 < 0$, the interval is called \emph{spacelike}. Intervals for which $(\dd s)^2 = 0$ are called \emph{lightlike} or \emph{null}.
+
+Since, to all inertial observers, objects that travel on timelike paths move less than the speed of light, they are called \emph{tardyons}. Hypothetical bodies that always move faster than light are called \emph{tachyons}, but such bodies will not concern us here. Objects moving at the speed of light are called \emph{null} or \emph{lightlike}.
+
+In the limit of small displacements (differential displacements), Eq.~\er{7.4} becomes, in a Cartesian coordinate system,
+\begin{equation}
+(\dd s)^2 = (c \dd t)^2 - (\dd x^2 + \dd y^2 + \dd z^2). \eqn{7.4'}
+\end{equation}
+The four-dimensional space with an interval defined by Eqs. \er{7.4} or \er{7.4'}, is often called \emph{Minkowski} space to distinguish it from a four-dimensional Euclidean space for which there would be no minus sign in Eqs. \er{7.4} or \er{7.4'}. The idea of using \emph{ict} for the time coordinate to make the space Euclidean is no longer useful since it obscures the non-Euclidean nature of spacetime and makes the generalization to noninertial frames more difficult.
+
+Since the interval between two events of spacetime is a geometric quantity, all inertial observers measure coordinates that preserve the value of the interval squared, $(\dd s)^2$. If $S$ and $S'$ are two different inertial frames, then
+\begin{equation}
+\dd s'^2 = \dd s^2. \eqn{7.5}
+\end{equation}
+% Source PDF 288
+\origpage{279}%
+Thus, $(\dd s)^2$ is called the square of the \textbf{invariant spacetime interval}. For this to be possible, the transformations between the coordinates in $S'$ and those in $S$, must involve the relative velocity between the frames in both the space and the time parts; that is, the time coordinate can no longer stand independent of the transformation. This means the relative splitting of spacetime into space and time will be different for different inertial observers. Since the time measured in a laboratory frame is different from that measured by an observer at rest with respect to the body under study, we must distinguish these times. We distinguish them by calling the time measured by clocks at rest with respect to a body the \emph{proper time}, while the other inertial observer uses a time that is often called \emph{laboratory time}.
+
+As a special case of Eq.~\er{7.4}, consider the relation between the proper time, $\tau$, measured by an observer at rest with respect to an object in frame $S'$ with coordinates $(\tau, x', y', z')$, which is moving at a velocity, $\vect{v}$, with respect to a laboratory frame $S$ with coordinates $(t, x, y, z)$. In the rest frame of the object, there is no motion, so Eqs. \er{7.4'} and \er{7.5} give
+\begin{equation*}
+c^2(\dd \tau)^2 = c^2(\dd t)^2 - v^2(\dd t)^2 = c^2(\dd t)^2 \left( \frac{1 - v^2}{c^2} \right)
+\end{equation*}
+or
+\begin{equation}
+\dd t = \frac{\dd \tau}{\sqrt{1 - \frac{v^2}{c^2}}} \eqn{7.6}
+\end{equation}
+Since Eq.~\er{7.6} makes $\dd \tau < \dd t$, this effect on $\dd t$ is called ``time dilation'': moving clocks appear to run slower.
+
+The invariance of the interval expressed in Eq.~\er{7.5}, naturally divides spacetime into four regions, sketched in Fig.~\fr{7.2} relative to any event $A$ at time $t_A$ ($A$ is located at $x = y = t = 0$ in Figure~\fr{7.2}). If an event $B$ at time $t_B$ is such that $(ds_{AB})^2 > 0$, then all inertial observers will agree on the time order of the events $A$ and $B$. It is even possible to choose an inertial frame where $B$ has the same space coordinates as $A$. If $t_B$ is less than $t_A$ in one inertial frame, then $t_B$ is less than $t_A$ in all inertial frames. We call this region the \emph{past}. Likewise, there is a region called the \emph{future} where for event $C$ (shown in Figure~\fr{7.2}), $t_C$ is greater than $t_A$ for all inertial observers. Both the past and the future could be causally related to the event $A$. For any event inside the light cone, there exists a frame in which that event and the origin have the same $x, y, z$ coordinates.
+
+If $(ds_{AD})^2 < 0$, then there exist a set of inertial frames in which the relative order of $t_A$ and $t_D$ can be reversed or even made equal. This region has sometimes been referred to as the \emph{elsewhere}, or as the \emph{elsewhen}. In the region in which event $D$ is located, there exists an inertial frame $S'$ with its origin at event the $A$ in which $D$ is at the same time as $A$ (but somewhere else). There also exist frames in which the time of $D$ occurs before $A$ and frames in which the time of $D$ is after event $A$. Separating the past-future and the elsewhere is the null or \textbf{light cone}, where $\dd s^2 = 0$. The null cone is the set of spacetime points from which emitted
+% Source PDF 289
+\origpage{280}%
+\bookfig{7.2}{The three dimensions $(ct, x, \text{and } y)$ of the light cone. The third spatial dimension has been suppressed. The event $\mathcal{A}$ referenced in the text is located at $x = y = ct = 0$. The light cone is the set of $(ct, x, y)$ traced out by light emitted from $ct = x = y = 0$ or by light that reaches $x = y = 0$ at time $ct = 0$. The past and future lie inside the light cone. This figure is of necessity misleading because all points on the light cone have zero separation in spacetime.}
+
+light could reach event $\mathcal{A}$, and those points from which light emitted from event $\mathcal{A}$ could reach. Any interval between the origin and a point inside the light cone is timelike, and any interval between the origin to a point outside the light cone is spacelike. Understanding the implication of the division of spacetime by the light cone is usually all that is needed to resolve the apparent paradoxes of the special theory.
+
+\sect{Lorentz Transformations}{LORENTZ TRANSFORMATIONS}
+
+The simplest set of transformations that preserve the invariance of the interval, $\dd s^2$, are called the \emph{Lorentz transformations}. These transformations are simplest in the sense that they are linear in the coordinates and as the relative velocity goes to zero, the transformations become identity transformations. If we consider parallel Cartesian coordinate systems, $S$ and $S'$, whose origins coincide at $t = t' = 0$, and whose relative velocity is $v$ along the $x$ axis as measured by $S$, and define
+\begin{equation}
+\beta = \frac{v}{c}, \quad \text{and} \quad \gamma = \frac{1}{\sqrt{1 - \beta^2}}, \eqn{7.7}
+\end{equation}
+then the following four equations relate the two sets of coordinates
+\begin{equation}
+ct' = \frac{ct - \beta x}{\sqrt{1 - \beta^2}} = \gamma(ct - \beta x) \eqn{7.8a}
+\end{equation}
+\begin{equation}
+x' = \frac{x - \beta ct}{\sqrt{1 - \beta^2}} = \gamma(x - \beta ct) \eqn{7.8b}
+\end{equation}
+% Source PDF 290
+\origpage{281}%
+\begin{equation}
+y' = y \eqn{7.8c}
+\end{equation}
+\begin{equation}
+z' = z. \eqn{7.8d}
+\end{equation}
+Here we are only interested in transformations for which $t' \rightarrow t$ and $x' \rightarrow x$ as $\beta \rightarrow 0$. As matrices, these transformations appear as
+\begin{equation}
+\begin{bmatrix} ct' \\ x' \\ y' \\ z' \end{bmatrix} = \begin{bmatrix} \gamma & -\gamma\beta & 0 & 0 \\ -\gamma\beta & \gamma & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{bmatrix} \begin{bmatrix} ct \\ x \\ y \\ z \end{bmatrix}. \eqn{7.8'}
+\end{equation}
+In the limit of $\beta \ll 1$, Eqs. \er{7.8} reduce to the Galilean transformations as expected.
+
+The generalization to arbitrary orientation of the velocity relative to the axes is straightforward. Since we are considering spacetime a four-dimensional entity, we would expect to deal with four-dimensional vectors. Using the notation $(ct, x, y, z) = (ct, r)$ allows the writing of the generalization of Eqs. \er{7.8'} to the case where $\vect{v}$ is not parallel to an axis, as
+\begin{equation}
+\begin{aligned} ct' &= \gamma(ct - \beta \cdot \vect{r}) \\ \vect{r}' &= \vect{r} + \frac{(\beta \cdot \vect{r})\beta(\gamma - 1)}{\beta^2} - \beta\gamma ct, \end{aligned} \eqn{7.9}
+\end{equation}
+provided the two sets of axes are aligned. Another way to express this arbitrary velocity is to consider the Lorentz transformation between two inertial coordinate systems with aligned axes, as a matrix transformation relating the two 4-quantities, $\vect{x} = (ct, r)$ and $\vect{x}' = (ct', r')$, where
+\begin{equation}
+\vect{x}' = \vect{L}\vect{x} \eqn{7.10}
+\end{equation}
+We treat $\vect{x}'$ and $\vect{x}$ as column matrices and $\vect{l}$ as the symmetric matrix
+\begin{equation}
+\vect{l} = \begin{bmatrix} \gamma & -\gamma\beta_x & -\gamma\beta_y & -\gamma\beta_z \\ -\gamma\beta_x & 1 + (\gamma - 1)\frac{\beta_x^2}{\beta^2} & (\gamma - 1)\frac{\beta_x\beta_y}{\beta^2} & (\gamma - 1)\frac{\beta_x\beta_z}{\beta^2} \\ -\gamma\beta_y & (\gamma - 1)\frac{\beta_x\beta_y}{\beta^2} & 1 + (\gamma - 1)\frac{\beta_y^2}{\beta^2} & (\gamma - 1)\frac{\beta_y\beta_z}{\beta^2} \\ -\gamma\beta_z & (\gamma - 1)\frac{\beta_x\beta_z}{\beta^2} & (\gamma - 1)\frac{\beta_z\beta_y}{\beta^2} & 1 + (\gamma - 1)\frac{\beta_z^2}{\beta^2} \end{bmatrix}. \eqn{7.11}
+\end{equation}
+This reduces to the results given in Eqs. \er{7.8'} when $\beta_x = \beta$, $\beta_y = \beta_z = 0$.
+
+These transformations map the origin of $S$ and the origin of $S'$ to $(0, 0, 0, 0)$. Hence the coordinates of both origins correspond to the same location in spacetime. If this is not desired, there is a more general transformation of the form
+\begin{equation}
+\vect{x}' = \vect{L}\vect{x} + \vect{a} \eqn{7.12}
+\end{equation}
+% Source PDF 291
+\origpage{282}%
+where $\vect{l}$ is a spacetime rotation (boost) and $\vect{a}$ is a spacetime translation. This is the \emph{Poincaré transformation} or the \emph{inhomogeneous Lorentz transformation}. We shall consider only homogeneous transformations for which $\vect{a}$ of Eq.~\er{7.12} is zero.
+
+\sect{Velocity Addition and Thomas Precession}{VELOCITY ADDITION AND THOMAS PRECESSION}
+
+The most general homogeneous Lorentz transformation will involve both a velocity change and a rotation of the coordinates. The velocity transformation is termed a boost and has the form of Eq.~\er{7.11}. Any homogeneous Lorentz transformation, $\vect{l}$, can be written as
+\begin{equation}
+\vect{l} = \vect{R}\vect{l}_0 = \vect{l}'_0\vect{R}' \eqn{7.13}
+\end{equation}
+where $\vect{R}$ is a rotation matrix as discussed in Chapter~\chr{4}, and $\vect{l}_0$, which is called a restricted or proper Lorentz transformation, corresponds to a pure boost. The restricted Lorentz transformations form a representation of the Lorentz group.* Since $\vect{R}$ is not symmetric and $\vect{l}_0$ is symmetric, $\vect{l}$ will, in general, have no symmetry. Also, since $\vect{l}_0$ and $\vect{R}$ are matrices, $\vect{R}\vect{l}_0 \neq \vect{l}_0\vect{R}$. There will exist two other transformations $\vect{l}'_0$ and $\vect{R}'$ such that $\vect{R}\vect{l}_0 = \vect{l}'_0\vect{R}'$.
+
+For any Lorentz transformation, $\vect{l}$, there is an inverse transformation, $\vect{l}^{-1}$, such that
+\begin{equation}
+\vect{l}\vect{l}^{-1} = \vect{l}^{-1}\vect{l} = \vect{l}, \eqn{7.14}
+\end{equation}
+where $\vect{l}$ is the diagonal unit $4 \times 4$ matrix with elements $\delta_{\alpha\beta}$. The existence of an inverse places four constraints on the diagonal element and six on the off-diagonal elements for a total of ten constraints on the Lorentz transformation. There are then only six independent components. Three of these correspond to the components of the relative velocity vector and three correspond to the Euler angles of the rotation (see Section~\sr{4.4}).
+
+Consider three inertial systems, $S_1$, $S_2$, and $S_3$, with $x$ axes aligned. Let $S_2$ be moving at a velocity $v$ along the common $x$-direction with respect to $S_1$ and let $S_3$ be moving at velocity $v'$ along the common $x$-direction with respect to $S_2$. The Lorentz transformation from $S_1$ to $S_3$ is given by
+\begin{equation*}
+\begin{aligned} \vect{l}_{1-3} &= \begin{bmatrix} \gamma' & -\gamma'\beta' & 0 & 0 \\ -\gamma'\beta' & \gamma' & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{bmatrix} \begin{bmatrix} \gamma & -\gamma\beta & 0 & 0 \\ -\gamma\beta & \gamma & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{bmatrix} \\ &= \begin{bmatrix} \gamma\gamma'(1 + \beta\beta') & -\gamma\gamma'(\beta + \beta') & 0 & 0 \\ -\gamma\gamma'(\beta + \beta') & \gamma\gamma'(1 + \beta\beta') & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{bmatrix} \end{aligned}
+\end{equation*}
+\fn{Group concepts are discussed in Appendix~B.}
+% Source PDF 292
+\origpage{283}%
+where Eq.~\er{7.7} defines $\beta$ and $\gamma$ for $v$ and $\beta'$ and $\gamma'$ for $v'$. Let $\beta''$ be the speed of $S_3$ relative to $S_1$ and $\gamma''$ the associated factor, then since $L_{1-3}$ can be written as a single Lorentz transformation with a velocity $\beta''$ with its associated $\gamma''$ as
+\begin{equation*}
+L_{1-3} = \begin{bmatrix} \gamma'' & -\gamma''\beta'' & 0 & 0 \\ -\gamma''\beta'' & \gamma'' & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{bmatrix},
+\end{equation*}
+and, since these two forms of $L_{1-3}$ must be the same, we have
+\begin{equation}
+\beta'' = \frac{\beta + \beta'}{1 + \beta\beta'} \eqn{7.15}
+\end{equation}
+This is the relativistic addition of velocity formula for parallel velocities.
+
+The product of any two transformations, $L_1$ and $L_2$ is itself a Lorentz transformation, $L_3$. Such a Lorentz transformation will, in general, involve not only a boost, but may also include a rotation of coordinate axes. If both $L_1$ and $L_2$ are pure boosts but their two velocities are not parallel, $L_3$ will involve a rotation in addition to a boost. This rotation is called the \emph{Thomas precession} rotation. The usual form for the Thomas precession assumes the second boost, $L_2$ has a velocity small compared to the first boost, $L_1$ and also that it is small compared to the speed of light. For example, the Thomas precession can be observed for a gyroscope orbiting the Earth or for electrons in atoms.
+
+Consider three inertial frames $S_1$, $S_2$, and $S_3$, with $S_2$ moving at a velocity $\beta$ with respect to $S_1$ and $S_3$ moving at a velocity of $\beta'$ with respect to $S_2$. Without loss of generality, we can arrange the axes of $S_1$ so that $\beta$ is along the $x$ axis of $S_1$ and $\beta'$ lies in the $x'y'$ plane of $S_2$; that is, $\beta, \beta'$ define the $x'y'$ plane of $S_2$. Let $L$ represent the transformation from $S_1$ to $S_2$ and $L'$ the transformation from $S_2$ to $S_3$ with $\gamma$ and $\gamma'$ associated with $\beta$ and $\beta'$. Then from Eq.~\er{7.11},
+\begin{equation}
+L = \begin{pmatrix} \gamma & -\gamma\beta & 0 & 0 \\ -\gamma\beta & \gamma & 0 & 0 \\ 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \end{pmatrix} \eqn{7.16}
+\end{equation}
+and
+\begin{equation}
+L' = \begin{bmatrix} \gamma' & -\gamma'\beta'_{x'} & -\gamma'\beta'_{y'} & 0 \\ -\gamma'\beta'_{x'} & 1 + (\gamma' - 1)\frac{\beta'^2}{\beta'^2} & (\gamma' - 1)\frac{\beta'_{x'}\beta'_{y'}}{\beta'^2} & 0 \\ -\gamma'\beta'_{y'} & (\gamma' - 1)\frac{\beta'_{x'}\beta'_{y'}}{\beta'^2} & 1 + (\gamma' - 1)\frac{\beta'^2}{\beta'^2} & 0 \\ 0 & 0 & 0 & 1 \end{bmatrix}. \eqn{7.17}
+\end{equation}
+We assume that the components of $\beta'$ are small and only need be retained to first order giving via matrix multiplications of Eq.~\er{7.16} and Eq.~\er{7.17}
+% Source PDF 293
+\origpage{284}%
+\begin{equation}
+\vect{L}'' = \vect{L}'\vect{L} = \begin{bmatrix} \gamma\gamma' & -\gamma\gamma'\beta & -\gamma'\beta'_x & 0 \\ -\gamma\beta & \gamma & 0 & 0 \\ -\gamma\gamma'\beta'_y & \gamma\beta\gamma'\beta'_y & \gamma' & 0 \\ 0 & 0 & 0 & 1 \end{bmatrix} \eqn{7.18}
+\end{equation}
+Since $\vect{L}''$ is not symmetric, it must correspond to a rotation and a boost. We shall write the velocity of $S_3$ as observed by $S_1$ as $\bvec{\beta}''$.
+
+Since the off-diagonal elements corresponding to the $z$ axis are zero, this rotation is about an axis perpendicular to the $xy$ plane. The boost from $S_1$ to $S_3$ is denoted by $\bvec{\beta}''$, and we assume that $\bvec{\beta}'$ is small compared to $\bvec{\beta}$ and also small compared to the speed of light ($\gamma' \approx 1$). Then, to first order, the nonvanishing components of $\bvec{\beta}''$ are (Since the velocity perpendicular to $x$ is small we can ignore to first order the distinction among $y$, $y'$, and $y''$)
+\begin{equation}
+\beta''_x = \beta, \quad \beta''_y = \frac{\beta'_y}{\gamma}, \quad \beta''^2 = \beta^2, \quad \text{and} \quad \gamma'' = \gamma, \eqn{7.19}
+\end{equation}
+and Eq.~\er{7.18} becomes
+\begin{equation}
+\vect{L}'' \approx \begin{bmatrix} \gamma'' & -\gamma''\beta''_x & -\gamma''\beta''_y & 0 \\ -\gamma''\beta''_x & \gamma'' & 0 & 0 \\ -\gamma''\beta''_y & \gamma''\beta''_x\beta''_y & 1 & 0 \\ 0 & 0 & 0 & 1 \end{bmatrix}. \eqn{7.18'}
+\end{equation}
+In this approximation, a pure Lorentz transformation from $S_3$ to $S_1$ (the inverse transformation) would correspond to a large boost in the $x''$ axis of $-\beta''_x$ and a small boost in the $y''$ axis of $-\beta''_y$. The Lorentz boost for that transformation
+\begin{equation}
+\vect{L}_{3-1} = \begin{bmatrix} \gamma'' & \gamma''\beta''_x & \gamma''\beta''_y & 0 \\ \gamma''\beta''_x & \gamma'' & (\gamma'' - 1)\frac{\beta''_x}{\beta''_x} & 0 \\ \gamma''\beta''_y & (\gamma'' - 1)\frac{\beta''_y}{\beta''_x} & 1 & 0 \\ 0 & 0 & 0 & 1 \end{bmatrix}. \eqn{7.20}
+\end{equation}
+Finally, the rotation matrix induced by the rotation from $S_1$ to $S_3$, after some algebraic simplification and the dropping of higher-order terms in $\bvec{\beta}''$, is found to be
+\begin{equation}
+\vect{R} = \vect{L}''\vect{L}_{3-1} = \begin{bmatrix} 1 & 0 & 0 & 0 \\ 0 & 1 & (\gamma - 1)\frac{\beta''_x}{\beta} & 0 \\ 0 & -(\gamma - 1)\frac{\beta''_y}{\beta} & 1 & 0 \\ 0 & 0 & 0 & 1 \end{bmatrix}. \eqn{7.21}
+\end{equation}
+Comparison with Eq.~\er{4.44} shows that $\vect{R}$ implies $S_3$ is rotated with respect to $\vect{S}_1$ about the $z$ axis through an infinitesimal angle:
+% Source PDF 294
+\origpage{285}%
+\begin{equation}
+\Delta\Omega = (\gamma - 1) \frac{\beta''_y}{\beta} = \beta''_y \beta \left( \frac{\gamma - 1}{\beta^2} \right). \eqn{7.22}
+\end{equation}
+The spatial rotation resulting from the successive application of two nonparallel Lorentz transformations has been declared every bit as paradoxical as the more frequently discussed apparent violations of common sense, such as the so-called ``twin paradox.'' But the present apparent paradox has important applications, especially in atomic physics, and therefore has been abundantly verified experimentally.
+
+Consider a particle moving in the laboratory system with a velocity $\vect{v}$ that is not constant. Since the system in which the particle is at rest is accelerated with respect to the laboratory, the two systems should not be connected by a Lorentz transformation. We can circumvent this difficulty by a frequently used stratagem (elevated by some to the status of an additional postulate of relativity). We imagine an infinite number of inertial systems moving uniformly relative to the laboratory system, one of which instantaneously matches the velocity of the particle. The particle is thus instantaneously at rest in an inertial system that can be connected to the laboratory system by a Lorentz transformation. It is assumed that this Lorentz transformation will also describe the properties of the particle and its true rest system as seen from the laboratory system.
+
+Suppose now that $S_1$ is the laboratory system, while $S_2$ and $S_3$ are two of the instantaneous rest systems a time $\Delta t$ apart in the particle's motion. By Eq.~\er{7.22}, the laboratory observer will see a change in the particle's velocity in this time, $\Delta\vect{v}$, which has only a $y$-component $\beta''_y c = \Delta v$. Since the initial $x$ axis has been chosen along the direction of $\vect{v} = \beta c$, the vector of the infinitesimal rotation in this time can be written as
+\begin{equation}
+\Delta\Omega = -(\gamma - 1) \frac{\vect{v} \times \Delta\vect{v}}{v^2} \eqn{7.23}
+\end{equation}
+Hence, if the particle has some specific direction attached to it (such as a spin vector), it will be observed from the laboratory system that this direction precesses with an angular velocity
+\begin{equation}
+\omega = \frac{\dd \Omega}{\dd t} = -(\gamma - 1) \frac{\vect{v} \times \vect{a}}{v^2} \eqn{7.24}
+\end{equation}
+where $\vect{a}$ is the particle's acceleration as seen from $S_1$. Equation \er{7.24} is frequency encountered in the form it takes when $v$ is small enough that $\gamma$ can be approximated (using $\gamma \approx 1 + \frac{1}{2}\beta^2$) as
+\begin{equation}
+\omega = \frac{1}{2c^2} (\vect{a} \times \vect{v}). \eqn{7.25}
+\end{equation}
+In either form, $\omega$ is known as the \emph{Thomas precession frequency}.
+% Source PDF 295
+\origpage{286}%
+\sect{Vectors and the Metric Tensor}{VECTORS AND THE METRIC TENSOR}
+
+We will use the notation that the coordinates, which need not be Cartesian, are written as $x^\mu$ where $x^0 = ct$ is the time coordinate, and $x^1, x^2, x^3$ are the space coordinates. This change in notation is needed to be consistent with the developments in the following sections.
+
+Consider an arbitrary one-dimensional curve in 4-dimensional spacetime, $\mathcal{P}$, described by a parameter $\lambda$, where for a given $\lambda$ the coordinates of a point of the curve can be written as $x^0(\lambda), x^1(\lambda), x^2(\lambda), x^3(\lambda)$. In introductory texts a 4-vector, $v$, is defined by this curve as an arrow whose tail is located at an event $\mathcal{A}$ on the curve and whose head is at an event $\mathcal{B}$ on the curve where $v_{\mathcal{A}\mathcal{B}} = \mathcal{P}_{\mathcal{B}} - \mathcal{P}_{\mathcal{A}}$. However, instead of defining the vector at two points, we can use the parameter $\lambda$, which is a measure of the length along the curve from $\mathcal{A}$ to $\mathcal{B}$, by writing
+\begin{equation}
+v_{\mathcal{A}\mathcal{B}} = \left( \frac{d\mathcal{P}}{\dd \lambda} \right)_{\lambda=0}. \eqn{7.26}
+\end{equation}
+Such a 4-vector is a \emph{tangent vector} to the curve. We adopt the notation that the components of vectors are written with superscripts such as $v^0, v^1, v^2, v^3$. In spite of the way we draw tangent vectors, they do not have any extension in spacetime. The arrows we draw simply help us visualize the vector. At each point along the curve, the tangent vector has a direction and a magnitude. For curves that are timelike, the proper time, $\tau$, is usually chosen as the parameter $\lambda$. The laboratory coordinates are then $x^0 = ct(\tau), x^1 = x(\tau), x^2 = y(\tau), x^3 = z(\tau)$, and the tangent to the curve is the \emph{four-velocity}, $u$, of a particle traveling along the curve $\mathcal{P}$. Equation \er{7.26} becomes
+\begin{equation}
+u^0 = \frac{dct}{\dd \tau} = \gamma c, \quad u^1 = \frac{\dd x^1}{\dd \tau} = \gamma v^1 \eqn{7.27}
+\end{equation}
+where $v^1 = \dd x^1/\dd t$ is the normal three-velocity with $\vect{v}^2 = (v^x)^2 + (v^y)^2 + (v^z)^2$. We shall assume that Greek letters can take on the values 0--3 and Latin letters the values 1--3. Repeated indices are summed. Since the 4-velocity of a particle is defined over a range of the parameter $\lambda$, there is an infinite set of 4-velocities for the particle, one for each value of $\lambda$. Such a set of vectors is termed a \emph{vector field}. Some common examples of vector fields are given in Table~\tr{7.1}.
+
+We assume that the components of any 4-vector can be expressed by the values of the vector's projections along a set of basis vectors, $\vect{e}_0, \vect{e}_1, \vect{e}_2, \vect{e}_3$, and that the coordinates are measured along the direction given by the basis vectors. Such a system is called a \emph{coordinates basis}.* Cartesian, spherical, and cylindrical coordinate systems, among many possible systems, can have such a basis set. The position of a point on the curve $\mathcal{P}(\tau)$ can be written as
+\begin{equation}
+\mathcal{P}(\tau) = x^\mu(\tau)\vect{e}_\mu, \eqn{7.28}
+\end{equation}
+\fn{The choice of a coordinate basis is arbitrary but avoids some complications. For this introductory chapter we will assume that each basis vector lies in the direction of its increasing coordinate.}
+% Source PDF 296
+\origpage{287}%
+TABLE 7.1 Examples of Vector Fields
+\begin{tabular}{ccccc}
+Name & Time Portion & Space Portion & (Magnitude)\textsuperscript{2} & Type \\
+Coordinate & $ct$ & $r$ & $c^2 t^2 - r^2$ & spacelike, null, or timelike \\
+
+Velocity & $\gamma c$ & $\gamma v$ & $c^2$ & timelike \\
+
+Momentum & $\frac{E}{c}$ & $\vect{p}$ & $m^2 c^2$ & timelike \\
+
+Force & $\frac{\gamma}{c} \frac{\dd E}{\dd t}$ & $\gamma \frac{\dd \vect{p}}{\dd t} = \gamma \vect{F}$ & $-(\vect{F}_{\text{Newtonian}})^2$ & spacelike \\
+
+Current density & $\gamma \rho c$ & $\gamma \vect{J}$ & $\rho^2 c^2$ & timelike \\
+\end{tabular}
+
+where repeated Greek indices, one raised and one lowered, are summed from 0 to 3. In particular, the 4-velocity given in Eq.~\er{7.27} becomes
+\begin{equation}
+u = \frac{d\mathcal{P}}{\dd \tau} = \frac{\dd x^\mu}{\dd \tau} \vect{e}_\mu = u^\mu \vect{e}_\mu. \eqn{7.29}
+\end{equation}
+The magnitude of the 4-velocity is a scalar whose values can vary as we change $\lambda$. This set of magnitudes is an example of a \emph{scalar field}. To convert a 4-vector field to a scalar field, we need what is called a functional,\textsuperscript{*} which can convert a pair of vectors into a scalar function at each point in spacetime. In other words, we wish to define the scalar product of two vectors or vector fields. This conversion of a 4-vector field (or two different vector fields) to a scalar field is an example of a \emph{mapping}. If both the vectors are the same, then this scalar would be the square of the length of the vector, and when the vectors are different, it is called the scalar product of the vectors. Such a functional is called the \emph{metric tensor}, $g$.\textsuperscript{†} The metric tensor functional can be considered as a machine with two slots into which you can insert two vectors to produce a scalar (real-valued function). That is,
+\begin{equation}
+g(u, v) = g(v, u) = u \cdot v, \eqn{7.30}
+\end{equation}
+is the scalar product. In particular if the basis vectors are inserted into the metric,
+\begin{equation}
+g_{\alpha\beta} = \vect{g}(\vect{e}_\alpha, \vect{e}_\beta) = \vect{e}_\alpha \cdot \vect{e}_\beta. \eqn{7.31}
+\end{equation}
+The $g_{\alpha\beta}$ are the components of the metric tensor associated with the basis vectors $\vect{e}_\alpha$. For example, consider a two-dimensional Minkowski space with coordinates $ct$ and $x$ and a vector $v = (a, b)$. Then $g(v, v) = a^2 - b^2$ and $g_{00} = 1$, $g_{11} = -1$.
+
+The form of the $g_{\alpha\beta}$ is defined by the form for the interval. This suggests that we consider small displacements. If the relative displacement vector between two
+
+\fn{A functional is a function whose arguments are themselves functions.}
+
+\fn{We use the same notation for tensors in 4-space as we do for 4-vectors.}
+% Source PDF 297
+\origpage{288}%
+points is small, it can be written as
+\begin{equation}
+\dd \zeta = \Delta x^\alpha e_\alpha. \eqn{7.32}
+\end{equation}
+Recasting Eq.~\er{7.32} in the language of Eq.~\er{7.4'}, we see for Minkowski coordinates
+\begin{equation*}
+\begin{aligned} (\Delta s)^2 &= \dd \zeta \cdot \dd \zeta = \Delta x^\alpha \Delta x^\beta e_\alpha \cdot e_\beta = g_{\alpha\beta} \Delta x^\alpha \Delta x^\beta \\ &= (c \Delta t)^2 - (\Delta x)^2 - (\Delta y)^2 - (\Delta z)^2. \end{aligned}
+\end{equation*}
+In the limit of infinitesimal displacements this can be written as
+\begin{equation}
+\dd s^2 = g_{\alpha\beta} \dd x^\alpha \dd x^\beta, \eqn{7.32'}
+\end{equation}
+which holds for any metric tensor. The metric tensor for a Minkowski coordinate system, using the $+---$ sign convention, has the following tensor representation*
+\begin{equation}
+g = \begin{pmatrix} 1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \\ 0 & 0 & -1 & 0 \\ 0 & 0 & 0 & -1 \end{pmatrix}. \eqn{7.33}
+\end{equation}
+The scalar product of two vectors in this coordinate system is
+\begin{equation}
+u \cdot v = u^\alpha v^\beta g_{\alpha\beta} = u^0 v^0 - u^1 v^1 - u^2 v^2 - u^3 v^3. \eqn{7.34}
+\end{equation}
+It is straightforward to show that in any coordinate system, the square of the magnitude of the four-velocity is
+\begin{equation}
+u \cdot u = c^2. \eqn{7.35}
+\end{equation}
+The 4-momentum can be defined from Eq.~\er{7.27}
+\begin{equation}
+p = mu, \eqn{7.36}
+\end{equation}
+where the mass, $m$, is a scalar. So the length squared of the four-momentum is
+\begin{equation}
+p \cdot p = m^2 c^2, \eqn{7.37}
+\end{equation}
+or from Eqs. \er{7.27} and \er{7.34},
+\begin{equation}
+p \cdot p = m^2 c^2 = m^2 c^2 \gamma^2 - m^2 v^2 \gamma^2 = \frac{E^2}{c^2} - \vect{p}^2 \eqn{7.38}
+\end{equation}
+\fn{The notation used for the display of a matrix is $[\ ]$, while for tensors ( ) will be used as it was in Chapter~\chr{5}. Matrices are used for relating different coordinate frames while tensors are physical geometric objects.}
+% Source PDF 298
+\origpage{289}%
+where $\vect{p}$ is the length of the 3-momentum. This last form of Eq.~\er{7.38} is often written as
+\begin{equation}
+E^2 = m^2 c^4 + \vect{p}^2 c^2. \eqn{7.38'}
+\end{equation}
+The relativistic kinetic energy, $T$, is defined as
+\begin{equation}
+T = E - mc^2 = mc^2(\gamma - 1) \eqn{7.39}
+\end{equation}
+\begin{equation}
+= \sqrt{(mc^2)^2 + \vect{p}^2 c^2} - mc^2. \eqn{7.39'}
+\end{equation}
+For $\beta \ll 1$, a power series expansion gives
+\begin{equation}
+T = \frac{1}{2}mv^2 + O(\beta^4). \eqn{7.40}
+\end{equation}
+Since $\vect{p} = m\gamma\vect{v}$, Eq.~\er{7.39} shows that the kinetic energy of a body with finite rest mass tends to infinity as the speed approaches that of light (as $\beta \rightarrow 1$, $\gamma \rightarrow \infty$). In other words, it takes an infinite amount of energy to increase the speed of a mass particle (or a space ship) from any velocity less than $c$ to $c$ itself. This is another proof that it is impossible to attain or exceed the speed of light starting from any finite speed less than $c$.
+
+\sect{1-Forms and Tensors*}{1-FORMS AND TENSORS*}
+
+Suppose we insert only one 4-vector into the metric tensor in Eq.~\er{7.30}. We would produce an object that could be written as $u_\alpha = g_{\alpha\beta}u^\beta$. For example, in the two-dimensional Minkowski space, if $\vect{u}^\alpha$ has components $(a, b)$, then $u_\alpha$ has components $(a, -b)$. This geometric object, $u_\alpha$, is called a \emph{1-form} or, in an older notation, a \emph{covariant vector}. In the older notation the vector itself was called a \emph{contravariant vector}. If the vector is thought of as a directed line, the 1-form is a set of numbered surfaces through which the vector passes as is shown in Fig.~\fr{7.3}. It is another functional (machine) similar to $g$, except it converts a vector to a linear real-valued scalar function. That is, if $\eta$ is a 1-form (field) and $v$ is some vector (field), the quantity denoted by $\langle \eta, v \rangle$ is a number that tells us how many surfaces of $\eta$ are pierced by $v$. For each vector field $V$, there is an associated 1-form, $V_\eta$ such that $\langle V_\eta, V \rangle = V \cdot V$ is the scalar contraction or the square of the magnitude of $V$.
+
+The gradient is an example of a 1-form since, if we consider a curve $\mathcal{P}$, parameterized by $\lambda$, where $\lambda = 0$ at $\mathcal{P}_0$ and take a scalar function, $f$, defined along the curve,
+\begin{equation}
+\partial_v f = \frac{\partial}{\partial \lambda_{\lambda=0}} f(\mathcal{P}(\lambda)) = \frac{\dd f}{d\lambda_{\mathcal{P}_0}} = v^\alpha \frac{\partial f}{\partial x^\alpha}. \eqn{7.41}
+\end{equation}
+\fn{The material in Sections 7.5 and 7.6 is not needed for Section~\sr{7.7}. The Section order has been chosen for continuity of ideas.}
+% Source PDF 299
+\origpage{290}%
+\bookfig{7.3}{A vector $v$ between two neighboring points and a 1-form $\eta$. The piercing of $\eta$ by $v$ produces a number given by $\langle \eta, v \rangle$. the number (including fractions) of surfaces pierced}
+
+So
+\begin{equation}
+\partial_\alpha = \partial_{e_u} = \frac{\partial}{\partial x^\alpha}. \eqn{7.42}
+\end{equation}
+We often write either $\partial_i$, or $d$ to indicate the gradient of a scalar. Several examples of vectors, 1-forms, scalar products, and metrics from relativity and other areas of physics are given in Table~\tr{7.2}.
+
+The gradient of the coordinates, $\omega^\alpha$, defined as
+\begin{equation}
+\omega^\alpha = \dd x^\alpha, \eqn{7.43}
+\end{equation}
+provides a set of \textbf{basis 1-forms} since
+\begin{equation}
+\langle \omega^\alpha, e_\beta \rangle = \delta_\beta^\alpha, \eqn{7.44}
+\end{equation}
+\textbf{TABLE 7.2} Examples of Vectors and 1-forms
+\begin{tabular}{cccccccccc}
+SYSTEM & Vectors: (Contravariant Components) & 1-forms. (Covariant Components) & Scalar Contraction & Metric \\
+Euclidean Cartesian ($x, y, z$) & $(\dd x, \dd y, \dd z)$ & $(\dd x, \dd y, \dd z)$ & $\dd x^2 + \dd y^2 + \dd z^2$ & 1 & 0 & 0 & 0 & 0 & 0 \\
+
+ &  &  &  & 0 & 1 & 0 & 0 & 0 & 1 \\
+
+Euclidean Spherical & $(\dd r, \dd \theta, \dd \phi)$ & $(\dd r, r^2 \dd \theta, r^2 \sin^2 \theta \dd \phi)$ & $\dd r^2 + r^2 \dd \theta^2 + r^2 \sin^2 \theta \dd \phi^2$ & 1 & 0 & 0 & 0 & 0 & 0 \\
+
+ &  &  &  & 0 & $r^2$ & 0 & 0 & 0 & $r^2 \sin^2 \theta$ \\
+
+Solid-state & $r$ (lattice vector) & $k$ (reciprocal vector) & $r \cdot k$ & varies \\
+
+Quantum theory & $|r\rangle$ (ket) & $\langle j|$ (bra) & $\langle j|r\rangle$ & $|j\rangle\langle j|$ \\
+
+Special theory of relativity (Minkowski) & $(c \dd t, \dd r)$ & $(c \dd t, -\dd r)$ & $c^2 \dd t^2 - \dd r^2$ & 1 & 0 & 0 & 0 & 0 & 0 \\
+
+ &  &  &  & 0 & -1 & 0 & 0 & 0 & 0 \\
+
+ &  &  &  & 0 & 0 & -1 & 0 & 0 & 0 \\
+
+ &  &  &  & 0 & 0 & 0 & 0 & 0 & -1 \\
+\end{tabular}
+% Source PDF 300
+\origpage{291}%
+and any 1-form $\eta$ can be written as
+\begin{equation}
+\eta = \eta_\alpha \omega^\alpha. \eqn{7.45}
+\end{equation}
+It follows that
+\begin{equation}
+\langle \eta, e_\alpha \rangle = \eta_\alpha \eqn{7.46}
+\end{equation}
+and for any vector, $v$
+\begin{equation}
+\langle \eta, v \rangle = \eta_\alpha v^\alpha. \eqn{7.47}
+\end{equation}
+This gives us two ways to calculate the scalar product of two vectors $\vect{v}$ and $\vect{u}$. If we define the inverse metric by
+\begin{equation}
+g^{\alpha\beta} g_{\beta\gamma} = \delta_\gamma^\alpha \eqn{7.48}
+\end{equation}
+or in index-free notation by
+\begin{equation}
+g^{-1} g = g g^{-1} = 1, \eqn{7.48'}
+\end{equation}
+we can convert vectors ($u^\alpha$) to 1-forms ($u_a$) and conversely as
+\begin{equation}
+u_\alpha = g_{\alpha\beta} u^\beta \quad \text{and} \quad u^\alpha = g^{\alpha\beta} u_\beta. \eqn{7.49}
+\end{equation}
+We can therefore write for two 4-vectors $u$ and $v$ (or they could be two 1-forms),
+\begin{equation}
+u \cdot v = g(u, v) = g_{\alpha\beta} u^\alpha v^\beta = u^\alpha v_\alpha = u_\alpha v_\beta g^{\alpha\beta}. \eqn{7.34'}
+\end{equation}
+Since each 1-form has a unique associated vector, we could use the same symbol for both. The difference is important only when considering components.
+
+In terms of the two-dimensional example that we previously considered (Minkowski spacetime) with $ct$ and $x$ as the coordinates, if the vector $u$ has components $(a, b)$ and the vector $v$ has components $(c, d)$, the last three terms of the preceding equation can be written as
+\begin{equation*}
+\begin{aligned} g_{\alpha\beta} u^\alpha v^\beta &= (1)(a)(c) + (-1)(b)(d) = ac - bd, \\ u^\alpha v_\alpha &= (a)(c) + (b)(-d) = ac - bd, \end{aligned}
+\end{equation*}
+and
+\begin{equation*}
+u_\alpha v_\beta g^{\alpha\beta} = (a)(c)(1) + (b)(d)(-1) = ac - bd.
+\end{equation*}
+It may help to consider the relationship between a vector and a 1-form from a more general point of view using the Minkowski two-dimensional space as an

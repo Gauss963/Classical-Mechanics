@@ -1,0 +1,50 @@
+<div data-bbox="291 61 500 79" data-label="Page-Header">9.6 Equations of Motion</div>
+<div data-bbox="911 61 954 78" data-label="Page-Header">407</div>
+<div data-bbox="285 98 954 136" data-label="Text">
+<p>The two series will be recognized as the expansion for the cosine and sine, respectively. Hence, the equation for the finite transformation of <math>X_i</math> is</p>
+</div>
+<div data-bbox="515 150 720 168" data-label="Equation-Block">
+<math display="block">X_i = x_i \cos \theta - y_i \sin \theta,</math>
+</div>
+<div data-bbox="285 184 953 219" data-label="Text">
+<p>which is exactly what we would expect for the finite rotation of a vector counterclockwise about the <math>z</math> axis.</p>
+</div>
+<div data-bbox="285 220 953 273" data-label="Text">
+<p>For another example, let us consider the situation when <math>G = H</math> and the parameter is the time. Equation (9.116) then reduces to the equation of motion for <math>u</math>:</p>
+</div>
+<div data-bbox="558 285 678 321" data-label="Equation-Block">
+<math display="block">\frac{du}{dt} = [u, H],</math>
+</div>
+<div data-bbox="285 332 488 350" data-label="Text">
+<p>with the formal solution</p>
+</div>
+<div data-bbox="288 359 953 400" data-label="Equation-Block">
+<math display="block">u(t) = u_0 + t[u, H]_0 + \frac{t^2}{2!}[[u, H], H]_0 + \frac{t^3}{3!}[[u, H], H]_0 + \dots \quad (9.119)</math>
+</div>
+<div data-bbox="285 411 799 430" data-label="Text">
+<p>Here the subscript zero refers to the initial conditions at <math>t = 0</math>.</p>
+</div>
+<div data-bbox="285 430 953 467" data-label="Text">
+<p>Let us apply this prescription to the simple problem of one-dimensional motion with a constant acceleration <math>a</math>, for which the Hamiltonian is</p>
+</div>
+<div data-bbox="540 478 693 518" data-label="Equation-Block">
+<math display="block">H = \frac{p^2}{2m} - max,</math>
+</div>
+<div data-bbox="285 529 953 566" data-label="Text">
+<p>with <math>u</math> as the position coordinate <math>x</math>. The Poisson brackets needed in Eq. (9.119) are easy to evaluate directly or from the fundamental brackets:</p>
+</div>
+<div data-bbox="491 578 743 655" data-label="Equation-Block">
+<math display="block">\begin{aligned} [x, H] &amp;= \frac{p}{m}, \\ [[x, H], H] &amp;= \frac{1}{m}[p, H] = a. \end{aligned}</math>
+</div>
+<div data-bbox="285 666 953 704" data-label="Text">
+<p>Because this last Poisson bracket is a constant, all higher-order brackets vanish identically and the series terminates, with the complete solution being given by</p>
+</div>
+<div data-bbox="522 717 711 755" data-label="Equation-Block">
+<math display="block">x = x_0 + \frac{p_0 t}{m} + \frac{at^2}{2}.</math>
+</div>
+<div data-bbox="285 767 953 803" data-label="Text">
+<p>Remembering that <math>p_0/m = v_0</math>, this will be recognized as the familiar elementary solution to the problem.</p>
+</div>
+<div data-bbox="285 804 953 934" data-label="Text">
+<p>It may be felt that what we have done here is a <i>tour de force</i>, a mere virtuoso performance. There is force to the objection. We would not propose the formal series solution, Eq. (9.119), as the preferred method for solving realistic problems in mechanics. It is surely one of the most recondite procedures we can conceive of for solving the easiest of freshman physics problems! Nonetheless, the technique provides insights into the structure of classical mechanics as based on canonical transformation theory. The series expansion shows directly that infinitesimal</p>
+</div>

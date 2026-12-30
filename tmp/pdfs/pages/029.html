@@ -1,0 +1,48 @@
+<div data-bbox="49 64 77 81" data-label="Page-Header">20</div>
+<div data-bbox="300 64 676 83" data-label="Page-Header">Chapter 1 Survey of the Elementary Principles</div>
+<div data-bbox="434 98 823 193" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \frac{\partial \mathbf{r}_i}{\partial q_j} \right) = \frac{\partial \dot{\mathbf{r}}_i}{\partial q_j} = \sum_k \frac{\partial^2 \mathbf{r}_i}{\partial q_j \partial q_k} \dot{q}_k + \frac{\partial^2 \mathbf{r}_i}{\partial q_j \partial t},</math>
+<math display="block">- \frac{\partial \mathbf{v}_i}{\partial q_j},</math>
+</div>
+<div data-bbox="300 205 750 224" data-label="Text">
+<p>by Eq. (1.46). Further, we also see from Eq. (1.46) that</p>
+</div>
+<div data-bbox="574 235 972 275" data-label="Equation-Block">
+<math display="block">\frac{\partial \mathbf{v}_i}{\partial \dot{q}_j} = \frac{\partial \mathbf{r}_i}{\partial q_j}. \quad (1.51)</math>
+</div>
+<div data-bbox="300 287 800 306" data-label="Text">
+<p>Substitution of these changes in (1.50) leads to the result that</p>
+</div>
+<div data-bbox="389 317 872 360" data-label="Equation-Block">
+<math display="block">\sum_i m_i \ddot{\mathbf{r}}_i \cdot \frac{\partial \mathbf{r}_i}{\partial q_j} = \sum_i \left[ \frac{d}{dt} \left( m_i \mathbf{v}_i \cdot \frac{\partial \mathbf{v}_i}{\partial \dot{q}_j} \right) - m_i \mathbf{v}_i \cdot \frac{\partial \mathbf{v}_i}{\partial q_j} \right],</math>
+</div>
+<div data-bbox="300 375 933 394" data-label="Text">
+<p>and the second term on the left-hand side of Eq. (1.45) can be expanded into</p>
+</div>
+<div data-bbox="356 405 909 456" data-label="Equation-Block">
+<math display="block">\sum_j \left\{ \frac{d}{dt} \left[ \frac{\partial}{\partial \dot{q}_j} \left( \sum_i \frac{1}{2} m_i v_i^2 \right) \right] - \frac{\partial}{\partial q_j} \left( \sum_i \frac{1}{2} m_i v_i^2 \right) - \mathcal{Q}_j \right\} \delta q_j.</math>
+</div>
+<div data-bbox="300 471 972 510" data-label="Text">
+<p>Identifying <math>\sum_i \frac{1}{2} m_i v_i^2</math> with the system kinetic energy <math>T</math>, D'Alembert's principle (cf. Eq. (1.45)) becomes</p>
+</div>
+<div data-bbox="445 521 972 563" data-label="Equation-Block">
+<math display="block">\sum \left\{ \left[ \frac{d}{dt} \left( \frac{\partial T}{\partial \dot{q}_j} \right) - \frac{\partial T}{\partial q_j} \right] - \mathcal{Q}_j \right\} \delta q_j = 0. \quad (1.52)</math>
+</div>
+<div data-bbox="300 575 972 667" data-label="Text">
+<p>Note that in a system of Cartesian coordinates the partial derivative of <math>T</math> with respect to <math>q_j</math> vanishes. Thus, speaking in the language of differential geometry, this term arises from the curvature of the coordinates <math>q_j</math>. In polar coordinates, e.g., it is in the partial derivative of <math>T</math> with respect to an angle coordinate that the centripetal acceleration term appears.</p>
+</div>
+<div data-bbox="300 667 972 796" data-label="Text">
+<p>Thus far, no restriction has been made on the nature of the constraints other than that they be workless in a virtual displacement. The variables <math>q_j</math> can be any set of coordinates used to describe the motion of the system. If, however, the constraints are holonomic, then it is possible to find sets of independent coordinates <math>q_j</math> that contain the constraint conditions implicitly in the transformation equations (1.38). Any virtual displacement <math>\delta q_j</math> is then independent of <math>\delta q_k</math>, and therefore the only way for (1.52) to hold is for the individual coefficients to vanish:</p>
+</div>
+<div data-bbox="519 808 972 849" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \frac{\partial T}{\partial \dot{q}_j} \right) - \frac{\partial T}{\partial q_j} - \mathcal{Q}_j. \quad (1.53)</math>
+</div>
+<div data-bbox="300 860 572 879" data-label="Text">
+<p>There are <math>n</math> such equations in all.</p>
+</div>
+<div data-bbox="323 878 858 897" data-label="Text">
+<p>When the forces are derivable from a scalar potential function <math>V</math>,</p>
+</div>
+<div data-bbox="570 911 680 930" data-label="Equation-Block">
+<math display="block">\mathbf{F}_i = -\nabla_i V.</math>
+</div>

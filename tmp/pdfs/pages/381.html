@@ -1,0 +1,38 @@
+<div data-bbox="41 63 81 80" data-label="Page-Header">372</div>
+<div data-bbox="295 64 607 83" data-label="Page-Header">Chapter 9 Canonical Transformations</div>
+<div data-bbox="295 102 400 118" data-label="Text">
+<p>coordinates:</p>
+</div>
+<div data-bbox="553 135 967 154" data-label="Equation-Block">
+<math display="block">F = F_1(q, Q, t). \quad (9.12)</math>
+</div>
+<div data-bbox="295 167 589 186" data-label="Text">
+<p>Equation (9.11) then takes the form</p>
+</div>
+<div data-bbox="407 197 967 280" data-label="Equation-Block">
+<math display="block">\begin{aligned} p_i \dot{q}_i - H &amp;= P_i \dot{Q}_i - K + \frac{dF_1}{dt} \\ &amp;= P_i \dot{Q}_i - K + \frac{\partial F_1}{\partial t} + \frac{\partial F_1}{\partial q_i} \dot{q}_i + \frac{\partial F_1}{\partial Q_i} \dot{Q}_i. \end{aligned} \quad (9.13)</math>
+</div>
+<div data-bbox="293 289 967 328" data-label="Text">
+<p>Since the old and the new coordinates, <math>q_i</math> and <math>Q_i</math>, are separately independent, Eq. (9.13) can hold identically only if the coefficients of <math>\dot{q}_i</math> and <math>\dot{Q}_i</math> each vanish:</p>
+</div>
+<div data-bbox="565 337 967 377" data-label="Equation-Block">
+<math display="block">p_i = \frac{\partial F_1}{\partial q_i}, \quad (9.14a)</math>
+</div>
+<div data-bbox="565 384 967 423" data-label="Equation-Block">
+<math display="block">P_i = -\frac{\partial F_1}{\partial Q_i}, \quad (9.14b)</math>
+</div>
+<div data-bbox="292 433 415 451" data-label="Text">
+<p>leaving finally</p>
+</div>
+<div data-bbox="554 463 967 500" data-label="Equation-Block">
+<math display="block">K = H + \frac{\partial F_1}{\partial t}. \quad (9.14c)</math>
+</div>
+<div data-bbox="290 509 967 716" data-label="Text">
+<p>Equations (9.14a) are <math>n</math> relations defining the <math>p_i</math> as functions of <math>q_j</math>, <math>Q_j</math>, and <math>t</math>. Assuming they can be inverted, they could then be solved for the <math>n</math> <math>Q_i</math>'s in terms of <math>q_j</math>, <math>p_j</math>, and <math>t</math>, thus yielding the first half of the transformation equations (9.4). Once the relations between the <math>Q_i</math>'s and the old canonical variables <math>(q, p)</math> have been established, they can be substituted into Eqs. (9.14b) so that they give the <math>n</math> <math>P_i</math>'s as functions of <math>q_j</math>, <math>p_j</math>, and <math>t</math>, that is, the second half of the transformation equations (9.4). To complete the story, Eq. (9.14c) provides the connection between the new Hamiltonian, <math>K</math>, and the old one, <math>H</math>. We must be careful to read Eq. (9.14c) properly. First <math>q</math> and <math>p</math> in <math>H</math> are expressed as functions of <math>Q</math> and <math>P</math> through the inverses of Eqs. (9.4). Then the <math>q_i</math> in <math>\partial F_1 / \partial t</math> are expressed in terms of <math>Q</math>, <math>P</math> in a similar manner and the two functions are added to yield <math>K(Q, P, t)</math>.</p>
+</div>
+<div data-bbox="289 714 967 881" data-label="Text">
+<p>The procedure described shows how, starting from a given generating function <math>F_1</math>, the equations of the canonical transformation can be obtained. We can usually reverse the process: Given the equations of transformation (9.4), an appropriate generating function <math>F_1</math> may be derived. Equations (9.4) are first inverted to express <math>p_i</math> and <math>P_i</math> as functions of <math>q</math>, <math>Q</math>, and <math>t</math>. Equations (9.14a, b) then constitute a coupled set of partial differential equations than can be integrated, in principle, to find <math>F_1</math> providing the transformation is indeed canonical. Thus, <math>F_1</math> is always uncertain to within an additive arbitrary function of <math>t</math> alone (which doesn't affect the equations of transformation), and there may at times be other ambiguities.</p>
+</div>
+<div data-bbox="289 879 967 937" data-label="Text">
+<p>It sometimes happens that it is not suitable to describe the canonical transformation by a generating function of the type <math>F_1(q, Q, t)</math>. For example, the transformation may be such that <math>p_i</math> cannot be written as functions of <math>q</math>, <math>Q</math>, and <math>t</math>, but</p>
+</div>

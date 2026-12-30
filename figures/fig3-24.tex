@@ -1,0 +1,18 @@
+% Fig. 3.24: scattering of two particles, laboratory system. Coordinates: pixels of PDF p. 124.
+% Dashed lines: asymptotes, from (728,346) at 44.8 deg and from (782,346) at 51.2 deg below the axis.
+% Theta is the angle between r (from (809,399) to (864,185)) and the axis, which r meets at (822.6,346).
+\begin{tikzpicture}[scan]
+  \draw (531,346) -- (894,346);
+  \draw[curve] (531,327.5) -- (604,327.5) .. controls (690,326) and (737,302) .. (785,262.5) .. controls (806,244) and (830,218.8) .. (864,185);
+  \draw[vector,line width=1.2pt] (864,185) -- (897,152);
+  \draw[pointer,line width=1.2pt,-{Latex[length=2.3mm,width=1.7mm]}] (560,327.5) -- (576,327.5);
+  \draw[curve] (728,346) .. controls (766,348.5) and (786,371) .. (809,399) -- (884,492);
+  \draw[pointer,line width=1.2pt,-{Latex[length=2.3mm,width=1.7mm]}] (825,418.84) -- (843.2,441.4);
+  \draw[dashes] (728,346) -- (898,175.5);
+  \draw[dashes] (782,346) -- (893,484.5);
+  \draw[pointer,line width=.7pt] (809,399) -- (864,185);
+  \fill (864,185) circle[radius=4.5]; \fill (809,399) circle[radius=4.5];
+  \draw[pointer] (757,346) arc[start angle=0,end angle=-45.1,radius=29];
+  \draw[pointer] (856.6,346) arc[start angle=0,end angle=-75.6,radius=34];
+  \node[lab] at (767,331) {$\vartheta$}; \node[lab] at (862,320) {$\Theta$}; \node[lab] at (854,268) {$\vect{r}$};
+\end{tikzpicture}

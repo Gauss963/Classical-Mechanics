@@ -1,0 +1,47 @@
+<div data-bbox="41 65 69 81" data-label="Page-Header">44</div>
+<div data-bbox="292 63 762 81" data-label="Page-Header">Chapter 2 Variational Principles and Lagrange's Equations</div>
+<div data-bbox="228 100 698 135" data-label="Section-Header">
+<h3>2.3 ■ DERIVATION OF LAGRANGE'S EQUATIONS<br/>FROM HAMILTON'S PRINCIPLE</h3>
+</div>
+<div data-bbox="292 155 963 229" data-label="Text">
+<p>The fundamental problem of the calculus of variations is easily generalized to the case where <math>f</math> is a function of many independent variables <math>y_i</math>, and their derivatives <math>\dot{y}_i</math>. (Of course, all these quantities are considered as functions of the parametric variable <math>x</math>.) Then a variation of the integral <math>J</math>,</p>
+</div>
+<div data-bbox="361 242 963 284" data-label="Equation-Block">
+<math display="block">\delta J = \delta \int_1^2 f(y_1(x); y_2(x), \dots, \dot{y}_1(x); \dot{y}_2(x), \dots, x) dx, \quad (2.14)</math>
+</div>
+<div data-bbox="292 295 963 333" data-label="Text">
+<p>is obtained, as before, by considering <math>J</math> as a function of parameter <math>\alpha</math> that labels a possible set of curves <math>y_1(x, \alpha)</math>. Thus, we may introduce <math>\alpha</math> by setting</p>
+</div>
+<div data-bbox="495 348 963 410" data-label="Equation-Block">
+<math display="block">\begin{aligned} y_1(x, \alpha) &amp;= y_1(\lambda, 0) + \alpha \eta_1(x), \\ y_2(x, \alpha) &amp;= y_2(\lambda, 0) + \alpha \eta_2(x), \\ &amp;\vdots \quad \vdots \quad \vdots \end{aligned} \quad (2.15)</math>
+</div>
+<div data-bbox="292 426 963 501" data-label="Text">
+<p>where <math>y_1(x, 0)</math>, <math>y_2(x, 0)</math>, etc., are the solutions of the extremum problem (to be obtained) and <math>\eta_1</math>, <math>\eta_2</math>, etc., are independent functions of <math>x</math> that vanish at the end points and that are continuous through the second derivative, but otherwise are completely arbitrary.</p>
+</div>
+<div data-bbox="318 500 933 519" data-label="Text">
+<p>The calculation proceeds as before. The variation of <math>J</math> is given in terms of</p>
+</div>
+<div data-bbox="412 532 963 577" data-label="Equation-Block">
+<math display="block">\frac{\partial J}{\partial \alpha} d\alpha = \int_1^2 \sum_i \left( \frac{\partial f}{\partial y_i} \frac{\partial y_i}{\partial \alpha} d\alpha + \frac{\partial f}{\partial \dot{y}_i} \frac{\partial \dot{y}_i}{\partial \alpha} d\alpha \right) dx. \quad (2.16)</math>
+</div>
+<div data-bbox="295 591 963 610" data-label="Text">
+<p>Again we integrate by parts the integral involved in the second sum of Eq. (2.16):</p>
+</div>
+<div data-bbox="387 622 864 666" data-label="Equation-Block">
+<math display="block">\int_1^2 \frac{\partial f}{\partial \dot{y}_i} \frac{\partial^2 y_i}{\partial \alpha \partial x} dx = \frac{\partial f}{\partial \dot{y}_i} \frac{\partial y_i}{\partial \alpha} \Big|_1^2 - \int_1^2 \frac{\partial y_i}{\partial \alpha} \frac{d}{dx} \left( \frac{\partial f}{\partial \dot{y}_i} \right) dx,</math>
+</div>
+<div data-bbox="295 678 963 717" data-label="Text">
+<p>where the first term vanishes because all curves pass through the fixed end points. Substituting in (2.16), <math>\delta J</math> becomes</p>
+</div>
+<div data-bbox="460 728 963 772" data-label="Equation-Block">
+<math display="block">\delta J = \int_1^2 \sum_i \left( \frac{\partial f}{\partial y_i} - \frac{d}{dx} \frac{\partial f}{\partial \dot{y}_i} \right) \delta y_i dx, \quad (2.17)</math>
+</div>
+<div data-bbox="295 788 701 807" data-label="Text">
+<p>where, in analogy with (2.12), the variation <math>\delta y_i</math> is</p>
+</div>
+<div data-bbox="542 818 708 859" data-label="Equation-Block">
+<math display="block">\delta y_i = \left( \frac{\partial y_i}{\partial \alpha} \right)_0 d\alpha.</math>
+</div>
+<div data-bbox="295 871 966 927" data-label="Text">
+<p>Since the <math>y</math> variables are independent, the variations <math>\delta y_i</math> are independent (e.g., the functions <math>\eta_i(x)</math> will be independent of each other). Hence, by an obvious extension of the fundamental lemma (cf. Eq. (2.10)), the condition that <math>\delta J</math> is zero</p>
+</div>

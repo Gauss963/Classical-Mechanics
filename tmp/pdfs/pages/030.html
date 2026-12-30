@@ -1,0 +1,50 @@
+<div data-bbox="290 63 717 82" data-label="Page-Header">1.4 D'Alembert's Principle and Lagrange's Equations</div>
+<div data-bbox="925 63 959 79" data-label="Page-Header">21</div>
+<div data-bbox="289 101 660 119" data-label="Text">
+<p>Then the generalized forces can be written as</p>
+</div>
+<div data-bbox="452 131 788 173" data-label="Equation-Block">
+<math display="block">Q_j = \sum_i \mathbf{F}_i \cdot \frac{\partial \mathbf{r}_i}{\partial q_j} = - \sum_i \nabla_i V \cdot \frac{\partial \mathbf{r}_i}{\partial q_j},</math>
+</div>
+<div data-bbox="289 186 962 224" data-label="Text">
+<p>which is exactly the same expression for the partial derivative of a function <math>-V(\mathbf{r}_1, \mathbf{r}_2, \dots, \mathbf{r}_N, t)</math> with respect to <math>q_j</math>:</p>
+</div>
+<div data-bbox="561 235 962 273" data-label="Equation-Block">
+<math display="block">Q_j = -\frac{\partial V}{\partial q_i}. \quad (1.54)</math>
+</div>
+<div data-bbox="289 285 627 303" data-label="Text">
+<p>Equations (1.53) can then be rewritten as</p>
+</div>
+<div data-bbox="493 313 962 354" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \frac{\partial T}{\partial \dot{q}_j} \right) - \frac{\partial(T - V)}{\partial q_i} = 0. \quad (1.55)</math>
+</div>
+<div data-bbox="289 366 962 461" data-label="Text">
+<p>The equations of motion in the form (1.55) are not necessarily restricted to conservative systems, only if <math>V</math> is not an explicit function of time is the system conservative (cf. p. 4). As here defined, the potential <math>V</math> does not depend on the generalized velocities. Hence, we can include a term in <math>V</math> in the partial derivative with respect to <math>\dot{q}_j</math>:</p>
+</div>
+<div data-bbox="470 472 773 512" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \frac{\partial(T - V)}{\partial \dot{q}_j} \right) - \frac{\partial(T - V)}{\partial q_j} = 0.</math>
+</div>
+<div data-bbox="289 523 696 542" data-label="Text">
+<p>Or, defining a new function, the <i>Lagrangian</i> <math>L</math>, as</p>
+</div>
+<div data-bbox="565 556 962 573" data-label="Equation-Block">
+<math display="block">L = T - V, \quad (1.56)</math>
+</div>
+<div data-bbox="289 589 483 607" data-label="Text">
+<p>the Eqs. (1.53) become</p>
+</div>
+<div data-bbox="520 616 962 657" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \frac{\partial L}{\partial \dot{q}_j} \right) - \frac{\partial L}{\partial q_j} = 0, \quad (1.57)</math>
+</div>
+<div data-bbox="289 670 702 688" data-label="Text">
+<p>expressions referred to as “Lagrange’s equations.”</p>
+</div>
+<div data-bbox="289 687 962 780" data-label="Text">
+<p>Note that for a particular set of equations of motion there is no unique choice of Lagrangian such that Eqs. (1.57) lead to the equations of motion in the given generalized coordinates. Thus, in Derivations 8 and 10 it is shown that if <math>L(q, \dot{q}, t)</math> is an approximate Lagrangian and <math>F(q, t)</math> is any differentiable function of the generalized coordinates and time, then</p>
+</div>
+<div data-bbox="492 790 962 827" data-label="Equation-Block">
+<math display="block">L'(q, \dot{q}, t) = L(q, \dot{q}, t) + \frac{dF}{dt} \quad (1.57')</math>
+</div>
+<div data-bbox="289 836 962 930" data-label="Text">
+<p>is a Lagrangian also resulting in the same equations of motion. It is also often possible to find alternative Lagrangians beside those constructed by this prescription (see Exercise 20). While Eq. (1.56) is always a suitable way to construct a Lagrangian for a conservative system, it does not provide the <i>only</i> Lagrangian suitable for the given system.</p>
+</div>

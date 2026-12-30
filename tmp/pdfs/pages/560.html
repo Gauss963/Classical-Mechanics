@@ -1,0 +1,53 @@
+<div data-bbox="290 64 504 80" data-label="Page-Header">12.5 Adiabatic Invariants</div>
+<div data-bbox="912 63 960 79" data-label="Page-Header">551</div>
+<div data-bbox="284 101 801 119" data-label="Text">
+<p>Since the integrand has no constant term, the integral vanishes,</p>
+</div>
+<div data-bbox="530 134 960 156" data-label="Equation-Block">
+<math display="block">\bar{J}_0 = 0 + O(\dot{a}^2, \ddot{a}), \quad (12.94)</math>
+</div>
+<div data-bbox="284 173 962 212" data-label="Text">
+<p>and <math>\bar{J}_0</math> has no secular variation to first order in <math>\dot{a}</math>, proving the desired property of adiabatic invariance.</p>
+</div>
+<div data-bbox="284 214 962 250" data-label="Text">
+<p>Let us see how this derivation would work in detail for the problem of the harmonic oscillator:</p>
+</div>
+<div data-bbox="505 262 725 297" data-label="Equation-Block">
+<math display="block">H = \frac{1}{2m}(p^2 + m^2\omega^2q^2),</math>
+</div>
+<div data-bbox="284 310 962 365" data-label="Text">
+<p>where <math>\omega</math> may be an explicit function of time. The equations of the canonical transformation from the <math>(q, p)</math> set to the <math>(J_0, w_0)</math> set are given by Eqs. (10.21) and (10.97), which can be written so as to facilitate the evaluation of <math>W^*</math>:</p>
+</div>
+<div data-bbox="463 378 960 460" data-label="Equation-Block">
+<math display="block">\begin{aligned} J_0 &amp;= \pi m\omega q^2 \csc^2 2\pi w_0 = -\frac{\partial W^*}{\partial w_0}, \\ p &amp;= m\omega q \cot 2\pi w_0 = \frac{\partial W^*}{\partial q}. \end{aligned} \quad (12.95)</math>
+</div>
+<div data-bbox="284 475 962 511" data-label="Text">
+<p>To within constant (and therefore irrelevant) terms, <math>W^*</math> is found by integration of Eqs. (12.95) to be</p>
+</div>
+<div data-bbox="473 526 960 564" data-label="Equation-Block">
+<math display="block">W^*(q, w_0, \omega) = \frac{m\omega q^2}{2} \cot 2\pi w_0. \quad (12.96)</math>
+</div>
+<div data-bbox="284 578 569 596" data-label="Text">
+<p>The derivative with respect to <math>\omega</math> is</p>
+</div>
+<div data-bbox="513 609 721 648" data-label="Equation-Block">
+<math display="block">\frac{\partial W^*}{\partial \omega} = \frac{mq^2}{2} \cot 2\pi w_0,</math>
+</div>
+<div data-bbox="284 662 710 680" data-label="Text">
+<p>or, using Eq. (10.96) as a function of <math>w_0</math>, <math>J_0</math>, and <math>\omega</math>,</p>
+</div>
+<div data-bbox="513 694 960 731" data-label="Equation-Block">
+<math display="block">\frac{\partial W^*}{\partial \omega} = \frac{J_0}{4\pi\omega} \sin 4\pi w_0. \quad (12.97)</math>
+</div>
+<div data-bbox="284 745 716 765" data-label="Text">
+<p>Thus, <math>\dot{J}_0</math> is given by the one-term Fourier expansion</p>
+</div>
+<div data-bbox="519 778 960 814" data-label="Equation-Block">
+<math display="block">\dot{J}_0 = -\frac{\dot{\omega}}{\omega} J_0 \cos 4\pi w_0, \quad (12.98)</math>
+</div>
+<div data-bbox="284 828 962 883" data-label="Text">
+<p>which, as predicted, has no constant term. So far, Eq. (12.98) is rigorous. Similarly the rigorous connection between <math>w_0</math> and time is determined by the <math>w_0</math> equation of motion</p>
+</div>
+<div data-bbox="326 895 960 932" data-label="Equation-Block">
+<math display="block">\dot{w}_0 = \frac{\partial K}{\partial J_0} = \frac{\partial H}{\partial J_0} + \dot{\omega} \frac{\partial}{\partial J_0} \left( \frac{\partial W^*}{\partial \omega} \right) = \frac{\omega}{2\pi} + \frac{\dot{\omega}}{4\pi\omega} \sin 4\pi w_0. \quad (12.99)</math>
+</div>

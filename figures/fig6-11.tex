@@ -1,0 +1,23 @@
+% Fig. 6.11: torque against average angular velocity, omega_c = 2 omega_0. Coordinates: pixels of PDF p. 280.
+% The straight part is the diagonal of the frame; the curved part is traced from the scan and joins it at x = 680.
+\begin{tikzpicture}[scan]
+  \draw[line width=.8pt] (562.3,152.4) rectangle (901,465.2);
+  \foreach \x in {698.8,835.4} \draw (\x,465.2) -- +(0,-9.5) (\x,152.4) -- +(0,9.5);
+  \foreach \y in {219.3,341.9} \draw (901,\y) -- +(-9.5,0) (562.3,\y) -- +(9.5,0);
+  \draw[line width=1.1pt,line cap=butt,dash pattern=on 6.2pt off 3pt] (562.3,465.2) -- (680,356.5);
+  \draw[curve] plot[smooth] coordinates {(562.3,391.2) (580,390.2) (600,388.0) (620,384.4) (640,378.2) (660,369.1) (680,356.5) (690,347.3) (700,338.0)} -- (901,152.4);
+  \draw[dashes,line width=.8pt] (562.3,341.9) -- (695.8,341.9);
+  \draw[line width=.7pt,-{Latex[length=2.1mm,width=1.5mm]}] (634,341.9) -- (636,341.9);
+  \draw[line width=.7pt,-{Latex[length=2.1mm,width=1.5mm]}] (562.3,380) -- (562.3,356.5);
+  \draw[line width=.7pt,-{Latex[length=2.1mm,width=1.5mm]}] (614,385.8) -- (599,388.1);
+  \draw[pointer,line width=.6pt] (746,285.5) -- (779.5,255.5); \draw[pointer,line width=.6pt] (789.5,268) -- (756,297.5);
+  \draw[pointer,line width=.7pt] (551,439.5) -- (551,406); \draw[pointer,line width=.7pt] (572,406) -- (572,439);
+  \node[lab] at (669,208) {$\omega_c=2\omega_0$};
+  \node[lab] at (541.5,220.5) {$2N_c$};
+  \node[lab] at (546,344) {$N_c$};
+  \node[lab] at (545,391.5) {$N_c'$};
+  \node[lab] at (521.5,308.5) {$N$};
+  \node[lab] at (700.5,480) {$\omega_c$};
+  \node[lab] at (839,479) {$2\omega_c$};
+  \node[lab] at (735,500) {$\langle\omega\rangle$};
+\end{tikzpicture}

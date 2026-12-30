@@ -1,0 +1,39 @@
+<div data-bbox="37 63 77 80" data-label="Page-Header">
+<p>384</p>
+</div>
+<div data-bbox="290 63 602 81" data-label="Page-Header">
+<p>Chapter 9 Canonical Transformations</p>
+</div>
+<div data-bbox="290 102 314 117" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="577 135 963 157" data-label="Equation-Block">
+<math display="block">\tilde{\mathbf{M}}\mathbf{J}\mathbf{M} = \mathbf{J}. \quad (9.58)</math>
+</div>
+<div data-bbox="290 178 963 233" data-label="Text">
+<p>Equation (9.55), or its equivalent version, Eq. (9.58), is spoken of as the <i>symplectic condition</i> for a canonical transformation, and the matrix <math>\mathbf{M}</math> satisfying the condition is said to be a <i>symplectic matrix</i>.</p>
+</div>
+<div data-bbox="290 233 963 290" data-label="Text">
+<p>These concepts may become more obvious if we display the details of the <math>\mathbf{J}</math> and <math>\mathbf{M}</math> matrices corresponding to the mixed generating function <math>F = F_2(q_1, P_1) + F_1(q_2, Q_2)</math> of Eq. (9.33). The variables <math>\boldsymbol{\eta}</math> and <math>\boldsymbol{\zeta}</math> are column vectors given by</p>
+</div>
+<div data-bbox="462 306 786 384" data-label="Equation-Block">
+<math display="block">\boldsymbol{\eta} = \begin{bmatrix} q_1 \\ q_2 \\ p_1 \\ p_2 \end{bmatrix} \quad \text{and} \quad \boldsymbol{\zeta} = \begin{bmatrix} Q_1 \\ Q_2 \\ P_1 \\ P_2 \end{bmatrix}.</math>
+</div>
+<div data-bbox="290 402 956 424" data-label="Text">
+<p>The transformation <math>\dot{\boldsymbol{\zeta}} = \mathbf{M}\boldsymbol{\eta}</math> (cf. Eq. (9.50)) is made by the following <math>\mathbf{M}</math> matrix:</p>
+</div>
+<div data-bbox="426 440 822 520" data-label="Equation-Block">
+<math display="block">\begin{bmatrix} \dot{Q}_1 \\ \dot{Q}_2 \\ \dot{P}_1 \\ \dot{P}_2 \end{bmatrix} = \begin{bmatrix} 1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 1 \\ 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; -1 &amp; 0 &amp; 0 \end{bmatrix} \begin{bmatrix} \dot{q}_1 \\ \dot{q}_2 \\ \dot{p}_1 \\ \dot{p}_2 \end{bmatrix} = \begin{bmatrix} \dot{q}_1 \\ \dot{p}_2 \\ \dot{p}_1 \\ -\dot{q}_2 \end{bmatrix},</math>
+</div>
+<div data-bbox="290 538 963 614" data-label="Text">
+<p>in agreement with the expressions obtained by differentiating the results of the generating function with respect to time (cf. Column 3, Table 9.1). Hamilton's equations for the transformed variables <math>\dot{\boldsymbol{\zeta}} = \mathbf{J} \frac{\partial H}{\partial \boldsymbol{\zeta}}</math> (Eq. (9.54')) are expressed as follows independent of the generating function <math>F</math></p>
+</div>
+<div data-bbox="462 632 786 712" data-label="Equation-Block">
+<math display="block">\begin{bmatrix} \dot{Q}_1 \\ \dot{Q}_2 \\ \dot{P}_1 \\ \dot{P}_2 \end{bmatrix} = \begin{bmatrix} 0 &amp; 0 &amp; 1 &amp; 0 \\ 0 &amp; 0 &amp; 0 &amp; 1 \\ -1 &amp; 0 &amp; 0 &amp; 0 \\ 0 &amp; -1 &amp; 0 &amp; 0 \end{bmatrix} \begin{bmatrix} -\dot{P}_1 \\ -\dot{P}_2 \\ \dot{Q}_1 \\ \dot{Q}_2 \end{bmatrix}</math>
+</div>
+<div data-bbox="290 729 963 805" data-label="Text">
+<p>where <math>-\dot{P}_i = \partial H / \partial \zeta_i</math> for <math>\zeta_1</math> and <math>\zeta_2</math> and <math>\dot{Q}_i = \partial H / \partial \zeta_i</math> for <math>\zeta_3</math> and <math>\zeta_4</math>. Note that <math>\mathbf{M}</math> depends on <math>F</math> whereas <math>J</math> does not (cf. Eq. (8.38a)). This formalism is not applicable to all cases. For example, a simple <math>\mathbf{M}</math> matrix cannot be written for the harmonic oscillator example discussed in Section 9.3.</p>
+</div>
+<div data-bbox="290 806 963 934" data-label="Text">
+<p>For a canonical transformation that contains the time as a parameter, the simple derivation given for the symplectic condition no longer holds. Nonetheless, the symplectic condition remains a necessary and sufficient condition for a canonical transformation even if it involves the time. It is possible to prove the general validity of the symplectic conditions for all canonical transformations by straightforward, albeit lengthy, procedures resembling those employed for restricted canonical transformations. Instead we shall take a different tack, one that takes</p>
+</div>

@@ -1,0 +1,45 @@
+<div data-bbox="289 65 567 83" data-label="Page-Header">
+<p>11.9 Fractals and Dimensionality</p>
+</div>
+<div data-bbox="915 63 960 80" data-label="Page-Header">
+<p>521</p>
+</div>
+<div data-bbox="283 102 546 121" data-label="Text">
+<p>dependencies from Eq. (11.12),</p>
+</div>
+<div data-bbox="457 133 960 154" data-label="Equation-Block">
+<math display="block">a_x(t) = a_0 e^{-|\lambda_1|t} \quad a_y(t) = a_0 e^{\lambda_2 t}, \quad (11.52)</math>
+</div>
+<div data-bbox="283 169 580 187" data-label="Text">
+<p>and the area <math>A(t)</math> evolves in time as</p>
+</div>
+<div data-bbox="525 199 960 220" data-label="Equation-Block">
+<math display="block">A(t) = A_0 e^{(\lambda_2 - |\lambda_1|)t}, \quad (11.53)</math>
+</div>
+<div data-bbox="283 232 962 346" data-label="Text">
+<p>where <math>A_0 = a_0^2</math>. Since <math>\lambda_1</math> is negative and <math>\lambda_2</math> is positive, it is necessary to have <math>|\lambda_1| &gt; \lambda_2</math> so that the area (11.50) will continually decrease with time. The feature of a continuous decrease in the fractal area <math>A(t)</math> of Eq. (11.50) is analogous to the continuous decrease in overall length of the line segments in the Cantor set, and of the continuous decrease in the net remaining area in the Sierpinski carpet case, as the iterations progress to the limit <math>n \Rightarrow \infty</math>.</p>
+</div>
+<div data-bbox="283 346 962 400" data-label="Text">
+<p>If we consider the evolved elongated area <math>A(t)</math> as containing a number <math>N(t)</math> of small squares of individual area <math>\Delta A(t) = a_x^2</math>, as indicated in Fig. 11.17b then we have</p>
+</div>
+<div data-bbox="528 413 960 436" data-label="Equation-Block">
+<math display="block">\Delta A(t) = a_0^2 e^{-2|\lambda_1|t}, \quad (11.54)</math>
+</div>
+<div data-bbox="283 450 496 468" data-label="Text">
+<p>where <math>\lambda_1</math> is negative, and</p>
+</div>
+<div data-bbox="427 479 960 525" data-label="Equation-Block">
+<math display="block">N(t) = \frac{A(t)}{\Delta A(t)} = \frac{a_0^2 e^{(\lambda_2 - |\lambda_1|)t}}{a_0^2 e^{-2|\lambda_1|t}} = e^{(\lambda_2 + |\lambda_1|)t}. \quad (11.55)</math>
+</div>
+<div data-bbox="283 538 920 558" data-label="Text">
+<p>By analogy with Eq. (11.44), the strange attractor dimension <math>d_F</math>, is given by</p>
+</div>
+<div data-bbox="475 568 960 608" data-label="Equation-Block">
+<math display="block">d_F = \frac{\log N(t)}{\log(a_0/a_x(t))} = 1 + \frac{\lambda_2}{|\lambda_1|}, \quad (11.56)</math>
+</div>
+<div data-bbox="283 619 962 675" data-label="Text">
+<p>which has a nonintegral or fractal value. For the present case, <math>\lambda_2 &lt; |\lambda_1|</math>, so Eq. (11.46) is satisfied with <math>1 &lt; d_F &lt; 2</math>. Thus, a strange attractor is related to a fractal in the sense that its dimension is “strange”; that is, it is not an integer.</p>
+</div>
+<div data-bbox="283 675 962 934" data-label="Text">
+<p>There is a fundamental difference between the time evolution and the space-filling effect of regular trajectories and chaotic trajectories. We saw in Section 11.1 how the orbits of incommensurate oscillators can “fill” the space of a torus by ranging over the entire domain. However, technically speaking, these regular orbits do not occupy any of the area of the toroidal surface because they are one-dimensional curves without any width, meaning that the actual area taken up by them is zero. Chaotic orbits also range over their entire domain of phase space, but they do so by occupying area in this space. What is strange is that the more the chaotic orbits “fill” phase space, the smaller the area that they actually occupy (cf Eq. (11.53)). This makes it appropriate to refer to the domain over which the chaotic orbits roam as a strange attractor. The onset of chaos may be looked upon as the increase in the dimension of a regular orbit from its topological value <math>d_T = 1</math> to its fractal value <math>1 &lt; d_F &lt; 2</math> as it begins to occupy space in an area of Euclidean dimension <math>d_E = 2</math>. The fractal dimension may be looked</p>
+</div>

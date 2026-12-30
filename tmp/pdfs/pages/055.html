@@ -1,0 +1,35 @@
+<div data-bbox="37 64 66 81" data-label="Page-Header">46</div>
+<div data-bbox="291 64 764 82" data-label="Page-Header">Chapter 2 Variational Principles and Lagrange's Equations</div>
+<div data-bbox="291 101 969 213" data-label="Text">
+<p>either Hamilton's or D'Alembert's principle, the requirement of holonomic constraints does not appear until the last step, when the variations <math>q_i</math> are considered as independent of each other. With nonholonomic systems the generalized coordinates are not independent of each other, and it is not possible to reduce them further by means of equations of constraint of the form <math>f(q_1, q_2, \dots, q_n, t) = 0</math>. Hence, it is no longer true that the <math>q_i</math>'s are all independent.</p>
+</div>
+<div data-bbox="291 213 969 379" data-label="Text">
+<p>Another difference that must be considered in treating the variational principle is the manner in which the varied paths are constructed. In the discussion of Section 2.2, we pointed out that <math>\delta y</math> (or <math>\delta q</math>) represents a virtual displacement from a point on the actual path to some point on the neighboring varied path. But, with independent coordinates it is the final varied path that is significant, not how it is constructed. When the coordinates are not independent, but subject to constraint relations, it becomes important whether the varied path is or is not constructed by displacements consistent with the constraints. Virtual displacements, in particular, may or may not satisfy the constraints.</p>
+</div>
+<div data-bbox="291 379 969 435" data-label="Text">
+<p>It appears that a reasonably straightforward treatment of nonholonomic systems by a variational principle is possible only when the equations of constraint can be put in the form</p>
+</div>
+<div data-bbox="492 447 969 467" data-label="Equation-Block">
+<math display="block">f_\alpha(q_1, \dots, q_n; \dot{q}_1, \dots, \dot{q}_n) = 0, \quad (2.20)</math>
+</div>
+<div data-bbox="291 478 969 553" data-label="Text">
+<p>when this can be done the constraints are called semi-holonomic. The index <math>\alpha</math> indicates that there may be more than one such equation. We will assume there are <math>m</math> equations in all, i.e., <math>\alpha = 1, 2, \dots, m</math>. Equation (2.20) commonly appears in the restricted form</p>
+</div>
+<div data-bbox="517 562 969 599" data-label="Equation-Block">
+<math display="block">\sum_k a_{ik} dq_k + a_{it} dt = 0. \quad (2.20')</math>
+</div>
+<div data-bbox="291 609 969 739" data-label="Text">
+<p>We might expect that the varied paths, or equivalently, the displacements constructing the varied path, should satisfy the constraints of Eq. (2.20). However, it has been proven that no such varied path can be constructed unless Eqs. (2.20) are integrable, in which case the constraints are actually holonomic. A variational principle leading to the correct equations of motion can nonetheless be obtained when the varied paths are constructed from the actual motion by virtual displacements.</p>
+</div>
+<div data-bbox="291 739 969 777" data-label="Text">
+<p>The procedure for eliminating these extra virtual displacements is the method of <i>Lagrange undetermined multipliers</i>. If Eqs. (2.20) hold, then it is also true that</p>
+</div>
+<div data-bbox="558 788 969 834" data-label="Equation-Block">
+<math display="block">\sum_{\alpha=1}^m \lambda_\alpha f_\alpha = 0, \quad (2.21)</math>
+</div>
+<div data-bbox="291 844 969 882" data-label="Text">
+<p>where the <math>\lambda_\alpha</math>, <math>\alpha = 1, 2, \dots, m</math>, are some undetermined quantities, functions in general of the coordinates and of the time <math>t</math>. In addition, Hamilton's principle,</p>
+</div>
+<div data-bbox="554 892 969 934" data-label="Equation-Block">
+<math display="block">\delta \int_{t_1}^{t_2} L dt = 0, \quad (2.2)</math>
+</div>

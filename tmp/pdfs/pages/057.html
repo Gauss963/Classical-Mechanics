@@ -1,0 +1,38 @@
+<div data-bbox="37 65 66 82" data-label="Page-Header">48</div>
+<div data-bbox="291 63 764 82" data-label="Page-Header">Chapter 2 Variational Principles and Lagrange's Equations</div>
+<div data-bbox="291 101 680 119" data-label="Text">
+<p>and the equation of constraint, (2.20), becomes</p>
+</div>
+<div data-bbox="563 134 682 152" data-label="Equation-Block">
+<math display="block">\dot{y}\dot{x} + ky = 0.</math>
+</div>
+<div data-bbox="291 167 969 317" data-label="Text">
+<p>In this process we have obtained more information than was originally sought. Not only do we get the <math>q_k</math>'s we set out to find, but we also get <math>m\lambda_l</math>'s. What is the physical significance of the <math>\lambda_l</math>'s? Suppose we remove the constraints on the system, but instead apply external forces <math>Q'_k</math> in such a manner as to keep the motion of the system unchanged. The equations of motion likewise remain the same. Clearly these extra applied forces must be equal to the forces of constraint, for they are the forces applied to the system so as to satisfy the condition of constraint. Under the influence of these forces <math>Q'_k</math>, the equations of motion are</p>
+</div>
+<div data-bbox="531 328 969 369" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} - \frac{\partial L}{\partial q_k} = Q'_k. \quad (2.31)</math>
+</div>
+<div data-bbox="291 380 969 455" data-label="Text">
+<p>But these must be identical with Eqs. (2.24). Hence, we can identify (2.25) with <math>Q'_k</math>, the generalized forces of constraint. In this type of problem we really do not eliminate the forces of constraint from the formulation. They are supplied as part of the answer.</p>
+</div>
+<div data-bbox="291 455 969 529" data-label="Text">
+<p>Although it is not obvious, the version of Hamilton's principle adopted here for semiholonomic systems also requires that the constraints do no work in virtual displacements. This can be most easily seen by rewriting Hamilton's principle in the form</p>
+</div>
+<div data-bbox="443 539 969 582" data-label="Equation-Block">
+<math display="block">\delta \int_{t_1}^{t_2} L \, dt = \delta \int_{t_1}^{t_2} T \, dt - \delta \int_{t_1}^{t_2} U \, dt = 0. \quad (2.32)</math>
+</div>
+<div data-bbox="291 592 969 631" data-label="Text">
+<p>If the variation of the integral over the generalized potential is carried out by the procedures of Section 2.3, the principle takes the form</p>
+</div>
+<div data-bbox="414 642 969 687" data-label="Equation-Block">
+<math display="block">\delta \int_{t_1}^{t_2} T \, dt = \int_{t_1}^{t_2} \sum_k \left[ \frac{\partial U}{\partial q_k} - \frac{d}{dt} \left( \frac{\partial U}{\partial \dot{q}_k} \right) \right] \delta q_k dt; \quad (2.33)</math>
+</div>
+<div data-bbox="291 701 439 721" data-label="Text">
+<p>or, by Eq. (1.58),</p>
+</div>
+<div data-bbox="481 731 969 774" data-label="Equation-Block">
+<math display="block">\delta \int_{t_1}^{t_2} T \, dt = - \int_{t_1}^{t_2} \sum_k Q_k \delta q_k dt. \quad (2.34)</math>
+</div>
+<div data-bbox="291 787 972 937" data-label="Text">
+<p>In this dress, Hamilton's principle says that the difference in the time integral of the kinetic energy between two neighboring paths is equal to the negative of the time integral of the work done in the virtual displacements between the paths. The work involved is that done only by the forces derivable from the generalized potential. The same Hamilton's principle holds for both holonomic and semiholonomic systems, it must be required that the additional forces of semiholonomic constraints do no work in the displacements <math>\delta q_k</math>. This restriction parallels the earlier condition that the virtual work of the forces of holonomic constraint also be</p>
+</div>

@@ -1,0 +1,100 @@
+\thispagestyle{empty}
+\begingroup
+\tikzset{every picture/.style={}}
+% All fonts ship with TeX Live / MacTeX and are loaded by file name.
+\newfontfamily\classicalfont{EBGaramond-Italic.otf}[FakeStretch=0.94]
+\newfontfamily\mechanicsfont{SourceSansPro-Light.otf}[FakeStretch=0.90,FakeBold=1.6]
+\newfontfamily\mechanicsS{SourceSansPro-Light.otf}[FakeStretch=0.76,FakeBold=1.6]
+\newfontfamily\editionfont{EBGaramond-Regular.otf}[FakeStretch=0.89]
+\newfontfamily\authorfont{SourceSansPro-Regular.otf}[FakeStretch=1.03]
+
+\definecolor{ground}{RGB}{33,51,35}
+\definecolor{panel}{RGB}{252,243,182}
+\definecolor{ink}{RGB}{90,58,14}
+\definecolor{lettering}{RGB}{245,252,240}
+\definecolor{edition}{RGB}{165,178,156}
+
+% \setline{colour}{font}{size}{baseline y}{x/letter, ...}: x is the origin of each letter
+\newcommand\setline[5]{\foreach \x/\c in {#5}
+  \node[anchor=base west,inner sep=0pt,outer sep=0pt,text=#1] at (\x,#4)
+    {\fontsize{#3}{0pt}#2\c};}
+
+\noindent
+\begin{tikzpicture}[remember picture,overlay,x=0.535714mm,y=-0.535714mm,
+    shift={(current page.north west)},yshift=-14.57mm]
+
+  \fill[ground] (-2,-30) rectangle (394,530);
+
+  % ---------- title ----------
+  \setline{lettering}{\classicalfont}{35.8pt}{103.4}{105.35/C, 132.90/l, 151.46/a,
+    174.84/s, 194.84/s, 213.83/i, 233.25/c, 253.83/a, 276.59/l}
+  \setline{lettering}{\mechanicsfont}{51.9pt}{137.3}{131.80/E, 151.00/C,
+    171.94/H, 195.16/A, 215.18/N, 239.18/I, 251.12/C}
+  \setline{lettering}{\mechanicsS}{51.9pt}{137.3}{272.8/S}
+  % the M has splayed legs on the cover, so it is drawn
+  \begin{scope}
+    \clip (105,115) rectangle (127,137.3);
+    \draw[lettering,line width=1.0mm,line join=miter,miter limit=20]
+      (108.2,139) -- (110.05,114) -- (116.35,136.2) -- (122.75,114) -- (124.3,139);
+  \end{scope}
+  \setline{edition}{\editionfont}{16.8pt}{150.6}{107.10/T, 121.99/H, 138.21/I, 150.37/R,
+    165.65/D, 192.87/E, 206.97/D, 222.52/I, 234.42/T, 248.71/I, 260.40/O, 276.62/N}
+
+  % ---------- figure ----------
+  \fill[panel] (106.2,156) rectangle (285.6,377.7);
+
+  \begin{scope}[shift={(196.35,267.3)},y=0.535714mm,
+      line width=0.51mm,draw=ink,line cap=butt,line join=round,
+      head/.tip={Triangle[length=2.1mm,width=1.6mm]}]
+    % bounding circles
+    \draw (0,0) circle[radius=70.1];
+    \draw (0,0) circle[radius=27.5];
+
+    % orbit between the two circles, as (angle:radius)
+    \draw plot[smooth cycle,tension=0.55] coordinates {
+      (0:27.50) (5:27.63) (10:28.63) (15:30.05) (20:31.85) (25:34.90) (30:39.40)
+      (35:45.52) (40:52.95) (45:59.82) (50:65.49) (55:69.57) (60:70.10) (65:70.10)
+      (70:69.95) (72.5:69.6) (75:68.6) (77.5:66.5) (80:63.89) (85:57.58) (90:50.41) (95:43.28) (100:37.62)
+      (105:33.47) (110:30.55) (115:28.60) (120:27.79) (125:27.50) (130:27.50)
+      (135:27.69) (140:28.22) (145:29.39) (150:31.24) (155:34.22) (160:38.59)
+      (165:44.44) (170:51.11) (175:58.00) (180:64.42) (185:68.61) (190:69.00)
+      (195:64.76) (200:57.56) (205:50.57) (210:43.16) (215:37.47) (220:33.73)
+      (225:31.10) (230:29.20) (235:28.06) (240:27.60) (245:27.50) (250:27.69)
+      (255:28.19) (260:29.22) (265:31.28) (270:34.38) (275:38.74) (280:44.38)
+      (285:51.35) (290:58.85) (295:65.76) (300:69.64) (305:69.72) (310:65.72)
+      (315:59.22) (320:51.68) (325:44.51) (330:38.40) (335:33.90) (340:30.96)
+      (345:29.30) (350:28.31) (355:27.62)};
+
+    % radius vectors
+    \draw[-head] (0,0) -- (129.7:69.3);
+    \draw[head-head] (0,0) -- (29.3:25.1);
+
+    % dashed reference directions
+    \begin{scope}[dash pattern=on 2.15mm off 0.98mm]
+      \draw (0,0) -- (0:77);
+      \draw (0,0) -- (57:80.5);
+    \end{scope}
+
+    % continuation of the orbit inside the upper lobe
+    \draw[line cap=round] (21.6,66.5)
+      .. controls +(-16:2) and +(130:1.6) .. (25.7,64.2)
+      .. controls +(-50:2) and +(105:2) .. (28.65,59)
+      .. controls +(-75:2.2) and +(90:2.5) .. (29.5,52.3) -- (29.5,33.2);
+    \draw (35.3,60.4)
+      .. controls +(185:2.4) and +(20:2.4) .. (28.65,58.8)
+      .. controls +(200:2) and +(28:2) .. (23.4,56.4);
+    \fill[ink] (20.95,54.4) circle[radius=1.75];
+    \fill[ink] (20.3,56.03) .. controls +(20:1.6) and +(205:1.4) .. (24.7,57.4)
+      -- (24.9,56.7) .. controls +(205:1.4) and +(48:1.4) .. (22.25,53.2) -- cycle;
+  \end{scope}
+
+  % ---------- authors ----------
+  \setline{lettering}{\authorfont}{28.7pt}{401.8}{105.60/G, 130.57/o, 171.54/d,
+    195.01/s, 215.34/t, 234.56/e, 257.30/i, 274.77/n}
+  \setline{lettering}{\authorfont}{28.7pt}{421.5}{105.39/P, 121.44/o, 137.82/o, 
+    164.49/e, 189.77/\&, 217.06/S, 232.43/a, 247.79/f, 259.01/k, 274.44/o}
+  % the l is a plain stroke on the cover
+  \fill[lettering] (155.6,388.3) rectangle (157.35,401.8);
+  \fill[lettering] (155.45,408.1) rectangle (157.2,421.5);
+\end{tikzpicture}
+\par\endgroup

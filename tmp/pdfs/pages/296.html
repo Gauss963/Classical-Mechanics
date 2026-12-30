@@ -1,0 +1,83 @@
+<div data-bbox="284 61 569 78" data-label="Page-Header">7.4 Vectors and the Metric Tensor</div>
+<div data-bbox="902 61 947 78" data-label="Page-Header">287</div>
+<div data-bbox="279 96 586 113" data-label="Caption">TABLE 7.1 Examples of Vector Fields</div>
+<div data-bbox="279 117 939 294" data-label="Table">
+<table border="1">
+<thead>
+<tr>
+<th>Name</th>
+<th>Time Portion</th>
+<th>Space Portion</th>
+<th>(Magnitude)<sup>2</sup></th>
+<th>Type</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Coordinate</td>
+<td><math>ct</math></td>
+<td><math>r</math></td>
+<td><math>c^2 t^2 - r^2</math></td>
+<td>spacelike, null, or timelike</td>
+</tr>
+<tr>
+<td>Velocity</td>
+<td><math>\gamma c</math></td>
+<td><math>\gamma v</math></td>
+<td><math>c^2</math></td>
+<td>timelike</td>
+</tr>
+<tr>
+<td>Momentum</td>
+<td><math>\frac{E}{c}</math></td>
+<td><math>\mathbf{p}</math></td>
+<td><math>m^2 c^2</math></td>
+<td>timelike</td>
+</tr>
+<tr>
+<td>Force</td>
+<td><math>\frac{\gamma}{c} \frac{dE}{dt}</math></td>
+<td><math>\gamma \frac{d\mathbf{p}}{dt} = \gamma \mathbf{F}</math></td>
+<td><math>-(\mathbf{F}_{\text{Newtonian}})^2</math></td>
+<td>spacelike</td>
+</tr>
+<tr>
+<td>Current density</td>
+<td><math>\gamma \rho c</math></td>
+<td><math>\gamma \mathbf{J}</math></td>
+<td><math>\rho^2 c^2</math></td>
+<td>timelike</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div data-bbox="279 345 947 383" data-label="Text">
+<p>where repeated Greek indices, one raised and one lowered, are summed from 0 to 3. In particular, the 4-velocity given in Eq. (7.27) becomes</p>
+</div>
+<div data-bbox="488 394 947 432" data-label="Equation-Block">
+<math display="block">u = \frac{d\mathcal{P}}{d\tau} = \frac{dx^\mu}{d\tau} \mathbf{e}_\mu = u^\mu \mathbf{e}_\mu. \quad (7.29)</math>
+</div>
+<div data-bbox="279 444 947 666" data-label="Text">
+<p>The magnitude of the 4-velocity is a scalar whose values can vary as we change <math>\lambda</math>. This set of magnitudes is an example of a <i>scalar field</i>. To convert a 4-vector field to a scalar field, we need what is called a functional,<sup>*</sup> which can convert a pair of vectors into a scalar function at each point in spacetime. In other words, we wish to define the scalar product of two vectors or vector fields. This conversion of a 4-vector field (or two different vector fields) to a scalar field is an example of a <i>mapping</i>. If both the vectors are the same, then this scalar would be the square of the length of the vector, and when the vectors are different, it is called the scalar product of the vectors. Such a functional is called the <i>metric tensor</i>, <math>g</math>.<sup>†</sup> The metric tensor functional can be considered as a machine with two slots into which you can insert two vectors to produce a scalar (real-valued function). That is,</p>
+</div>
+<div data-bbox="501 682 947 701" data-label="Equation-Block">
+<math display="block">g(u, v) = g(v, u) = u \cdot v, \quad (7.30)</math>
+</div>
+<div data-bbox="279 715 944 734" data-label="Text">
+<p>is the scalar product. In particular if the basis vectors are inserted into the metric,</p>
+</div>
+<div data-bbox="500 750 947 769" data-label="Equation-Block">
+<math display="block">g_{\alpha\beta} = \mathbf{g}(\mathbf{e}_\alpha, \mathbf{e}_\beta) = \mathbf{e}_\alpha \cdot \mathbf{e}_\beta. \quad (7.31)</math>
+</div>
+<div data-bbox="279 782 947 857" data-label="Text">
+<p>The <math>g_{\alpha\beta}</math> are the components of the metric tensor associated with the basis vectors <math>\mathbf{e}_\alpha</math>. For example, consider a two-dimensional Minkowski space with coordinates <math>ct</math> and <math>x</math> and a vector <math>v = (a, b)</math>. Then <math>g(v, v) = a^2 - b^2</math> and <math>g_{00} = 1</math>, <math>g_{11} = -1</math>.</p>
+</div>
+<div data-bbox="279 856 947 893" data-label="Text">
+<p>The form of the <math>g_{\alpha\beta}</math> is defined by the form for the interval. This suggests that we consider small displacements. If the relative displacement vector between two</p>
+</div>
+<div data-bbox="279 903 746 920" data-label="Footnote">
+<p>*A functional is a function whose arguments are themselves functions.</p>
+</div>
+<div data-bbox="279 918 755 937" data-label="Footnote">
+<p>†We use the same notation for tensors in 4-space as we do for 4-vectors.</p>
+</div>

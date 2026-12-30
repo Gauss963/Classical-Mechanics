@@ -1,0 +1,42 @@
+<div data-bbox="32 62 72 79" data-label="Page-Header">
+<p>602</p>
+</div>
+<div data-bbox="287 63 939 82" data-label="Page-Header">
+<p>Appendix A Euler Angles in Alternate Conventions and Cayley–Klein Parameters</p>
+</div>
+<div data-bbox="287 100 954 137" data-label="Text">
+<p>With this recipe we obtain the following formulas in terms of the Euler angles in the <math>y</math> convention:</p>
+</div>
+<div data-bbox="287 156 424 173" data-label="Text">
+<p><i>Rotation matrix.</i></p>
+</div>
+<div data-bbox="203 185 954 270" data-label="Equation-Block">
+<math display="block">\mathbf{A} = \begin{pmatrix} -\sin \psi \sin \phi + \cos \theta \cos \phi \cos \psi &amp; \sin \psi \cos \phi + \cos \theta \sin \phi \cos \psi &amp; -\cos \psi \sin \theta \\ -\cos \psi \sin \phi - \cos \theta \cos \phi \sin \psi &amp; \cos \psi \cos \phi - \cos \theta \sin \phi \sin \psi &amp; \sin \psi \sin \theta \\ \sin \theta \cos \phi &amp; \sin \theta \sin \phi &amp; \cos \theta \end{pmatrix} \quad (\text{A.3y})</math>
+</div>
+<div data-bbox="287 285 954 360" data-label="Text">
+<p>The same result can be obtained by noting that the exchange of <math>y</math> for <math>x</math> corresponds to a rotation of the reference frames about the <math>z</math> axis through an angle of <math>-\pi/2</math> or <math>3\pi/2</math>. We can therefore translate the <math>\mathbf{A}</math> matrix from <math>x</math> convention to <math>y</math> convention by a similarity transformation by the orthogonal matrix <math>\mathbf{G}</math>:</p>
+</div>
+<div data-bbox="531 373 954 432" data-label="Equation-Block">
+<math display="block">\mathbf{G} = \begin{pmatrix} 0 &amp; -1 &amp; 0 \\ 1 &amp; 0 &amp; 0 \\ 0 &amp; 0 &amp; 1 \end{pmatrix} \quad (\text{A.4y})</math>
+</div>
+<div data-bbox="287 444 517 463" data-label="Text">
+<p>again leading to Eq. (A.3y).</p>
+</div>
+<div data-bbox="287 481 944 501" data-label="Text">
+<p><i>Cayley–Klein parameters.</i> For this convention the Cayley–Klein parameters are</p>
+</div>
+<div data-bbox="417 514 954 597" data-label="Equation-Block">
+<math display="block">\begin{aligned} \alpha &amp;= e^{i\left(\frac{\psi+\phi}{2}\right)} \cos \frac{\theta}{2} &amp; \beta &amp;= e^{i\left(\frac{\psi-\phi}{2}\right)} \sin \frac{\theta}{2} \\ \gamma &amp;= -e^{-i\left(\frac{\psi-\phi}{2}\right)} \sin \frac{\theta}{2} &amp; \delta &amp;= e^{-i\left(\frac{\psi+\phi}{2}\right)} \cos \frac{\theta}{2}. \end{aligned} \quad (\text{A.5y})</math>
+</div>
+<div data-bbox="287 610 954 666" data-label="Text">
+<p><i>Euler parameters.</i> It immediately follows from the definitions of <math>e_0 - e_x</math> in Section 4.5 and Eq. (A.4y) that in the <math>y</math> convention the Euler parameters are given by</p>
+</div>
+<div data-bbox="407 680 954 760" data-label="Equation-Block">
+<math display="block">\begin{aligned} e_0 &amp;= \cos \frac{\psi + \phi}{2} \cos \frac{\theta}{2} &amp; e_2 &amp;= \cos \frac{\psi - \phi}{2} \sin \frac{\theta}{2} \\ e_1 &amp;= \sin \frac{\psi - \phi}{2} \sin \frac{\theta}{2} &amp; e_3 &amp;= \sin \frac{\psi + \phi}{2} \cos \frac{\theta}{2}. \end{aligned} \quad (\text{A.6y})</math>
+</div>
+<div data-bbox="287 774 954 847" data-label="Text">
+<p><i>Components of angular velocity.</i> Either by direct use of the translation equations, (A.2y), or by following through the physical meanings of the component parts of <math>\omega</math>, we can obtain the following components of <math>\omega</math> along the body axes in the <math>y</math> convention:</p>
+</div>
+<div data-bbox="484 862 954 939" data-label="Equation-Block">
+<math display="block">\begin{aligned} \omega_{x'} &amp;= -\dot{\phi} \sin \theta \cos \psi + \dot{\theta} \sin \psi \\ \omega_{y'} &amp;= \dot{\phi} \sin \theta \sin \psi + \dot{\theta} \cos \psi \\ \omega_{z'} &amp;= \dot{\psi} \cos \theta + \dot{\psi}. \end{aligned} \quad (\text{A.7y})</math>
+</div>

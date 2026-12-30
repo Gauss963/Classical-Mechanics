@@ -1,0 +1,44 @@
+<div data-bbox="37 62 77 79" data-label="Page-Header">294</div>
+<div data-bbox="291 62 858 82" data-label="Page-Header">Chapter 7 The Classical Mechanics of the Special Theory of Relativity</div>
+<div data-bbox="291 98 962 175" data-label="Text">
+<p>where the <math>S^{\alpha\beta}_\gamma</math> are called the components of the tensor <math>S</math> in the chosen coordinate frame. The output of <math>S</math> is a scalar (see Eq. (7.55)), so if we repeat this calculation in another Lorentz frame, we obtain the transformation law for the tensor components under a coordinate transformation,</p>
+</div>
+<div data-bbox="500 188 960 213" data-label="Equation-Block">
+<math display="block">S^{\alpha'\beta'}_{\gamma'} = S^{\alpha\beta}_\gamma L^{\alpha'}_\alpha L^{\beta'}_\beta L^\gamma_{\gamma'}. \quad (7.56)</math>
+</div>
+<div data-bbox="291 226 960 264" data-label="Text">
+<p>The metric tensor can be used to convert indices from vector to 1-form or 1-form to vector; for example,</p>
+</div>
+<div data-bbox="543 278 960 300" data-label="Equation-Block">
+<math display="block">S^\alpha_{\beta\gamma} = g_{\beta\sigma} S^{\alpha\sigma}_\gamma. \quad (7.57)</math>
+</div>
+<div data-bbox="291 312 960 389" data-label="Text">
+<p>Hence, any tensor of rank <math>\binom{n}{p}</math> can be converted by the metric tensor, without loss of information, to any arrangement of tensor and 1-form indices desired as long as the total number of indices <math>(n + p)</math> is conserved. All of these objects are different coordinate forms of the same geometric object (tensor).</p>
+</div>
+<div data-bbox="291 389 960 446" data-label="Text">
+<p>Consider our two-dimensional example with a vector, <math>u</math>, whose components are <math>(a, b)</math> and a 1-form, <math>\sigma</math>, with components <math>(c, d)</math>. If we examine a tensor <math>W</math> of rank <math>\binom{1}{1}</math>, then, from Eq. (7.55),</p>
+</div>
+<div data-bbox="359 460 889 482" data-label="Equation-Block">
+<math display="block">W(\sigma, u) = W^\alpha_\beta \sigma_\alpha u^\beta = W^0_0 ca + W^0_1 cb + W^1_0 da + W^1_1 db.</math>
+</div>
+<div data-bbox="289 497 960 645" data-label="Text">
+<p>Physically, by using sets of vectors, <math>u</math>'s, and 1-forms, <math>\sigma</math>'s, and measuring the value of the scalar field <math>W(\sigma, u)</math>, the values of the components of <math>W^\alpha_\beta</math> can be determined in one frame. And from Eq. (7.56), specialized to the number and type of components, the values in all inertial frames are known. In a Minkowski space with pseudo-Cartesian coordinates, the components of the tensor <math>W</math> of rank <math>\binom{1}{1}</math> can be converted to a corresponding tensor of rank <math>\binom{0}{2}</math> using the metric tensor in Eq. (7.33) <math>\{g_{00} = 1, g_{11} = g_{22} = g_{33} = -1\}</math> and the expression in Eq. (7.57) to give the following relations:</p>
+</div>
+<div data-bbox="350 658 894 709" data-label="Equation-Block">
+<math display="block">\begin{aligned} W_{00} &amp;= g_{00} W^0_0 = W^0_0, &amp; W_{01} &amp;= g_{00} W^0_1 = W^0_1, \\ W_{10} &amp;= g_{11} W^1_0 = -W^1_0, &amp; \text{and} &amp; W_{11} = g_{11} W^1_1 = -W^1_1. \end{aligned}</math>
+</div>
+<div data-bbox="289 724 960 778" data-label="Text">
+<p>Given any two vectors, we can construct a second-rank tensor by the operation called <i>tensor product</i>, <math>T = u \otimes v</math>. The tensor product is a machine whose output is a number when the two vectors and the two 1-forms are inserted</p>
+</div>
+<div data-bbox="495 795 958 814" data-label="Equation-Block">
+<math display="block">(\mathbf{u} \otimes \mathbf{v})(\sigma, \lambda) = \langle \sigma, \mathbf{u} \rangle \langle \lambda, \mathbf{v} \rangle. \quad (7.58)</math>
+</div>
+<div data-bbox="289 829 634 848" data-label="Text">
+<p>The components of the tensor product are</p>
+</div>
+<div data-bbox="562 860 958 882" data-label="Equation-Block">
+<math display="block">T^{\alpha\beta} = u^\alpha v^\beta. \quad (7.59)</math>
+</div>
+<div data-bbox="289 896 958 935" data-label="Text">
+<p>In our two-dimensional example of vector <math>u</math> with components <math>(a, b)</math> and vector <math>v</math> with components <math>(c, d)</math>, Eq. (7.59) becomes written in tensor form</p>
+</div>

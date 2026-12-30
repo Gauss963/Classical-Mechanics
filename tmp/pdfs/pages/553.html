@@ -1,0 +1,38 @@
+<div data-bbox="25 62 66 79" data-label="Page-Header">544</div>
+<div data-bbox="280 62 633 81" data-label="Page-Header">Chapter 12 Canonical Perturbation Theory</div>
+<div data-bbox="280 100 949 137" data-label="Text">
+<p>where <math>\Phi_0 = H_0</math> and <math>\Phi_1 = H_1</math>. In addition, Eqs. (12.71) have counterparts periodic in <math>\mathbf{w}_0</math> with zero mean:</p>
+</div>
+<div data-bbox="525 150 949 188" data-label="Equation-Block">
+<math display="block">\mathbf{v}_0 \frac{\partial Y_i}{\partial \mathbf{w}_0} = \bar{\Phi}_i - \Phi_i. \quad (12.76)</math>
+</div>
+<div data-bbox="278 200 950 392" data-label="Text">
+<p>Note that in second-order perturbation the terms in <math>Y_1</math> do not necessarily vanish in the mean. It is true that the derivatives of <math>Y_1</math> themselves have zero mean, but they are multiplied by other functions that will be periodic in <math>\mathbf{w}_0</math>, and there is no guarantee that the average of the product vanishes. Hence, to find the second-order correction to the frequencies, we need to know the first-order canonical transformation. (Analogously in quantum mechanics, a second-order eigenvalue involves first-order corrections of the wave function.) In principle, the coefficients <math>B_j^{(1)}</math> defining <math>Y_1</math> through Eq. (12.74) can be found directly from Eq. (12.76) for <math>i = 1</math>. Subtraction of the average means that <math>H_1 - \bar{H}_1</math> can be expanded in a Fourier series analogous to Eqs. (12.61) or (12.74) but without any constant term:</p>
+</div>
+<div data-bbox="483 403 949 442" data-label="Equation-Block">
+<math display="block">H_1 - \bar{H}_1 = \sum_{\mathbf{j} \neq 0} C_{\mathbf{j}}(\mathbf{J}) e^{2\pi i \mathbf{j} \cdot \mathbf{w}_0}. \quad (12.77)</math>
+</div>
+<div data-bbox="278 456 949 511" data-label="Text">
+<p>Using the derivative of <math>Y_1</math> in Eq. (12.76) with respect to one of the <math>\mathbf{w}_0</math>, say <math>w_{0k}</math>, will bring down a factor <math>2\pi i j_k</math>. Hence, the matrix product on the left-hand side of Eq. (12.76) can be written</p>
+</div>
+<div data-bbox="436 525 949 570" data-label="Equation-Block">
+<math display="block">\mathbf{v}_0 \frac{\partial Y_1}{\partial \mathbf{w}_0} = \sum_{\mathbf{j} \neq 0} B_{\mathbf{j}}^{(1)}(\mathbf{J}) 2\pi i (\mathbf{j} \cdot \mathbf{v}_0) e^{2\pi i \mathbf{j} \cdot \mathbf{w}_0}. \quad (12.78)</math>
+</div>
+<div data-bbox="278 585 949 620" data-label="Text">
+<p>From Eqs. (12.76) and (12.77), the coefficients in the series for <math>Y_1</math> can be obtained as</p>
+</div>
+<div data-bbox="463 632 949 672" data-label="Equation-Block">
+<math display="block">B_{\mathbf{j}}^{(1)}(\mathbf{J}) = \frac{C_{\mathbf{j}}(\mathbf{J})}{2\pi i (\mathbf{j} \cdot \mathbf{v}_0)}, \quad \mathbf{j} \neq 0. \quad (12.79)</math>
+</div>
+<div data-bbox="276 685 949 741" data-label="Text">
+<p>It is true the constant terms in <math>Y_1</math> are not determined in this way, but it is only the derivatives of <math>Y_1</math> that enter into the expressions for <math>\alpha_i</math> and these do not involve the constant terms (cf. Eqs (12.71)).</p>
+</div>
+<div data-bbox="276 740 949 815" data-label="Text">
+<p>While we have carried out the procedure in detail only for second-order perturbation, it is easy to see that the general form of the higher-order calculations must be similar; only the details of the algebra will be more complex. For the <math>i</math>th order perturbation, we will again be able to write <math>\alpha_i</math> in the form</p>
+</div>
+<div data-bbox="483 827 949 866" data-label="Equation-Block">
+<math display="block">\alpha_i(\mathbf{J}) = \mathbf{v}_0 \frac{\partial Y_i}{\partial \mathbf{w}_0} + \Phi_i(\mathbf{w}_0, \mathbf{J}). \quad (12.71d)</math>
+</div>
+<div data-bbox="275 878 949 936" data-label="Text">
+<p>The first term on the right will come from the first-derivative term in the Taylor expansion of <math>H(\mathbf{J}_0)</math> about <math>\mathbf{J}_0 = \mathbf{J}</math>, where all terms in the difference <math>\mathbf{J}_0 - \mathbf{J}</math> are kept through order <math>\epsilon^i</math>. Only in this term will <math>Y_i</math> appear; hence, <math>\Phi_i</math> can contain only</p>
+</div>

@@ -1,0 +1,44 @@
+<div data-bbox="39 62 79 79" data-label="Page-Header">346</div>
+<div data-bbox="294 62 668 81" data-label="Page-Header">Chapter 8 The Hamilton Equations of Motion</div>
+<div data-bbox="294 99 962 135" data-label="Text">
+<p>An obvious way of solving this equation is to change the unknown to <math>x'(t)</math> defined as</p>
+</div>
+<div data-bbox="564 155 962 174" data-label="Equation-Block">
+<math display="block">x' = x - v_0 t, \quad (8.43)</math>
+</div>
+<div data-bbox="294 191 754 211" data-label="Text">
+<p>and noting that <math>\ddot{x}' = \ddot{x}</math>, the equation of motion becomes</p>
+</div>
+<div data-bbox="567 227 962 247" data-label="Equation-Block">
+<math display="block">m\ddot{x}' = -kx'. \quad (8.44)</math>
+</div>
+<div data-bbox="294 265 962 339" data-label="Text">
+<p>From Eq. (8.43), <math>x'</math> is the displacement of the particle relative to the cart; Eq. (8.44) says that to an observer on the cart the particle exhibits simple harmonic motion, as would be expected on the principle of equivalence in Galilean relativity.</p>
+</div>
+<div data-bbox="294 339 962 433" data-label="Text">
+<p>Having looked at the nature of the motion, let us consider the Hamiltonian formulation. Since <math>x</math> is the Cartesian coordinate of the particle, and the potential does not involve generalized velocities, the Hamiltonian relative to <math>x</math> is the sum of the kinetic and potential energies, that is, the total energy. In functional form the Hamiltonian is given by</p>
+</div>
+<div data-bbox="442 449 962 488" data-label="Equation-Block">
+<math display="block">H(x, p, t) = T + V = \frac{p^2}{2m} + \frac{k}{2}(x - v_0 t)^2. \quad (8.45)</math>
+</div>
+<div data-bbox="294 502 962 578" data-label="Text">
+<p>The Hamiltonian is the total energy of the system, but since it is explicitly a function of <math>t</math>, it is <i>not</i> conserved. Physically this is understandable; energy must flow into and out of the "external physical device" to keep the cart moving uniformly against the reaction of the oscillating particle.*</p>
+</div>
+<div data-bbox="294 577 962 615" data-label="Text">
+<p>Suppose now we formulated the Lagrangian from the start in terms of the relative coordinate <math>x'</math>. The same prescription gives the Lagrangian as</p>
+</div>
+<div data-bbox="442 630 962 672" data-label="Equation-Block">
+<math display="block">L(x', \dot{x}') = \frac{m\dot{x}'^2}{2} + m\dot{x}'v_0 + \frac{mv_0^2}{2} - \frac{kx'^2}{2}. \quad (8.46)</math>
+</div>
+<div data-bbox="294 686 962 724" data-label="Text">
+<p>In setting up the corresponding Hamiltonian, we note there is now a term linear in <math>\dot{x}'</math>, with the single component of <math>\mathbf{a}</math> being <math>mv_0</math>. The new Hamiltonian is now</p>
+</div>
+<div data-bbox="442 740 962 781" data-label="Equation-Block">
+<math display="block">H'(x', p') = \frac{(p' - mv_0)^2}{2m} + \frac{kx'^2}{2} - \frac{mv_0^2}{2}. \quad (8.47)</math>
+</div>
+<div data-bbox="292 796 962 889" data-label="Text">
+<p>Note that the last term is a constant involving neither <math>x'</math> nor <math>p'</math>; it could, if we wished, be dropped from <math>H'</math> without affecting the resultant equations of motion. Now <math>H'</math> is <i>not</i> the total energy of the system, but it is conserved. Except for the last term, it can be easily identified as the total energy of motion of the particle relative to the moving cart. The two Hamiltonian's are different in magnitude.</p>
+</div>
+<div data-bbox="294 904 962 937" data-label="Footnote">
+<p>*Put another way, the moving cart constitutes a time-dependent constraint on the particle, and the force of the constraint does do work in actual (<i>not</i> virtual) displacement of the system.</p>
+</div>

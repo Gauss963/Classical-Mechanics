@@ -1,0 +1,28 @@
+% Fig. 5.10: f(u) with a double root u_0. Coordinates: pixels of PDF p. 227; the curve is traced from the scan
+% and touches the axis exactly at u_0.
+\begin{tikzpicture}[scan]
+  \draw (427,1262.7) -- (994,1262.7); \draw (691,1172) -- (691,1366);
+  \foreach \x in {563.5,751,816.5} \draw (\x,1255.7) -- (\x,1269.7);
+  \draw[curve] (650,1365.9)
+    .. controls (658.2,1352.9) and (666.3,1341.3) .. (674.5,1330.5)
+    .. controls (682.7,1319.7) and (690.8,1309.7) .. (699,1300.5)
+    .. controls (707.2,1291.2) and (715.3,1282.6) .. (723.5,1275.9)
+    .. controls (732.7,1268.4) and (741.8,1262.7) .. (751,1262.7)
+    .. controls (758.3,1262.7) and (765.7,1268.6) .. (773,1278.4)
+    .. controls (781.2,1289.3) and (789.3,1303.7) .. (797.5,1315.6)
+    .. controls (805.7,1327.6) and (813.8,1337.3) .. (822,1343.4)
+    .. controls (830.2,1349.6) and (838.3,1352.3) .. (846.5,1352.5)
+    .. controls (854.7,1352.7) and (862.8,1350.6) .. (871,1347.3)
+    .. controls (879.3,1343.8) and (887.7,1338.9) .. (896,1332.3)
+    .. controls (904.2,1325.8) and (912.3,1317.8) .. (920.5,1308.8)
+    .. controls (928.7,1299.9) and (936.8,1290) .. (945,1279.3)
+    .. controls (949,1274.1) and (953,1268.6) .. (957,1262.7)
+    .. controls (961.2,1256.6) and (965.3,1250) .. (969.5,1243.1)
+    .. controls (977.8,1229.3) and (986.2,1214.6) .. (994.5,1199.9);
+  \draw[line width=.6pt,-{Latex[length=1.7mm,width=1.1mm]}] (971,1274) -- (989,1274);
+  \node[lab] at (667.5,1182.5) {$f\mkern-2mu(u)$};
+  \node[lab] at (571,1244) {$u\mkern2mu=\mkern2mu-1$};
+  \node[lab] at (821,1244) {$u\mkern2mu=\mkern2mu+1$};
+  \node[lab] at (752,1283.5) {$u_0$};
+  \node[lab] at (963,1274.5) {$u$};
+\end{tikzpicture}

@@ -1,0 +1,16 @@
+% One-form surfaces and the vector piercing them, p. 290.
+\begin{tikzpicture}[font=\small,x=1.35cm,y=1.35cm]
+\foreach \j in {0,...,5}{
+ \pgfmathsetmacro{\w}{5+2*\j}
+ \path[draw=Orbit,fill=Orbit!\w,line width=.65pt,shift={(\j*.075,\j*.39)}]
+ (0,0)--(1.68,-.57)--(2.81,.76)--(1.13,1.33)--cycle;
+ \ifnum\j<4
+   \draw[Spin,line width=1.25pt] ({.33+.36*\j},{.02+.287*\j})--++(.48,.38);
+ \fi
+ \ifnum\j=3
+   \draw[vector,line width=1.25pt] (1.41,.881)--(1.85,1.24);
+ \fi}
+\node[text=Spin] at (.88,.73) {$\vect v$};
+\node[align=left,text=Orbit] at (-.71,1.43) {$\eta$\\surfaces};
+\draw[vector,draw=Field] (2.98,.06)--(3.47,1.64) node[midway,right=6pt,align=left,text=Field]{positive\\sense\\of $\eta$};
+\end{tikzpicture}

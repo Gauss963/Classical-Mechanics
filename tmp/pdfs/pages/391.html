@@ -1,0 +1,56 @@
+<div data-bbox="37 63 77 80" data-label="Page-Header">382</div>
+<div data-bbox="291 63 603 81" data-label="Page-Header">Chapter 9 Canonical Transformations</div>
+<div data-bbox="291 100 967 192" data-label="Text">
+<p>The subscripts on the derivatives are to remind us that on the left-hand side of these equations <math>Q_i</math> is considered as a function of <math>(q, p)</math> (cf. Eqs. (9.44)), while on the right-hand side the derivatives are for <math>q_j</math> and <math>p_j</math> as functions of <math>(Q, P)</math> (cf. Eqs. (9.46)). A similar comparison of <math>\dot{P}_i</math> with the partial of <math>H</math> with respect to <math>Q_j</math> leads to the conditions</p>
+</div>
+<div data-bbox="336 199 967 243" data-label="Equation-Block">
+<math display="block">\left(\frac{\partial P_i}{\partial q_j}\right)_{q,p} = -\left(\frac{\partial p_j}{\partial Q_i}\right)_{Q,P}, \quad \left(\frac{\partial P_i}{\partial p_j}\right)_{q,p} = \left(\frac{\partial q_j}{\partial Q_i}\right)_{Q,P}. \quad (9.48b)</math>
+</div>
+<div data-bbox="291 253 967 290" data-label="Text">
+<p>The sets of Eqs. (9.48) together are sometimes known as the “direct conditions” for a (restricted) canonical transformation.</p>
+</div>
+<div data-bbox="291 291 967 383" data-label="Text">
+<p>The algebraic manipulation that leads to Eqs. (9.48) can be performed in a compact and elegant manner if we make use of the symplectic notation for the Hamiltonian formulation introduced above at the end of Section 8.1. If <math>\boldsymbol{\eta}</math> is a column matrix with the <math>2n</math> elements <math>q_i, p_i</math>, then Hamilton’s equations can be written, it will be remembered, as Eq. (8.39)</p>
+</div>
+<div data-bbox="572 393 672 431" data-label="Equation-Block">
+<math display="block">\dot{\boldsymbol{\eta}} = \mathbf{J} \frac{\partial H}{\partial \boldsymbol{\eta}},</math>
+</div>
+<div data-bbox="291 440 967 460" data-label="Text">
+<p>where <math>\mathbf{J}</math> is the antisymmetric matrix defined in Eq. (8.38a). Similarly the new set</p>
+</div>
+<div data-bbox="318 460 967 496" data-label="Text">
+<p>canonical transformation the equations of transformation (9.44) <del>that for</del></p>
+</div>
+<div data-bbox="604 509 696 527" data-label="Equation-Block">
+<math display="block">\boldsymbol{\zeta} = \boldsymbol{\zeta}(\boldsymbol{\eta}).</math>
+</div>
+<div data-bbox="319 540 946 577" data-label="Text">
+<p>Analogously to Eq. (9.45) we can seek the equations of motion <del>for</del> <del>the</del> <del>new</del> ables by looking at the time derivative of a typical element of <math>\boldsymbol{\zeta}</math></p>
+</div>
+<div data-bbox="502 587 801 625" data-label="Equation-Block">
+<math display="block">\dot{\zeta}_i = \frac{\partial \zeta_i}{\partial \eta_i} \dot{\eta}_j, \quad i, j = 1, \dots, 2n.</math>
+</div>
+<div data-bbox="344 635 807 653" data-label="Text">
+<p>In matrix notation, this time derivative can be written as</p>
+</div>
+<div data-bbox="608 663 693 685" data-label="Equation-Block">
+<math display="block">\dot{\boldsymbol{\zeta}} = \mathbf{M} \dot{\boldsymbol{\eta}}.</math>
+</div>
+<div data-bbox="319 696 881 714" data-label="Text">
+<p>where <math>\mathbf{M}</math> is the Jacobian matrix of the transformation with elements</p>
+</div>
+<div data-bbox="597 722 708 761" data-label="Equation-Block">
+<math display="block">M_{ij} = \frac{\partial \zeta_i}{\partial \eta_j}.</math>
+</div>
+<div data-bbox="319 770 863 790" data-label="Text">
+<p>Making use of the equations of motion for <math>\boldsymbol{\eta}</math>, Eq. (9.50) becomes</p>
+</div>
+<div data-bbox="591 798 987 837" data-label="Equation-Block">
+<math display="block">\dot{\boldsymbol{\zeta}} = \mathbf{M} \frac{\partial H}{\partial \boldsymbol{\eta}}. \quad (9.52)</math>
+</div>
+<div data-bbox="317 846 987 883" data-label="Text">
+<p>Now, by the inverse transformation <math>H</math> can be considered as a function of <math>\boldsymbol{\zeta}</math>, and the derivative with respect to <math>\eta_i</math> evaluated as</p>
+</div>
+<div data-bbox="577 891 722 932" data-label="Equation-Block">
+<math display="block">\frac{\partial H}{\partial \eta_i} = \frac{\partial H}{\partial \zeta_j} \frac{\partial \zeta_j}{\partial \eta_i},</math>
+</div>

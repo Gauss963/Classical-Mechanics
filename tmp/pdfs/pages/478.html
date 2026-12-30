@@ -1,0 +1,27 @@
+<div data-bbox="290 61 708 80" data-label="Page-Header">10.8 The Kepler Problem in Action-angle Variables</div>
+<div data-bbox="908 61 950 78" data-label="Page-Header">469</div>
+<div data-bbox="282 98 952 322" data-label="Text">
+<p>contour integration method of residues. For the benefit of those familiar with this technique, we shall outline the steps involved in integrating Eq. (10.136). Bound motion can occur only when <math>E</math> is negative (cf. Section 3.3), and since the integrand is equal to <math>p_r = m\dot{r}</math>, the limits of the motion are defined by the roots <math>r_1</math> and <math>r_2</math> of the expression in the square root sign. If <math>r_1</math> is the inner bound, as in Fig. 3.6, a complete cycle of <math>r</math> involves going from <math>r_1</math> to <math>r_2</math> and then back again to <math>r_1</math>. On the outward half of the journey, from <math>r_1</math> to <math>r_2</math>, <math>p_r</math> is positive and we must take the positive square root. However, on the return trip to <math>r_1</math>, <math>p_r</math> is negative and the square root must likewise be negative. The integration thus involves both branches of a double-valued function, with <math>r_1</math> and <math>r_2</math> as the branch points. Consequently, the complex plane can be represented as one of the sheets of a Riemann surface, slit along the real axis from <math>r_1</math> to <math>r_2</math> (as indicated in Fig. 10.5).</p>
+</div>
+<div data-bbox="282 320 952 523" data-label="Text">
+<p>Since the path of integration encloses the line between the branch points <math>r_1</math> and <math>r_2</math>, the method of residues cannot be applied directly. However, we may also consider the path as enclosing all the rest of the complex plane, the direction of integration now being in the reverse (clockwise) direction. The integrand is single-valued in this region, and there is now no bar to the application of the method of residues. Only two singular points are present, namely, the origin and infinity, and the integration path can be distorted into two clockwise circles enclosing these two points. Now, the sign in front of the square root in the integrand must be negative for the region along the real axis below <math>r_1</math>, as can be seen by examining the behavior of the function in the neighborhood of <math>r_1</math>. If the integrand is represented as</p>
+</div>
+<div data-bbox="531 538 696 579" data-label="Equation-Block">
+<math display="block">-\sqrt{A + \frac{2B}{r} - \frac{C}{r^2}},</math>
+</div>
+<div data-bbox="282 592 500 611" data-label="Text">
+<p>the residue at the origin is</p>
+</div>
+<div data-bbox="551 625 676 646" data-label="Equation-Block">
+<math display="block">R_0 = -\sqrt{-C}.</math>
+</div>
+<div data-bbox="282 663 950 720" data-label="Text">
+<p>Above <math>r_2</math>, the sign of the square root on the real axis is found to be positive, and the residue is obtained by the standard technique of changing the variable of integration to <math>z = r^{-1}</math>:</p>
+</div>
+<div data-bbox="486 733 947 772" data-label="Equation-Block">
+<math display="block">-\oint \frac{1}{z^2} \sqrt{A + 2Bz - Cz^2} dz. \quad (10.137)</math>
+</div>
+<div data-bbox="282 811 940 888" data-label="Image"><img/></div>
+<div data-bbox="282 897 947 934" data-label="Caption">
+<p><b>FIGURE 10.5</b> The complex <math>r</math> plane in the neighborhood of the real axis; showing the paths of integration occurring in the evaluation of <math>J</math>.</p>
+</div>

@@ -1,0 +1,35 @@
+% Fig. 4.12: passive and active rotation. Coordinates: pixels of PDF p. 179.
+% Both blocks are exact parallelepipeds: a corner plus three edge vectors fitted to the scan. In (a) the y' axis
+% passes through the lower back corner of the block. The angle arcs end on the z' axes.
+\begin{tikzpicture}[scan]
+  \tikzset{edge/.style={line width=.95pt},primed/.style={vector,line width=1.4pt}}
+  % (a) edges 19 (horizontal), 64.7 (vertical), depth (23.2,-20.5)
+  \coordinate (O) at (579.5,321.5); \coordinate (Z) at (680,225);
+  \draw[edge] (569,294) rectangle (588,358.7);
+  \draw[edge] (569,294) -- ++(23.2,-20.5) -- ++(19,0) coordinate (R) -- (588,294) (R) -- ++(0,64.7) coordinate (C) -- (588,358.7);
+  \draw[axis,line width=.9pt] (O) -- (579.5,184);
+  \draw[axis,line width=.9pt] (O) -- (697,321.5);
+  \draw[axis] (O) -- (503,399);
+  \draw[primed] (O) -- (Z);
+  \draw[primed] (O) -- ($(O)!2.98!(C)$);
+  \draw[primed] (O) -- (477,363);
+  \draw[pointer,line width=.7pt] (579.5,245.5) .. controls +(19,0) and +(-12,-15) .. ($(O)!.5!(Z)$);
+  \node[lab] at (569,191) {$z$}; \node[lab] at (610,237) {$\Phi$}; \node[lab] at (660,225) {$z'$};
+  \node[lab] at (687,336) {$y$}; \node[lab] at (661,386) {$y'$}; \node[lab] at (482,346) {$x'$};
+  \node[lab] at (523,398) {$x$}; \node[lab] at (584,438) {(a)};
+  % (b) corner D=(797.2,271.6), edge vectors a=(41,-38.4), b=(21,19.2), c=(21.2,66.6)
+  \coordinate (Q) at (845.5,297); \coordinate (Y) at (760,186);
+  \coordinate (D) at (797.2,271.6);
+  \draw[edge] (D) -- ++(41,-38.4) -- ++(21,19.2) coordinate (B) -- ++(-41,38.4) coordinate (E) -- cycle;
+  \draw[edge] (D) -- ++(21.2,66.6) -- ++(21,19.2) coordinate (G) -- (E) (B) -- ++(21.2,66.6) -- (G);
+  \draw[axis,line width=.9pt] (Q) -- (845.5,160);
+  \draw[axis,line width=.9pt] (Q) -- (961,297);
+  \draw[axis] (Q) -- (768,374.5);
+  \draw[primed] (Q) -- (Y);
+  \draw[primed] (Q) -- (951.5,243);
+  \draw[primed] (Q) -- (825.5,408);
+  \draw[pointer,line width=.7pt] (845.5,220.5) .. controls +(-18,0) and +(13,-10.5) .. ($(Q)!.518!(Y)$);
+  \node[lab] at (836,167.5) {$z$}; \node[lab] at (817,213) {$\Phi$}; \node[lab] at (753,203) {$z'$};
+  \node[lab] at (951,261) {$y'$}; \node[lab] at (954,311.5) {$y$}; \node[lab] at (785,376) {$x$};
+  \node[lab] at (844,399) {$x'$}; \node[lab] at (854,438) {(b)};
+\end{tikzpicture}

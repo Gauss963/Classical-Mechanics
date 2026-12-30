@@ -1,0 +1,35 @@
+<div data-bbox="25 61 66 78" data-label="Page-Header">518</div>
+<div data-bbox="281 61 517 80" data-label="Page-Header">Chapter 11 Classical Chaos</div>
+<div data-bbox="279 99 949 302" data-label="Text">
+<p>Returning to the Cantor set, it involves subdividing a line originally of length <math>a_0</math>, which is one-dimensional; that is, its Euclidean dimensionality <math>d_E = 1</math>. Eventually we feel by intuition that after an infinity of splittings the lines diminish to points that have a dimensionality of zero, and we say that the topological dimensionality of the Cantor set <math>d_T = 0</math>. Further consideration, however, leads us to think that the limit is never really reached, and that any large but finite number of splittings still leaves an enormous number of infinitesimal one-dimensional line segments present. This suggests that we need another way to assign dimensionality. This can be done by noting that at the <math>n</math>th level of subdivision the line segments are of length <math>a = a_0/3^n</math>, and the number of them <math>N(a)</math> is <math>2^n</math>. Thus, we have</p>
+</div>
+<div data-bbox="550 319 947 366" data-label="Equation-Block">
+<math display="block">\begin{aligned} a &amp;= 3^{-n} a_0 \\ N(a) &amp;= 2^n. \end{aligned} \quad (11.43)</math>
+</div>
+<div data-bbox="279 382 924 401" data-label="Text">
+<p>The <i>fractal dimension</i> or <i>Hausdorff dimension</i> <math>d_F</math> is defined by the expression</p>
+</div>
+<div data-bbox="535 415 947 454" data-label="Equation-Block">
+<math display="block">d_F = \frac{\log N(a)}{\log(a_0/a)}. \quad (11.44)</math>
+</div>
+<div data-bbox="279 467 947 505" data-label="Text">
+<p>This definition is chosen to be consistent with the results of Eq. (11.42). Inserting Eqs. (11.43) into Eq. (11.44) to get for the Cantor set</p>
+</div>
+<div data-bbox="514 518 947 558" data-label="Equation-Block">
+<math display="block">d_F = \frac{\log 2}{\log 3} = 0.6309. \quad (11.45)</math>
+</div>
+<div data-bbox="279 571 947 663" data-label="Text">
+<p>In the following discussion, we shall use <math>d_E</math> for the initial Euclidean dimension, <math>d_T</math>, for the final limiting Euclidean (called topological) dimension, and <math>d_F</math> for the counterintuitive non-integer dimension characteristic of fractals and strange attractors. The fractal dimension <math>d_F</math> is always between the two limiting values <math>d_T</math> and <math>d_E</math>,</p>
+</div>
+<div data-bbox="542 681 947 699" data-label="Equation-Block">
+<math display="block">d_T &lt; d_F &lt; d_E, \quad (11.46)</math>
+</div>
+<div data-bbox="279 715 750 733" data-label="Text">
+<p>and we see that this relation is satisfied for the Cantor set</p>
+</div>
+<div data-bbox="539 750 947 768" data-label="Equation-Block">
+<math display="block">0 &lt; 0.6309 &lt; 1. \quad (11.47)</math>
+</div>
+<div data-bbox="277 784 947 935" data-label="Text">
+<p>It will be instructive to determine the fractal dimensions of an initially two-dimensional (<math>d_E = 2</math>) self-similar figure called the Sierpinski carpet of linear dimension <math>a_0</math> and area <math>A_0 = a_0^2</math> illustrated in Fig. 11.16(b). To start, a square is divided into nine squares of length <math>a = a_0/3</math> and area <math>A = a^2 = (a_0/3)^2</math>, and the middle square removed. Then each of the remaining eight squares is divided into nine smaller squares, and the middle one of each is removed. The figure shows the fourth step in this iteration process. At the <math>n</math>th level of subdivision, the squares are of length <math>a = a_0 3^{-n}</math> and the number of them <math>N(a)</math> is <math>8^n</math>. Thus, we have</p>
+</div>

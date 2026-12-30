@@ -1,0 +1,44 @@
+<div data-bbox="37 63 77 80" data-label="Page-Header">386</div>
+<div data-bbox="291 63 603 81" data-label="Page-Header">Chapter 9 Canonical Transformations</div>
+<div data-bbox="291 100 964 156" data-label="Text">
+<p>where <math>\epsilon</math> is some infinitesimal parameter of the transformation, and <math>G</math> is any (differentiable) function of its <math>2n + 1</math> arguments. By Eq. (9.17a), the transformation equations for the momenta are to be found from</p>
+</div>
+<div data-bbox="513 168 732 209" data-label="Equation-Block">
+<math display="block">p_j = \frac{\partial F_2}{\partial q_j} = P_j + \epsilon \frac{\partial G}{\partial q_j}</math>
+</div>
+<div data-bbox="291 220 314 234" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="507 244 964 284" data-label="Equation-Block">
+<math display="block">\delta p_j \equiv P_j - p_j = -\epsilon \frac{\partial G}{\partial q_j}. \quad (9.63a)</math>
+</div>
+<div data-bbox="291 297 964 333" data-label="Text">
+<p>Similarly, by Eq. (9.17b), the transformation equations for <math>Q_j</math> are determined by the relations</p>
+</div>
+<div data-bbox="509 342 739 383" data-label="Equation-Block">
+<math display="block">Q_j = \frac{\partial F_2}{\partial P_j} = q_j + \epsilon \frac{\partial G}{\partial P_j}.</math>
+</div>
+<div data-bbox="291 395 964 523" data-label="Text">
+<p>Since the second term is already linear in <math>\epsilon</math>, and <math>P</math> differs from <math>p</math> only by an infinitesimal, it is consistent to first order to replace <math>P_j</math> in the derivative function by <math>p_j</math>. We may then consider <math>G</math> as a function of <math>q</math>, <math>p</math> only (and possibly <math>t</math>). Following the usual practice, we will refer to <math>G(q, p)</math> as the <i>generating function of the infinitesimal canonical transformation</i>, although strictly speaking that designation belongs only to <math>F</math>. The transformation equation for <math>Q_i</math> can therefore be written as</p>
+</div>
+<div data-bbox="562 534 964 574" data-label="Equation-Block">
+<math display="block">\delta q_j = \epsilon \frac{\partial G}{\partial p_j}. \quad (9.63b)</math>
+</div>
+<div data-bbox="291 587 898 605" data-label="Text">
+<p>Both transformation equations can be combined into one matrix equation</p>
+</div>
+<div data-bbox="563 616 964 655" data-label="Equation-Block">
+<math display="block">\delta \boldsymbol{\eta} = \epsilon \mathbf{I} \frac{\partial G}{\partial \boldsymbol{\eta}}. \quad (9.63c)</math>
+</div>
+<div data-bbox="291 668 964 705" data-label="Text">
+<p>An obvious example of an infinitesimal canonical transformation would be the transformation of Eq. (9.60c) when <math>t</math> differs from <math>t_0</math> by an infinitesimal <math>t</math>:</p>
+</div>
+<div data-bbox="537 720 964 738" data-label="Equation-Block">
+<math display="block">\boldsymbol{\zeta}(t_0) \rightarrow \boldsymbol{\zeta}(t_0 + dt), \quad (9.64)</math>
+</div>
+<div data-bbox="291 753 964 882" data-label="Text">
+<p>with <math>dt</math> as the infinitesimal parameter <math>\epsilon</math>. The continuous evolution of the transformation <math>\boldsymbol{\zeta}(\eta, t)</math> from <math>\boldsymbol{\zeta}(\eta, t_0)</math> means that the transformation <math>\boldsymbol{\zeta}(t_0) \rightarrow \boldsymbol{\zeta}(t)</math> can be built up as a succession of such I.C.T.'s in steps of <math>dt</math>. It will therefore suffice to show that the infinitesimal transformation, Eq. (9.64), satisfies the symplectic condition (9.58). But it follows from the transformation equations (9.63) that the Jacobian matrix of any I.C.T. is a symplectic matrix. By definition the Jacobian matrix (9.51) for an infinitesimal transformation is</p>
+</div>
+<div data-bbox="527 892 720 932" data-label="Equation-Block">
+<math display="block">\mathbf{M} \equiv \frac{\partial \boldsymbol{\zeta}}{\partial \boldsymbol{\eta}} = \mathbf{1} + \frac{\partial \delta \boldsymbol{\eta}}{\partial \boldsymbol{\eta}},</math>
+</div>

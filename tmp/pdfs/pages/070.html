@@ -1,0 +1,53 @@
+<div data-bbox="285 64 714 83" data-label="Page-Header">2.7 Energy Function and the Conservation of Energy</div>
+<div data-bbox="922 63 953 80" data-label="Page-Header">61</div>
+<div data-bbox="280 101 956 137" data-label="Text">
+<p>potentials, or from time-dependent constraints.) Then the total time derivative of <math>L</math> is</p>
+</div>
+<div data-bbox="434 146 956 193" data-label="Equation-Block">
+<math display="block">\frac{dL}{dt} = \sum_j \frac{\partial L}{\partial q_j} \frac{dq_j}{dt} + \sum_j \frac{\partial L}{\partial \dot{q}_j} \frac{d\dot{q}_j}{dt} + \frac{\partial L}{\partial t}. \quad (2.51)</math>
+</div>
+<div data-bbox="280 207 514 226" data-label="Text">
+<p>From Lagrange's equations,</p>
+</div>
+<div data-bbox="527 237 699 279" data-label="Equation-Block">
+<math display="block">\frac{\partial L}{\partial q_j} = \frac{d}{dt} \left( \frac{\partial L}{\partial \dot{q}_j} \right),</math>
+</div>
+<div data-bbox="280 292 528 310" data-label="Text">
+<p>and (2.51) can be rewritten as</p>
+</div>
+<div data-bbox="416 320 812 367" data-label="Equation-Block">
+<math display="block">\frac{dL}{dt} = \sum_j \frac{d}{dt} \left( \frac{\partial L}{\partial \dot{q}_j} \right) \dot{q}_j + \sum_j \frac{\partial L}{\partial \dot{q}_j} \frac{d\dot{q}_j}{dt} + \frac{\partial L}{\partial t}</math>
+</div>
+<div data-bbox="280 380 306 395" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="479 405 750 451" data-label="Equation-Block">
+<math display="block">\frac{dL}{dt} = \sum_j \frac{d}{dt} \left( \dot{q}_j \frac{\partial L}{\partial \dot{q}_j} \right) + \frac{\partial L}{\partial t}.</math>
+</div>
+<div data-bbox="280 466 480 483" data-label="Text">
+<p>It therefore follows that</p>
+</div>
+<div data-bbox="470 494 956 543" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \sum_j \dot{q}_j \frac{\partial L}{\partial \dot{q}_j} - L \right) + \frac{\partial L}{\partial t} = 0. \quad (2.52)</math>
+</div>
+<div data-bbox="280 558 956 595" data-label="Text">
+<p>The quantity in parentheses is oftentimes called the <i>energy function</i>* and will be denoted by <math>h</math>:</p>
+</div>
+<div data-bbox="394 605 956 651" data-label="Equation-Block">
+<math display="block">h(q_1, \dots, q_n; \dot{q}_1, \dots, \dot{q}_n; t) = \sum_j \dot{q}_j \frac{\partial L}{\partial \dot{q}_j} - L, \quad (2.53)</math>
+</div>
+<div data-bbox="280 665 870 684" data-label="Text">
+<p>and Eq. (2.52) can be looked on as giving the total time derivative of <math>h</math>:</p>
+</div>
+<div data-bbox="557 695 956 732" data-label="Equation-Block">
+<math display="block">\frac{dh}{dt} = -\frac{\partial L}{\partial t}. \quad (2.54)</math>
+</div>
+<div data-bbox="280 744 958 818" data-label="Text">
+<p>If the Lagrangian is not an explicit function of time, i.e., if <math>t</math> does not appear in <math>L</math> explicitly but only implicitly through the time variation of <math>q</math> and <math>\dot{q}</math>, then Eq. (2.54) says that <math>h</math> is conserved. It is one of the first integrals of the motion and is sometimes referred to as Jacobi's integral.<sup>†</sup></p>
+</div>
+<div data-bbox="280 828 958 891" data-label="Footnote">
+<p>*The energy function <math>h</math> is identical in value with the Hamiltonian <math>H</math> (See Chapter 8). It is given a different name and symbol here to emphasize that <math>h</math> is considered a function of <math>n</math> independent variables <math>q_j</math> and their time derivatives <math>\dot{q}_j</math> (along with the time), whereas the Hamiltonian will be treated as a function of <math>2n</math> independent variables, <math>q_j</math>, <math>p_j</math> (and possibly the time).</p>
+</div>
+<div data-bbox="280 890 958 938" data-label="Footnote">
+<p><sup>†</sup>This designation is most often confined to a first integral in the restricted three-body problem. However, the integral there is merely a special case of the energy function <math>h</math>, and there is some historical precedent to apply the name Jacobi integral to the more general situation.</p>
+</div>

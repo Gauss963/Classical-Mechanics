@@ -1,0 +1,206 @@
+chapter1.tex 75 \cdot \dd \vect{s}. \
+chapter1.tex 79 \cdot \dd \vect{s} =  t{v}\,\dd t = \frac{m v^2)\,\dd t,
+chapter1.tex 92 \cdot \dd \vect{s} = 
+chapter1.tex 96 \cdot \dd \vect{s}$ d \cdot \dd \vect{s}$ d
+chapter1.tex 104 \cdot \dd \vect{s} =  -\dd V
+chapter1.tex 125 ance $\dd s$,
+chapter1.tex 127 \cdot \dd \vect{s} =  }{s}\,\dd s,
+chapter1.tex 249 \cdot \dd \vect{s}_i  \cdot \dd \vect{s}_i  \cdot \dd \vect{s}_i.
+chapter1.tex 253 \cdot \dd \vect{s} =  v}_i\,\dd t = \sum_i  t_1^2 \dd \left(\frac
+chapter1.tex 278 \cdot \dd \vect{s}_i  \cdot \dd \vect{s}_i 
+chapter1.tex 298 \cdot \dd \vect{s}_i  \cdot \dd \vect{s}_j)
+chapter1.tex 306 \dd \vect{s}_i  - \dd \vect{s}_j  = \dd \vect{r}_i  - \dd \vect{r}_j  = \dd \vect{r}_{i
+chapter1.tex 310 \cdot \dd \vect{r}_{i
+chapter1.tex 314 \cdot \dd \vect{r}_{i
+chapter1.tex 324 tors $\dd \vect{r}_{i
+chapter1.tex 394 \dd x - a\sin\t heta \dd \phi &= 0,\
+chapter1.tex 395 \dd y + a\cos\t heta \dd \phi &= 0.
+chapter1.tex 419 rval $\dd t$, during 
+chapter1.tex 435 time $\dd t$ does not
+chapter1.tex 492  and $\dd q_j$ a diff ngle $\dd \theta_j$,  $N_j\,\dd \theta_j$ a
+chapter1.tex 654 \dd W_f = -\vec \cdot \dd \vect{r} =  t{v}\,\dd t = \left(k ght)\,\dd t.
+chapter1.tex 741 \dd \vect{r} =  {r}}\,\dd r + r\hat{\ ta}}\,\dd \theta + \h {k}}\,\dd z
+chapter1.tex 743 tor, $\dd \vect{r}$, 
+chapter1.tex 860 , x_n)\dd x_i = 0.
+chapter1.tex 872 theta \dd x + \sin\th eta \dd y &= 0\\
+chapter1.tex 873 theta \dd x - \cos\th eta \dd y &= \half  \left(\dd \phi + \dd 
+chapter2.tex 19 _2}L\,\dd t, \eqn{2.1
+chapter2.tex 33 n,t)\,\dd t=0. \eqn{2
+chapter2.tex 47 y,x)\,\dd x, \eqn{2.3
+chapter2.tex 65 ),x)\,\dd x, \eqn{2.5
+chapter2.tex 73 right)\dd x. \eqn{2.7
+chapter2.tex 78 pha}\,\dd x=\int_{x_1 pha}\,\dd x.
+chapter2.tex 82 pha}\,\dd x
+chapter2.tex 84 pha}\,\dd x. \eqn{2.8
+chapter2.tex 88 pha}\,\dd x.
+chapter2.tex 94 ght)_0\dd x=0. \eqn{2
+chapter2.tex 99 a(x)\,\dd x=0 \eqn{2.
+chapter2.tex 108 ght)_0\dd \alpha\equi
+chapter2.tex 112 ght)_0\dd \alpha\equi
+chapter2.tex 116 ta y\,\dd x=0,
+chapter2.tex 127   \dd s=\sqrt{\dd  x^2+\dd y^2}
+chapter2.tex 131 nt_1^2\dd s=\int_{x_1 )^2}\,\dd x.
+chapter2.tex 168 pi x\,\dd s=2\pi x\sq y^2}\,\dd x$, and the
+chapter2.tex 170 y^2}\,\dd x.
+chapter2.tex 200 \frac{\dd x}{\sqrt{x^
+chapter2.tex 235 ngth $\dd s$ is $\dd 
+chapter2.tex 237 \frac{\dd s}{v}.
+chapter2.tex 251 gy}}\,\dd x,
+chapter2.tex 280 s,x)\,\dd x, \eqn{2.1
+chapter2.tex 294 pha}\,\dd \alpha=\int pha}\,\dd \alpha+\pd{ pha}\,\dd \alpha\righ t)\dd x. \eqn{2.1
+chapter2.tex 298 }{x}\,\dd x
+chapter2.tex 300 right)\dd x,
+chapter2.tex 304  y_i\,\dd x, \eqn{2.1
+chapter2.tex 308 ght)_0\dd \alpha.
+chapter2.tex 322 i,t)\,\dd t, \eqn{2.1
+chapter2.tex 351 {ik}\,\dd q_k+a_{it}\ ,\dd t=0. \eqn{2
+chapter2.tex 362 _2}L\,\dd t=0, \tag{\
+chapter2.tex 368 nt_1^2\dd t\sum_k\lef
+chapter2.tex 372 right)\dd t=0 \eqn{2.
+chapter2.tex 413 _2}L\,\dd t=\delta\in _2}T\,\dd t-\delta\in _2}U\,\dd t=0. \eqn{2
+chapter2.tex 417 _2}T\,\dd t=\int_{t_1 a q_k \dd t; \eqn{2.3
+chapter2.tex 421 _2}T\,\dd t=-\int_{t_ a q_k \dd t. \eqn{2.3
+chapter2.tex 438 r\,\dd \theta=\dd 
+chapter2.tex 634 theta=\dd x$. As a re
+chapter2.tex 646 ange $\dd q_j$ repres
+chapter2.tex 655 ince $\dd q_j$ corres i(q_j+\dd q_j)$ are r
+chapter2.tex 657 \lim_{\dd q_j\to0}\fr t(q_j+\dd q_j\right)- ght)}{\dd q_j}=\frac{ \dd q_j}{\dd q_
+chapter2.tex 688 that $\dd q_j$ corres
+chapter2.tex 696 |\dd \vect r_i|= heta\,\dd q_j
+chapter2.tex 885 0} L\,\dd t
+chapter2.tex 893 t} F\,\dd t
+chapter3.tex 89 time $\dd t$ being
+chapter3.tex 91   \dd A=\half r(r \,\dd \theta),
+chapter3.tex 98 time $\dd t$.}\end{fi
+chapter3.tex 159   \dd t=\frac{\dd
+chapter3.tex 163 \frac{\dd r}{\sqrt{\t
+chapter3.tex 167   \dd \theta=\fra c{l\,\dd t}{mr^2}. \
+chapter3.tex 171 \frac{\dd t}{mr^2(t)}
+chapter3.tex 325 {G}{t}\dd t\equiv\fra rline{\dd G}}{\dd t}=
+chapter3.tex 348   \dd \vect F_i=- ct n\,\dd A,
+chapter3.tex 352 ct r\,\dd A.
+chapter3.tex 356 ct r\,\dd A=\int\bvec ct r\,\dd V=3V.
+chapter3.tex 398 ange $\dd t$ and the  ange $\dd \theta$:
+chapter3.tex 400 l\,\dd t = mr^2\,\
+chapter3.tex 412 \frac{\dd}{\dd \theta \frac{\dd r}{\dd \the
+chapter3.tex 430 \dd \theta = \f ac{l\,\dd r}{mr^2\sqr
+chapter3.tex 436 \frac{\dd r}{r^2\sqrt
+chapter3.tex 440 \frac{\dd u}{\sqrt{\f
+chapter3.tex 449 \frac{\dd u}{\sqrt{\f
+chapter3.tex 491 \frac{\dd \ln f}{\dd 
+chapter3.tex 529 \frac{\dd \ln f}{\dd 
+chapter3.tex 558 \frac{\dd u}{\sqrt{\f
+chapter3.tex 562 \frac{\dd x}{\sqrt{\a
+chapter3.tex 589 mr^2\,\dd \theta = l\ ,\dd t,
+chapter3.tex 717 \frac{\dd r}{\sqrt{\f
+chapter3.tex 722 \dd t=\frac{mr^ }{l}\,\dd \theta,
+chapter3.tex 726 \frac{\dd \theta}{[1+
+chapter3.tex 739 }{2}\,\dd \theta.
+chapter3.tex 743 x^2)\,\dd x,
+chapter3.tex 762 ac{r\,\dd r}{\sqrt{r-
+chapter3.tex 766 psi)\,\dd \psi. \eqn{
+chapter3.tex 775 \frac{\dd A}{\dd t}=\
+chapter3.tex 779 \frac{\dd A}{\dd t}\, \dd t=A=\frac{l
+chapter3.tex 859 \frac{\dd}{\dd t}(\ve
+chapter3.tex 863 \frac{\dd}{\dd t}(\ve
+chapter3.tex 867 \frac{\dd}{\dd t}(\ve \frac{\dd}{\dd t}\lef
+chapter3.tex 871 \frac{\dd}{\dd t}(\ve \frac{\dd}{\dd t}\lef
+chapter3.tex 930 ga})\,\dd \Omega=\fra ngle $\dd \Omega$ per
+chapter3.tex 932 here $\dd \Omega$ is 
+chapter3.tex 934 \dd \Omega=2\pi
+chapter3.tex 946 ngle $\dd \Omega$ lyi nd $s+\dd s$:
+chapter3.tex 948 pi Is|\dd s|=2\pi\sig
+chapter3.tex 958 \frac{\dd s}{d\Theta}
+chapter3.tex 967 \frac{\dd r}{r^2\sqrt
+chapter3.tex 971 ac{s\,\dd r}{r\sqrt{r
+chapter3.tex 975 ac{s\,\dd u}{\sqrt{1-
+chapter3.tex 1029 ga})\,\dd \Omega=2\pi
+chapter3.tex 1037 \frac{\dd s}{d\Theta}
+chapter3.tex 1073 \frac{\dd s}{d\Theta}
+chapter3.tex 1188 eta|\,\dd \vartheta|,
+chapter3.tex 1194 heta}{\dd \vartheta}\
+chapter3.tex 1195 \frac{\dd (\cos\Theta )}{\dd (\cos\varth
+chapter3.tex 1372 \rho\,\dd \rho}{\sqrt
+chapter3.tex 1378 \frac{\dd \rho}{\sqrt
+chapter3.tex 1392 (u))\,\dd y}{(1-y^2)^
+chapter3.tex 1558 1-x)\,\dd x}{x^2(2-x)
+chapter4.tex 910  1 & (\dd \phi+\dd \p
+chapter4.tex 911     -(\dd \phi+\dd \p & 1 & \dd \theta\\
+chapter4.tex 912  0 & -\dd \theta & 1
+chapter4.tex 917   \dd \Omega = \v t{i}\,\dd \theta + \v {k}\,(\dd \phi+\dd \p
+chapter4.tex 941   0 & \dd \Omega_3 &  -\dd \Omega_2\\
+chapter4.tex 942     -\dd \Omega_3 &  0 & \dd \Omega_1\\
+chapter4.tex 943     \dd \Omega_2 &  -\dd \Omega_1 & 
+chapter4.tex 946 ties $\dd \Omega_1$,  $\dd \Omega_2$,  $\dd \Omega_3$ a
+chapter4.tex 948 equiv \dd \vect{r}' =
+chapter4.tex 953     \dd x_1 &= x_2\ ,\dd \Omega_3 -  x_3\,\dd \Omega_2\\
+chapter4.tex 954     \dd x_2 &= x_3\ ,\dd \Omega_1 -  x_1\,\dd \Omega_3\\
+chapter4.tex 955     \dd x_3 &= x_1\ ,\dd \Omega_2 -  x_2\,\dd \Omega_1.
+chapter4.tex 958 ctor $\dd \Omega$ hav that $\dd \bvec{\Omeg tion $\dd \bvec{\Omeg hich $\dd \bvec{\Omeg or.} $\dd \Omega_1$,  $\dd \Omega_2$,  $\dd \Omega_3$. 
+chapter4.tex 960   \dd \vect{r} =  times \dd \bvec{\Omeg
+chapter4.tex 967 If $\dd \bvec{\Omeg see, $\dd \bvec{\Omeg s of $\dd \bvec{\Omeg
+chapter4.tex 973 ents $\dd \bvec{\Omeg
+chapter4.tex 975   \dd \Omega_i' = b_{ij}\dd \Omega_j. \
+chapter4.tex 977 n of $\dd \bvec{\Omeg
+chapter4.tex 979 s of $\dd \bvec{\Omeg
+chapter4.tex 981 equiv \dd \vect{r} = 
+chapter4.tex 983 that $\dd \bvec{\Omeg
+chapter4.tex 985   \dd \bvec{\Omeg
+chapter4.tex 987 e of $\dd \vect{r}$, 
+chapter4.tex 989   \dd r = r\sin\t
+chapter4.tex 991 tion $\dd \vect{r}$ i  and $\dd \bvec{\Omeg e of $\dd \vect{r}$ i into $\dd \bvec{\Omeg ense $\dd \vect{r}$ i
+chapter4.tex 998 s of $\dd \bvec{\Omeg
+chapter4.tex 1041  why $\dd \bvec{\Omeg  and $\dd \vect{r}$ i fore $\dd \bvec{\Omeg
+chapter4.tex 1065   \dd \vect{r}' =  \dd \bvec{\Omeg
+chapter4.tex 1071  0 & -\dd \Omega_3 &  \dd \Omega_2\\
+chapter4.tex 1072     \dd \Omega_3 &  0 & -\dd \Omega_1\\
+chapter4.tex 1073     -\dd \Omega_2 &  \dd \Omega_1 & 
+chapter4.tex 1081 ting $\dd \vect{r}$ s
+chapter4.tex 1124 time $\dd t$ of the c
+chapter4.tex 1126 (\dd \vect{G})_{ }} = (\dd \vect{G})_{ }} + (\dd \vect{G})_{
+chapter4.tex 1132  to $(\dd \vect{G})_{ nce $(\dd \vect{G})_{
+chapter4.tex 1134 (\dd \vect{G})_{ t}} = \dd \bvec{\Omeg
+chapter4.tex 1138 (\dd \vect{G})_{ }} = (\dd \vect{G})_{ y}} + \dd \bvec{\Omeg
+chapter4.tex 1141 ment $\dd t$ under co
+chapter4.tex 1147 ega}\,\dd t = \dd \bv
+chapter4.tex 1149  $t + \dd t$, a direc
+chapter4.tex 1155 ment $\dd t$ is
+chapter4.tex 1157 \dd G_i = a_{ji }\,\dd G'_j + \dd 
+chapter4.tex 1160 {ji}\,\dd G'_j = \dd  time $\dd t$ is thus 
+chapter4.tex 1165 \dd a_{ji} = (\
+chapter4.tex 1169 ijk}\,\dd \Omega_k =  ikj}\,\dd \Omega_k.
+chapter4.tex 1173 \dd G_i = \dd G ikj}\,\dd \Omega_k G_
+chapter4.tex 1177 \dd G_i = \dd G _i + (\dd \bvec{\Omeg
+chapter5.tex 91 x^2)\,\dd V. \eqn{5.6
+chapter5.tex 95 x_k)\,\dd V. \eqn{5.8
+chapter5.tex 294 eta)\,\dd V. \eqn{5.2
+chapter5.tex 766 \frac{\dd u}{\sqrt{(1
+chapter5.tex 1054 iiint \dd V'\rho(r')\
+chapter5.tex 1058 r'^2\,\dd r'\,\rho(r' }^{+1}\dd (\cos\psi)P
+chapter5.tex 1209 }\int \dd V\,\rho_e(\
+chapter5.tex 1213  \int \dd V\,\rho_m(\
+chapter5.tex 1323 \frac{\dd (I_i\omega_ i)}{\dd t}+\epsilon
+chapter5.tex 1327  \int \dd V\,\rho(\ve
+chapter5.tex 1329 =\int \dd V\,\rho(\ve \frac{\dd (I_i\omega_ i)}{\dd t}+\epsilon \frac{\dd l_i}{\dd t}
+chapter6.tex 19 ergy $\dd E$ above th
+chapter6.tex 806 \eta\,\dd \phi/\dd t$
+chapter6.tex 849 ega = \dd \phi/\dd t$
+chapter6.tex 852 \eta\,\dd \phi/\dd t$
+chapter6.tex 855 angle \dd \phi^2/\dd  angle \dd ^2\phi/\dd 
+chapter6.tex 1024 a t}\,\dd \omega,
+chapter6.tex 1028 a t}\,\dd \omega.
+chapter6.tex 1032 a t}\,\dd t,
+chapter6.tex 1036 read $\dd \omega$ for  $\dd t$.} These 
+figures/fig2-07.tex 8 23) {$\dd q_j\vect n$
+figures/fig2-07.tex 10 i(q_j+\dd q_j)$};
+figures/fig2-08.tex 20 77) {$\dd q_j$};
+figures/fig2-08.tex 21 tfont$\dd \vect r_i$}
+figures/fig2-08.tex 23 i(q_j+\dd q_j)$};
+figures/fig3-02.tex 1  time \dd t. Coordina
+figures/fig3-02.tex 13 rn1mu \dd \theta$};
+figures/fig3-02.tex 15 21) {$\dd \theta$};
+figures/fig3-19.tex 21 86) {$\dd s$};
+figures/fig4-11.tex 21 d\Phi=\dd \bvec{\Omeg
+figures/fig4-11.tex 23 .5) {$\dd \vect r$};
+figures/fig6-01.tex 17 {$E_0+\dd E$};
+figures/fig6-01.tex 31 {$E_0+\dd E_0$};

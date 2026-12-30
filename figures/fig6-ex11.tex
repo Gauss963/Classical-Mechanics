@@ -1,0 +1,31 @@
+% Chapter 6, Exercise 11: bar hung from two springs (no number in the book). Coordinates: pixels of PDF p. 282.
+% The figure is symmetric about x = 711.1; each spring makes 29.8 degrees with the vertical and is a trochoid
+% drawn along its own axis; the arcs of theta_0 have the points of suspension as centres.
+\begin{tikzpicture}[scan,line width=.8pt]
+  \draw[line width=1.4pt] (507.5,1205.6) -- (916.5,1205.6);
+  \draw[line width=1.4pt] (623,1337.8) rectangle (799.2,1354);
+  \begin{scope}[shift={(547.1,1205.6)}]
+    \draw[line width=.7pt,dash pattern=on 6.2pt off 1.8pt,line cap=butt] (0,0) -- (0,107.5);
+    \draw (0,106) arc[start angle=90,end angle=83.8,radius=106];
+    \draw ({106*cos(71.4)},{106*sin(71.4)}) arc[start angle=71.4,end angle=63.5,radius=106];
+    \begin{scope}[rotate=-60.139]
+      \draw (0,0) -- plot[smooth,samples=253,domain=-115.4:3715.4,variable=\u] ({43.41+0.01997*\u+4.20*sin(\u)},{2.40+5.60*cos(\u)})
+        -- (152.44,0);
+    \end{scope}
+  \end{scope}
+  \begin{scope}[shift={(875.1,1205.6)},xscale=-1]
+    \draw[line width=.7pt,dash pattern=on 6.2pt off 1.8pt,line cap=butt] (0,0) -- (0,107.5);
+    \draw (0,106) arc[start angle=90,end angle=84.8,radius=106];
+    \draw ({106*cos(71.4)},{106*sin(71.4)}) arc[start angle=71.4,end angle=63.5,radius=106];
+    \begin{scope}[rotate=-60.139]
+      \draw (0,0) -- plot[smooth,samples=253,domain=-115.4:3715.4,variable=\u] ({43.41+0.01997*\u+4.20*sin(\u)},{2.40+5.60*cos(\u)})
+        -- (152.44,0);
+    \end{scope}
+  \end{scope}
+  \node[lab] at (603.6,1266.5) {$k$};
+  \node[lab] at (821.2,1263) {$k$};
+  \node[lab] at (714,1328) {$m$};
+  \node[lab] at (713.5,1366) {$l$};
+  \node[lab] at (570,1308.5) {$\theta_0$};
+  \node[lab] at (853.5,1306.5) {$\theta_0$};
+\end{tikzpicture}

@@ -1,0 +1,47 @@
+<div data-bbox="299 61 616 79" data-label="Page-Header">1.2 Mechanics of a System of Particles</div>
+<div data-bbox="924 61 954 78" data-label="Page-Header">11</div>
+<div data-bbox="292 98 957 151" data-label="Text">
+<p>When the forces are all conservative, the second term in Eq. (1.29) can be rewritten as a sum over <i>pairs</i> of particles, the terms for each pair being of the form</p>
+</div>
+<div data-bbox="481 163 764 204" data-label="Equation-Block">
+<math display="block">- \int_1^2 (\nabla_i V_{ij} \cdot d\mathbf{s}_i + \nabla_j V_{ij} \cdot d\mathbf{s}_j).</math>
+</div>
+<div data-bbox="292 215 955 253" data-label="Text">
+<p>If the difference vector <math>\mathbf{r}_i - \mathbf{r}_j</math> is denoted by <math>\mathbf{r}_{ij}</math>, and if <math>\nabla_{ij}</math> stands for the gradient with respect to <math>\mathbf{r}_{ij}</math>, then</p>
+</div>
+<div data-bbox="506 267 736 286" data-label="Equation-Block">
+<math display="block">\nabla_i V_{ij} = \nabla_{ij} V_{ij} = -\nabla_j V_{ij}.</math>
+</div>
+<div data-bbox="292 299 327 316" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="490 331 752 352" data-label="Equation-Block">
+<math display="block">d\mathbf{s}_i - d\mathbf{s}_j = d\mathbf{r}_i - d\mathbf{r}_j = d\mathbf{r}_{ij},</math>
+</div>
+<div data-bbox="292 364 641 384" data-label="Text">
+<p>so that the term for the <math>ij</math> pair has the form</p>
+</div>
+<div data-bbox="542 395 700 433" data-label="Equation-Block">
+<math display="block">- \int \nabla_{ij} V_{ij} \cdot d\mathbf{r}_{ij}.</math>
+</div>
+<div data-bbox="292 444 770 464" data-label="Text">
+<p>The total work arising from internal forces then reduces to</p>
+</div>
+<div data-bbox="447 476 953 536" data-label="Equation-Block">
+<math display="block">-\frac{1}{2} \sum_{i,j} \int_1^2 \nabla_{ij} V_{ij} \cdot d\mathbf{r}_{ij} = -\frac{1}{2} \sum_{i,j} V_{ij} \Big|_1^2. \quad (1.35)</math>
+</div>
+<div data-bbox="290 550 953 607" data-label="Text">
+<p>The factor <math>\frac{1}{2}</math> appears in Eq. (1.35) because in summing over <i>both</i> <math>i</math> and <math>j</math> each member of a given pair's included twice, first in the <math>i</math> summation and then in the <math>j</math> summation.</p>
+</div>
+<div data-bbox="290 606 953 662" data-label="Text">
+<p>From these considerations, it is clear that if the external and internal forces are both derivable from potentials it is possible to define a <i>total potential energy</i>, <math>V</math>, of the system,</p>
+</div>
+<div data-bbox="516 675 953 730" data-label="Equation-Block">
+<math display="block">V = \sum_i V_i + \frac{1}{2} \sum_{i \neq j} V_{ij}. \quad (1.36)</math>
+</div>
+<div data-bbox="290 743 953 780" data-label="Text">
+<p>such that the total energy <math>T + V</math> is conserved, the analog of the conservation theorem (1.18) for a single particle.</p>
+</div>
+<div data-bbox="290 780 953 928" data-label="Text">
+<p>The second term on the right in Eq. (1.36) will be called the internal potential energy of the system. In general, it need not be zero and, more important, it may vary as the system changes with time. Only for the particular class of systems known as <i>rigid bodies</i> will the internal potential always be constant. Formally, a rigid body can be defined as a system of particles in which the distances <math>r_{ij}</math> are fixed and cannot vary with time. In such case, the vectors <math>d\mathbf{r}_{ij}</math> can only be perpendicular to the corresponding <math>\mathbf{r}_{ij}</math>, and therefore to the <math>\mathbf{F}_{ij}</math>. Therefore, in a rigid body the <i>internal forces do no work</i>, and the internal potential must remain</p>
+</div>

@@ -1,0 +1,53 @@
+<div data-bbox="38 62 78 79" data-label="Page-Header">342</div>
+<div data-bbox="293 62 667 80" data-label="Page-Header">Chapter 8 The Hamilton Equations of Motion</div>
+<div data-bbox="293 99 960 136" data-label="Text">
+<p>Using Cartesian position coordinates as generalized coordinates, the Lagrangian can also be written as</p>
+</div>
+<div data-bbox="507 147 960 184" data-label="Equation-Block">
+<math display="block">L = \frac{m\dot{x}_i\dot{x}_i}{2} + qA_i\dot{x}_i - q\phi, \quad (8.32)</math>
+</div>
+<div data-bbox="293 195 887 214" data-label="Text">
+<p>where the potentials <math>\phi</math> and <math>\mathbf{A}</math> are in general functions of <math>x_i</math> and the time.</p>
+</div>
+<div data-bbox="293 214 960 307" data-label="Text">
+<p>There is now a linear term in the generalized velocities such that the matrix <math>\mathbf{a}</math> has the elements <math>qA_i</math>. Because of this linear term in <math>V</math>, the Hamiltonian is <i>not</i> <math>T + V</math>. However, it is still in this case the total energy since the “potential” energy in an electromagnetic field is determined by <math>\phi</math> alone. The canonical momenta, either by Eq. (8.2) or Eq. (8.25), are</p>
+</div>
+<div data-bbox="551 320 960 339" data-label="Equation-Block">
+<math display="block">p_i = m\dot{x}_i + qA_i, \quad (8.33)</math>
+</div>
+<div data-bbox="293 353 610 372" data-label="Text">
+<p>and the Hamiltonian (cf. Eq. (8.27)) is</p>
+</div>
+<div data-bbox="475 384 960 421" data-label="Equation-Block">
+<math display="block">H = \frac{(p_i - qA_i)(p_i - qA_i)}{2m} + q\phi, \quad (8.34)</math>
+</div>
+<div data-bbox="293 432 960 468" data-label="Text">
+<p>which is the total energy of the particle. Again, the momenta <math>p_i</math> can be formed into a vector <math>\mathbf{p}</math> and <math>H</math> written as</p>
+</div>
+<div data-bbox="511 480 960 517" data-label="Equation-Block">
+<math display="block">H = \frac{1}{2m}(\mathbf{p} - q\mathbf{A})^2 + q\phi, \quad (8.35)</math>
+</div>
+<div data-bbox="293 528 820 547" data-label="Text">
+<p>and remembering that <math>\mathbf{p}</math> refers only to momenta conjugate to <math>x_i</math>.</p>
+</div>
+<div data-bbox="293 547 960 676" data-label="Text">
+<p>It is clear that Hamilton’s equations of motion do not treat the coordinates and momenta in a completely symmetric fashion. The equation for <math>\dot{p}</math> has a minus sign that is absent in the equation for <math>\dot{q}</math>. Considerable ingenuity has been exercised in devising nomenclature schemes that result in entirely symmetric equations, or combine the two sets into one. Most of these schemes have only curiosity value, but one has proved to be an elegant and powerful tool for manipulating the canonical equations and allied expressions.</p>
+</div>
+<div data-bbox="293 676 960 712" data-label="Text">
+<p>For a system of <math>n</math> degrees of freedom, we construct a column matrix <math>\boldsymbol{\eta}</math> with <math>2n</math> elements such that</p>
+</div>
+<div data-bbox="473 728 960 746" data-label="Equation-Block">
+<math display="block">\eta_i = q_i, \quad \eta_{i+n} = p_i; \quad i \leq n. \quad (8.36)</math>
+</div>
+<div data-bbox="293 760 741 779" data-label="Text">
+<p>Similarly, the column matrix <math>\partial H / \partial \boldsymbol{\eta}</math> has the elements</p>
+</div>
+<div data-bbox="405 790 960 833" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial H}{\partial \boldsymbol{\eta}} \right)_i = \frac{\partial H}{\partial q_i}, \quad \left( \frac{\partial H}{\partial \boldsymbol{\eta}} \right)_{i+n} = \frac{\partial H}{\partial p_i}; \quad i \leq n. \quad (8.37)</math>
+</div>
+<div data-bbox="293 844 960 880" data-label="Text">
+<p>Finally, let <math>\mathbf{J}</math> be the <math>2n \times 2n</math> square matrix composed of four <math>n \times n</math> zero and unit matrices according to the scheme</p>
+</div>
+<div data-bbox="562 892 960 933" data-label="Equation-Block">
+<math display="block">\mathbf{J} = \begin{bmatrix} \mathbf{0} &amp; \mathbf{1} \\ -\mathbf{1} &amp; \mathbf{0} \end{bmatrix} \quad (8.38a)</math>
+</div>

@@ -1,0 +1,38 @@
+<div data-bbox="39 63 66 80" data-label="Page-Header">38</div>
+<div data-bbox="291 63 761 83" data-label="Page-Header">Chapter 2 Variational Principles and Lagrange's Equations</div>
+<div data-bbox="462 96 956 140" data-label="Equation-Block">
+<math display="block">\int_{x_1}^{x_2} \left( \frac{\partial f}{\partial y} - \frac{d}{dx} \frac{\partial f}{\partial \dot{y}} \right) \left( \frac{\partial y}{\partial \alpha} \right)_0 dx = 0. \quad (2.9)</math>
+</div>
+<div data-bbox="290 152 956 244" data-label="Text">
+<p>Now, the partial derivative of <math>y</math> with respect to <math>\alpha</math> occurring in Eq. (2.9) is a function of <math>x</math> that is arbitrary except for continuity and end point conditions. For example, for the particular parametric family of varied paths given by Eq. (2.4), it is the arbitrary function <math>\eta(x)</math>. We can therefore apply to Eq (2.9) the so-called "fundamental lemma" of the calculus of variations, which says if</p>
+</div>
+<div data-bbox="522 257 954 298" data-label="Equation-Block">
+<math display="block">\int_{x_1}^{x_2} M(x) \eta(x) dx = 0 \quad (2.10)</math>
+</div>
+<div data-bbox="289 310 954 477" data-label="Text">
+<p>for all arbitrary functions <math>\eta(x)</math> continuous through the second derivative, then <math>M(x)</math> must identically vanish in the interval <math>(x_1, x_2)</math>. While a formal mathematical proof of the lemma can be found in texts on the calculus of variations, the validity of the lemma is easily seen intuitively. We can imagine constructing a function <math>\eta</math> that is positive in the immediate vicinity of any chosen point in the interval and zero everywhere else. Equation (2.10) can then hold only if <math>M(x)</math> vanishes at that (arbitrarily) chosen point, which shows <math>M</math> must be zero throughout the interval. From Eq. (2.9) and the fundamental lemma, it therefore follows that <math>J</math> can have a stationary value only if</p>
+</div>
+<div data-bbox="525 491 953 530" data-label="Equation-Block">
+<math display="block">\frac{\partial f}{\partial y} - \frac{d}{dx} \left( \frac{\partial f}{\partial \dot{y}} \right) = 0. \quad (2.11)</math>
+</div>
+<div data-bbox="313 544 519 562" data-label="Text">
+<p>The differential quantity,</p>
+</div>
+<div data-bbox="541 576 953 616" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial y}{\partial \alpha} \right)_0 d\alpha \equiv \delta y, \quad (2.12)</math>
+</div>
+<div data-bbox="288 629 951 703" data-label="Text">
+<p>represents the infinitesimal departure of the varied path from the correct path <math>y(x)</math> at the point <math>x</math> and thus corresponds to the virtual displacement introduced in Chapter 1 (hence the notation <math>\delta y</math>). Similarly, the infinitesimal variation of <math>J</math> about the correct path can be designated</p>
+</div>
+<div data-bbox="539 717 953 758" data-label="Equation-Block">
+<math display="block">\left( \frac{dJ}{d\alpha} \right)_0 d\alpha \equiv \delta J. \quad (2.13)</math>
+</div>
+<div data-bbox="288 770 878 789" data-label="Text">
+<p>The assertion that <math>J</math> is stationary for the correct path can thus be written</p>
+</div>
+<div data-bbox="454 802 778 843" data-label="Equation-Block">
+<math display="block">\delta J = \int_{x_1}^{x_2} \left( \frac{\partial f}{\partial y} - \frac{d}{dx} \frac{\partial f}{\partial \dot{y}} \right) \delta y dx = 0,</math>
+</div>
+<div data-bbox="287 855 951 931" data-label="Text">
+<p>requiring that <math>y(x)</math> satisfy the differential equation (2.11). The <math>\delta</math>-notation, introduced through Eqs. (2.12) and (2.13), may be used as a convenient shorthand for treating the variation of integrals, remembering always that it stands for the manipulation of parametric families of varied paths such as Eq. (2.4).</p>
+</div>

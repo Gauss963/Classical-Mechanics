@@ -1,0 +1,83 @@
+% Fig. 4.7: the rotations defining the Eulerian angles. Coordinates: pixels of PDF p. 161.
+% The discs are ellipses fitted to the scan (x-y disc H, inclined disc T). N, M are the intersections of H and T;
+% the origin O lies on the line of nodes NM, and all radii end exactly on their ellipse.
+\begin{tikzpicture}[scan,
+    edge/.style={line width=1.1pt},ray/.style={line width=.6pt},
+    turn/.style={line width=.6pt,-{Latex[length=1.9mm,width=1.3mm]}}]
+  \definecolor{Ground}{gray}{.76}\definecolor{Disc}{gray}{.92}\definecolor{Shadow}{gray}{.48}
+  \fill[Ground] (325,153) rectangle (1110,811);
+  % (a)
+  \filldraw[edge,fill=white] [rotate around={0.36:(716.27,303.27)}] (716.27,303.27) ellipse [x radius=156.61,y radius=60.67];
+  \draw[ray] (716.4,179) -- (716.40,296.70);
+  \draw[ray] (716.40,296.70) -- (827.18,259.84);
+  \draw[ray] (716.40,296.70) -- (870.05,290.97);
+  \draw[ray] (716.40,296.70) -- (678.32,362.33);
+  \draw[ray] (716.40,296.70) -- (743.56,362.87);
+  \draw[turn] (697.49,329.29) .. controls (708.32,330.79) and (719.15,330.96) .. (729.98,329.80);
+  \node[lab] at (717,168) {$z,\zeta$};
+  \node[lab] at (839,252) {$\eta$};
+  \node[lab] at (884,292) {$y$};
+  \node[lab] at (674,380) {$x$};
+  \node[lab] at (744,377) {$\xi$};
+  \node[lab] at (708,344) {$\phi$};
+  \node[lab] at (717,433) {(a)};
+  % (b)
+  \begin{scope}\clip [rotate around={-126.95:(510.16,657.86)}] (510.16,657.86) ellipse [x radius=158.44,y radius=57.19];
+    \fill[Disc] (325,440) rectangle (1110,811);
+    \fill[Shadow] (400.00,762.00) .. controls (445.35,805.20) and (498.93,733.44) .. (535.87,716.89) -- (535.87,656.89) -- (400.00,656.89) -- cycle;
+  \end{scope}
+  \draw[edge] [rotate around={-126.95:(510.16,657.86)}] (510.16,657.86) ellipse [x radius=158.44,y radius=57.19];
+  \fill[white] [rotate around={-1.21:(510.25,656.12)}] (510.25,656.12) ellipse [x radius=155.87,y radius=61.13];
+  \begin{scope}\clip [rotate around={-1.21:(510.25,656.12)}] (510.25,656.12) ellipse [x radius=155.87,y radius=61.13];
+    \fill[Shadow] (619.00,609.00) .. controls (645.68,671.71) and (603.66,697.28) .. (550.00,715.00) -- (535.87,716.89) -- (487.64,595.22) -- cycle;
+  \end{scope}
+  \draw[edge] [rotate around={-1.21:(510.25,656.12)}] (510.25,656.12) ellipse [x radius=155.87,y radius=61.13];
+  \draw[ray] (509.69,650.83) -- (664.12,649.19);
+  \filldraw[edge,fill=Disc] (535.87,716.89) {[rotate=-126.95] arc[start angle=281.547,end angle=103.327,x radius=158.44,y radius=57.19]};
+  \draw[ray] (487.64,595.22) -- (556.53,768.99);
+  \draw[ray] (510.60,471.00) -- (509.69,650.83) -- (356.00,544.00);
+  \draw[ray] (509.69,650.83) -- (469.26,714.38);
+  \draw[turn] (510.46,499.30) .. controls (476.70,503.57) and (403.38,534.66) .. (387.97,566.22);
+  \draw[turn] (488.66,683.88) .. controls (500.10,684.72) and (511.55,684.90) .. (523.00,684.40);
+  \draw[ray] (509.69,650.83) -- (601.45,528.90);
+  \node[lab] at (510,461) {$z$};
+  \node[lab] at (430,516) {$\theta$};
+  \node[lab] at (343,539) {$\zeta'$};
+  \node[lab] at (605,517) {$\eta'$};
+  \node[lab] at (676,650) {$y$};
+  \node[lab] at (462,703) {$x$};
+  \node[lab] at (500,698) {$\phi$};
+  \node[lab] at (559,736) {$\xi'$};
+  \node[lab] at (526,792) {(b)};
+  % (c)
+  \begin{scope}\clip [rotate around={-124.81:(920.71,659.21)}] (920.71,659.21) ellipse [x radius=158.72,y radius=57.18];
+    \fill[Disc] (325,440) rectangle (1110,811);
+    \fill[Shadow] (812.00,764.00) .. controls (859.10,806.83) and (909.51,726.95) .. (948.33,717.57) -- (948.33,657.57) -- (812.00,657.57) -- cycle;
+  \end{scope}
+  \draw[edge] [rotate around={-124.81:(920.71,659.21)}] (920.71,659.21) ellipse [x radius=158.72,y radius=57.18];
+  \fill[white] [rotate around={0.16:(920.52,657.60)}] (920.52,657.60) ellipse [x radius=157.79,y radius=60.99];
+  \begin{scope}\clip [rotate around={0.16:(920.52,657.60)}] (920.52,657.60) ellipse [x radius=157.79,y radius=60.99];
+    \fill[Shadow] (1019.00,602.00) .. controls (1059.38,666.11) and (1023.32,696.76) .. (961.00,716.00) -- (948.33,717.57) -- (895.91,597.41) -- cycle;
+  \end{scope}
+  \draw[edge] [rotate around={0.16:(920.52,657.60)}] (920.52,657.60) ellipse [x radius=157.79,y radius=60.99];
+  \draw[ray] (919.91,652.43) -- (1074.90,644.62);
+  \filldraw[edge,fill=Disc] (948.33,717.57) {[rotate=-124.81] arc[start angle=281.685,end angle=103.324,x radius=158.72,y radius=57.18]};
+  \draw[ray] (895.91,597.41) -- (971.51,770.68);
+  \draw[ray] (920.90,464.60) -- (919.91,652.43) -- (763.10,549.70);
+  \draw[ray] (919.91,652.43) -- (881.18,716.76);
+  \draw[turn] (920.72,498.60) .. controls (874.23,509.87) and (823.94,531.00) .. (794.59,570.33);
+  \draw[turn] (900.23,685.12) .. controls (911.50,686.34) and (922.76,686.22) .. (934.03,684.78);
+  \draw[ray] (919.91,652.43) -- (941.61,551.54); \draw[ray] (919.91,652.43) -- (984.48,665.72);
+  \draw[turn] (937.18,692.01) .. controls (945.68,683.01) and (952.57,672.47) .. (956.57,659.97);
+  \node[lab] at (921,454) {$z$};
+  \node[lab] at (843,514) {$\theta$};
+  \node[lab] at (752,546) {$z'$};
+  \node[lab] at (932.5,543.5) {$y'$};
+  \node[lab] at (1087,645) {$y$};
+  \node[lab] at (874,705) {$x$};
+  \node[lab] at (914,701) {$\phi$};
+  \node[lab] at (977,652) {$x'$};
+  \node[lab] at (955,686) {$\psi$};
+  \node[lab] at (1028,747) {Line of nodes};
+  \node[lab] at (922,795) {(c)};
+\end{tikzpicture}

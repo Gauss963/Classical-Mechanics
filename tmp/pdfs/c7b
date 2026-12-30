@@ -1,0 +1,15 @@
+ if 295<=i<=298:
+  notes=re.findall(r'^\\fn\{.*\}$',s,re.M)
+  for mark,fn in zip({295:['.*'],296:[r',\textsuperscript{*}',r'.\textsuperscript{†}'],297:['representation*'],298:['TENSORS*}']}[i],notes):
+   s=s.replace(fn+'\n','').replace(mark,mark.split('\\')[0].replace('*','')+fn)
+  s=s.replace('Tensors*','Tensors').replace('TENSORS}',r'TENSORS\protect\footnotemark}').replace(r'}\fn{The material',r'}\footnotetext{The material')
+  s=s.replace(r'd\mathcal',r'\dd \mathcal').replace('dct',r'\dd ct').replace(r'd\lambda_',r'\dd \lambda_')
+  if i==295:
+   s=s.replace(r'\quad u^1',r'\quad u^i').replace(r'\dd x^1',r'\dd x^i').replace('v^1 =','v^i =').replace(r'\gamma v^1',r'\gamma v^i')
+  if i==296:
+   s=s[:s.index('TABLE 7.1')]+(root/'t71').read_text()+s.split(r'\end{tabular}')[1]
+  if i==297:s=s.replace(r' e_',r' \vect e_').replace(r'\alpha e_',r'\alpha \vect e_')
+ if i==299:
+  s=s.split(r'\textbf{TABLE 7.2}')[0]+(root/'t72').read_text()
+  s=s.replace(r'\partial_i$, or $d$',r'\partial_{\vect v}$ or $\mathbf d$').replace('e_u',r'\vect e_u').replace(' e_',r' \vect e_')
+ if i in [299,300]:s=s.replace(r'\omega^',r'\bvec{\omega}^').replace(r', e_',r', \vect e_')

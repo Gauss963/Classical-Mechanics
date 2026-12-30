@@ -1,0 +1,38 @@
+<div data-bbox="32 61 72 78" data-label="Page-Header">550</div>
+<div data-bbox="287 61 640 80" data-label="Page-Header">Chapter 12 Canonical Perturbation Theory</div>
+<div data-bbox="287 98 954 171" data-label="Text">
+<p>When <math>a</math> is allowed to vary with time, <math>(w_0, J_0)</math> of course remain as valid canonical variables, but the generating function is now an explicit function of time through the time dependence of <math>a</math>. Hence, the appropriate Hamiltonian for the <math>(w_0, J)</math> set is now</p>
+</div>
+<div data-bbox="467 185 953 266" data-label="Equation-Block">
+<math display="block">\begin{aligned} K(w_0, J_0, a) &amp;= H(J_0, a) + \frac{\partial W^*}{\partial t} \\ &amp;= H(J_0, a) + \dot{a} \frac{\partial W^*}{\partial a}. \end{aligned} \quad (12.90)</math>
+</div>
+<div data-bbox="287 279 953 335" data-label="Text">
+<p>Since <math>J_0</math> is no longer a constant and <math>w_0</math> does not vary linearly with time, the second term in the Hamiltonian is a perturbation. The time dependence of <math>J_0</math> is governed by the equation of motion</p>
+</div>
+<div data-bbox="473 350 953 390" data-label="Equation-Block">
+<math display="block">\dot{J}_0 = -\frac{\partial K}{\partial w_0} = -\dot{a} \frac{\partial}{\partial w_0} \left( \frac{\partial W^*}{\partial a} \right), \quad (12.91)</math>
+</div>
+<div data-bbox="287 404 953 497" data-label="Text">
+<p>where of course the derivative in parenthesis is expressed, as is <math>K</math>, in terms of <math>J_0</math>, <math>w_0</math>, and <math>a</math>. In the spirit of a first-order perturbation theory, we look for a secular term, the average of <math>\dot{J}_0</math> over the period of the unperturbed motion <i>for the appropriate <math>a</math></i>. Since <math>a</math> varies slowly, <math>a</math> can be taken as constant during this time interval, and the average can be written as</p>
+</div>
+<div data-bbox="437 512 953 600" data-label="Equation-Block">
+<math display="block">\begin{aligned} \dot{J}_0 &amp;= -\frac{1}{\tau} \int_{\tau} \dot{a} \frac{\partial}{\partial w_0} \left( \frac{\partial W^*}{\partial a} \right) dt \\ &amp;= -\frac{\dot{a}}{\tau} \int_{\tau} \frac{\partial}{\partial w_0} \left( \frac{\partial W^*}{\partial a} \right) dt + O(\dot{a}^2, \bar{a}). \end{aligned} \quad (12.92)</math>
+</div>
+<div data-bbox="287 613 947 633" data-label="Text">
+<p>It will be remembered from Eq. (10.17) that <math>W</math> is given by the indefinite integral</p>
+</div>
+<div data-bbox="557 647 679 686" data-label="Equation-Block">
+<math display="block">W = \int p dq.</math>
+</div>
+<div data-bbox="287 700 953 774" data-label="Text">
+<p>In one period of <math>w_0</math>, the generating function, <math>W</math>, therefore increases by <math>J_0</math>. At the same time, <math>J_0 w_0</math> also increases by <math>J_0</math>, since <math>w_0</math> increases by unity. Hence, by Eq. (12.89), <math>W^*</math> is a periodic function of <math>w_0</math>, and both it and the derivative with respect to <math>a</math> can be expressed as a Fourier series:</p>
+</div>
+<div data-bbox="489 788 953 832" data-label="Equation-Block">
+<math display="block">\frac{\partial W^*}{\partial a} = \sum_k A_k(J_0, a) e^{2\pi i k w_0}. \quad (12.93)</math>
+</div>
+<div data-bbox="287 849 611 873" data-label="Text">
+<p>The average, <math>\bar{J}_0</math>, therefore has the form</p>
+</div>
+<div data-bbox="390 886 843 930" data-label="Equation-Block">
+<math display="block">\bar{J}_0 = -\frac{\dot{a}}{\tau} \int_{\tau} \sum_{k \neq 0} 2\pi i k A_k(J_0, a) e^{2\pi i k w_0} dt + O(\dot{a}^2, \bar{a}).</math>
+</div>

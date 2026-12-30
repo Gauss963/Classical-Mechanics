@@ -1,0 +1,56 @@
+<div data-bbox="287 64 648 82" data-label="Page-Header">12.4 Time-independent Perturbation Theory</div>
+<div data-bbox="911 64 959 80" data-label="Page-Header">543</div>
+<div data-bbox="421 97 959 189" data-label="Equation-Block">
+<math display="block">H_0\left(\frac{\partial Y}{\partial \mathbf{w}_0}\right) = H_0(\mathbf{J}) + \left(\epsilon \frac{\partial Y_1}{\partial \mathbf{w}_0} + \epsilon^2 \frac{\partial Y_2}{\partial \mathbf{w}_0}\right) \frac{\partial H_0}{\partial \mathbf{J}} + \frac{1}{2} \left(\epsilon \frac{\partial Y_1}{\partial \mathbf{w}_0}\right) \frac{\partial^2 H_0}{\partial \mathbf{J} \partial \mathbf{J}} \left(\epsilon \frac{\partial Y_1}{\partial \mathbf{w}_0}\right) \quad (12.69)</math>
+</div>
+<div data-bbox="388 196 959 236" data-label="Equation-Block">
+<math display="block">H_1\left(\mathbf{w}_0, \frac{\partial Y}{\partial \mathbf{w}_0}\right) = H_1(\mathbf{w}_0, \mathbf{J}) + \epsilon \frac{\partial Y_1}{\partial \mathbf{w}_0} \frac{\partial H_1}{\partial \mathbf{J}}. \quad (12.70)</math>
+</div>
+<div data-bbox="280 250 959 286" data-label="Text">
+<p>Collecting powers of <math>\epsilon</math> in Eq. (12.67) then leads to the following expressions for the first three terms in <math>\alpha</math>:</p>
+</div>
+<div data-bbox="495 303 959 321" data-label="Equation-Block">
+<math display="block">\alpha_0 = H_0(\mathbf{J}), \quad (12.71a)</math>
+</div>
+<div data-bbox="493 327 959 366" data-label="Equation-Block">
+<math display="block">\alpha_1 = \mathbf{v}_0 \frac{\partial Y_1}{\partial \mathbf{w}_0} + H_1(\mathbf{w}_0, \mathbf{J}), \quad (12.71b)</math>
+</div>
+<div data-bbox="493 374 959 412" data-label="Equation-Block">
+<math display="block">\alpha_2 = \mathbf{v}_0 \frac{\partial Y_2}{\partial \mathbf{w}_0} + \Phi_2(\mathbf{w}_0, \mathbf{J}), \quad (12.71c)</math>
+</div>
+<div data-bbox="280 426 337 442" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="337 457 959 496" data-label="Equation-Block">
+<math display="block">\Phi_2(\mathbf{w}_0, \mathbf{J}) = H_2(\mathbf{w}_0, \mathbf{J}) + \frac{\partial Y_1}{\partial \mathbf{w}_0} \frac{\partial H_1}{\partial \mathbf{J}} + \frac{1}{2} \frac{\partial Y_1}{\partial \mathbf{w}_0} \frac{\partial^2 H_0}{\partial \mathbf{J} \partial \mathbf{J}} \frac{\partial Y_1}{\partial \mathbf{w}_0}. \quad (12.72)</math>
+</div>
+<div data-bbox="280 510 834 529" data-label="Text">
+<p>Again, the equation of transformation linking <math>\mathbf{w}</math> and <math>\mathbf{w}_0</math> is given by</p>
+</div>
+<div data-bbox="438 543 959 581" data-label="Equation-Block">
+<math display="block">\mathbf{w} = \frac{\partial Y}{\partial \mathbf{J}} = \mathbf{w}_0 + \epsilon \frac{\partial Y_1}{\partial \mathbf{J}} + \epsilon^2 \frac{\partial Y_2}{\partial \mathbf{J}} + \dots. \quad (12.73)</math>
+</div>
+<div data-bbox="280 594 959 631" data-label="Text">
+<p>In order for the <math>(q, p)</math> set to be periodic in both <math>\mathbf{w}_0</math> and <math>\mathbf{w}</math> with period 1, all of the <math>Y_k</math> terms must be periodic functions of <math>\mathbf{w}_0</math>, that is, of the form</p>
+</div>
+<div data-bbox="474 644 959 685" data-label="Equation-Block">
+<math display="block">Y_k(\mathbf{w}_0, \mathbf{J}) = \sum_{\mathbf{j}} B_{\mathbf{j}}^{(k)}(\mathbf{J}) e^{2\pi i \mathbf{J} \cdot \mathbf{w}_0}. \quad (12.74)</math>
+</div>
+<div data-bbox="280 700 959 756" data-label="Text">
+<p>Hence, all derivatives of <math>Y_k</math> with respect to <math>\mathbf{w}_0</math> have no constant term, and the first terms on the right of Eqs. (12.71b,c) do not contribute to the <math>J</math> dependence. Equations (12.71) can therefore also be written as</p>
+</div>
+<div data-bbox="523 772 959 791" data-label="Equation-Block">
+<math display="block">\alpha_0(\mathbf{J}) = H_0(\mathbf{J}) \quad (12.75a)</math>
+</div>
+<div data-bbox="523 799 959 819" data-label="Equation-Block">
+<math display="block">\alpha_1(\mathbf{J}) = \overline{H_1(\mathbf{w}_0, \mathbf{J})}, \quad (12.75b)</math>
+</div>
+<div data-bbox="523 826 959 847" data-label="Equation-Block">
+<math display="block">\alpha_2(\mathbf{J}) = \overline{\Phi_2(\mathbf{w}_0, \mathbf{J})}, \quad (12.75c)</math>
+</div>
+<div data-bbox="280 862 959 899" data-label="Text">
+<p>where the bar denotes an average over the periods of all <math>\mathbf{w}_0</math>. We can conveniently express all of Eqs. (12.75) in a common format by</p>
+</div>
+<div data-bbox="527 913 959 935" data-label="Equation-Block">
+<math display="block">\alpha_i(\mathbf{J}) = \overline{\Phi_i(\mathbf{w}_0, \mathbf{J})}, \quad (12.75')</math>
+</div>

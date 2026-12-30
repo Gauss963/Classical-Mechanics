@@ -1,0 +1,47 @@
+<div data-bbox="39 62 78 78" data-label="Page-Header">388</div>
+<div data-bbox="294 62 606 80" data-label="Page-Header">Chapter 9 Canonical Transformations</div>
+<div data-bbox="294 99 963 136" data-label="Text">
+<p>We shall therefore be free to use either the generator or the symplectic approach at will, depending on which leads to the simplest treatment at the moment.</p>
+</div>
+<div data-bbox="229 176 862 193" data-label="Section-Header">
+<h3>9.5 ■ POISSON BRACKETS AND OTHER CANONICAL INVARIANTS</h3>
+</div>
+<div data-bbox="294 213 962 250" data-label="Text">
+<p>The <i>Poisson bracket</i> of two functions <math>u, v</math> with respect to the canonical variables <math>(q, p)</math> is defined as</p>
+</div>
+<div data-bbox="491 264 962 303" data-label="Equation-Block">
+<math display="block">[u, v]_{q,p} = \frac{\partial u}{\partial q_i} \frac{\partial v}{\partial p_i} - \frac{\partial u}{\partial p_i} \frac{\partial v}{\partial q_i}. \quad (9.67)</math>
+</div>
+<div data-bbox="294 316 962 373" data-label="Text">
+<p>In this bilinear expression we have a typical symplectic structure, as in Hamilton's equations, where <math>q</math> is coupled with <math>p</math>, and <math>p</math> with <math>-q</math>. The Poisson bracket thus lends itself readily to being written in matrix form, where it appears as</p>
+</div>
+<div data-bbox="542 386 962 430" data-label="Equation-Block">
+<math display="block">[u, v]_{\eta} = \frac{\widetilde{\partial u}}{\partial \eta} \mathbf{I} \frac{\partial v}{\partial \eta}. \quad (9.68)</math>
+</div>
+<div data-bbox="294 444 962 518" data-label="Text">
+<p>The transpose sign is used on the first matrix on the right-hand side to indicate explicitly that this matrix must be treated as a single-row matrix in the multiplication. On most occasions this specific reminder will not be needed and the transpose sign may be omitted.</p>
+</div>
+<div data-bbox="294 519 962 574" data-label="Text">
+<p>Suppose we choose the functions <math>u, v</math> out of the set of canonical variables <math>(q, p)</math> themselves. Then it follows trivially from the definition, either as Eq. (9.67) or (9.68), that these Poisson brackets have the values</p>
+</div>
+<div data-bbox="486 592 738 611" data-label="Equation-Block">
+<math display="block">[q_j, q_k]_{q,p} = 0 = [p_j, q_k]_{q,p},</math>
+</div>
+<div data-bbox="294 627 330 644" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="484 662 962 685" data-label="Equation-Block">
+<math display="block">[q_j, p_k]_{q,p} = \delta_{jk} = -[p_j, q_k]_{q,p}. \quad (9.69)</math>
+</div>
+<div data-bbox="294 697 962 753" data-label="Text">
+<p>We can summarize the relations of Eqs. (9.69) in one equation by introducing a <i>square matrix Poisson bracket</i>, <math>[\eta, \eta]</math>, whose <math>lm</math> element is <math>[\eta_l, \eta_m]</math>. Equations (9.69) can then be written as</p>
+</div>
+<div data-bbox="573 770 962 790" data-label="Equation-Block">
+<math display="block">[\eta, \eta]_{\eta} = \mathbf{I}. \quad (9.70)</math>
+</div>
+<div data-bbox="294 805 963 878" data-label="Text">
+<p>Now let us take for <math>u, v</math> the members of the transformed variables <math>(Q, P)</math>, or <math>\xi</math>, defined in terms of <math>(q, p)</math> by the transformation equations (9.59). The set of all the Poisson brackets that can be formed out of <math>(Q, P)</math> comprise the matrix Poisson bracket defined as</p>
+</div>
+<div data-bbox="542 888 712 933" data-label="Equation-Block">
+<math display="block">[\xi, \xi]_{\eta} = \frac{\widetilde{\partial \xi}}{\partial \eta} \mathbf{I} \frac{\partial \xi}{\partial \eta}.</math>
+</div>

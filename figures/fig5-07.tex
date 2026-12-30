@@ -1,0 +1,66 @@
+% Fig. 5.7: Euler's angles of a symmetrical top. Coordinates: pixels of PDF p. 218. O = (717,472) is the fixed point;
+% the arcs theta, phi, psi are circles about O (radii 276.8, 105.5, 139) between the lines they join; the center of
+% gravity lies on the z axis. The screened solid of the book is replaced by grey shading.
+\begin{tikzpicture}[scan]
+  \path[save path=\topbody] (672.7,240.8)
+    .. controls (675.5,242.6) and (678.1,244.7) .. (681,246.3)
+    .. controls (683.9,247.9) and (686.9,249.4) .. (690,250.5)
+    .. controls (693.9,251.9) and (698.1,252.2) .. (702,253.5)
+    .. controls (706.1,254.9) and (710.1,256.6) .. (714,258.5)
+    .. controls (718.2,260.6) and (722.2,262.8) .. (726,265.5)
+    .. controls (729.6,268) and (732.9,270.9) .. (736,274)
+    .. controls (739.8,277.8) and (743.1,282) .. (746,286.5)
+    .. controls (749.2,291.4) and (751.9,296.6) .. (754,302)
+    .. controls (756.5,308.4) and (757.9,315.2) .. (759,322)
+    .. controls (760,328.6) and (760.4,335.3) .. (760.3,342)
+    .. controls (760.2,350.1) and (759.3,358.1) .. (757.5,366)
+    .. controls (755.8,373.6) and (752.7,380.7) .. (750,388)
+    .. controls (747.2,395.4) and (744.1,402.7) .. (741,410)
+    .. controls (737.8,417.7) and (734.1,425.2) .. (731,433)
+    .. controls (728.3,439.6) and (725.9,446.3) .. (723.5,453)
+    .. controls (721.2,459.3) and (719.2,465.7) .. (717,472)
+    .. controls (708,468.3) and (699.2,464.1) .. (690,461)
+    .. controls (680.2,457.7) and (670.1,455.4) .. (660,453)
+    .. controls (650.1,450.6) and (639.8,449.5) .. (630,446.5)
+    .. controls (621.5,443.9) and (613,440.9) .. (605,437)
+    .. controls (599.8,434.5) and (594.7,431.8) .. (590,428.5)
+    .. controls (585.3,425.3) and (580.9,421.6) .. (577,417.5)
+    .. controls (572.2,412.5) and (568,406.9) .. (564.5,401)
+    .. controls (561.3,395.6) and (558.5,389.9) .. (556.5,384)
+    .. controls (554.7,378.8) and (553.5,373.4) .. (552.8,368)
+    .. controls (552.2,363) and (552.1,358) .. (552.3,353)
+    .. controls (552.5,348) and (553.2,342.9) .. (554.2,338)
+    .. controls (555.2,333.1) and (556.8,328.2) .. (558.5,323.5)
+    .. controls (559.8,319.8) and (562.2,316.4) .. (563,312.5)
+    .. controls (563.5,310) and (563.6,307.5) .. (563.7,305)
+    .. controls (563.8,301.7) and (563.4,298.5) .. (563.3,295.2) -- cycle;
+  \begin{scope}
+    \clip[use path=\topbody];
+    \fill[gray!62] (540,225) rectangle (770,480);
+    \shade[inner color=gray!8,outer color=gray!62] (655,345) circle [x radius=112,y radius=140];
+  \end{scope}
+  \draw[line width=.9pt,use path=\topbody];
+  \draw[line width=.9pt,fill=gray!38,rotate around={22.4:(618,268)}] (618,268) ellipse [x radius=61.9,y radius=25];
+  \draw[line width=.6pt,dash pattern=on 5.5pt off 1.6pt on 1.4pt off 1.6pt] (717,177) -- (717,472); \draw[line width=.6pt,dash pattern=on 5.5pt off 1.6pt on 1.4pt off 1.6pt] (717,472) -- (856,472); \draw[line width=.6pt,dash pattern=on 5.5pt off 1.6pt on 1.4pt off 1.6pt] (717,472) -- (694,609);
+  \draw[line width=1.8pt,line cap=butt] (576,179) -- (609.2,248);
+  \draw[line width=1.5pt,line cap=butt,dash pattern=on 5.5pt off 2pt] (609.2,248) -- (717,472);
+  \draw[line width=1.8pt] (717,472) -- (848,377); \draw[line width=1.8pt] (717,472) -- (856,568);
+  \draw (717,472) -- (807.5,590);
+  \draw[pointer,line width=.8pt] (717,195.2) arc[start angle=-90,end angle=-115.70,radius=276.8];
+  \draw[pointer,line width=.8pt] (699.5,576) arc[start angle=99.53,end angle=52.51,radius=105.5];
+  \draw[pointer,line width=.8pt] (801.6,582.3) arc[start angle=52.51,end angle=34.63,radius=139];
+  \node[dot,minimum size=1.7mm] at (651.8,336.5) {};
+  \draw[pointer,line width=.8pt] (651.8,336.5) -- (651.8,414);
+  \node[lab] at (715.5,162) {Vertical};
+  \node[lab] at (567,187) {$z$};
+  \node[lab] at (653,192) {$\theta$};
+  \node[lab] at (596.5,327) {Center};
+  \node[lab] at (607,347.5) {of gravity};
+  \node[lab] at (631,402) {$M\vect{g}$};
+  \node[lab] at (692,391) {$l$};
+  \node[lab] at (849,393) {$y$};
+  \node[lab] at (857,551.5) {$x$};
+  \node[lab] at (829,580) {$\psi$};
+  \node[lab] at (741.5,588.5) {$\phi$};
+  \node[lab] at (812,604) {Line of nodes};
+\end{tikzpicture}

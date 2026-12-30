@@ -1,0 +1,16 @@
+\begin{table}[htbp]
+\centering\small
+\tabcaption{7.1}{Examples of Vector Fields}
+\renewcommand{\arraystretch}{1.55}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+Name & Time Portion & Space Portion & (Magnitude)$^2$ & Type\\
+\midrule
+Coordinate & $ct$ & $\vect r$ & $c^2t^2-r^2$ & spacelike, null, or timelike\\
+Velocity & $\gamma c$ & $\gamma\vect v$ & $c^2$ & timelike\\
+Momentum & $E/c$ & $\vect p$ & $m^2c^2$ & timelike\\
+Force & $\frac{\gamma}{c}\od Et$ & $\gamma\od{\vect p}t=\gamma\vect F$ & $-(\vect F_{\text{Newtonian}})^2$ & spacelike\\
+Current density & $\gamma\rho c$ & $\gamma\vect J$ & $\rho^2c^2$ & timelike\\
+\bottomrule
+\end{tabular*}
+\end{table}

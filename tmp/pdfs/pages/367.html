@@ -1,0 +1,61 @@
+<div data-bbox="41 63 81 80" data-label="Page-Header">
+<p>358</p>
+</div>
+<div data-bbox="296 63 669 81" data-label="Page-Header">
+<p>Chapter 8 The Hamilton Equations of Motion</p>
+</div>
+<div data-bbox="296 100 970 155" data-label="Text">
+<p>variation in <math>q_i</math> does not vanish at the end points. The end point terms arising in the integration by parts must be retained, and the integral term on the right appears as</p>
+</div>
+<div data-bbox="387 165 872 211" data-label="Equation-Block">
+<math display="block">\int_{t_1}^{t_2} \delta L dt = \int_{t_1}^{t_2} \left[ \frac{\partial L}{\partial q_i} - \frac{d}{dt} \left( \frac{\partial L}{\partial \dot{q}_i} \right) \right] \delta q_i dt + \frac{\partial L}{\partial \dot{q}_i} \delta q_i \Big|_1^2.</math>
+</div>
+<div data-bbox="296 222 970 258" data-label="Text">
+<p>By Lagrange's equations the quantities in the square brackets vanish, and the <math>\Delta</math>-variation therefore takes the form</p>
+</div>
+<div data-bbox="492 269 970 310" data-label="Equation-Block">
+<math display="block">\Delta \int_{t_1}^{t_2} L dt = (L \Delta t + p_i \delta q_i) \Big|_1^2. \quad (8.75)</math>
+</div>
+<div data-bbox="296 321 970 415" data-label="Text">
+<p>In Eq. (8.75), <math>\delta q_i</math> refers to the variation in <math>q_i</math> at the original end point times <math>t_1</math> and <math>t_2</math>. We would like to express the <math>\Delta</math>-variation in terms of the change <math>\Delta q_i</math> between <math>q_i</math> at the end points of the actual path and <math>q_i</math> at the end points of the varied path, including the change in end point times. It is clear from Fig. 8.3 that these two variations are connected by the relation*</p>
+</div>
+<div data-bbox="547 430 970 448" data-label="Equation-Block">
+<math display="block">\Delta q_i = \delta q_i + \dot{q}_i \Delta t. \quad (8.76)</math>
+</div>
+<div data-bbox="296 463 603 482" data-label="Text">
+<p>Hence, Eq. (8.75) can be rewritten as</p>
+</div>
+<div data-bbox="450 494 808 536" data-label="Equation-Block">
+<math display="block">\Delta \int_{t_1}^{t_2} L dt = (L \Delta t - p_i \dot{q}_i \Delta t + p_i \Delta q_i) \Big|_1^2</math>
+</div>
+<div data-bbox="296 548 320 563" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="485 573 970 614" data-label="Equation-Block">
+<math display="block">\Delta \int_{t_1}^{t_2} L dt = (p_i \Delta q_i - H \Delta t) \Big|_1^2. \quad (8.77)</math>
+</div>
+<div data-bbox="296 626 970 664" data-label="Text">
+<p>To obtain the principle of least action, we restrict our further considerations by three important qualifications:</p>
+</div>
+<div data-bbox="321 682 970 799" data-label="List-Group">
+<ol style="list-style-type: none;">
+<li>1. Only systems are considered for which <math>L</math>, and therefore <math>H</math>, are not explicit functions of time, and in consequence <math>H</math> is conserved.</li>
+<li>2. The variation is such that <math>H</math> is conserved on the varied path as well as on the actual path.</li>
+<li>3. The varied paths are further limited by requiring that <math>\Delta q_i</math> vanish at the end points (but not <math>\Delta t</math>).</li>
+</ol>
+</div>
+<div data-bbox="296 809 970 841" data-label="Footnote">
+<p>*Equation (8.76) may be derived formally from the parameter form, Eq. (8.72), of the varied path. Thus, at the upper end point we have</p>
+</div>
+<div data-bbox="349 848 916 865" data-label="Equation-Block">
+<math display="block">\Delta q_i(2) = q_i(t_2 + \Delta t_2, \alpha) - q_i(t_2, 0) = q_i(t_2 + \Delta t_2, 0) - q_i(t_2, 0) + \alpha \eta_i(t + \Delta t_2),</math>
+</div>
+<div data-bbox="296 872 636 888" data-label="Footnote">
+<p>which to first order in small quantities <math>\alpha</math> and <math>\Delta t_2</math> is</p>
+</div>
+<div data-bbox="527 895 729 912" data-label="Equation-Block">
+<math display="block">\Delta q_i(2) = \dot{q}_i(2) \Delta t_2 + \delta q_i(2),</math>
+</div>
+<div data-bbox="296 919 519 937" data-label="Footnote">
+<p>which is what Eq. (8.76) predicts</p>
+</div>

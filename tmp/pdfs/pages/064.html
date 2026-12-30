@@ -1,0 +1,44 @@
+<div data-bbox="285 63 723 82" data-label="Page-Header">2.6 Conservation Theorems and Symmetry Properties</div>
+<div data-bbox="922 63 953 80" data-label="Page-Header">55</div>
+<div data-bbox="280 101 956 157" data-label="Text">
+<p>which are first-order differential equations. These first integrals are of interest because they tell us something physically about the system. They include, in fact, the conservation laws obtained in Chapter 1.</p>
+</div>
+<div data-bbox="280 157 956 195" data-label="Text">
+<p>Let us consider as an example a system of mass points under the influence of forces derived from potentials dependent on position only. Then</p>
+</div>
+<div data-bbox="368 208 857 271" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{\partial L}{\partial \dot{x}_i} &amp;\equiv \frac{\partial T}{\partial \dot{x}_i} - \frac{\partial V}{\partial \dot{x}_i} = \frac{\partial T}{\partial \dot{x}_i} = \frac{\partial}{\partial \dot{x}_i} \sum \frac{1}{2} m_i (\dot{x}_i^2 + \dot{y}_i^2 + \dot{z}_i^2) \\ &amp;= m_i \dot{x}_i = p_{ix}. \end{aligned}</math>
+</div>
+<div data-bbox="280 288 956 344" data-label="Text">
+<p>which is the <math>x</math> component of the linear momentum associated with the <math>i</math>th particle. This result suggests an obvious extension to the concept of momentum. The generalized momentum associated with the coordinate <math>q_j</math> shall be defined as</p>
+</div>
+<div data-bbox="562 358 954 399" data-label="Equation-Block">
+<math display="block">p_j = \frac{\partial L}{\partial \dot{q}_j}. \quad (2.44)</math>
+</div>
+<div data-bbox="280 413 956 543" data-label="Text">
+<p>The terms <i>canonical momentum</i> and <i>conjugate momentum</i> are often also used for <math>p_j</math>. Notice that if <math>q_j</math> is not a Cartesian coordinate, <math>p_j</math> does not necessarily have the dimensions of a linear momentum. Further, if there is a velocity-dependent potential, then even with a Cartesian coordinate <math>q_j</math> the associated <i>generalized</i> momentum will not be identical with the usual <i>mechanical</i> momentum. Thus, in the case of a group of particles in an electromagnetic field, the Lagrangian is (cf. 1.63)</p>
+</div>
+<div data-bbox="407 558 818 600" data-label="Equation-Block">
+<math display="block">L = \sum_i \frac{1}{2} m_i \dot{r}_i^2 - \sum_i q_i \phi(x_i) + \sum_i q_i \mathbf{A}(x_i) \cdot \dot{\mathbf{r}}_i</math>
+</div>
+<div data-bbox="280 614 896 634" data-label="Text">
+<p>(<math>q_i</math> here denotes charge) and the generalized momentum conjugate to <math>x_i</math> is</p>
+</div>
+<div data-bbox="494 647 954 686" data-label="Equation-Block">
+<math display="block">p_{ix} = \frac{\partial L}{\partial \dot{x}_i} = m_i \dot{x}_i + q_i A_x, \quad (2.45)</math>
+</div>
+<div data-bbox="280 700 709 719" data-label="Text">
+<p>i.e., mechanical momentum plus an additional term.</p>
+</div>
+<div data-bbox="280 719 956 793" data-label="Text">
+<p>If the Lagrangian of a system does not contain a given coordinate <math>q_j</math> (although it may contain the corresponding velocity <math>\dot{q}_j</math>), then the coordinate is said to be <i>cyclic</i> or <i>ignorable</i>. This definition is not universal, but it is the customary one and will be used here. The Lagrange equation of motion,</p>
+</div>
+<div data-bbox="527 806 698 847" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \frac{\partial L}{\partial \dot{q}_j} - \frac{\partial L}{\partial q_j} = 0,</math>
+</div>
+<div data-bbox="280 860 568 879" data-label="Text">
+<p>reduces, for a cyclic coordinate, to</p>
+</div>
+<div data-bbox="561 892 667 933" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \frac{\partial L}{\partial \dot{q}_j} = 0</math>
+</div>

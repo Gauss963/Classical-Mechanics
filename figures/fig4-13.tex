@@ -1,0 +1,16 @@
+% Fig. 4.13: direction of the Coriolis deflection in the northern hemisphere. Coordinates: pixels of PDF p. 186.
+% The trajectory is one Bezier curve fitted to the scan; it starts at O tangent to v_0.
+\begin{tikzpicture}[scan]
+  \coordinate (O) at (637,324);
+  \draw (O) -- (637,150);
+  \draw (O) -- (887,324);
+  \draw (O) -- (556.5,471.5);
+  \draw[vector,line width=1.7pt] (O) -- (637,196); \node[lab] at (660.5,267) {$\bvec{\omega}_z$};
+  \draw[vector,line width=1.7pt] (O) -- (804,324); \node[lab] at (717,309) {$\vect{v}_0$};
+  \draw[vector,line width=1.7pt] (O) -- ($(O)!.832!(556.5,471.5)$);
+  \node[lab,anchor=east] at (591,371) {$\vect{v}\times\bvec{\omega}$};
+  \draw[line width=1pt,postaction={decorate},decoration={markings,
+    mark=at position .885 with {\arrow{Latex[length=2.3mm,width=1.7mm]}}}]
+    (O) .. controls (676.5,324) and (790,370.2) .. (875.5,427.5);
+  \node[lab] at (699,482) {Horizontal trajectory};
+\end{tikzpicture}

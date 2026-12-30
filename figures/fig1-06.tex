@@ -1,0 +1,15 @@
+% Fig. 1.6: derivative of r with respect to theta. Coordinates: pixels of PDF p. 36.
+% O=(580.5,395.5); both radius vectors have length 326.6, at 31.79 and 48.47 deg above the axis; arc of radius 104.
+\begin{tikzpicture}[scan]
+  \draw (580.5,153) -- (580.5,423);
+  \draw (553,395.5) -- (886,395.5);
+  \draw[vector,line width=1.4pt] (580.5,395.5) -- (858,223.5);
+  \draw[vector,line width=1.4pt] (580.5,395.5) -- (797,151);
+  \draw[vector,line width=1.4pt] (858,223.5) -- (797,151);
+  \draw[pointer] (580.5,395.5) ++(-31.79:104) arc[start angle=-31.79,end angle=-48.47,radius=104];
+  \node[lab] at (569,407) {$O$};
+  \node[lab] at (681,310) {$\Delta\theta$};
+  \node[lab] at (673,225) {$\mathbf{r}(\theta+\Delta\theta)$};
+  \node[lab] at (774,301) {$\mathbf{r}(\theta)$};
+  \node[lab] at (865,180) {$r\Delta\theta\mathbf{n}$};
+\end{tikzpicture}

@@ -1,0 +1,44 @@
+<div data-bbox="38 62 78 79" data-label="Page-Header">396</div>
+<div data-bbox="292 62 604 81" data-label="Page-Header">Chapter 9 Canonical Transformations</div>
+<div data-bbox="292 99 963 137" data-label="Text">
+<p>The derivatives of <math>P</math> are derivatives of <math>\psi</math> from Eq. (9.88) considered as a function of <math>q</math> and <math>Q(q, p)</math>. Hence, the Poisson bracket can be written</p>
+</div>
+<div data-bbox="417 150 832 191" data-label="Equation-Block">
+<math display="block">[Q, P] = \frac{\partial Q}{\partial q} \frac{\partial \psi}{\partial Q} \frac{\partial Q}{\partial p} - \frac{\partial Q}{\partial p} \left( \frac{\partial \psi}{\partial q} + \frac{\partial \psi}{\partial Q} \frac{\partial Q}{\partial q} \right),</math>
+</div>
+<div data-bbox="292 205 511 223" data-label="Text">
+<p>or, consolidating terms, as</p>
+</div>
+<div data-bbox="417 236 830 277" data-label="Equation-Block">
+<math display="block">[Q, P] = \frac{\partial \psi}{\partial Q} \left( \frac{\partial Q}{\partial q} \frac{\partial Q}{\partial p} - \frac{\partial Q}{\partial p} \frac{\partial Q}{\partial q} \right) - \frac{\partial Q}{\partial p} \frac{\partial \psi}{\partial q},</math>
+</div>
+<div data-bbox="292 290 406 307" data-label="Text">
+<p>and therefore</p>
+</div>
+<div data-bbox="557 318 962 357" data-label="Equation-Block">
+<math display="block">1 = -\frac{\partial Q}{\partial p} \frac{\partial \psi}{\partial q}. \quad (9.93)</math>
+</div>
+<div data-bbox="292 370 650 389" data-label="Text">
+<p>Combining Eqs. (9.92) and (9.93), we have</p>
+</div>
+<div data-bbox="530 401 718 442" data-label="Equation-Block">
+<math display="block">\frac{\partial Q}{\partial p} \frac{\partial \phi}{\partial Q} = -\frac{\partial Q}{\partial p} \frac{\partial \psi}{\partial q}.</math>
+</div>
+<div data-bbox="290 454 962 585" data-label="Text">
+<p>Since the partial derivative of <math>Q</math> with respect to <math>p</math> is the same on both sides of the equation, that is, the other variable being held constant is <math>q</math> in both cases, and since the derivative doesn't vanish (else the <math>Q</math> equation could not be inverted), it follows that Eq. (9.90) must be true. Thus, from the value of the fundamental Poisson bracket <math>[Q, P]</math>, which we have seen is equivalent to the symplectic condition, we are led to the existence of a generating function. The two approaches to canonical transformations, though arrived at independently, are fully equivalent.</p>
+</div>
+<div data-bbox="226 621 819 676" data-label="Section-Header">
+<h2>9.6 ■ EQUATIONS OF MOTION, INFINITESIMAL CANONICAL TRANSFORMATIONS, AND CONSERVATION THEOREMS IN THE POISSON BRACKET FORMULATION</h2>
+</div>
+<div data-bbox="290 696 962 807" data-label="Text">
+<p>Almost the entire framework of Hamiltonian mechanics can be restated in terms of Poisson brackets. As a result of the canonical invariance of the Poisson brackets, the relations so obtained will also be invariant in form under a canonical transformation. Suppose, for example, we look for the total time derivative of some function of the canonical variables and time, <math>u(q, p, t)</math>, by use of Hamilton's equations of motion:</p>
+</div>
+<div data-bbox="379 819 866 859" data-label="Equation-Block">
+<math display="block">\frac{du}{dt} = \frac{\partial u}{\partial q_i} \dot{q}_i + \frac{\partial u}{\partial p_i} \dot{p}_i + \frac{\partial u}{\partial t} = \frac{\partial u}{\partial q_i} \frac{\partial H}{\partial p_i} - \frac{\partial u}{\partial p_i} \frac{\partial H}{\partial q_i} + \frac{\partial u}{\partial t},</math>
+</div>
+<div data-bbox="290 870 313 885" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="535 896 959 934" data-label="Equation-Block">
+<math display="block">\frac{du}{dt} = [u, H] + \frac{\partial u}{\partial t}. \quad (9.94)</math>
+</div>

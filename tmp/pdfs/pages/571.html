@@ -1,0 +1,45 @@
+<div data-bbox="31 62 71 79" data-label="Page-Header">
+<p>562</p>
+</div>
+<div data-bbox="285 62 773 80" data-label="Page-Header">
+<p>Chapter 13 Formulations for Continuous Systems and Fields</p>
+</div>
+<div data-bbox="285 99 954 266" data-label="Text">
+<p>ample, Eq. (13.7), directly by variation of the double integral of <math>\mathcal{L}</math> in Eq. (13.12). We can carry out this variation by methods that differ only slightly from those used in Chapter 2 for a discrete system. The variation is only on <math>\eta</math> and its derivatives; the parameters <math>x</math> and <math>t</math> are not affected by the variation either directly or in the ranges of integration. Just as the variation of <math>\eta</math> is taken to be zero at the end points <math>t_1</math> and <math>t_2</math>, so the variation of <math>\eta</math> at the limits <math>x_1</math> and <math>x_2</math> of the integration in <math>x</math> is also to be zero. As in Section 2.2, a suitable varied path of integration in the <math>\eta</math> space can be obtained, for example, by choosing <math>\eta</math> from a one-parameter family of possible <math>\eta</math> functions:</p>
+</div>
+<div data-bbox="475 283 953 302" data-label="Equation-Block">
+<math display="block">\eta(x, t; \alpha) = \eta(x, t; 0) + \alpha \zeta(x, t). \quad (13.13)</math>
+</div>
+<div data-bbox="285 317 953 393" data-label="Text">
+<p>Here <math>\eta(x, t; 0)</math> stands for the correct function that will satisfy Hamilton's principle, and <math>\zeta</math> is any well-behaved function that vanishes at the end points in <math>t</math> and <math>x</math>. If <math>I</math> is considered as a function of <math>\alpha</math>, to be an extremum for <math>\eta(x, t; 0)</math> the derivative of <math>I</math> with respect to <math>\alpha</math> vanishes at <math>\alpha = 0</math>. By straightforward differentiation,</p>
+</div>
+<div data-bbox="298 407 953 458" data-label="Equation-Block">
+<math display="block">\frac{dI}{d\alpha} = \int_{t_1}^{t_2} \int_{x_1}^{x_2} dx dt \left[ \frac{\partial \mathcal{L}}{\partial \eta} \frac{\partial \eta}{\partial \alpha} + \frac{\partial \mathcal{L}}{\partial \frac{d\eta}{dt}} \frac{\partial}{\partial \alpha} \left( \frac{d\eta}{dt} \right) + \frac{\partial \mathcal{L}}{\partial \frac{d\eta}{dx}} \frac{\partial}{\partial \alpha} \left( \frac{d\eta}{dx} \right) \right]. \quad (13.14)</math>
+</div>
+<div data-bbox="285 472 953 508" data-label="Text">
+<p>Because the variation of <math>\eta</math>, that is, <math>\alpha \zeta</math>, vanishes at the end points, integration by parts in <math>x</math> and <math>t</math> yields the relations</p>
+</div>
+<div data-bbox="400 524 830 573" data-label="Equation-Block">
+<math display="block">\int_{t_1}^{t_2} \frac{\partial \mathcal{L}}{\partial \frac{d\eta}{dt}} \frac{\partial}{\partial \alpha} \left( \frac{d\eta}{dt} \right) dt = - \int_{t_1}^{t_2} \frac{d}{dt} \left( \frac{\partial \mathcal{L}}{\partial \frac{d\eta}{dt}} \right) \frac{\partial \eta}{\partial \alpha} dt,</math>
+</div>
+<div data-bbox="310 581 345 597" data-label="Text">
+<p>and</p>
+</div>
+<div data-bbox="393 621 841 671" data-label="Equation-Block">
+<math display="block">\int_{x_1}^{x_2} \frac{\partial \mathcal{L}}{\partial \frac{d\eta}{dx}} \frac{\partial}{\partial \alpha} \left( \frac{d\eta}{dx} \right) dx = - \int_{x_1}^{x_2} \frac{d}{dx} \left( \frac{\partial \mathcal{L}}{\partial \frac{d\eta}{dx}} \right) \frac{\partial \eta}{\partial \alpha} dx.</math>
+</div>
+<div data-bbox="285 685 678 703" data-label="Text">
+<p>Hamilton's principle can therefore be written as</p>
+</div>
+<div data-bbox="317 719 953 768" data-label="Equation-Block">
+<math display="block">\int_{t_1}^{t_2} \int_{x_1}^{x_2} dx dt \left[ \frac{\partial \mathcal{L}}{\partial \eta} - \frac{d}{dt} \left( \frac{\partial \mathcal{L}}{\partial \frac{d\eta}{dt}} \right) - \frac{d}{dx} \left( \frac{\partial \mathcal{L}}{\partial \frac{d\eta}{dx}} \right) \right] \left( \frac{\partial \eta}{\partial \alpha} \right)_0 = 0, \quad (13.15)</math>
+</div>
+<div data-bbox="285 782 953 819" data-label="Text">
+<p>and by the same arguments as in Section 2.2 the arbitrary nature of the varied path implies the vanishing of the expression in the brackets:</p>
+</div>
+<div data-bbox="457 834 953 883" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \frac{\partial \mathcal{L}}{\partial \frac{d\eta}{dt}} \right) + \frac{d}{dx} \left( \frac{\partial \mathcal{L}}{\partial \frac{d\eta}{dx}} \right) - \frac{\partial \mathcal{L}}{\partial \eta} = 0. \quad (13.16)</math>
+</div>
+<div data-bbox="285 896 953 934" data-label="Text">
+<p>The Euler-Lagrange equations (13.16) (cf. Eq. (2.18)) is the appropriate form of the equation of motion as derived from Hamilton's principle, Eq. (13.12).</p>
+</div>

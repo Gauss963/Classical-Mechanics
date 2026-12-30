@@ -1,0 +1,23 @@
+Preface to the Third Edition xi
+Marlow, Princeton University; Julian Noble, University of Virginia; Muhammad
+Numan, Indiana University of Pennsylvania; Steve Ruden, University of Califor-
+nia, Irvine; Jack Semura, Portland State University; Tammy Ann Smecker-Hane,
+University of California, Irvine; Daniel Stump, Michigan State University; Robert
+Wald, University of Chicago; Doug Wells, Idaho State University.
+
+It has indeed been an honor for two of us (CPP and JLS) to collaborate as
+co-authors of this third edition of such a classic book fifty years after its first ap-
+pearance. We have admired this text since we first studied Classical Mechanics
+from the first edition in our graduate student days (CPP in 1953 and JLS in 1960),
+and each of us used the first and second editions in our teaching throughout the
+years. Professor Goldstein is to be commended for having written and later en-
+hanced such an outstanding contribution to the classic Physics literature,
+
+Above all we register our appreciation and acknolwedgement in the words of
+Psalm 19,1:
+
+Oi obpavor Sinyobvrat dofav Oeod
+Flushing, New York HERBERT GOLDSTEIN
+Columbia, South Carolina CHARLES P. POOLE, JR.
+Columbia, South Carolina JOHN L. SAFKO
+July, 2000

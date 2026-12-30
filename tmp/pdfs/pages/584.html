@@ -1,0 +1,38 @@
+<div data-bbox="290 63 548 79" data-label="Page-Header">13.4 Hamiltonian Formulation</div>
+<div data-bbox="911 63 953 79" data-label="Page-Header">575</div>
+<div data-bbox="284 100 953 155" data-label="Text">
+<p>About the only advantage of the functional derivative, however, is that of the resultant similarity with discrete system. It suppresses, on the other hand, the parallel treatment of time and space variables.</p>
+</div>
+<div data-bbox="284 156 953 304" data-label="Text">
+<p>There is a way to treat classical fields that provides almost all of the Hamiltonian formulation of discrete mechanics. The main idea behind this treatment is to replace the continuous space variable or index by a denumerable discrete index. We can see how to do this by referring again to the longitudinal oscillations of the elastic rod. Let us suppose the rod is of finite length <math>L = x^2 - x^1</math>. The requirement that <math>\eta</math> vanish at the extremities is a boundary condition that could be achieved physically by placing the rod between two perfectly rigid walls. Then the amplitude of oscillation can be represented by a Fourier series:</p>
+</div>
+<div data-bbox="480 321 953 368" data-label="Equation-Block">
+<math display="block">\eta(x) = \sum_{n=0}^{\infty} q_n \sin \frac{2\pi n(x - x_1)}{2L}. \quad (13.66)</math>
+</div>
+<div data-bbox="284 386 953 441" data-label="Text">
+<p>Instead of the continuous index <math>x</math>, we have the discrete index <math>n</math>. We are allowed to use this representation for all <math>x</math> only when <math>\eta(x)</math> is a well-behaved function, which most physical field quantities are.</p>
+</div>
+<div data-bbox="284 442 953 496" data-label="Text">
+<p>For simplicity in illustrating how the scheme may be carried out, it will be assumed that only one real field quantity, <math>\eta</math>, can be expanded in a three-dimensional Fourier series of the form</p>
+</div>
+<div data-bbox="489 511 953 554" data-label="Equation-Block">
+<math display="block">\eta(\mathbf{r}, t) = \frac{1}{V^{1/2}} \sum_k q_k(t) e^{i\mathbf{k} \cdot \mathbf{r}}. \quad (13.67)</math>
+</div>
+<div data-bbox="284 572 953 685" data-label="Text">
+<p>Here <math>\mathbf{k}</math> is a wave vector that can take on only discrete magnitudes and directions, such that only an integral (or sometimes, half-integral) number of wavelengths fit into a given linear dimension. We say that <math>\mathbf{k}</math> has a discrete spectrum. The scalar index <math>k</math> stands for some ordering of the set of integer indices used to denumerate the discrete values of <math>\mathbf{k}</math>, and <math>V</math> is the volume of the system, appearing in a normalization factor. Because <math>\eta</math> is real, we must have <math>q_k^* = q_{-k}</math>.</p>
+</div>
+<div data-bbox="284 685 953 719" data-label="Text">
+<p>The orthogonality of the exponentials over the volume can be stated as the relation</p>
+</div>
+<div data-bbox="506 733 953 771" data-label="Equation-Block">
+<math display="block">\frac{1}{V} \int e^{i(\mathbf{k}-\mathbf{k}') \cdot \mathbf{r}} dV = \delta_{kk'}. \quad (13.68)</math>
+</div>
+<div data-bbox="284 789 953 845" data-label="Text">
+<p>In effect, the allowed values of <math>\mathbf{k}</math> are those for which the condition (13.68) is satisfied (as can be seen by looking at the one-dimensional Fourier series). It follows that the coefficients of expansion, <math>q_k(t)</math>, are given by</p>
+</div>
+<div data-bbox="473 860 953 898" data-label="Equation-Block">
+<math display="block">q_k(t) = \frac{1}{V^{1/2}} \int e^{-i\mathbf{k} \cdot \mathbf{r}} \eta(\mathbf{r}, t) dV. \quad (13.69)</math>
+</div>
+<div data-bbox="284 915 877 934" data-label="Text">
+<p>In similar fashion, the canonical momentum density can be expanded as</p>
+</div>

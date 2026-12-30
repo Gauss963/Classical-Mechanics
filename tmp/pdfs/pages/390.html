@@ -1,0 +1,44 @@
+<div data-bbox="294 61 783 80" data-label="Page-Header">9.4 The Symplectic Approach to Canonical Transformations</div>
+<div data-bbox="914 63 954 80" data-label="Page-Header">381</div>
+<div data-bbox="286 98 957 228" data-label="Text">
+<p>It would seem that the use of contact transformations to solve the harmonic oscillator problem is similar to “cracking a peanut with a sledge hammer.” We have here however a simple example of how the Hamiltonian can be reduced to a form cyclic in all coordinates by means of canonical transformations. Discussion of general schemes for the solution of mechanical problems by this technique will be reserved for the next chapter. For the present, we shall continue to examine the formal properties of canonical transformations.</p>
+</div>
+<div data-bbox="221 265 925 284" data-label="Section-Header">
+<h4>9.4 ■ THE SYMPLECTIC APPROACH TO CANONICAL TRANSFORMATIONS</h4>
+</div>
+<div data-bbox="285 302 953 396" data-label="Text">
+<p>Another method of treating canonical transformations, seemingly unrelated to the generator formalism, can be expressed in terms of the matrix or symplectic formulation of Hamilton’s equations. By way of introduction to this approach, let us consider a restricted canonical transformation, that is, one in which time does not appear in the equations of transformation:</p>
+</div>
+<div data-bbox="548 412 953 460" data-label="Equation-Block">
+<math display="block">\begin{aligned} Q_i &amp;= Q_i(q, p), \\ P_i &amp;= P_i(q, p). \end{aligned} \quad (9.44)</math>
+</div>
+<div data-bbox="283 473 950 512" data-label="Text">
+<p>We know that the Hamiltonian function does not change in such a transformation. The time derivative of <math>Q_i</math>, on the basis of Eqs. (9.44), is to be found as</p>
+</div>
+<div data-bbox="410 523 950 566" data-label="Equation-Block">
+<math display="block">\dot{Q}_i = \frac{\partial Q_i}{\partial q_j} \dot{q}_j + \frac{\partial Q_i}{\partial p_j} \dot{p}_j = \frac{\partial Q_i}{\partial q_j} \frac{\partial H}{\partial p_j} - \frac{\partial Q_i}{\partial p_j} \frac{\partial H}{\partial q_j}. \quad (9.45)</math>
+</div>
+<div data-bbox="283 577 663 597" data-label="Text">
+<p>On the other hand, the inverses of Eqs. (9.44),</p>
+</div>
+<div data-bbox="544 612 950 660" data-label="Equation-Block">
+<math display="block">\begin{aligned} q_j &amp;= q_j(Q, P), \\ p_j &amp;= p_j(Q, P), \end{aligned} \quad (9.46)</math>
+</div>
+<div data-bbox="282 674 950 709" data-label="Text">
+<p>enables us to consider <math>H(q, p, t)</math> as a function of <math>Q</math> and <math>P</math> and to form the partial derivative</p>
+</div>
+<div data-bbox="493 721 950 762" data-label="Equation-Block">
+<math display="block">\frac{\partial H}{\partial P_i} = \frac{\partial H}{\partial p_j} \frac{\partial p_j}{\partial P_i} + \frac{\partial H}{\partial q_j} \frac{\partial q_j}{\partial P_i}. \quad (9.47)</math>
+</div>
+<div data-bbox="282 773 767 794" data-label="Text">
+<p>Comparing Eqs. (9.45) and (9.47), it can be concluded that</p>
+</div>
+<div data-bbox="563 807 663 845" data-label="Equation-Block">
+<math display="block">\dot{Q}_i = \frac{\partial H}{\partial P_i};</math>
+</div>
+<div data-bbox="281 856 663 876" data-label="Text">
+<p>that is, the transformation is canonical, only if</p>
+</div>
+<div data-bbox="326 887 947 934" data-label="Equation-Block">
+<math display="block">\left( \frac{\partial Q_i}{\partial q_j} \right)_{q,p} = \left( \frac{\partial p_j}{\partial P_i} \right)_{Q,P}, \quad \left( \frac{\partial Q_i}{\partial p_j} \right)_{q,p} = - \left( \frac{\partial q_j}{\partial P_i} \right)_{Q,P}. \quad (9.48a)</math>
+</div>

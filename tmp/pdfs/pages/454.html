@@ -1,0 +1,38 @@
+<div data-bbox="287 61 712 80" data-label="Page-Header">10.5 Ignorable Coordinates and the Kepler Problem</div>
+<div data-bbox="906 63 947 80" data-label="Page-Header">445</div>
+<div data-bbox="471 95 947 136" data-label="Equation-Block">
+<math display="block">H_i \left( q_i; \frac{\partial W_i}{\partial q_i}; \alpha_1, \dots, \alpha_n \right) = \alpha_i. \quad (10.52)</math>
+</div>
+<div data-bbox="281 150 639 170" data-label="Text">
+<p>(No summation in Eqs. (10.50) to (10.52)!)</p>
+</div>
+<div data-bbox="279 170 947 243" data-label="Text">
+<p>The functions <math>H_i</math> in Eqs. (10.50) and (10.52) may or may not be Hamiltonians, and the <math>\alpha_i</math> may be an energy, an angular momentum squared, or some other quantity depending on the nature of <math>q_i</math>. We shall show this by example in the Kepler problem in the next section.</p>
+</div>
+<div data-bbox="278 243 947 428" data-label="Text">
+<p>The constants <math>\alpha_i</math> are referred to now as the <i>separation constants</i>. Each of the Eqs. (10.52) involves only one of the coordinates <math>q_i</math> and the corresponding partial derivative of <math>W_i</math> with respect to <math>q_i</math>. They are therefore a set of ordinary differential equations of a particularly simple form. Since the equations are only of first order, it is always possible to reduce them to quadratures; we have only to solve for the partial derivative of <math>W_i</math> with respect to <math>q_i</math> and then integrate over <math>q_i</math>. In practice, each <math>H_i</math> will only contain one or at most a few of the <math>\alpha</math>'s. There will also be cases where a subset of <math>r</math> variables can be separated in this fashion, leaving <math>n - r</math> variables, which will not separate. We shall also examine this eventuality in the next section.</p>
+</div>
+<div data-bbox="277 429 947 559" data-label="Text">
+<p>It is possible to find examples in which the Hamilton–Jacobi equation can be solved without separating the time variable (cf. Exercise 8). Nonetheless, almost all useful applications of the Hamilton–Jacobi method involve Hamiltonians not explicitly dependent upon time, for which <math>t</math> is therefore a separable variable. The subsequent discussion on separability is thus restricted to such systems where <math>H</math> is a constant of motion, and Hamilton's characteristic function <math>W</math> will be used exclusively.</p>
+</div>
+<div data-bbox="202 601 809 620" data-label="Section-Header">
+<h2>10.5 ■ IGNORABLE COORDINATES AND THE KEPLER PROBLEM</h2>
+</div>
+<div data-bbox="276 639 944 696" data-label="Text">
+<p>We can easily show that any cyclic or ignorable coordinate is separable. Suppose that the cyclic coordinate is <math>q_1</math>; the conjugate momentum <math>p_1</math> is a constant, say <math>\gamma</math>. The Hamilton–Jacobi equation for <math>W</math> is then</p>
+</div>
+<div data-bbox="431 712 943 753" data-label="Equation-Block">
+<math display="block">H \left( q_2, \dots, q_n; \gamma; \frac{\partial W}{\partial q_2}, \dots, \frac{\partial W}{\partial q_n} \right) = \alpha_1. \quad (10.53)</math>
+</div>
+<div data-bbox="275 767 615 786" data-label="Text">
+<p>If we try a separated solution of the form</p>
+</div>
+<div data-bbox="450 804 940 825" data-label="Equation-Block">
+<math display="block">W = W_1(q_1, \alpha) + W'(q_2, \dots, q_n; \alpha), \quad (10.54)</math>
+</div>
+<div data-bbox="275 841 941 878" data-label="Text">
+<p>then it is obvious that Eq. (10.53) involves only the separate function <math>W'</math>, while <math>W_1</math> is the solution of the equation</p>
+</div>
+<div data-bbox="533 894 940 934" data-label="Equation-Block">
+<math display="block">p_1 = \gamma = \frac{\partial W_1}{\partial q_1}. \quad (10.55)</math>
+</div>

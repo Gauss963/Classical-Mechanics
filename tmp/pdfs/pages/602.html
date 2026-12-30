@@ -1,0 +1,33 @@
+<div data-bbox="284 65 493 82" data-label="Page-Header">13.7 Noether's Theorem</div>
+<div data-bbox="911 63 954 80" data-label="Page-Header">593</div>
+<div data-bbox="291 97 954 183" data-label="Equation-Block">
+<math display="block">\int_{\Omega'} \mathcal{L}(\eta', x'^\mu) dx'^4 - \int_{\Omega} \mathcal{L}(\eta, x^\mu) dx^4 = \int_{\Omega} [\mathcal{L}(\eta', x^\mu) - \mathcal{L}(\eta, x^\mu)] dx^4 \\ + \int_S \mathcal{L}(\eta) \delta x^\mu dS_\mu = 0. \quad (13.137)</math>
+</div>
+<div data-bbox="278 195 956 307" data-label="Text">
+<p>Here, <math>\mathcal{L}(\eta, x^\mu)</math> is shorthand for the full functional dependence, <math>S</math> is the three-dimensional surface of the region <math>\Omega</math> (corresponding to the end points <math>a</math> and <math>b</math> in the one-dimensional case), and <math>\delta x^\mu</math> is in effect the difference vector between points on <math>S</math> and corresponding points on the transformed surface <math>S'</math> (cf. Fig. 13.7). Corresponding to Eq. (13.136), the last integral can be transformed by the four-dimensional divergence theorem, so for the invariance condition we have</p>
+</div>
+<div data-bbox="324 318 954 360" data-label="Equation-Block">
+<math display="block">0 = \int_{\Omega} dx^4 \left\{ [\mathcal{L}(\eta', x^\mu) - \mathcal{L}(\eta, x^\mu)] + \frac{d}{dx} (\mathcal{L}(\eta, x) \delta x^\nu) \right\}. \quad (13.138)</math>
+</div>
+<div data-bbox="278 372 956 408" data-label="Text">
+<p>Now, by Eq. (13.128), the difference term in the square brackets can be written to first order as</p>
+</div>
+<div data-bbox="277 418 956 475" data-label="Equation-Block">
+<math display="block">\mathcal{L}(\eta'_\rho(x^\mu), \eta'_{\rho,\nu}(x^\mu), x^\mu) - \mathcal{L}(\eta(x^\mu), \eta_{\rho,\nu}(x^\mu), x^\mu) = \frac{\partial \mathcal{L}}{\partial \eta_\rho} \left| \bar{\delta} \eta_\rho + \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \right| \bar{\delta} \eta_{\rho,\nu}. \quad (13.139)</math>
+</div>
+<div data-bbox="278 476 956 532" data-label="Text">
+<p>The important property of the <math>\bar{\delta}</math> change is that it is a change of <math>\eta</math> at a fixed point in <math>x^\mu</math> space (unlike the <math>\delta</math> variation, Eq. (13.127)). Hence, it commutes with the spatial differentiation operator; that is, the order of the quantities</p>
+</div>
+<div data-bbox="548 545 674 582" data-label="Equation-Block">
+<math display="block">\bar{\delta} \quad \text{and} \quad \frac{d}{dx^\nu}</math>
+</div>
+<div data-bbox="278 594 571 612" data-label="Text">
+<p>can be interchanged. Symbolically,</p>
+</div>
+<div data-bbox="373 624 956 667" data-label="Equation-Block">
+<math display="block">\mathcal{L}(\eta', x^\mu) - \mathcal{L}(\eta, x^\mu) = \frac{\partial \mathcal{L}}{\partial \eta_\rho} \bar{\delta} \eta_\rho + \frac{\partial \mathcal{L}}{\partial \eta_{\rho,\nu}} \frac{d\bar{\delta} \eta_\rho}{dx^\mu}, \quad (13.140)</math>
+</div>
+<div data-bbox="438 702 789 891" data-label="Image"><img/></div>
+<div data-bbox="281 899 958 935" data-label="Caption">
+<p><b>FIGURE 13.7</b> The integration regions in two dimensions involved in the transformation of the action integral.</p>
+</div>

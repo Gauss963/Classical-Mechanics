@@ -1,0 +1,45 @@
+<div data-bbox="38 63 78 80" data-label="Page-Header">
+<p>376</p>
+</div>
+<div data-bbox="292 63 604 81" data-label="Page-Header">
+<p>Chapter 9 Canonical Transformations</p>
+</div>
+<div data-bbox="292 101 964 156" data-label="Text">
+<p>Note that <math>F_2</math> as given by Eq. (9.26) is not the only generating function leading to the point transformation specified by the <math>f_i</math>. Clearly the same point transformation is implicit in the more general form</p>
+</div>
+<div data-bbox="433 172 964 190" data-label="Equation-Block">
+<math display="block">F_2 = f_i(q_1, \dots, q_n; t) P_i + g(q_1, \dots, q_n; t), \quad (9.28)</math>
+</div>
+<div data-bbox="292 205 964 279" data-label="Text">
+<p>where <math>g(q, t)</math> is any (differentiable) function of the old coordinates and the time. Equations (9.27), the transformation equations for the coordinates, remain unaltered for this generating function. But the transformation equations of the momenta differ for the two forms. From Eqs. (9.17a), we have</p>
+</div>
+<div data-bbox="501 291 964 331" data-label="Equation-Block">
+<math display="block">p_j = \frac{\partial F_2}{\partial q_j} = \frac{\partial f_i}{\partial q_j} P_i + \frac{\partial g}{\partial q_j}, \quad (9.29)</math>
+</div>
+<div data-bbox="292 344 964 381" data-label="Text">
+<p>using the form of <math>F_2</math> given by Eq. (9.28). These equations may be inverted to give <math>P</math> as a function of <math>(q, p)</math>, most easily by writing them in matrix notation:</p>
+</div>
+<div data-bbox="551 394 964 434" data-label="Equation-Block">
+<math display="block">\mathbf{p} = \frac{\partial \mathbf{f}}{\partial \mathbf{q}} \mathbf{P} + \frac{\partial g}{\partial \mathbf{q}}. \quad (9.29')</math>
+</div>
+<div data-bbox="292 447 964 501" data-label="Text">
+<p>Here <math>\mathbf{p}</math>, <math>\mathbf{P}</math>, and <math>\partial g / \partial \mathbf{q}</math> are <math>n</math>-elements of single-column matrices, and <math>\partial \mathbf{f} / \partial \mathbf{q}</math> is a square matrix whose <math>ij</math>th element is <math>\partial f_i / \partial q_j</math>. In two dimensions, Eq. (9.29') can be written as</p>
+</div>
+<div data-bbox="452 513 799 596" data-label="Equation-Block">
+<math display="block">\begin{bmatrix} p_1 \\ p_2 \end{bmatrix} = \begin{bmatrix} \frac{\partial f_1}{\partial q_1} &amp; \frac{\partial f_1}{\partial q_2} \\ \frac{\partial f_2}{\partial q_1} &amp; \frac{\partial f_2}{\partial q_2} \end{bmatrix} \begin{bmatrix} P_1 \\ P_2 \end{bmatrix} + \begin{bmatrix} \frac{\partial g}{\partial q_1} \\ \frac{\partial g}{\partial q_2} \end{bmatrix}.</math>
+</div>
+<div data-bbox="292 607 699 626" data-label="Text">
+<p>It follows that <math>\mathbf{P}</math> is a linear function of <math>\mathbf{p}</math> given by</p>
+</div>
+<div data-bbox="514 640 964 684" data-label="Equation-Block">
+<math display="block">\mathbf{P} = \begin{bmatrix} \frac{\partial \mathbf{f}}{\partial \mathbf{q}} \end{bmatrix}^{-1} \begin{bmatrix} \mathbf{p} - \frac{\partial g}{\partial \mathbf{q}} \end{bmatrix}. \quad (9.30)</math>
+</div>
+<div data-bbox="292 695 583 713" data-label="Text">
+<p>In two dimensions, (9.30) becomes</p>
+</div>
+<div data-bbox="426 727 964 811" data-label="Equation-Block">
+<math display="block">\begin{bmatrix} P_1 \\ P_2 \end{bmatrix} = \begin{bmatrix} \frac{\partial f_1}{\partial q_1} &amp; \frac{\partial f_1}{\partial q_2} \\ \frac{\partial f_2}{\partial q_1} &amp; \frac{\partial f_2}{\partial q_2} \end{bmatrix}^{-1} \begin{bmatrix} p_1 \\ p_2 \end{bmatrix} - \begin{bmatrix} \frac{\partial g}{\partial q_1} \\ \frac{\partial g}{\partial q_2} \end{bmatrix}. \quad (9.31)</math>
+</div>
+<div data-bbox="292 824 964 934" data-label="Text">
+<p>Thus, the transformation equations (9.27) for <math>Q</math> are independent of <math>g</math> and depend only upon the <math>f_i(q, t)</math>, but the transformation equations (9.29) for <math>P</math> do depend upon the form of <math>g</math> and are in general functions of both the old coordinates and momenta. The generating function given by Eq. (9.26) is only a special case of Eq. (9.28) for which <math>g = 0</math>, with correspondingly specialized transformation equations for <math>P</math>.</p>
+</div>

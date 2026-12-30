@@ -1,0 +1,16 @@
+note: Running TeX ...
+note: downloading EBGaramond-Italic.otf
+note: downloading SourceSansPro-Light.otf
+note: downloading EBGaramond-Regular.otf
+note: downloading SourceSansPro-Regular.otf
+warning: part-front.tex:224: Underfull \hbox (badness 10000) in paragraph at lines 29--224
+note: Rerunning TeX because "part-front.out" changed ...
+warning: part-front.tex:224: Underfull \hbox (badness 10000) in paragraph at lines 29--224
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-front.aux` (958 B)
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-front.log` (55.6865234375 KiB)
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-front.toc` (71 B)
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-front.out` (196 B)
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-front.pdf` (49.7607421875 KiB)
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/cover.aux` (877 B)

@@ -1,0 +1,47 @@
+<div data-bbox="284 63 670 81" data-label="Page-Header">3.2 The Equations of Motion and First Integrals</div>
+<div data-bbox="914 61 946 78" data-label="Page-Header">75</div>
+<div data-bbox="279 101 393 117" data-label="Text">
+<p>and therefore</p>
+</div>
+<div data-bbox="473 130 946 169" data-label="Equation-Block">
+<math display="block">\frac{1}{2}m\dot{r}^2 + \frac{1}{2}\frac{l^2}{mr^2} + V = \text{constant.} \quad (3.15)</math>
+</div>
+<div data-bbox="279 183 946 220" data-label="Text">
+<p>Equation (3.15) is the statement of the conservation of total energy, for by using (3.8) for <math>l</math>, the middle term can be written</p>
+</div>
+<div data-bbox="465 233 758 274" data-label="Equation-Block">
+<math display="block">\frac{1}{2}\frac{l^2}{mr^2} = \frac{1}{2mr^2}m^2r^4\dot{\theta}^2 = \frac{mr^2\dot{\theta}^2}{2}.</math>
+</div>
+<div data-bbox="279 288 516 306" data-label="Text">
+<p>and (3.15) reduces to (3.13).</p>
+</div>
+<div data-bbox="279 306 946 418" data-label="Text">
+<p>These first two integrals give us in effect two of the quadratures necessary to complete the problem. As there are two variables, <math>r</math> and <math>\theta</math>, a total of four integrations are needed to solve the equations of motion. The first two integrations have left the Lagrange equations as two first-order equations (3.8) and (3.15); the two remaining integrations can be accomplished (formally) in a variety of ways. Perhaps the simplest procedure starts from Eq. (3.15). Solving for <math>\dot{r}</math>, we have</p>
+</div>
+<div data-bbox="485 433 946 480" data-label="Equation-Block">
+<math display="block">\dot{r} = \sqrt{\frac{2}{m} \left( E - V - \frac{l^2}{2mr^2} \right)}, \quad (3.16)</math>
+</div>
+<div data-bbox="279 496 304 511" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="488 522 946 583" data-label="Equation-Block">
+<math display="block">dt = \frac{dr}{\sqrt{\frac{2}{m} \left( E - V - \frac{l^2}{2mr^2} \right)}}. \quad (3.17)</math>
+</div>
+<div data-bbox="279 597 946 635" data-label="Text">
+<p>At time <math>t = 0</math>, let <math>r</math> have the initial value <math>r_0</math>. Then the integral of both sides of the equation from the initial state to the state at time <math>t</math> takes the form</p>
+</div>
+<div data-bbox="479 648 946 710" data-label="Equation-Block">
+<math display="block">t = \int_{r_0}^r \frac{dr}{\sqrt{\frac{2}{m} \left( E - V - \frac{l^2}{2mr^2} \right)}}. \quad (3.18)</math>
+</div>
+<div data-bbox="279 725 946 799" data-label="Text">
+<p>As it stands, Eq. (3.18) gives <math>t</math> as a function of <math>r</math> and the constants of integration <math>E</math>, <math>l</math>, and <math>r_0</math>. However, it may be inverted, at least formally, to give <math>r</math> as a function of <math>t</math> and the constants. Once the solution for <math>r</math> is found, the solution <math>\theta</math> follows immediately from Eq. (3.8), which can be written as</p>
+</div>
+<div data-bbox="562 811 946 849" data-label="Equation-Block">
+<math display="block">d\theta = \frac{l dt}{mr^2}. \quad (3.19)</math>
+</div>
+<div data-bbox="279 862 809 881" data-label="Text">
+<p>If the initial value of <math>\theta</math> is <math>\theta_0</math>, then the integral of (3.19) is simply</p>
+</div>
+<div data-bbox="514 895 946 936" data-label="Equation-Block">
+<math display="block">\theta = l \int_0^t \frac{dt}{mr^2(t)} + \theta_0. \quad (3.20)</math>
+</div>

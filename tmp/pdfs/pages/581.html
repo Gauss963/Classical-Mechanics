@@ -1,0 +1,51 @@
+<div data-bbox="48 61 87 78" data-label="Page-Header">
+<p>572</p>
+</div>
+<div data-bbox="303 61 791 80" data-label="Page-Header">
+<p>Chapter 13 Formulations for Continuous Systems and Fields</p>
+</div>
+<div data-bbox="303 99 696 118" data-label="Text">
+<p>or, from the continuity conditions, Eqs. (13.32),</p>
+</div>
+<div data-bbox="458 131 969 174" data-label="Equation-Block">
+<math display="block">\frac{dM^{ij}}{dt} = - \int \left( x^i \frac{dT^{jk}}{dx^k} - x^j \frac{dT^{ik}}{dx^k} \right) dV. \quad (13.47)</math>
+</div>
+<div data-bbox="303 186 687 205" data-label="Text">
+<p>Integration by parts converts this expression to</p>
+</div>
+<div data-bbox="348 218 969 259" data-label="Equation-Block">
+<math display="block">\frac{dM^{ij}}{dt} = - \int \frac{d}{dx^k} (x^i T^{jk} - x^j T^{ik}) dV + \int (T^{ij} - T^{ji}) dV. \quad (13.48)</math>
+</div>
+<div data-bbox="303 270 969 346" data-label="Text">
+<p>The first integral on the right is in the form of a volume integral of a divergence. It is therefore equal to an integral over the bounding surface, which vanishes for a closed nonradiating system. Finally, if <math>T^{ij} = T^{ji}</math>, the second integral is also zero. Thus, the total angular momentum of the field is conserved if <math>T</math> is symmetric.</p>
+</div>
+<div data-bbox="303 345 969 457" data-label="Text">
+<p>If the stress tensor is not symmetric, we can often make use of the ambiguity in defining the stress tensor to restore this symmetry. Just as for the Lagrangian, the form of the stress-energy tensor, Eq. (13.30), was chosen to satisfy divergence conditions (cf. Eq. (13.29)). Therefore <math>T_\mu^\nu</math> is indeterminate by any function whose 4-divergence vanishes. Usually it is possible to find such a quantity to “symmetrize” the stress-energy tensor.</p>
+</div>
+<div data-bbox="226 492 601 510" data-label="Section-Header">
+<h3>13.4 ■ HAMILTONIAN FORMULATION</h3>
+</div>
+<div data-bbox="303 530 969 621" data-label="Text">
+<p>It is possible to obtain a Hamiltonian formulation for systems with a continuous set of coordinates much as was done in Chapter 8 for discrete systems. To indicate the method of approach, we return briefly to the linear chain of mass points discussed in Section 13.1. Conjugate to each field component, <math>\eta_i</math>, there is a canonical momentum</p>
+</div>
+<div data-bbox="548 632 969 672" data-label="Equation-Block">
+<math display="block">p_i = \frac{\partial L}{\partial \dot{\eta}_i} = a \frac{\partial L_i}{\partial \dot{\eta}_i}. \quad (13.49)</math>
+</div>
+<div data-bbox="303 684 661 703" data-label="Text">
+<p>The Hamiltonian for the system is therefore</p>
+</div>
+<div data-bbox="500 716 764 754" data-label="Equation-Block">
+<math display="block">H \equiv p_i \dot{\eta}_i - L = a \frac{\partial L_i}{\partial \dot{\eta}_i} \dot{\eta}_i - L,</math>
+</div>
+<div data-bbox="303 765 323 780" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="529 791 969 832" data-label="Equation-Block">
+<math display="block">H = a \left( \frac{\partial L_i}{\partial \dot{\eta}_i} \dot{\eta}_i - L_i \right). \quad (13.50)</math>
+</div>
+<div data-bbox="303 844 969 881" data-label="Text">
+<p>It will be remembered that in the limit of the continuous rod, when <math>a</math> goes to zero, <math>L_i \rightarrow \mathcal{L}</math> and the summation in Eq. (13.50) becomes an integral:</p>
+</div>
+<div data-bbox="520 894 969 934" data-label="Equation-Block">
+<math display="block">H = \int dx \left( \frac{\partial \mathcal{L}}{\partial \dot{\eta}} \dot{\eta} - \mathcal{L} \right). \quad (13.51)</math>
+</div>

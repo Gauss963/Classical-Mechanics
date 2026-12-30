@@ -1,0 +1,47 @@
+<div data-bbox="294 64 706 82" data-label="Page-Header">2.2 Some Techniques of the Calculus of Variations</div>
+<div data-bbox="924 62 956 79" data-label="Page-Header">37</div>
+<div data-bbox="289 101 959 250" data-label="Text">
+<p>We put the problem in a form that enables us to use the familiar apparatus of the differential calculus for finding the stationary points of a function. Since <math>J</math> must have a stationary value for the correct path relative to <i>any</i> neighboring path, the variation must be zero relative to <i>some</i> particular set of neighboring paths labeled by an infinitesimal parameter <math>\alpha</math>. Such a set of paths might be denoted by <math>y(x, \alpha)</math>, with <math>y(x, 0)</math> representing the correct path. For example, if we select any function <math>\eta(x)</math> that vanishes at <math>x = x_1</math> and <math>x = x_2</math>, then a possible set of varied paths is given by</p>
+</div>
+<div data-bbox="503 263 956 282" data-label="Equation-Block">
+<math display="block">y(x, \alpha) = y(x, 0) + \alpha \eta(x). \quad (2.4)</math>
+</div>
+<div data-bbox="289 296 959 371" data-label="Text">
+<p>For simplicity, it is assumed that both the correct path <math>y(x)</math> and the auxiliary function <math>\eta(x)</math> are well-behaved functions—continuous and nonsingular between <math>x_1</math> and <math>x_2</math>, with continuous first and second derivatives in the same interval. For any such parametric family of curves, <math>J</math> in Eq. (2.3) is also a function of <math>\alpha</math>:</p>
+</div>
+<div data-bbox="453 383 956 423" data-label="Equation-Block">
+<math display="block">J(\alpha) = \int_{x_1}^{x_2} f(y(x, \alpha), \dot{y}(x, \alpha), x) dx. \quad (2.5)</math>
+</div>
+<div data-bbox="291 435 883 454" data-label="Text">
+<p>and the condition for obtaining a stationary point is the familiar one that</p>
+</div>
+<div data-bbox="553 466 956 507" data-label="Equation-Block">
+<math display="block">\left( \frac{dJ}{d\alpha} \right)_{\alpha=0} = 0. \quad (2.6)</math>
+</div>
+<div data-bbox="291 519 910 538" data-label="Text">
+<p>By the usual methods of differentiating under the integral sign, we find that</p>
+</div>
+<div data-bbox="471 549 956 590" data-label="Equation-Block">
+<math display="block">\frac{dJ}{d\alpha} = \int_{x_1}^{x_2} \left( \frac{\partial f}{\partial y} \frac{\partial y}{\partial \alpha} + \frac{\partial f}{\partial \dot{y}} \frac{\partial \dot{y}}{\partial \alpha} \right) dx. \quad (2.7)</math>
+</div>
+<div data-bbox="316 602 633 621" data-label="Text">
+<p>Consider the second of these integrals.</p>
+</div>
+<div data-bbox="468 633 776 677" data-label="Equation-Block">
+<math display="block">\int_{x_1}^{x_2} \frac{\partial f}{\partial \dot{y}} \frac{\partial \dot{y}}{\partial \alpha} dx = \int_{x_1}^{x_2} \frac{\partial f}{\partial \dot{y}} \frac{\partial^2 y}{\partial x \partial \alpha} dx.</math>
+</div>
+<div data-bbox="291 689 633 708" data-label="Text">
+<p>Integrating by parts, the integral becomes</p>
+</div>
+<div data-bbox="386 719 956 763" data-label="Equation-Block">
+<math display="block">\int_{x_1}^{x_2} \frac{\partial f}{\partial \dot{y}} \frac{\partial^2 y}{\partial x \partial \alpha} dx = \frac{\partial f}{\partial \dot{y}} \frac{\partial y}{\partial \alpha} \Big|_{x_1}^{x_2} - \int_{x_1}^{x_2} \frac{d}{dx} \left( \frac{\partial f}{\partial \dot{y}} \right) \frac{\partial y}{\partial \alpha} dx. \quad (2.8)</math>
+</div>
+<div data-bbox="291 775 959 832" data-label="Text">
+<p>The conditions on all the varied curves are that they pass through the points <math>(x_1, y_1)</math>, <math>(x_2, y_2)</math>, and hence the partial derivative of <math>y</math> with respect to <math>\alpha</math> at <math>x_1</math> and <math>x_2</math> must vanish. Therefore, the first term of (2.8) vanishes and Eq. (2.7) reduces to</p>
+</div>
+<div data-bbox="473 842 774 884" data-label="Equation-Block">
+<math display="block">\frac{dJ}{d\alpha} = \int_{x_1}^{x_2} \left( \frac{\partial f}{\partial y} - \frac{d}{dx} \frac{\partial f}{\partial \dot{y}} \right) \frac{\partial y}{\partial \alpha} dx.</math>
+</div>
+<div data-bbox="291 895 959 932" data-label="Text">
+<p>The condition for a stationary value, Eq. (2.6), is therefore equivalent to the equation</p>
+</div>

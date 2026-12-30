@@ -1,0 +1,56 @@
+<div data-bbox="284 63 810 82" data-label="Page-Header">2.4 Extension of Hamilton's Principle to Nonholonomic Systems</div>
+<div data-bbox="918 63 950 80" data-label="Page-Header">47</div>
+<div data-bbox="279 101 953 139" data-label="Text">
+<p>is assumed to hold for this semiholonomic system. Following the development of Section 2.3, Hamilton's principle then implies that</p>
+</div>
+<div data-bbox="453 152 953 197" data-label="Equation-Block">
+<math display="block">\int_1^2 dt \sum_k \left( \frac{\partial L}{\partial q_k} - \frac{d}{dt} \frac{\partial L}{\partial \dot{q}_k} \right) \delta q_k = 0. \quad (2.22)</math>
+</div>
+<div data-bbox="279 212 953 250" data-label="Text">
+<p>The variation cannot be taken as before since the <math>q_k</math> are not independent; however, combining (2.21) with (2.2) gives</p>
+</div>
+<div data-bbox="479 263 953 311" data-label="Equation-Block">
+<math display="block">\delta \int_{t_1}^{t_2} \left( L + \sum_{\alpha=1}^m \lambda_\alpha f_\alpha \right) dt = 0 \quad (2.23)</math>
+</div>
+<div data-bbox="279 324 953 381" data-label="Text">
+<p>The variation can now be performed with the <math>n</math> <math>\delta q_i</math> and <math>m</math> <math>\lambda_\alpha</math> for <math>m+n</math> independent variables. For the simplifying assumption that <math>\lambda_\alpha = \lambda_\alpha(t)</math>, the resulting equations from <math>\delta q_i</math> become*</p>
+</div>
+<div data-bbox="505 394 953 434" data-label="Equation-Block">
+<math display="block">\frac{d}{dt} \left( \frac{\partial L}{\partial \dot{q}_k} \right) - \frac{\partial L}{\partial q_k} = Q_k, \quad (2.24)</math>
+</div>
+<div data-bbox="279 448 337 464" data-label="Text">
+<p>where</p>
+</div>
+<div data-bbox="400 477 953 521" data-label="Equation-Block">
+<math display="block">Q_k = \sum_{\alpha=1}^m \left\{ \lambda_\alpha \left[ \frac{\partial f_\alpha}{\partial q_k} - \frac{d}{dt} \left( \frac{\partial f_\alpha}{\partial \dot{q}_k} \right) \right] - \frac{d\lambda_\alpha}{dt} \frac{\partial f_\alpha}{\partial \dot{q}_k} \right\}, \quad (2.25)</math>
+</div>
+<div data-bbox="279 536 953 611" data-label="Text">
+<p>while the <math>\delta \lambda_\alpha</math> give the equations of constraint (2.20). Equations (2.24) and (2.20) together constitute <math>n + m</math> equations for <math>n + m</math> unknowns. The system can now be interpreted as an <math>m + n</math> holonomic system with generalized forces <math>Q_k</math>. The generalization to <math>\lambda_\alpha = \lambda_\alpha(q_1, \dots, q_n; \dot{q}_1, \dots, \dot{q}_n; t)</math> is straightforward.</p>
+</div>
+<div data-bbox="305 610 814 629" data-label="Text">
+<p>As an example, let us consider a particle whose Lagrangian is</p>
+</div>
+<div data-bbox="453 643 953 672" data-label="Equation-Block">
+<math display="block">L = \frac{1}{2}m \left( \dot{x}^2 + \dot{y}^2 + \dot{z}^2 \right) - V(x, y, z) \quad (2.26)</math>
+</div>
+<div data-bbox="279 687 481 704" data-label="Text">
+<p>subject to the constraint</p>
+</div>
+<div data-bbox="502 720 953 738" data-label="Equation-Block">
+<math display="block">f(\dot{x}, \dot{y}, y) = \dot{x}\dot{y} + ky = 0 \quad (2.27)</math>
+</div>
+<div data-bbox="279 754 742 772" data-label="Text">
+<p>with <math>k</math> a constant. The resulting equations of motion are</p>
+</div>
+<div data-bbox="517 785 953 821" data-label="Equation-Block">
+<math display="block">m\ddot{x} + \lambda\dot{y} + \dot{\lambda}\dot{y} + \frac{\partial V}{\partial x} = 0, \quad (2.28)</math>
+</div>
+<div data-bbox="471 827 953 865" data-label="Equation-Block">
+<math display="block">m\ddot{y} + \lambda\dot{x} - k\lambda + \dot{\lambda}\dot{x} + \frac{\partial V}{\partial y} = 0, \quad (2.29)</math>
+</div>
+<div data-bbox="613 874 953 910" data-label="Equation-Block">
+<math display="block">m\ddot{z} + \frac{\partial V}{\partial z} = 0, \quad (2.30)</math>
+</div>
+<div data-bbox="279 921 556 938" data-label="Footnote">
+<p>*J. Ray, <i>Amer. J. Phys.</i> <b>34</b> (406–8), 1996.</p>
+</div>

@@ -1,0 +1,47 @@
+<div data-bbox="23 63 64 80" data-label="Page-Header">564</div>
+<div data-bbox="278 63 767 82" data-label="Page-Header">Chapter 13 Formulations for Continuous Systems and Fields</div>
+<div data-bbox="278 101 953 138" data-label="Text">
+<p>separated from <math>\rho</math> by a comma. Where there is only one field quantity the index does not appear. Examples are</p>
+</div>
+<div data-bbox="407 150 953 190" data-label="Equation-Block">
+<math display="block">\eta_{\rho,v} \equiv \frac{d\eta_\rho}{dx^v}; \quad \eta_{,j} \equiv \frac{d\eta}{dx^j}; \quad \eta_{i,\mu\nu} = \frac{d^2\eta_i}{dx^\mu dx^\nu}. \quad (13.17)</math>
+</div>
+<div data-bbox="278 200 916 219" data-label="Text">
+<p>Only the derivatives of the field quantities will be symbolized in this manner.</p>
+</div>
+<div data-bbox="278 219 953 255" data-label="Text">
+<p>In this notation, the most general form of the Lagrangian density to be considered here is written as</p>
+</div>
+<div data-bbox="524 269 953 289" data-label="Equation-Block">
+<math display="block">\mathcal{L} = \mathcal{L}(\eta_\rho, \eta_{\rho,v}x^v). \quad (13.18)</math>
+</div>
+<div data-bbox="278 302 748 321" data-label="Text">
+<p>The total Lagrangian is then an integral over three-space:</p>
+</div>
+<div data-bbox="540 332 953 370" data-label="Equation-Block">
+<math display="block">L = \int \mathcal{L}(dx^i), \quad (13.19)</math>
+</div>
+<div data-bbox="278 381 953 419" data-label="Text">
+<p>but it rarely occurs explicitly. Hamilton's principle appears as an integral over a region in 4-space:</p>
+</div>
+<div data-bbox="508 431 953 468" data-label="Equation-Block">
+<math display="block">\delta I = \delta \int \mathcal{L}(dx^\mu) = 0, \quad (13.20)</math>
+</div>
+<div data-bbox="278 479 955 627" data-label="Text">
+<p>where the variation of the <math>\eta_\rho</math> vanishes at the bounding surface <math>S</math> of the region of integration. The derivation of the corresponding Euler–Lagrange equations of motion proceeds symbolically as before. We consider a one-parameter set of varied functions that reduce to <math>\eta_\rho(x^v)</math> as the parameter <math>\alpha</math> goes to zero. As previously, a possible suitable set can be constructed, for example, by adding to <math>\eta_\rho</math> the product <math>\alpha\zeta_\rho</math>, where <math>\zeta_\rho(x^v)</math> are convenient arbitrary functions vanishing on the bounding surface. The vanishing of the variation of <math>I</math> is equivalent to setting the derivative of <math>I</math> with respect to <math>\alpha</math> equal to zero:*</p>
+</div>
+<div data-bbox="422 638 799 680" data-label="Equation-Block">
+<math display="block">\frac{dI}{d\alpha} = \int \left( \frac{\partial \mathcal{L}}{\partial \eta_\rho} \frac{\partial \eta_\rho}{\partial \alpha} + \frac{\partial \mathcal{L}}{\partial \eta_{\rho,v}} \frac{\partial \eta_{\rho,v}}{\partial \alpha} \right) (dx^\mu).</math>
+</div>
+<div data-bbox="278 691 497 710" data-label="Text">
+<p>Integration by parts yields</p>
+</div>
+<div data-bbox="420 721 953 810" data-label="Equation-Block">
+<math display="block">\begin{aligned} \frac{dI}{d\alpha} = &amp; \int \left[ \frac{\partial \mathcal{L}}{\partial \eta_\rho} - \frac{d}{dx^v} \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,v}} \right) \right] \frac{\partial \eta_\rho}{\partial \alpha} (dx^\mu) \\ &amp; + \int (dx^\mu) \frac{d}{dx^v} \left( \frac{\partial \mathcal{L}}{\partial \eta_{\rho,v}} \frac{\partial \eta_\rho}{\partial \alpha} \right). \end{aligned} \quad (13.21)</math>
+</div>
+<div data-bbox="278 821 953 895" data-label="Text">
+<p>The second integral vanishes in the limit as <math>\alpha</math> goes to zero, as can be seen in various ways. We can examine it term by term: carrying out the integration for the particular <math>x^v</math> of each derivative term, which then vanishes because the derivative with respect to <math>\alpha</math> is zero at the end points. Or the integral can be transformed by</p>
+</div>
+<div data-bbox="278 904 953 937" data-label="Footnote">
+<p>*Unless otherwise noted, the summation convention will be used in the remainder of this chapter, for all types of subscript-superscript pairs.</p>
+</div>

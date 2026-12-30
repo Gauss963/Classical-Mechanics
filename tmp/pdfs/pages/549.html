@@ -1,0 +1,44 @@
+<div data-bbox="28 62 68 79" data-label="Page-Header">540</div>
+<div data-bbox="282 62 634 80" data-label="Page-Header">Chapter 12 Canonical Perturbation Theory</div>
+<div data-bbox="282 99 954 155" data-label="Text">
+<p>The polar angle <math>\theta</math> can be expressed in terms of the inclination angle of the orbit, <math>i</math>, and the angle of the radius vector in the orbital plane relative to the periapsis, <math>\psi</math>, (the so-called true anomaly) by the relation*</p>
+</div>
+<div data-bbox="508 172 954 190" data-label="Equation-Block">
+<math display="block">\cos \theta = \sin i \sin(\psi + \omega), \quad (12.55)</math>
+</div>
+<div data-bbox="282 208 954 245" data-label="Text">
+<p>where <math>\omega</math> is the argument of the periapsis. A small amount of manipulation enables us to rewrite the angular dependence of <math>\Delta H</math> as</p>
+</div>
+<div data-bbox="357 259 954 283" data-label="Equation-Block">
+<math display="block">3 \cos^2 \theta - 1 = \left(\frac{1}{2} - \frac{3}{2} \cos^2 i\right) - \frac{3}{2} \sin^2 i \cos 2(\psi + \omega). \quad (12.56)</math>
+</div>
+<div data-bbox="282 298 954 391" data-label="Text">
+<p>Now, because of the small size of the perturbation, the chief interest is in the cumulative effects of the secular portion. Thus, the precession of the orbital plane shows up as a secular change in <math>\Omega</math>, the angle of the line of nodes (or longitude of the ascending node). By the same argument used in the previous illustration we can obtain the secular effects by averaging <math>\Delta H</math> prior to taking derivatives:</p>
+</div>
+<div data-bbox="366 406 954 497" data-label="Equation-Block">
+<math display="block">\begin{aligned} \overline{\Delta H} &amp;\equiv \frac{1}{\tau} \int_0^\tau \Delta H \, dt = \frac{m}{l\tau} \int_0^{2\pi} r^2 \Delta H \, d\psi \\ &amp;= \frac{m^2 k^2 (I_3 - I_1)}{2Ml^3\tau} \int_0^{2\pi} (1 + e \cos \psi) (3 \cos^2 \theta - 1) \, d\psi. \end{aligned} \quad (12.57)</math>
+</div>
+<div data-bbox="282 511 954 568" data-label="Text">
+<p>The term in <math>\cos 2(\psi + \omega)</math> in Eq. (12.56) gives zero contribution to the integral because it is orthogonal, in the interval of integration, to both <math>l</math> and <math>\cos \psi</math>. Hence the averaged perturbation Hamiltonian is</p>
+</div>
+<div data-bbox="454 583 954 622" data-label="Equation-Block">
+<math display="block">\overline{\Delta H} = \frac{\pi m^2 k^2 (I_3 - I_1)}{2Ml^3\tau} (1 - 3 \cos^2 i). \quad (12.58)</math>
+</div>
+<div data-bbox="282 635 954 676" data-label="Text">
+<p>In view of Eqs. (10.157) and (10.165) linking <math>\Omega</math> and <math>i</math> with the action-angle variables, the first-order perturbation value for <math>\overline{\Omega}</math> is to be found from</p>
+</div>
+<div data-bbox="461 691 770 732" data-label="Equation-Block">
+<math display="block">\overline{\Omega} = 2\pi \overline{\dot{\omega}_1} = 2\pi \frac{\partial \overline{\Delta H}}{\partial J_1} = \frac{1}{l} \frac{\partial \overline{\Delta H}}{\partial \cos i}</math>
+</div>
+<div data-bbox="282 745 308 760" data-label="Text">
+<p>or</p>
+</div>
+<div data-bbox="484 773 748 812" data-label="Equation-Block">
+<math display="block">\overline{\Omega} = -\frac{3\pi m^2 k^2 (I_3 - I_1) \cos i}{Ml^4\tau}.</math>
+</div>
+<div data-bbox="282 826 954 862" data-label="Text">
+<p>Finally, using Eq. (12.50), the average fractional change in <math>\Omega</math> per unperturbed revolution is</p>
+</div>
+<div data-bbox="282 874 954 937" data-label="Footnote">
+<p>*Equation (12.55) can be obtained in many ways, for example, by matrix rotation of the plane of the orbit into the <math>xy</math> plane. It is given, most simply perhaps, by some old-fashioned trigonometric reasoning based on Fig. 10.7. As <math>OB = 1</math>, <math>BC = \cos \theta</math>, but <math>AB = \sin(\psi + \omega)</math> and therefore <math>BC</math> is also <math>\sin i \sin(\psi + \omega)</math>.</p>
+</div>

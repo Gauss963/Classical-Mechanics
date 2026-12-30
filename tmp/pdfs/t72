@@ -1,0 +1,29 @@
+\begin{table}[htbp]
+\centering\small
+\tabcaption{7.2}{Examples of Vectors and 1-forms}
+\setlength{\tabcolsep}{3pt}
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular*}{\linewidth}{@{\extracolsep{\fill}}lcccc@{}}
+\toprule
+System & \shortstack{Vectors\\(contravariant\\components)} &
+\shortstack{1-forms\\(covariant\\components)} & \shortstack{Scalar\\contraction} & Metric\\
+\midrule
+\shortstack[l]{Euclidean\\Cartesian $(x,y,z)$}
+& $(\dd x,\dd y,\dd z)$ & $(\dd x,\dd y,\dd z)$ & $\dd x^2+\dd y^2+\dd z^2$ &
+$\begin{smallmatrix} 1&0&0\\0&1&0\\0&0&1\end{smallmatrix}$\\[1ex]
+\shortstack[l]{Euclidean\\spherical}
+& $(\dd r,\dd\theta,\dd\phi)$ &
+$\begin{gathered}(\dd r,r^2\dd\theta,\\r^2\sin^2\theta\,\dd\phi)\end{gathered}$ &
+$\begin{gathered}\dd r^2+r^2\dd\theta^2\\{}+r^2\sin^2\theta\,\dd\phi^2\end{gathered}$ &
+$\begin{smallmatrix}1&0&0\\0&r^2&0\\0&0&r^2\sin^2\theta\end{smallmatrix}$\\
+\addlinespace
+Solid-state & $\vect r$ (lattice vector) & $\vect k$ (reciprocal vector) & $\vect r\cdot\vect k$ & varies\\
+\addlinespace
+Quantum theory & $|i\rangle$ (ket) & $\langle j|$ (bra) & $\langle j|i\rangle$ & $|i\rangle\langle j|$\\
+\addlinespace
+\shortstack[l]{Special theory of\\relativity\\(Minkowski)}
+& $(c\,\dd t,\dd\vect r)$ & $(c\,\dd t,-\dd\vect r)$ & $c^2\dd t^2-\dd r^2$ &
+$\begin{smallmatrix}1&0&0&0\\0&-1&0&0\\0&0&-1&0\\0&0&0&-1\end{smallmatrix}$\\
+\bottomrule
+\end{tabular*}
+\end{table}

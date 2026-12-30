@@ -1,0 +1,50 @@
+x Preface to the Third Edition
+
+was added on the Euler and Lagrange exact solutions to the three body problem.
+In several places phase space plots and Lissajous figures were appended to illus-
+trate solutions. The damped driven pendulum was discussed as an example that
+explains the workings of Josephson junctions. The symplectic approach was clar-
+ified by writing out some of the matrices. The harmonic oscillator was treated
+with anisotropy, and also in polar coordinates. The last chapter on continua and
+fields was formulated in the modern notation introduced in the relativity chap-
+ter. The significances of the special unitary group in two dimensions SU(2) and
+the special orthogonal group in three dimensions SO(3) were presented in more
+up-to-date notation, and an appendix was added on groups and algebras. Special
+tables were introduced to clarify properties of ellipses, vectors, vector fields and
+1-forms, canonical transformations, and the relationships between the spacetime
+and symplectic approaches.
+
+Several of the new features and approaches in this third edition had been men-
+tioned as possibilities in the preface to the second edition, such as properties of
+group theory, tensors in non-Euclidean spaces, and “new mathematics” of theoret-
+ical physics such as manifolds. The reference to “One area omitted that deserves
+special attention—nonlinear oscillation and associated stability questions” now
+constitutes the subject matter of our new Chapter 11 “Classical Chaos.” We de-
+bated whether to place this new chapter after Perturbation theory where it fits
+more logically, or before Perturbation theory where it is more likely to be covered
+in class, and we chose the latter. The referees who reviewed our manuscript were
+evenly divided on this question.
+
+The mathematical level of the present edition is about the same as that of the
+first two editions. Some of the mathematical physics, such as the discussions
+of hermitean and unitary matrices, was omitted because it pertains much more
+to quantum mechanics than it does to classical mechanics, and little used nota-
+tions like dyadics were curtailed. Space devoted to power law potentials, Cayley-
+Klein parameters, Routh’s procedure, time independent perturbation theory, and
+the stress-energy tensor was reduced. In some cases reference was made to the
+second edition for more details. The problems at the end of the chapters were
+divided into “derivations” and “exercises,” and some new ones were added.
+
+The authors are especially indebted to Michael A. Unseren and Forrest M.
+Hoffman of the Oak Ridge National laboratory for their 1993 compilation of
+errata in the second edition that they made available on the Internet. It is hoped
+that not too many new errors have slipped into this present revision. We wish to
+thank the students who used this text in courses with us, and made a number of
+useful suggestions that were incorporated into the manuscript. Professors Thomas
+Sayetta and the late Mike Schuette made helpful comments on the Chaos chapter,
+and Professors Joseph Johnson and James Knight helped to clarify our ideas
+on Lie Algebras. The following professors reviewed the manuscript and made
+many helpful suggestions for improvements: Yoram Alhassid, Yale University;
+Dave Ellis, University of Toledo; John Gruber, San Jose State; Thomas Handler,
+University of Tennessee; Daniel Hong, Lehigh University, Kara Keeter, Idaho
+State University; Carolyn Lee; Yannick Meurice, University of Iowa; Daniel

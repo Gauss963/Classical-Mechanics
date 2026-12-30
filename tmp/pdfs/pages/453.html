@@ -1,0 +1,41 @@
+<div data-bbox="37 62 77 78" data-label="Page-Header">444</div>
+<div data-bbox="293 62 818 80" data-label="Page-Header">Chapter 10 Hamilton–Jacobi Theory and Action-Angle Variables</div>
+<div data-bbox="293 99 960 153" data-label="Text">
+<p>When the Hamiltonian does not involve time explicitly, both methods are suitable, and the generating functions are then related to each other according to the formula</p>
+</div>
+<div data-bbox="503 171 748 189" data-label="Equation-Block">
+<math display="block">S(q, P, t) = W(q, P) - \alpha_1 t.</math>
+</div>
+<div data-bbox="218 227 933 245" data-label="Section-Header">
+<h4>10.4 ■ SEPARATION OF VARIABLES IN THE HAMILTON–JACOBI EQUATION</h4>
+</div>
+<div data-bbox="293 265 960 432" data-label="Text">
+<p>It might appear from the preceding section that little practical advantage has been gained through the introduction of the Hamilton–Jacobi procedure. Instead of solving the <math>2n</math> ordinary differential equations that make up the canonical equations of motion, we now must solve the partial differential Hamilton–Jacobi equation, and partial differential equations can be notoriously complicated to solve. Under certain conditions, however, it is possible to separate the variables in the Hamilton–Jacobi equation, and the solution can then always be reduced to quadratures. In practice, the Hamilton–Jacobi technique becomes a useful computational tool only when such a separation can be effected.</p>
+</div>
+<div data-bbox="293 432 960 523" data-label="Text">
+<p>A coordinate <math>q_j</math> is said to be separable in the Hamilton–Jacobi equation when (say) Hamilton’s principal function can be split into two additive parts, one of which depends only on the coordinate <math>q_j</math> and the other is entirely independent of <math>q_j</math>. Thus, if <math>q_1</math> is taken as a separable coordinate, then the Hamiltonian must be such that one can write</p>
+</div>
+<div data-bbox="334 541 960 588" data-label="Equation-Block">
+<math display="block">S(q_1, \dots, q_n; \alpha_1, \dots, \alpha_n; t) = S_1(q_1; \alpha_1, \dots, \alpha_n; t) + S'(q_2, \dots, q_n; \alpha_1, \dots, \alpha_n; t), \quad (10.48)</math>
+</div>
+<div data-bbox="293 602 960 677" data-label="Text">
+<p>and the Hamilton–Jacobi equation can be split into two equations—one separately for <math>S_1</math> and the other for <math>S'</math>. Similarly the Hamilton–Jacobi equation is described as <i>completely separable</i> (or simply, <i>separable</i>) if all the coordinates in the problem are separable. A solution for Hamilton’s principal function of the form</p>
+</div>
+<div data-bbox="500 689 960 726" data-label="Equation-Block">
+<math display="block">S = \sum_i S_i(q_i; \alpha_1, \dots, \alpha_n; t) \quad (10.49)</math>
+</div>
+<div data-bbox="293 740 889 759" data-label="Text">
+<p>will then split the Hamilton–Jacobi equation into <math>n</math> equations of the type</p>
+</div>
+<div data-bbox="449 773 960 813" data-label="Equation-Block">
+<math display="block">H_i \left( q_j; \frac{\partial S_j}{\partial q_j}; \alpha_1, \dots, \alpha_n; t \right) + \frac{\partial S_j}{\partial t} = 0. \quad (10.50)</math>
+</div>
+<div data-bbox="293 827 960 863" data-label="Text">
+<p>If the Hamiltonian does not explicitly depend upon the time, then, for each <math>S_i</math> we have</p>
+</div>
+<div data-bbox="375 880 960 900" data-label="Equation-Block">
+<math display="block">S_i(q_j; \alpha_1, \dots, \alpha_n; t) = W_i(q_j; \alpha_1, \dots, \alpha_n; t) - \alpha_i t, \quad (10.51)</math>
+</div>
+<div data-bbox="293 914 746 934" data-label="Text">
+<p>which provide <math>n</math> restricted Hamilton–Jacobi equations,</p>
+</div>
