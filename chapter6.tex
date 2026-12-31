@@ -38,7 +38,7 @@ where the summation convention has been invoked, as usual. The terms linear in $
 \begin{equation}
   V = \frac{1}{2}\left(\pdm{V}{q_i}{q_j}\right)_0\eta_i\eta_j = \frac{1}{2}V_{ij}\eta_i\eta_j, \eqn{6.4}
 \end{equation}
-where the second derivatives of $V$ have been designated by the constants $V_{ij}$ depending only upon the equilibrium values of the $q_i$'s. It is obvious from their definition that the $V_{ij}$'s are symmetrical, that is, that $V_{ij} = V_{ji}$. The $V_{ij}$ coefficients can vanish under a variety of circumstances. Thus, the potential can simply be independent of a particular coordinate, so that equilibrium occurs at any arbitrary value of that coordinate. We speak of such cases as \emph{neutral} or \emph{indifferent} equilibrium. It may also happen, for example, that the potential behaves like a quadratic at that point, again causing one or more of the $V_{ij}$'s to vanish.\ednote{``Quadratic'' should evidently read ``quartic'': the second derivatives of a quadratic potential do not vanish.} Either situation calls for special treatment in the mathematical discussion that follows.
+where the second derivatives of $V$ have been designated by the constants $V_{ij}$ depending only upon the equilibrium values of the $q_i$'s. It is obvious from their definition that the $V_{ij}$'s are symmetrical, that is, that $V_{ij} = V_{ji}$. The $V_{ij}$ coefficients can vanish under a variety of circumstances. Thus, the potential can simply be independent of a particular coordinate, so that equilibrium occurs at any arbitrary value of that coordinate. We speak of such cases as \emph{neutral} or \emph{indifferent} equilibrium. It may also happen, for example, that the potential behaves like a quadratic at that point, again causing one or more of the $V_{ij}$'s to vanish.\ednote{``Quadratic'' should read ``quartic'': the second derivatives of a quadratic potential do not vanish.} Either situation calls for special treatment in the mathematical discussion that follows.
 
 A similar series expansion can be obtained for the kinetic energy. Since the generalized coordinates do not involve the time explicitly, the kinetic energy is a homogeneous quadratic function of the velocities (cf.\ Eq.~\er{1.71}):
 \begin{equation}
@@ -69,7 +69,7 @@ In almost all cases of interest, the kinetic energy term can be easily written s
 \begin{equation*}
   T = \frac{\dot{\eta}_i\dot{\eta}_i}{2}.
 \end{equation*}
-This reduces the problem to the eigenvalue problem of Chapters~\chr{4} and \chr{5}, only in $n$ dimensions instead of three, however, the mathematical simplification can obscure the physics, since each coordinate can have a different characteristic scale.} This corresponds to the Lagrangian\ednote{In the footnote on mass-weighted coordinates, ``dividing'' should read ``multiplying'': with $\eta_i = \sqrt{m_i}\,x_i$ the kinetic energy $\half m_i\dot{x}_i^2$ becomes $\half\dot{\eta}_i^2$.}
+This reduces the problem to the eigenvalue problem of Chapters~\chr{4} and \chr{5}, only in $n$ dimensions instead of three, however, the mathematical simplification can obscure the physics, since each coordinate can have a different characteristic scale.} This corresponds to the Lagrangian\ednote{In the footnote on mass-weighted coordinates, ``dividing'' should read ``multiplying'': $\eta_i = \sqrt{m_i}\,x_i$.}
 \begin{equation}
   L = \half(T_i\dot{\eta}_i^2 - V_{ij}\eta_i\eta_j), \eqn{6.9}
 \end{equation}
@@ -162,7 +162,7 @@ It has been remarked several times that the values of the $a_{jk}$'s are not com
 \begin{equation}
   \tilde{\vect{a}}_k\mat{T}\vect{a}_k = 1. \eqn{6.22b}
 \end{equation}
-There are $n$ such equations \er{6.22}, and they uniquely fix the one arbitrary component of each of the $n$ eigenvectors $\vect{a}_k$.\fn{Equation \er{6.22b} may be put in a form that explicitly shows that it suffices to remove the indeterminacy in the $a_{jk}$'s. Suppose it is the magnitude of $a_{1k}$ that is to be evaluated; the ratio of all the other $a_{jk}$'s to $a_{1k}$ is obtained from Eqs.~\er{6.12}. Then Eq.~\er{6.22b} can be written as
+There are $n$ such equations (\reflink{eq:6.22a}{6.22}), and they uniquely fix the one arbitrary component of each of the $n$ eigenvectors $\vect{a}_k$.\fn{Equation \er{6.22b} may be put in a form that explicitly shows that it suffices to remove the indeterminacy in the $a_{jk}$'s. Suppose it is the magnitude of $a_{1k}$ that is to be evaluated; the ratio of all the other $a_{jk}$'s to $a_{1k}$ is obtained from Eqs.~\er{6.12}. Then Eq.~\er{6.22b} can be written as
 \begin{equation*}
   \sum_{i,j}T_{ij}\frac{a_{ik}}{a_{1k}}\frac{a_{jk}}{a_{1k}} = \frac{1}{a_{1k}^2}.
 \end{equation*}
@@ -201,7 +201,7 @@ which by Eq.~\er{6.23} reduces to
 \begin{equation}
   \tilde{\mat{A}}\mat{V}\mat{A} = \bvec{\lambda}. \eqn{6.26}
 \end{equation}
-Our final equation \er{6.26} states that a congruence transformation of $\mat{V}$ by $\mat{A}$ changes it into a diagonal matrix whose elements are the eigenvalues $\lambda_k$. Eq.~\er{6.26} has solutions\ednote{In Eq.~\er{6.26'} $\lambda$ is a number, one of the eigenvalues, not the diagonal matrix $\bvec{\lambda}$. The equation holds for $\mat{T} = \vect{1}$; in general it is $|\mat{V} - \lambda\mat{T}| = 0$, Eq.~\er{6.13}.}
+Our final equation \er{6.26} states that a congruence transformation of $\mat{V}$ by $\mat{A}$ changes it into a diagonal matrix whose elements are the eigenvalues $\lambda_k$. Eq.~\er{6.26} has solutions\ednote{In Eq.~\er{6.26'} $\bvec{\lambda}$ should be the number $\lambda$, and the equation holds only for $\mat{T} = \vect{1}$.}
 \begin{equation}
   |\mat{V} - \bvec{\lambda}\vect{1}| = 0. \eqn{6.26'}
 \end{equation}
@@ -245,7 +245,7 @@ We consider two limiting cases. The first case assumes $V_{11} > V_{22} > 0$ and
     \lambda_2 &= V_{22} - V_{12}\delta
   \end{aligned} \eqn{6.27}
 \end{equation}
-whose eigenvectors are, to lowest order in $\delta$,\ednote{The terms $\delta^3/2$ in Eq.~\er{6.28} should be $3\delta^3/2$. The eigenvectors are those of a rotation through an angle $\theta$ with $\tan 2\theta = 2\delta$, so that $\sin\theta = \delta - \frac{3}{2}\delta^3 + \cdots$ and $\cos\theta = 1 - \half\delta^2 + \cdots$.}
+whose eigenvectors are, to lowest order in $\delta$,\ednote{The terms $\delta^3/2$ in Eq.~\er{6.28} should be $3\delta^3/2$.}
 \begin{equation}
   \vect{a} = \begin{bmatrix} a_{11} & a_{21}\\ a_{12} & a_{22} \end{bmatrix}
   = \begin{bmatrix} 1 - \frac{\delta^2}{2} & -\delta + \frac{\delta^3}{2}\\[1ex]
@@ -274,7 +274,7 @@ whose eigenvectors are, to lowest order in $\varepsilon$,
 \origpage{247}%
 The relations among the components of the eigenvectors are different than in the previous example. Here $a_{12} = -a_{21}$ is slightly less than $1/\sqrt{2}$ while $a_{11} = a_{22}$ is slightly greater than $1/\sqrt{2}$.
 
-The preceding approximations looked at the behavior of the eigenvalues and eigenvectors in limiting cases. The qualitative changes in these quantities as a function of $V_{12}/(V_{11}-V_{22})$ from zero to three are shown in Fig.~\fr{6.2}.\ednote{The curves of Fig.~6.2b are drawn as in the book, where they are only qualitative. With $x = V_{12}/(V_{11}-V_{22})$ and $\tan 2\theta = 2x$, $a_{11} = a_{22} = \cos\theta$ starts from 1 with a horizontal tangent and $a_{12} = -a_{21} = \sin\theta$ from 0 with the slope 1; at $x = 3$ they are .763 and .646.} We shall return to this example after considering the general problem of multiple roots of the eigenvalue equation \er{6.26'}.
+The preceding approximations looked at the behavior of the eigenvalues and eigenvectors in limiting cases. The qualitative changes in these quantities as a function of $V_{12}/(V_{11}-V_{22})$ from zero to three are shown in Fig.~\fr{6.2}. We shall return to this example after considering the general problem of multiple roots of the eigenvalue equation \er{6.26'}.
 
 \begin{figure}[htbp]
   \centering
@@ -338,7 +338,7 @@ There is another way to consider the significance of these results. The approxim
     \half(V_{11}-V_{22}) & \half(V_{11}+V_{22}) - V_{12}
   \end{pmatrix*}
 \end{equation*}
-in which the difference term $(V_{11}-V_{22})$ is off-diagonal.\ednote{With the eigenvectors of Eq.~\er{6.30} both off-diagonal elements of $\vect{V}'$ are $-\half(V_{11}-V_{22})$.} Thus, the set of eigenvectors given by Eqs.~\er{6.30} are for the physical situation in which the small energy term $(V_{11}-V_{22})$ is off-diagonal.
+in which the difference term $(V_{11}-V_{22})$ is off-diagonal.\ednote{With the eigenvectors of Eq.~\er{6.30} both off-diagonal elements should be $-\half(V_{11}-V_{22})$.} Thus, the set of eigenvectors given by Eqs.~\er{6.30} are for the physical situation in which the small energy term $(V_{11}-V_{22})$ is off-diagonal.
 
 Returning to the main discussion, the requirement that $\vect{a}_l$ of Eq.~\er{6.32} be normalized provides another condition on the two coefficients, which in terms of $\tau_l$ defined by Eq.~\er{6.32} takes the form\ednote{The vector $\vect{a}_l$ is defined by Eq.~\er{6.31}, not \er{6.32}.}
 \begin{equation*}
@@ -346,7 +346,7 @@ Returning to the main discussion, the requirement that $\vect{a}_l$ of Eq.~\er{6
 \end{equation*}
 Together the two equations fix the coefficients $c_1$ and $c_2$, and therefore the vector $\vect{a}_l$. Both $\vect{a}_l$ and $\vect{a}_k \equiv \vect{a}_k'$ are automatically orthogonal to the eigenvectors of the other distinct eigenvalues, for then the argument based on Eq.~\er{6.17'} remains valid. Hence, we have a set of $n$ eigenvectors $\vect{a}_j$ whose components form the matrix $\mat{A}$ satisfying Eq.~\er{6.23}.
 
-A similar procedure is followed for a root of higher multiplicity. If $\lambda$ is an $m$-fold root, then orthogonal normalized eigenvectors are formed out of linear combinations of any of the $m$ corresponding eigenvectors $\vect{a}_1',\ldots,\vect{a}_m'$. The first of the ``orthonormal'' eigenvectors $\vect{a}_1$ is then chosen as a multiple of $\vect{a}_1'$; $\vect{a}_2$ is taken as a linear combination of $\vect{a}_1'$ and $\vect{a}_2'$; and so on. In this manner, the number of constants to be determined is equal to the sum of the first $m$ integers, or $\half m(m-1)$.\ednote{The sum of the first $m$ integers is $\half m(m+1)$, which is also the sum of the $m$ normalization and the $\half m(m-1)$ orthogonality conditions.} The normalization requirements provide $m$ conditions, while there are $\half m(m-1)$ orthogonality conditions, and together these are just enough to fix the constants uniquely.
+A similar procedure is followed for a root of higher multiplicity. If $\lambda$ is an $m$-fold root, then orthogonal normalized eigenvectors are formed out of linear combinations of any of the $m$ corresponding eigenvectors $\vect{a}_1',\ldots,\vect{a}_m'$. The first of the ``orthonormal'' eigenvectors $\vect{a}_1$ is then chosen as a multiple of $\vect{a}_1'$; $\vect{a}_2$ is taken as a linear combination of $\vect{a}_1'$ and $\vect{a}_2'$; and so on. In this manner, the number of constants to be determined is equal to the sum of the first $m$ integers, or $\half m(m-1)$.\ednote{The sum of the first $m$ integers is $\half m(m+1)$.} The normalization requirements provide $m$ conditions, while there are $\half m(m-1)$ orthogonality conditions, and together these are just enough to fix the constants uniquely.
 
 This processes of constructing orthogonalized eigenvectors in the case of multiple roots is completely analogous to the Gram-Schmidt method of constructing a sequence of orthogonal functions out of any arbitrary set of functions. Phrased in geometrical language, it is also seen to be identical with the procedure followed in Chapter~\chr{5} for multiple eigenvalues of the inertia tensor. For example, the added indeterminacy in the eigenvector components for a double root means that all of the vectors in a \emph{plane} are eigenvectors. We merely choose any two perpendicular
 % Source PDF 259
@@ -423,7 +423,7 @@ so that the potential energy can be written also as
 \begin{equation*}
 V = \half \tilde{\bvec{\zeta}}\tilde{\mat{A}}\mat{V}\mat{A}\bvec{\zeta}.
 \end{equation*}
-But $\mat{A}$ diagonalizes $\mat{V}$ by a congruence transformation (cf. Eq.~\er{6.26}), and the potential energy therefore reduces simply to
+But $\mat{A}$ diagonalizes $\mat{V}$ by a congruence transformation (cf.\ Eq.~\er{6.26}), and the potential energy therefore reduces simply to
 \begin{equation}
 V = \half \tilde{\bvec{\zeta}}\bvec{\lambda}\bvec{\zeta} = \half \omega_k^2 \zeta_k^2. \eqn{6.43}
 \end{equation}
