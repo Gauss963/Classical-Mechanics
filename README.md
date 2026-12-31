@@ -10,13 +10,14 @@ Herbert Goldstein、Charles Poole、John Safko 著。以資料夾中 647 頁的 
 
 ## 編譯
 
-在專案根目錄執行。已用 Tectonic 0.17.0 驗證。第一次執行需要能取得 Tectonic 的套件與字型。單純編書不需 Python、原稿或預先編好的封面。
+在專案根目錄執行。已用 Tectonic 0.17.0 驗證。第一次執行需要能取得 Tectonic 的套件與字型。單純編書不需 Python、原稿或預先編好的封面。**請連續執行兩次，保留中間檔**。在全新目錄只執行一次時，曾產生 489 頁的暫版，第 12 章末題圖會落到下一頁。第二次執行後確認為 488 頁。
 
 ```sh
 tectonic --keep-logs --keep-intermediates main.tex
+tectonic --keep-logs --keep-intermediates main.tex
 ```
 
-下列工具使用 Python 3.12、PyMuPDF 和 Pillow，可在 General 環境執行。單章預覽依主檔擷取前言區，會保留章號。單獨編譯時，跨章引用只顯示編號。正式目錄及跨章連結以全書為準。
+下列工具使用 Python 3.12、PyMuPDF 和 Pillow，可在 General 環境執行。也可以直接執行 `python tools/book.py` 自動完成兩次編譯、重建對照清單和檢查 PDF。單章預覽依主檔擷取前言區，會保留章號。單獨編譯時，跨章引用只顯示編號。正式目錄及跨章連結以全書為準。
 
 ```sh
 python tools/chapter.py front 1 2 3 4 5 6 7 8 9 10 11 12 13 A B bibliography authors bookindex

@@ -16,6 +16,11 @@ d=pdf.open(root/'main.pdf')
 names=d.resolve_names()
 assert all(0<=v['page']<len(d) for v in names.values())
 assert all(1<=p<=len(d) for _,_,p in d.get_toc())
+assert len(d)==488, 'Expected 488 pages. Run tools/book.py with intermediate files retained.'
+for level,title,page in d.get_toc():
+    if level!=1 or not 11<=page<470:continue
+    spans=[s for b in d[page-1].get_text('dict')['blocks'] for line in b.get('lines',[]) for s in line['spans']]
+    assert spans[1]['origin'][1]-spans[0]['origin'][1]>54,(title,'heading spacing')
 assert not d[0].get_images() and d[0].get_drawings()
 pages=table('pages')
 assert [int(r['scan']) for r in pages]==list(range(1,648))
@@ -39,6 +44,8 @@ for macro,key in [('er','eq'),('fr','fig'),('tr','tab'),('probr','prob'),('chr',
     for k in re.findall(r'\\'+macro+r'\{([^{}]+)\}',sources):
         if key=='original':assert 'original.'+k in names,k
         else:assert key+':'+k in labels or (key=='eq' and 'eq:'+k+'a' in labels),(key,k)
+ex={r['item']:r['pdf'] for r in table('items')}
+assert ex['Diagram 12.11']==ex['Problem 12.11']
 links=0
 blank=[]
 for i,p in enumerate(d,1):
