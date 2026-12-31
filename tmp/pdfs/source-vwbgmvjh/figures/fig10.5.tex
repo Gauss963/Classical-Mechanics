@@ -1,0 +1,18 @@
+\begin{tikzpicture}[font=\small,line width=.84pt]
+\draw (0,0)--(14,0);
+\draw[white,line width=1.8pt] (5.48,0)--(8.48,0);
+\draw[dashes] (5.48,0)--(8.48,0);
+\foreach \x/\lab in {1.28/0,12.61/\infty}{
+ \draw[curve,draw=Spin,postaction={decorate},decoration={markings,mark=at position .25 with {\arrow{Latex}}}] (\x-.75,0) arc (180:-180:.75);
+ \fill (\x,0) circle(2pt) node[below=2pt]{$\lab$};}
+\draw[curve,postaction={decorate},decoration={markings,mark=at position .124 with {\arrow{Latex}},mark=at position .624 with {\arrow{Latex}}}]
+(5.48,-.97)--(8.48,-.97) arc (-90:90:.97)--(5.48,.97) arc (90:270:.97)--cycle;
+\foreach \x/\lab in {5.48/r_1,8.48/r_2}
+ \fill (\x,0) circle(2pt) node[below=2pt]{$\lab$};
+\foreach \x in {6.27,6.74,7.21,7.68}{
+ \node[Orbit] at (\x,.24){$-$};
+ \node[Orbit] at (\x,-.24){$+$};}
+\foreach \x/\lab in {3.27/Negative,10.64/Positive}{
+ \node at (\x,.31){\lab};
+ \node at (\x,-.31){square root};}
+\end{tikzpicture}

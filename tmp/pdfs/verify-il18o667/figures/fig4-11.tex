@@ -1,0 +1,27 @@
+% Fig. 4.11: infinitesimal clockwise rotation of a vector. Coordinates: pixels of PDF p. 177.
+% Circle seen as an ellipse, centre K=(705,286.7), semiaxes 122 and 41.5; the tips of r and r' are its points
+% at the parameters 26 (B) and 63.7 (A) degrees.
+\begin{tikzpicture}[scan]
+  \coordinate (K) at (705,286.7); \coordinate (O) at (705,533.5);
+  \coordinate (A) at ($(K)+({122*cos(63.7)},{41.5*sin(63.7)})$);
+  \coordinate (B) at ($(K)+({122*cos(26)},{41.5*sin(26)})$);
+  \draw[line width=1.2pt] (K) ++({122*cos(272)},{41.5*sin(272)})
+    arc[start angle=272,end angle=628,x radius=122,y radius=41.5];
+  \draw (705,153) -- (705,190) (K) -- (705,325) (705,331.5) -- (O) -- (858,533.5);
+  \draw (O) -- (685,562.5);
+  \draw[vector,line width=1.8pt] (K) -- (705,180);
+  \node[dot] at (K) {};
+  \draw (B) -- (K) -- (A);
+  \draw[vector,line width=.8pt,-{Latex[length=2mm,width=1.4mm]}] (B) -- (A);
+  \draw[vector,line width=1.7pt] (O) -- (A);
+  \draw[vector,line width=1.7pt] (O) -- (B);
+  % both angle arcs end on the lines
+  \draw[pointer,line width=.7pt] ($(K)!.58!(B)$) .. controls +(-10,4) and +(12,-1.5) .. ($(K)!.47!(A)$);
+  \draw[pointer,line width=.7pt] (705,418) .. controls +(8,-.2) and +(-8,-1) .. ($(O)!.539!(A)$);
+  \node[lab] at (656,227) {\fontsize{9}{9}\selectfont$\vect n\mspace{1mu}\dd \Phi=\dd \bvec{\Omega}$};
+  \node[lab] at (778,283) {$\dd \Phi$};
+  \node[lab] at (780,334.5) {$\dd \vect r$};
+  \node[lab] at (737,367) {$\vect r'$};
+  \node[lab] at (793,376) {$\vect r$};
+  \node[lab] at (715.5,431.5) {$\theta$};
+\end{tikzpicture}

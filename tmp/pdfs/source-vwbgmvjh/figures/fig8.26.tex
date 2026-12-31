@@ -1,0 +1,11 @@
+\begin{tikzpicture}[font=\small,line width=.8pt]
+\foreach \x/\d in {0/-1,7/1}{
+ \fill[pattern=north east lines] (\x,-.63) rectangle ++(.31*\d,1.26);
+ \draw[thick] (\x,-.63)--(\x,.63);}
+\draw[Latex-Latex] (0,1)--(7,1) node[midway,fill=white,inner sep=1pt]{$a$};
+\foreach \start/\stop/\k/\mid in {.76/3/1/1.88,3.98/6.22/2/5.1}{
+ \draw[draw=Orbit,decorate,decoration={coil,aspect=.5,amplitude=5pt,segment length=6.2pt}] (\start,0)--(\stop,0);
+ \node[below=7pt] at (\mid,0){$k_{\k}$};}
+\draw (0,0)--(.76,0) (3,0)--(3.98,0) (6.22,0)--(7,0);
+\fill[Spin] (3.49,0) circle(2.5pt) node[below=2pt]{$m$};
+\end{tikzpicture}

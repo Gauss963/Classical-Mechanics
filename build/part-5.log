@@ -1332,8 +1332,6 @@ LaTeX Font Info:    Font shape `TU/Cabin-Regular.otf(0)/b/n' will be
 
 
 ]
-LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 6.1pt on input line 39.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/it' will be
 (Font)              scaled to size 9.0pt on input line 40.
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/b/n' will be
@@ -1354,6 +1352,8 @@ Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `texgyreheros-bold.otf' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
 (microtype)             See the microtype manual for details.
+LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
+(Font)              scaled to size 6.1pt on input line 104.
  [3]
 LaTeX Font Info:    Font shape `TU/texgyreheros-bold.otf(0)/m/n' will be
 (Font)              scaled to size 8.36993pt on input line 132.
@@ -1401,6 +1401,6 @@ LaTeX Font Info:    Font shape `TU/texgyreheros-regular.otf(0)/m/n' will be
 )
 [38] [39]) [40] (part-5.aux)
 Package rerunfilecheck Info: File `part-5.out' has not changed.
-(rerunfilecheck)             Checksum: 926E918062576B6ACEF892B987C9F883;3252.
+(rerunfilecheck)             Checksum: 3AA152C39DAA01CD8195309E6221009D;3252.
  )
-Output written on part-5.xdv (40 pages, 1319688 bytes).
+Output written on part-5.xdv (40 pages, 1322080 bytes).

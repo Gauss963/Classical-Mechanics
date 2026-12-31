@@ -1,0 +1,14 @@
+% Fig. 6.4: longitudinal normal modes of the linear symmetric triatomic molecule. Coordinates: pixels of PDF p. 265.
+% The slight tilt of the scan is removed. Atoms at x = 591, 722 and 850; heavy arrows = displacements.
+\begin{tikzpicture}[scan,
+    move/.style={Spin,line width=1.7pt,line cap=butt,-{Latex[length=3.2mm,width=1.7mm]}},
+    end atom/.style={dot,minimum size=1.1mm},mid atom/.style={dot,minimum size=1.7mm}]
+  \foreach \y/\t in {1181/a,1270.5/b,1356/c} {
+    \draw (542,\y) -- (901,\y);
+    \node[end atom] at (591,\y) {}; \node[mid atom] at (722,\y) {}; \node[end atom] at (850,\y) {};
+    \node[lab] at (722,\y+19) {(\t)};
+  }
+  \draw[move] (591,1181) -- (634,1181); \draw[move] (722,1181) -- (765,1181); \draw[move] (850,1181) -- (886,1181);
+  \draw[move] (591,1270.5) -- (555,1270.5); \draw[move] (850,1270.5) -- (886,1270.5);
+  \draw[move] (591,1356) -- (555,1356); \draw[move] (722,1356) -- (751,1356); \draw[move] (850,1356) -- (814,1356);
+\end{tikzpicture}

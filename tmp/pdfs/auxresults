@@ -1,0 +1,393 @@
+OCR 36 4 figure derivative with respect | 
+OCR 218 4 figure euler angles specifying | 
+OCR 279 4 when figure relationship between | for intermediate condition such this requires solv
+OCR 296 4 table examples vector fields | cartesian spherical and cylindrical coordinate sys
+OCR 472 4 figure lissajous figures for | 
+15 13 chapter survey the elementary principles center mass figure the center mass system particles | 
+16 6 vector between the ith and jth | center mass system
+18 27 ith particle relative the center mass the system using the total angular momentum takes the form miv | shift reference point
+18 46 both contain the factor mir which will recognized defines the radius vector the center mass the very | 
+18 57 motion concentrated the center mass plus the angular momentum motion about the center mass the form  | 
+23 8 chapter survey the elementary principles figure double pendulum | 
+24 7 constraints figure vertical disk rolling horizontal plane | 
+24 38 principle integrating factor can always found for first order differential equation constraint syste | 
+30 8 velocity dependent potentials and the dissipation function see | 
+31 9 total time derivative related the partial time derivative through | preceding sentence approximate lagrangian should read a
+34 7 cos sin chapter survey the elementary principles | simply rcos rsin
+35 6 figure derivative with respect simple applications | chapter survey
+37 6 for bead initially rest the wire | 
+38 6 cos chapter survey the elementary principles | dxcos
+40 6 earth altitude given radius earth and | presence the moon
+41 87 physical nature the system the basis this equation two mass points mass and are connected string pas | usual
+41 222 and equations motion for the double pendulum illustrated fig where the lengths the pendula are and w | defined
+44 13 figure path the system point configuration space chapter variational principles and lagranges equati | 
+47 6 chapter variational principles and lagranges equations | 
+49 6 chapter variational principles and lagranges equations | 
+50 12 complicated than these considerations figure general catenary solution for minimum surface revolutio | 
+51 9 figure the brachistochrone problem some techniques the calculus variations | yis
+52 21 figure cycloid solution the brachistochrone problem showing positions the curve for the three cases  | 
+54 6 extending hamiltons principle systems with constraints | 
+54 29 with constraints section solved problems with holonomic constraints choosing coordinates such that t | extension
+55 6 first consider holonomic constraints when derive | deriving
+55 307 variables and constraint equations the form the extra virtual displacements are eliminated the metho | mequations all
+56 37 and these cases since cannot integrate the constraints there are more variables than equations howev | development section hamiltons principle then implies
+56 10 virtual displacements are ray amer phys saletan comer amer phys | qkare not independent however combining with gives
+57 7 four equations and find and the multiplier | equation constraint becomes
+59 12 chapter variational principles and lagranges equations figure hoop rolling down inclined plane | 
+61 6 chapter variational principles and lagranges equations | 
+62 16 figure system coupled circuits which the lagrangian formulation can applied chapter variational prin | ljq mjkqjqk
+64 66 which the component the linear momentum associated with the ith particle this result suggests obviou | 
+66 40 can shown from classical electrodynamics that under these conditions neither nor depending that exac | 
+68 15 sin figure change position vector under rotation the system chapter variational principles and lagra | risin
+70 6 energy function and the conservation energy | 
+71 6 chapter variational principles and lagranges equations | 
+71 84 the energy function identical value with the hamiltonian see chapter given different name and symbol | 
+73 6 chapter variational principles and lagranges equations | 
+75 6 chapter variational principles and lagranges equations | 
+77 6 chapter variational principles and lagranges equations | 
+78 28 constraint truly nonholonomic showing that cannot integrated homonomic form show that the correspond | last sentence
+80 6 reduction the equivalent one body problem | 
+81 10 formally rnr hence requires the equations motion and first integrals | 
+82 14 figure the area swept out the radius vector time chapter the central force problem | 
+84 6 the equations motion and first integrals | 
+85 24 alternatively the conservation angular momentum furnishes the angular velocity and this together wit | 
+87 17 chapter the central force problem figure the equivalent one dimensional potential for attractive inv | 
+89 31 figure the nature the orbits for bounded motion from section the equivalent one dimensional problem  | 
+90 31 the case does not correspond physically possible motion for then would have negative imaginary chapt | 
+91 20 figure effective potential for zero angular momentum the virial theorem figure the equivalent one di | 
+96 6 the differential equation for the orbit | 
+97 15 chapter the central force problem figure extension the orbit reflection portion about the apsidal ve | ldr
+97 62 the case excluded from the discussion the potential corresponds constant potential force all equally | 
+100 6 conditions for closed orbits bertrands theorem | 
+100 18 lnr figure orbit for motion central force deviating slightly from circular orbit for chapter the cen | 
+102 7 the kepler problem inverse square law force | 
+104 7 the kepler problem inverse square law force | 
+104 16 cos chapter the central force problem figure ellipses with the same major axes and eccentricities fr | ecos
+106 7 the kepler problem inverse square law force | 
+106 57 and the plot fig repeats itself for the negative range below not shown figure shows analogous plots  | 
+108 6 motion time the kepler problem the | 
+108 114 the integration easily performed change variable tan leading the integral tan tan tan this equation  | 
+109 81 expressing and lin terms and can rewritten for elliptic motion where the convention the starting tim | 
+110 6 the motion time the kepler problem | 
+111 12 central force problem the integration course easily performed resulting the relation sin | laplacerungelenz vector
+113 30 chapter the central force problem figure the vectors and three positions keplerian orbit perihelion  | 
+116 11 scattering central force field figure scattering incident beam particles center force | 
+116 64 assumed that different values cannot lead the same scattering angle therefore the number particles s | 
+117 6 problem figure relation orbit parameters and | field assumed that different values scannot lead the sa
+118 16 avoid confusion with the electron charge the eccentricity will temporarily denoted chapter the centr | 
+119 54 also infinite for the coulomb field quantum mechanics since has been stated that remains valid there | 
+120 14 potential and double valued curve scattering angle versus impact parameter for sufficiently high ene | cross section
+121 23 figure combined attractive and repulsive scattering potential and the corresponding equivalent one d | 
+123 17 chapter the central force problem figure curves deflection angle versus for the potential fig two di | 
+123 9 scattering since has been shown that any two body | curves fig show not
+124 22 the scattering angle must not confused with the angle coordinate the relative vector between the two | 
+125 16 figure the relations between the velocities the center mass and laboratory coordinates transformatio | 
+131 41 the vector the equations motion decouple and reduces the two body form the kepler problem with each  | 
+132 15 body problem for the mass ratio adapted from hestenes new foundations for classical mechanics fig | 
+133 30 figure contour map equipotential curves two masses plotted reference system rotating with the two ma | 
+140 6 experiment particles are scattered angle find | 
+142 74 define effective potential for this problem where the axis the line the two larger masses sketch the | 
+144 17 the independent coordinates rigid body figure the location point rigid body its distances from three | 
+145 22 chapter the kinematics rigid body motion figure unprimed axes represent external reference set axes  | 
+145 16 figure direction cosines the body set axes relative external set axes the independent coordinates ri | 
+147 6 chapter the kinematics rigid body motion | 
+148 22 equations course are not the most general set transformation equations for example those from the th | xixi
+150 16 figure rotation the coordinate axes equivalent two dimensional orthogonal transformation chapter the | 
+152 14 orthogonal transformations figure interpretation orthogonal transformation rotation the vector leavi | 
+153 6 chapter the kinematics rigid body motion | 
+155 6 chapter the kinematics rigid body motion | ijx
+157 6 chapter the kinematics rigid body motion | 
+157 15 coordinate system transformed matrix the components the vector the new system will given baf the | 
+158 19 were zero there could inverse operator cramers rule which required for make sense chapter the kinema | 
+159 8 figure inversion the coordinate axes the euler angles | 
+161 13 chapter the kinematics rigid body motion figure the rotations defining the eulerian angles | 
+163 6 chapter the kinematics rigid body motion | 
+164 6 eulers theorem the motion rigid body | 
+165 6 chapter the kinematics rigid body motion | 
+166 7 xik chapter the kinematics rigid body motion | aijxjk kxik
+168 6 eulers theorem the motion rigid body | 
+169 6 chapter the kinematics rigid body motion | 
+170 20 sum the eigenvalues just the trace its diagonal form eulers theorem and the properties the eigenvalu | 
+171 90 the rotationthe angle rotation and the direction cosines the axis rotation with the help some simple | overall view
+171 73 the vector can described also but its magnitude the same that the vectors and obtain the desired rel | 
+172 13 transformation would practically the same the difference chapter the kinematics rigid body motion | infinitesimal rotations vertical position rotated about
+174 54 this section have assumed implicitly that infinitesimal orthogonal transformation corresponds rotati | 
+175 6 vector transforms under orthogonal matrix according | statement follows from
+175 20 same way shall see passes most this test for vector although one respect fails make the grade one wa | determinant
+175 15 matrix transforms under coordinate transformation was shown section the transformed matrix obtained  | mark proper rotation
+178 6 alternating tensor isotropic tensor rank chapter | usual counterclockwise sense for reference purposes num
+179 39 consequences rotation vectors the usual counterclockwise sense for reference purposes number rotatio | 
+181 6 chapter the kinematics rigid body motion | 
+181 10 note that not the derivative any vector rate change vector | 
+183 6 chapter the kinematics rigid body motion | 
+184 47 the term coriolis effect used instead the older term coriolis force remind that this effect exists b | 
+185 28 from here the subscript will dropped from all velocities will taken with respect the rotating coordi | 
+187 23 chapter the kinematics rigid body motion figure deflection wind from the direction the pressure grad | 
+187 9 figure cyclone pattern the northern hemisphere the coriolis effect | 
+188 30 again neglect the frictional effects the atmosphere easy show using that particle projected upward w | 
+191 6 chapter the kinematics rigid body motion | 
+194 8 angular momentum and kinetic energy motion about point | 
+194 29 figure vectorial relation between sets rigid body coordinates with different origins the center grav | 
+195 12 see also lemos phys angular momentum and kinetic energy motion about point | 
+197 6 chapter the rigid body equations motion | ijk jkxjxk
+197 41 chapter such system was denoted primes components along spatial axes are rarely used here this conve | 
+198 99 cartesian space that with orthogonal straight line axes there distinction between covariant and cont | aiktklajl
+201 6 chapter the rigid body equations motion | 
+201 25 figure the definition the moment inertia the inertia tensor and the moment inertia figure the vector | 
+204 17 with eye future applications components relative these axes will denoted subscripts chapter the rigi | 
+207 6 chapter the rigid body equations motion | 
+208 9 solving rigid body problems and the euler equations motion | 
+209 6 chapter the rigid body equations motion | 
+209 26 should obvious that the ith component vector equation does not involve summation over although summa | 
+211 21 hence the jabberwockian sounding statement the polhode rolls without slipping the herpolhode lying t | 
+212 18 the herpolhode always concave the origin belying its name which suggests snakelike chapter the rigid | 
+213 27 figure the kinetic energy binet ellipsoid fixed the body axes and some possible paths the vector its | 
+215 7 principal axis that eulers equations reduce then | 
+215 52 the precession can demonstrated another fashion defining vector lying along the axis with magnitude  | aand
+217 6 chapter the rigid body equations motion | 
+217 63 heavy symmetrical top with one point fixed further and more complicated example the application the  | 
+218 38 only the body axes need specific identification here will therefore convenient designate them this s | 
+220 8 the heavy symmetrical top with one point fixed | 
+221 6 chapter the rigid body equations motion | 
+223 29 chapter the rigid body equations motion figure illustrating the location the turning angles the moti | 
+224 21 the heavy symmetrical top with one point fixed figure the possible shapes for the locus the figure a | 
+225 6 chapter the rigid body equations motion | 
+226 8 heavy symmetrical top with one point fixed the | 
+227 6 chapter the rigid body equations motion | 
+227 12 first these conditions from with implies figure appearance for regular precession the | 
+229 6 chapter the rigid body equations motion | 
+229 35 note that this must treated special case since the previous discussions factors sin were repeatedly  | 
+231 6 chapter the rigid body equations motion | 
+232 6 precession the equinoxes and satellite orbits | 
+232 27 cos may worth reminder that summation implied over repeated subscripts chapter the rigid body equati | rcos
+234 6 precession the equinoxes and satellite orbits | 
+235 6 chapter the rigid body equations motion | 
+236 26 shall see the orbital motion very rapid compared the precessional motion and for the purpose obtaini | 
+237 6 chapter the rigid body equations motion | 
+238 6 precession the equinoxes and satellite orbits | 
+238 19 the best values are now obtained from observation just such effects satellite orbits chapter the rig | 
+240 12 system quantity sum over repeated and all for the rest this chapter | 
+241 6 chapter the rigid body equations motion | 
+243 6 chapter the rigid body equations motion | 
+244 18 has the center mass where can fourth particle mass placed that the position the new center mass will | set principal axes
+245 6 chapter the rigid body equations motion | 
+246 13 suppose that symmetrical top each element mass has proportionate charge associated with that | transcription note
+246 12 ratio constantthe called charged symmetric top such body rotates uniform magnetic field | bold printed
+246 145 lagrangian from show that constant which manifestation the property the lorentz force that magnetic  | component meant
+248 10 qiq figure shape the potential energy curve equilibrium chapter oscillations | qiqj
+250 8 the eigenvalue equation and the principal axis transformation | tijijvijij
+251 37 hardly need added that there summation over indeed this chapter the summation convention will apply  | 
+254 12 now introduce the related concept the congruence transformation according the relation aca | 
+256 8 the eigenvalue equation and the principal axis transformation | 
+258 8 the eigenvalue equation and the principal axis transformation | 
+260 6 frequencies free vibration and normal coordinates | 
+260 15 potential energy written matrix notation hvh now the single row transpose matrix related the equatio | subscript kshould
+261 14 particles may exactly out phase the have opposite sign free vibrations linear triatomic molecule | 
+262 6 figure model linear symmetrical triatomic molecule | the potential energy then reduces hence the tensor has 
+263 18 the potential energy then reduces hence the tensor has the form the kinetic energy has even simpler  | 
+265 9 linear symmetric triatomic molecule free vibrations linear triatomic molecule | second and third coefficients should and chapter oscill
+267 9 chapter oscillations figure degenerate modes the symmetrical triatomic molecule | 
+268 7 forced vibrations and the effect dissipative forces | 
+270 74 the coefficients are clearly symmetric and general will functions the coordinates since are concerne | 
+271 33 some but not all fis may zero which simply means there are frictional effects the corresponding norm | 
+272 10 they are course merely the inhomogeneous version eqs chapter oscillations | 
+274 8 the damped driven pendulum and the josephson junction | 
+274 18 let begin recalling the dynamics simple pendulum length and mass the angular acceleration the pendul | chapter oscillations mgr mgr
+276 8 the damped driven pendulum and the josephson junction | 
+277 33 chapter oscillations figure dependence the angular velocity the time for applied torque the average  | 
+278 53 the damped driven pendulum and the josephson junction figure relationship between the applied torque | 
+279 66 figure relationship between the applied torque and the average angular velocity for there hysteresis | 
+281 10 constant connected between two identical simple pendulums each length calculate | constants are equal find
+282 10 force constant harmonic oscillator its resting position potential energy joule | equations motion the preceding problem are satisfied un
+282 6 total energy joule given the amplitude | zaxis
+284 7 given for this unbounded mode how does | transcription note
+284 103 distance depend upon time when what the nature the point restate your results with the mass paramete | last integral read dfor
+286 12 basic postulates the special theory figure galilean transformation from velocity the direction | 
+287 8 chapter the classical mechanics the special theory relativity | 
+289 66 chapter the classical mechanics the special theory relativity figure the three dimensions and the li | 
+291 8 chapter the classical mechanics the special theory relativity | 
+291 10 group concepts are discussed appendix velocity addition and thomas precession | 
+293 8 chapter the classical mechanics the special theory relativity | 
+295 8 chapter the classical mechanics the special theory relativity | 
+297 11 points small can written recasting the language see for minkowski coordinates | 
+297 31 the notation used for the display matrix while for tensors will used was chapter matrices are used f | 
+298 25 the material sections and not needed for section the section order has been chosen for continuity id | surfaces positive sense
+300 10 forms and tensors and any form can written follows that | cdt cdt
+301 8 chapter the classical mechanics the special theory relativity | 
+303 8 chapter the classical mechanics the special theory relativity | sis
+305 8 chapter the classical mechanics the special theory relativity | 
+307 8 chapter the classical mechanics the special theory relativity | 
+309 8 chapter the classical mechanics the special theory relativity | 
+310 7 relativistic kinematics collisions and many particle systems | 
+312 48 must invariant all lorentz systems and conserved the reaction hence have but for the initial particl | 
+313 8 classical mechanics the special theory relativity the value | qvalue
+314 7 relativistic kinematics collisions and many particle systems | chapter the classical mechanics the special theory rela
+315 19 chapter the classical mechanics the special theory relativity figure momentum vectors for relativist | 
+316 7 relativistic kinematics collisions and many particle systems | 
+317 8 chapter the classical mechanics the special theory relativity | 
+319 8 chapter the classical mechanics the special theory relativity | 
+322 15 not choose because want the total energy chapter the classical mechanics the special theory relativi | 
+325 8 chapter the classical mechanics the special theory relativity | 
+327 8 chapter the classical mechanics the special theory relativity | 
+327 35 the larmor precession frequency has extra factor and corresponds the precession magnetic moment cons | 
+329 8 chapter the classical mechanics the special theory relativity | 
+331 8 chapter the classical mechanics the special theory relativity | 
+331 18 general can have the form where any function such that have used the choice corresponds covariant la | 
+333 8 chapter the classical mechanics the special theory relativity | 
+335 14 chapter the classical mechanics the special theory relativity figure tangent vector and deviation ve | 
+337 8 chapter the classical mechanics the special theory relativity | 
+339 8 chapter the classical mechanics the special theory relativity | 
+339 6 length motion the rod will half | extreme right how these results compare with measuremen
+340 6 mass electron moving also comment whether | disintegration considered exercise chapter
+340 7 mean life pion travelling proper mean lifetime | laboratory system produce meson rest mass mev and hyper
+340 14 the photon wavelength sketch the variation the relativistic mass the photon function its wavelength | mis eth cos
+341 8 chapter the classical mechanics the special theory relativity | mdv
+341 9 michelsonmorley experiment taking the distance between the two mirrors | particle hyperbolic motion starts
+341 21 electron has kinetic energy mev calculate its speed the rest mass the electron the red shifted spect | using maple mathematica
+344 7 legendre transformations and the hamilton equations motion | 
+344 38 unless otherwise specified this and subsequent chapters the symbol will used only for the conjugate  | 
+346 7 legendre transformations and the hamilton equations motion | 
+347 250 the first half hamiltons equations give the qis functions they form therefore the inverse the consti | 
+350 7 legendre transformations and the hamilton equations motion | 
+352 41 the term symplectic comes from the greek for intertwined particularly appropriate for hamiltons equa | 
+354 25 thus doesnt appear explicitly will also not present and will constant time further was proved sectio | 
+354 12 figure harmonic oscillator fixed uniformly moving cart chapter the hamilton equations motion | 
+355 42 put another way the moving cart constitutes time dependent constraint the particle and the force the | 
+359 22 this section use for the motion energy plus the rest energy avoid confusing with the total energy th | 
+360 19 the remaining momenta are unchanged the shift from can seen evaluating the corresponding derivative  | 
+362 29 therefore that the remaining two equations tell nothing new exactly the lagrangian case this can ver | 
+364 6 derivation hamiltons equations from variational principle | 
+364 34 piqi here the integrand function and easily verified that the eulerlagrange equations and with this  | piqih
+366 9 the principle least action figure the variation configuration space | 
+367 6 chapter the hamilton equations motion refers | qirefers
+367 30 equation may derived formally from the parameter form the varied path thus the upper end point have  | ldt
+368 31 the least action principle itself can exhibited variety forms nonrelativistic mechanics the defining | 
+374 7 defined sin chapter the hamilton equations motion | qdefined qbsin
+375 82 possible covariant lagrangian for system one particle interacting with field muu where antisymmetric | 
+379 36 transformation has been remarked jocular vein that stands for the hamiltonian must stand for the kam | 
+382 18 table properties the four basic canonical transformations generating function generating function de | 
+388 15 harmonic oscillator cos and comparison with evaluates follows then that the hamiltonian the transfor | symplectic approach canonical transformations
+389 19 chapter canonical transformations figure the harmonic oscillator two canonical coordinate systems dr | 
+392 33 readers section will have recognized that the statement that transforms contravariantly vector under | 
+398 6 poisson brackets and other canonical invariants | 
+400 66 invariants shall use subscripts functions them denote partial derivatives the corresponding canonica | transformations
+401 52 there are other canonical invariants besides the poisson bracket one mainly historical interest now  | 
+403 24 the literature the connection between the symplectic approach and the generator formalism sometimes  | 
+407 42 with the change being given terms the generator through now the definition the poisson bracket follo | 
+409 9 chapter canonical transformations figure the passive view canonical transformation | 
+413 25 this can most easily seen from the canonically invariant the change the canonical variable remains t | 
+418 6 angular momentum poisson bracket relations the | 
+418 6 xpy ypx xpy ypx xpy ypx | xpyypx xpyypx xpyypx
+419 6 xpy ypx xpy ypx xpy ypx | xpyypx xpyypx xpyypx
+420 6 the angular momentum poisson bracket relations | 
+420 96 has been remarked previously that the correspondence between quantum and classical mechanics such th | 
+421 15 euler angles can used the parameters that generate the group elements for rotation the plane | results this section therefore
+421 6 cos sin cos sin sin cos | the fact that two components cannot simultaneous canoni
+423 31 some reduction the length the derivation obtained identifying system vector and first evaluating the | 
+424 14 the arguments section are independent the sign either the force constant chapter canonical transform | 
+426 44 equivalent form the condition that the determinant will recalled that similarly the case the kepler  | 
+427 16 matrix unitary its inverse its transpose complex conjugate and unimodular matrix one whose determina | 
+434 9 basis canonical using poisson bracket tan and log sin | this hamiltonian obtain the motion the particle functio
+440 7 the hamiltonjacobi equation for hamiltons principal function | 
+441 121 hence for our purposes complete solution can written the form where none the independent constants s | 
+441 121 mathematical point may questioned whether the process turning inside out feasible for eqs and that w | 
+444 6 the harmonic oscillator problem example being | kbeing
+445 7 chapter hamiltonjacobi theory and action angle variables | 
+447 7 chapter hamiltonjacobi theory and action angle variables | 
+449 7 chapter hamiltonjacobi theory and action angle variables | 
+451 7 chapter hamiltonjacobi theory and action angle variables | 
+454 6 ignorable coordinates and the kepler problem | 
+455 7 chapter hamiltonjacobi theory and action angle variables | 
+456 6 ignorable coordinates and the kepler problem | 
+457 7 chapter hamiltonjacobi theory and action angle variables | 
+458 6 ignorable coordinates and the kepler problem | 
+459 7 chapter hamiltonjacobi theory and action angle variables | 
+460 6 ignorable coordinates and the kepler problem | 
+461 7 chapter hamiltonjacobi theory and action angle variables | 
+462 7 action angle variables systems one degree freedom | will referred simply rotation contrast libration the va
+462 15 will referred simply rotation contrast libration the values are longer bounded but can increase inde | 
+463 15 chapter hamiltonjacobi theory and action angle variables figure phase space orbits for the simple pe | 
+464 7 action angle variables systems one degree freedom | 
+465 7 chapter hamiltonjacobi theory and action angle variables | 
+465 25 where the constant total energy and the substitution sin reduces the integral cos where the limits a | pdq
+466 18 unless otherwise stated the summation convention will not used this section chapter hamiltonjacobi t | 
+468 7 action angle variables for completely separable systems | 
+469 7 chapter hamiltonjacobi theory and action angle variables | 
+470 7 action angle variables for completely separable systems | 
+471 7 chapter hamiltonjacobi theory and action angle variables | 
+472 11 action angle variables for completely separable systems figure lissajous figures for | 
+472 11 the frequencies series the form since the transformation equations for the | 
+474 7 action angle variables for completely separable systems | 
+475 7 chapter hamiltonjacobi theory and action angle variables | 
+475 13 the summation convention will resumed from here the kepler problem action angle variables | 
+476 8 cos chapter hamiltonjacobi theory and action angle variables | icos
+479 13 chapter hamiltonjacobi theory and action angle variables expansion about now furnishes the residue | 
+480 6 kepler problem action angle variables the | 
+481 7 chapter hamiltonjacobi theory and action angle variables | prr prr
+483 16 chapter hamiltonjacobi theory and action angle variables figure angular elements the orbit the bound | 
+484 42 note that when the particle passes through the ascending node fig decreasing and the corresponding m | 
+485 40 for explanation napiers rules for spherical triangles see handbooks such the handbook mathematical t | 
+486 18 customarily defined the delaunay variables differ from the set multiplicative constants chapter hami | 
+489 7 chapter hamiltonjacobi theory and action angle variables | 
+491 7 chapter hamiltonjacobi theory and action angle variables | 
+495 21 then the trajectory will close itself and repeat the same pattern every period more generally the fr | 
+496 9 kolmogorovarnoldmoser theorem figure circular motions low frequency harmonic oscillator | same pattern every period more generally
+496 14 horizontal plane and high frequency harmonic oscillator the uniformly moving vertical plane the osci | frequencies
+496 12 uncoupled and the resultant spiraling motion the second oscillator generates torus shown | commensurate meaning that nin
+498 28 see for example bai lin chaos singapore world science jackson perspectives nonlinear dynamics cambri | 
+500 12 see ambel applied chaos theory new york academic press chapter classical chaos | 
+504 84 figure precessing elliptic orbits the keplerian problem sketched cartesian coordinate space the figu | 
+506 65 enon numerical exploration hamiltonian systems course chaotic behavior deterministic systems the les | 
+510 27 enonheiles hamiltonian figure with regions regular motion and regions chaos and with chaos dominant  | 
+511 22 chapter classical chaos figure fraction the available enonheiles hamiltonian phase space occupied re | 
+512 6 cos sin sin sin cos cos | xncos ynsin nsin xnsin yncos ncos
+512 21 figure trajectories coordinate space for the quadratic mapping system energy near the onset chaos fr | 
+513 15 figure enlargement the rightmost hyperbolic point showing several orders islands bifurcations harmon | 
+519 11 these feigenbaum diagrams which plot xagainst show how the number values | 
+520 19 and feigenbaum diagram has some other interesting properties when the region near each bifurcation e | xnand
+523 6 must remember when studying systems such | 
+523 12 that values obtained from the iterative process not correspond the logistic equation | period period period period
+526 34 fractals and dimensionality figure recursive procedure that generates the cantor set and the sierpin | 
+528 8 characteristic chaos this suggestion correct the fractal dimensionality | 
+529 34 figure role the liapunov exponents and subject the condition the evolution initially square area pha | 
+534 29 show that the control parameter range between the first and second bifurcations the logistic equatio | 
+542 26 version eqs expressed lagrange brackets often found the literature celestial mechanics multiply the  | 
+543 6 sin illustrations time dependent perturbation theory | isin
+549 43 cos cos the term cos gives zero contribution the integral because orthogonal the interval integratio | hdt ecos
+568 6 the transition from discrete continuous system | 
+569 7 chapter formulations for continuous systems and fields | 
+570 6 the lagrangian formulation for continuous systems | 
+571 7 chapter formulations for continuous systems and fields | 
+572 6 the lagrangian formulation for continuous systems | 
+573 7 chapter formulations for continuous systems and fields | 
+573 24 unless otherwise noted the summation convention will used the remainder this chapter for all types s | 
+575 7 chapter formulations for continuous systems and fields | 
+575 21 more general attack the conservation properties inherent the lagrangian will found section noethers  | 
+577 7 chapter formulations for continuous systems and fields | dtj
+577 16 figure diagram illustrating calculation energy current density elastic rod the stress energy tensor  | 
+579 7 chapter formulations for continuous systems and fields | 
+580 7 the stress energy tensor and conservation theorems | 
+580 8 dmi chapter formulations for continuous systems and fields | mijis dmij xidtj xjdti
+583 7 chapter formulations for continuous systems and fields | 
+584 8 eik chapter formulations for continuous systems and fields | eikr
+587 7 chapter formulations for continuous systems and fields | 
+589 7 chapter formulations for continuous systems and fields | 
+590 12 figure schematic integration volume space chapter formulations for continuous systems and fields | tds
+593 8 chapter formulations for continuous systems and fields and | examples relativistic field theories
+595 7 chapter formulations for continuous systems and fields | 
+597 17 now from the defining equations the derivative vanishes except when and hence and the eulerlagrange  | 
+599 7 chapter formulations for continuous systems and fields | 
+601 9 transformed quantities and transform the region integration then the | 
+602 19 figure the integration regions two dimensions involved the transformation the action integral chapte | 
+604 27 the familiar gauge transformation the electromagnetic field which adds gradient part gauge transform | 
+607 7 chapter formulations for continuous systems and fields | 
+609 7 chapter formulations for continuous systems and fields | 
+609 56 evaluate explicitly and for the symmetrized stress energy tensor the free electromagnetic field give | 
+610 9 convention appendix euler angles alternate conventions and cayleyklein parameters | yconvention
+613 8 appendix euler angles alternate conventions and cayleyklein parameters | 
+615 39 table multiplication table for the four element cyclic abelian group commute then the group nonabeli | 
+618 17 one one mapping the group elements onto the matrices the representation unfaithful representation ho | and algebras
+618 7 class class class class class from have | 
+619 12 table the character table for the dihedral group lie groups and algebras | 
+620 51 continuous manifold manifold with the concept nearness that for every point the manifold there exist | 
+624 190 only combinations the quarks and the middle level contains singly charmed particles that baryons wit | 

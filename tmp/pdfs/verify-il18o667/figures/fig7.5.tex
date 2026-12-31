@@ -1,0 +1,9 @@
+% The tangent is the derivative of the left cubic Bézier curve at its join.
+\begin{tikzpicture}[line width=.9pt]
+\draw[Orbit] (0,0)..controls (0,1.15) and (.035,1.79)..(.16,2.34)
+                    ..controls (.235,2.67) and (.30,2.89)..(.42,2.94);
+\draw[Orbit] (2.14,.43)..controls (2.14,1.04) and (2.24,1.89)..(2.49,2.34)
+                        ..controls (2.69,2.70) and (2.85,2.94)..(3.06,2.94);
+\draw[vector] (.16,2.34)--++(-.25,-1.10) node[left,midway]{$u$};
+\draw[vector,draw=Field] (.16,2.34)--(2.49,2.34) node[above,midway]{$\xi$};
+\end{tikzpicture}

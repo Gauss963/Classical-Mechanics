@@ -1,0 +1,10 @@
+\begin{tikzpicture}[x=2.5cm,y=1.45cm]
+\draw[thick] (-1.23,0) node[left] {$m_I$}--(1.25,0) (0,.49) node[left] {$s$}--(0,-2.45);
+\draw (-1,.075)--(-1,-.075) node[below] {$-1$} (1,.075)--(1,-.075) node[below] {$+1$}
+ (-.05,-2)--(.05,-2) node[right] {$-2$};
+\fill (0,0) circle(1.4pt);
+\foreach \x/\n in {-.5/n,.5/p}\fill[Orbit] (\x,0) circle(2pt) node[above] {$\n$};
+\foreach \x/\n in {-1/-,1/+}\fill[Field] (\x,-1) circle(2pt) node[below] {$\Sigma^\n$};
+\fill[Field] (0,-1) circle(2pt) node[below right] {$\Sigma^0$} node[below left,Energy] {$\Lambda^0$};
+\foreach \x/\n in {-.5/-,.5/0}\fill[Spin] (\x,-2) circle(2pt) node[below] {$\Xi^\n$};
+\end{tikzpicture}

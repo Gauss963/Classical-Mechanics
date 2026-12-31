@@ -1,0 +1,13 @@
+\begin{tikzpicture}[x=.016cm,y=-.016cm,font=\small]
+\draw[thick] (65,486)--(127,448) (127,38)--(127,448)--(704,448);
+\foreach \x/\y/\l in {88/487/z,111/42/y,694/464/x}\node at (\x,\y) {$\l$};
+\fill[Shade] (203,214)--(505,40)--(695,40)--(397,214)--cycle;
+\fill[Field!8] (397,214)--(695,40)--(695,234)--(397,409)--cycle;
+\draw[dashes] (203,409)--(505,234)--(505,40) (505,234)--(695,234);
+\draw[thick] (203,214) rectangle (397,409) (203,214)--(505,40)--(695,40)--(695,234)--(397,409) (397,214)--(695,40);
+\foreach \x/\y/\l in {182/315/y,300/427/x,343/109/z}\node at (\x,\y) {$\dd\l$};
+\foreach \x/\y/\j/\arg/\col/\off in {353/225/1/x/Spin/104,546/225/1/{x+\dd x}/Spin/47,453/126/2/{y+\dd y}/Field/34,453/323/2/y/Field/40,301/312/3/z/Orbit/36,603/137/3/{z+\dd z}/Orbit/29}{
+ \draw[vector,\col] (\x,\y)--++(82,0);
+ \draw[\col,thick,fill=white] (\x,\y) circle[radius=2pt];
+ \node[\col,inner sep=1pt,fill=white,fill opacity=.92,text opacity=1] at (\x+\off,\y-23) {$T_1^{\j}(\arg)$};}
+\end{tikzpicture}

@@ -653,14 +653,14 @@ We can also give a physical interpretation to the dissipation function. The work
 \begin{equation*}
 \dd W_f = -\vect{F}_f\cdot \dd \vect{r} = -\vect{F}_f\cdot\vect{v}\,\dd t = \left(k_xv_x^2 + k_yv_y^2 + k_zv_z^2\right)\,\dd t.
 \end{equation*}
-Hence, $2\mathcal{F}$ is the rate of energy dissipation due to friction. The component of the generalized force resulting from the force of friction is then given by
+Hence, $2\mathcal{F}$ is the rate of energy dissipation due to friction. The component of the generalized force resulting from the force of friction is then given by\ednote{In the first line of Eq.~\er{1.69}, the denominator after the second summation is printed as $q_i$ instead of $q_j$.}
 \begin{align}
 Q_j = \sum_i \vect{F}_{f_i}\cdot\pd{\vect{r}_i}{q_j} &= -\sum\nabla_v\mathcal{F}\cdot\pd{\vect{r}_i}{q_j} \notag\\
 &= -\sum\nabla_v\mathcal{F}\cdot\pd{\dot{\vect{r}}_i}{\dot{q}_j}, \qquad \text{by \er{1.51},} \notag\\
 &= -\pd{\mathcal{F}}{\dot{q}_j}. \eqn{1.69}
 \end{align}
 
-\ednote{In the first line of Eq.~\er{1.69}, the denominator after the second summation is printed as $q_i$ instead of $q_j$.}An example is Stokes' law, whereby a sphere of radius $a$ moving at a speed $v$, in a medium of viscosity $\eta$ experiences the frictional drag force $\vect{F}_f = 6\pi\eta\vect{a}v$.\ednote{This should read $\vect{F}_f = -6\pi\eta a\vect{v}$.} The Lagrange equations with dissipation become
+An example is Stokes' law, whereby a sphere of radius $a$ moving at a speed $v$, in a medium of viscosity $\eta$ experiences the frictional drag force $\vect{F}_f = 6\pi\eta\vect{a}v$.\ednote{This should read $\vect{F}_f = -6\pi\eta a\vect{v}$.} The Lagrange equations with dissipation become
 \begin{equation}
 \od{}{t}\left(\pd{L}{\dot{q}_j}\right) - \pd{L}{q_j} + \pd{\mathcal{F}}{\dot{q}_j} = 0, \eqn{1.70}
 \end{equation}

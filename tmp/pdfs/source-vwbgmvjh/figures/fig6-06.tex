@@ -1,0 +1,32 @@
+% Fig. 6.6: pendulum under a constant torque. Coordinates: pixels of PDF p. 274.
+% The rods end in a half circle of radius 4 about the axle; they are 174 (a), 175.8 (b) and 175.7 (c) long,
+% at 0, 30 and 90 degrees to the vertical.
+\begin{tikzpicture}[scan,line width=.8pt,
+    plumb/.style={line width=.8pt,line cap=butt,dash pattern=on 7.05pt off 2.6pt}]
+  % (a), (b), (c): disk, rod, bob
+  \foreach \x/\y/\len/\ang in {456.7/1027.7/174/0,672.4/1027.7/175.8/-30,968.7/1027.4/175.7/-90} {
+    \begin{scope}[shift={(\x,\y)},rotate=\ang]
+      \draw (0,0) circle[radius=33.1];
+      \draw[fill=white] (4,\len) -- (4,0) arc[start angle=0,end angle=-180,radius=4] -- (-4,\len);
+      \draw[fill=white] (0,\len) circle[radius=10.7];
+    \end{scope}}
+  \draw[plumb] (672.4,1060.8) -- (672.4,1191.8);
+  \draw[plumb] (968.7,1060.5) -- (968.7,1191.5);
+  \draw[line width=.7pt] (672.4,1090) arc[start angle=90,end angle=116.3,radius=62.3];
+  \draw[line width=.7pt] (968.7,1090) arc[start angle=90,end angle=126,radius=62.6];
+  \draw[line width=.7pt] ({968.7+62.6*cos(145.5)},{1027.4+62.6*sin(145.5)}) arc[start angle=145.5,end angle=176.3,radius=62.6];
+  \draw[pointer,line width=.7pt] ({672.4+47*cos(-105.3)},{1030+47*sin(-105.3)}) arc[start angle=-105.3,end angle=-60.7,radius=47];
+  \draw[pointer,line width=.7pt] ({968.7+44*cos(-114.4)},{1025.8+44*sin(-114.4)}) arc[start angle=-114.4,end angle=-34.4,radius=44];
+  \node[lab] at (651.5,1107) {$\phi$};
+  \node[lab] at (924.5,1071) {$\phi$};
+  \node[lab] at (973,968) {$\tau_c$};
+  \node[lab] at (452.3,1234.5) {$N=0$};
+  \node[lab] at (451.2,1261) {$\phi=0$};
+  \node[lab] at (456.7,1295) {(a)};
+  \node[lab] at (641,1234.5) {$N=\frac{1}{2}\,mgR$};
+  \node[lab] at (628.5,1261) {$\phi=30^\circ$};
+  \node[lab] at (640.5,1295) {(b)};
+  \node[lab] at (894.5,1236) {$N=mgR=N_c$};
+  \node[lab] at (865.5,1261) {$\phi=90^\circ$};
+  \node[lab] at (893.8,1295) {(c)};
+\end{tikzpicture}

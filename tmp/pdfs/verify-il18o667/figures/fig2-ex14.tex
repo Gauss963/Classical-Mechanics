@@ -1,0 +1,10 @@
+% Chapter 2, Exercise 14: hoop on a cylinder (no number in the book). Coordinates: pixels of PDF p. 75.
+% Small circle: centre (719.7,515.2), r=49.5; large one: R=91.3, centre (719.7,656), so that they touch
+% at (719.7,564.7); the ground y=710.2 cuts it at 719.7 -+ 73.5 (angles 143.6 and 36.4 degrees, clockwise).
+\begin{tikzpicture}[scan]
+  \draw[curve] (719.7,515.2) circle[radius=49.5];
+  \draw[curve] (719.7,656) +(143.6:91.3) arc[start angle=143.6,end angle=396.4,radius=91.3];
+  \draw[curve] (601,710.2) -- (843,710.2);
+  \draw[axis] (719.7,515.2) -- +(-31.8:49.5); \node[lab] at (742,515) {$r$};
+  \draw[axis] (719.7,656) -- +(-29.7:91.3); \node[lab] at (763,648) {$R$};
+\end{tikzpicture}

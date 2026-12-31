@@ -1,0 +1,13 @@
+% Fig. 4.4: rotation of the axes. Coordinates: pixels of PDF p. 150, origin (644,1272), phi = 19.3 deg.
+% The primed axes are exactly perpendicular.
+\begin{tikzpicture}[scan]
+  \coordinate (O) at (644,1272);
+  \draw (644,1043) -- (644,1351); \draw (564,1272) -- (889,1272);
+  \draw ($(O)+(160.7:84)$) -- ($(O)+(-19.3:259.5)$);
+  \draw ($(O)+(-109.3:239)$) -- ($(O)+(70.7:83.5)$);
+  \draw[vector,line width=1.4pt] (O) -- (798,1053);
+  \draw[pointer] (719.5,1272) arc[start angle=0,end angle=-19.3,radius=75.5];
+  \node[lab] at (731,1259) {$\phi$}; \node[lab] at (746,1103) {$\vect{r}$};
+  \node[lab] at (628,1051) {$x_2$}; \node[lab] at (551,1065) {$x_2'$};
+  \node[lab] at (883,1210) {$x_1'$}; \node[lab] at (878,1287) {$x_1$};
+\end{tikzpicture}

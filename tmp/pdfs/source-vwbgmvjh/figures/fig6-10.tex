@@ -1,0 +1,20 @@
+% Fig. 6.10: torque against average angular velocity, negligible damping. Coordinates: pixels of PDF p. 279.
+% The straight line is the diagonal of the frame, the dashed line ends on it.
+\begin{tikzpicture}[scan]
+  \draw[line width=.8pt] (555.9,998) rectangle (894.7,1309);
+  \foreach \x in {692.4,828.8} \draw (\x,1309) -- +(0,-9.5) (\x,998) -- +(0,9.5);
+  \foreach \y in {1064,1186.4} \draw (894.7,\y) -- +(-9.5,0) (555.9,\y) -- +(9.5,0);
+  \draw[curve] (555.9,1309) -- (894.7,998);
+  \draw[dashes,line width=.8pt] (555.9,1186.4) -- (689.5,1186.4);
+  \draw[line width=.7pt,-{Latex[length=2.1mm,width=1.5mm]}] (627,1186.4) -- (629,1186.4);
+  \draw[line width=.7pt,-{Latex[length=2.1mm,width=1.5mm]}] (555.9,1260) -- (555.9,1234);
+  \draw[line width=.7pt,-{Latex[length=2.1mm,width=1.5mm]}] (636.5,1235) -- (612.5,1257);
+  \draw[pointer,line width=.6pt] (739.5,1130) -- (772.5,1100); \draw[pointer,line width=.6pt] (783,1112) -- (750,1142);
+  \node[lab] at (669,1054) {$\omega_c\gg\omega_0$};
+  \node[lab] at (534,1066) {$2N_c$};
+  \node[lab] at (539,1188.5) {$N_c$};
+  \node[lab] at (515,1153) {$N$};
+  \node[lab] at (694,1325) {$\omega_c$};
+  \node[lab] at (832,1323.5) {$2\omega_c$};
+  \node[lab] at (728.5,1343.5) {$\langle\omega\rangle$};
+\end{tikzpicture}

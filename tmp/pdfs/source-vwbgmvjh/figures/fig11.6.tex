@@ -1,0 +1,29 @@
+% V = r^2/2 + r^3 sin(3 theta)/3. Newton iteration on the inner branch.
+\begin{tikzpicture}[font=\small,scale=4]
+\draw (-1,-.7) rectangle (1,1.1);
+\draw (-.8,-.7)--++(0,.05) (-1,1)--++(.05,0);
+\foreach \x in {-.6,-.4,...,.8} \draw (\x,-.7)--++(0,.05) (-1,\x)--++(.05,0);
+\foreach \x in {-0.8,-0.4,0,0.4,0.8} \node[below] at (\x,-.7){$\x$};
+\foreach \x in {-0.4,0,0.4,0.8} \node[left] at (-1,\x){$\x$};
+\node at (0,-.93){$x$};\node at (-1.36,.2){$y$};
+\draw[curve,Spin] (0,1)--(-.8660254,-.5)--(.8660254,-.5)--cycle;
+\node[Spin] at (.21,.94){$\frac16$};
+\foreach \e/\col/\endangle/\u/\v/\labeltext in {.125/Orbit/64/.53/.74/\frac18,.08333333/Field/51/.68/.50/\frac1{12},.04166667/Energy/29/.77/.25/\frac1{24},.01/Orbit/9/.81/.046/10^{-2}}{
+  \def\pts{}
+  \foreach \a in {0,5,...,355,\endangle}{
+    \pgfmathsetmacro{\s}{sin(3*\a)}
+    \pgfmathsetmacro{\ra}{sqrt(2*\e)}
+    \foreach \j in {1,2,3,4}{
+      \pgfmathparse{\ra-(.5*\ra*\ra+\s*\ra*\ra*\ra/3-\e)/(\ra+\s*\ra*\ra)}
+      \xdef\ra{\pgfmathresult}
+    }
+    \ifnum\a=\endangle
+      \coordinate (tip) at (\a:\ra);
+    \else
+      \xdef\pts{\pts (\a:\ra)}
+    \fi
+  }
+  \draw[curve,\col] plot[smooth cycle] coordinates {\pts};
+  \draw[pointer,\col] (\u,\v) node[right,inner sep=1pt]{$\labeltext$}--(tip);
+}
+\end{tikzpicture}

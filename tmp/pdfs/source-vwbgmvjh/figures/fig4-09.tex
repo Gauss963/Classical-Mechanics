@@ -1,0 +1,31 @@
+% Fig. 4.9: a block after two rotations. Coordinates: pixels of PDF p. 173.
+% Every block is an exact parallelepiped: front face plus one depth vector fitted to the scan.
+\begin{tikzpicture}[scan]
+  \tikzset{edge/.style={line width=1.2pt}}
+  % (a) front face 168 x 79.5, depth (16.5,-12.5)
+  \draw[edge] (405,311.5) -- (391.5,311.5) -- (391.5,232) -- (559.5,232) -- (559.5,311.5) -- (417,311.5);
+  \draw[edge] (391.5,232) -- (408,219.5) -- (480,219.5) (488,219.5) -- (576,219.5) -- (559.5,232);
+  \draw[edge] (576,219.5) -- (576,258) (576,265) -- (576,299) -- (559.5,311.5);
+  \draw (484,158) -- (484,224) (568,261.5) -- (626,261.5) (371,339.5) -- (473,269);
+  \node[lab] at (467,165) {$z'$}; \node[lab] at (618.5,276) {$y'$}; \node[lab] at (391.5,338) {$x'$};
+  % (b) front face 32 x 78.7, depth (106,-75.3)
+  \draw[edge] (652,265) -- (684,265) -- (684,343.7) -- (652,343.7) -- cycle;
+  \draw[edge] (652,265) -- ($(652,265)!.7!(758,189.7)$) ($(652,265)!.77!(758,189.7)$) -- (758,189.7)
+    -- (790,189.7) -- (684,265);
+  \draw[edge] (790,189.7) -- (790,259) (790,268.4) -- (684,343.7);
+  \draw (729.5,155) -- (729.5,217) (793.5,225) -- (848.5,186) (747,263) -- (836,263);
+  \node[lab] at (717.5,163) {$z'$}; \node[lab] at (845.5,200) {$y'$}; \node[lab] at (824,275.5) {$x'$};
+  % (c) front face 78.8 x 31.3, depth (109.7,-75.7)
+  \draw[edge] (838.5,291.5) -- (917.3,291.5) -- (917.3,322.8) -- (838.5,322.8) -- cycle;
+  \draw[edge] (838.5,291.5) -- (948.2,215.8) -- (1027,215.8) -- (917.3,291.5);
+  \draw[edge] (1027,215.8) -- (1027,247.1) -- ($(1027,247.1)!.145!(917.3,322.8)$)
+    ($(1027,247.1)!.236!(917.3,322.8)$) -- (917.3,322.8);
+  \draw (1011,215.8) -- (1063,178) (988,261.5) -- (1062,261.5) (942,305.8) -- (942,342);
+  \node[lab] at (1058.5,194.5) {$y'$}; \node[lab] at (1057,275) {$z'$}; \node[lab] at (958,334.5) {$x'$};
+  \begin{scope}[font=\fontsize{10}{10}\selectfont]
+    \node[lab,anchor=base] at (480,391) {(a) Vertical position};
+    \node[lab,anchor=base] at (706,391) {(b) Rotated $90^\circ$ about $z'$};
+    \node[lab,anchor=base] at (863,391) {(c)}; \node[lab,anchor=base] at (959,391) {Rotated $90^\circ$ about};
+    \node[lab,anchor=base] at (946,412) {intermediate $y'$};
+  \end{scope}
+\end{tikzpicture}

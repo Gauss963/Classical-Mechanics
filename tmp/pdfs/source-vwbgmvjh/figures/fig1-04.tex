@@ -1,0 +1,11 @@
+% Fig. 1.4: double pendulum. Coordinates: pixels of PDF p. 23. The rods make 43.34 and 115.37 degrees
+% with the x direction (clockwise); the arcs have the radii 60 and 67.7 about the upper ends of the rods.
+\begin{tikzpicture}[scan]
+  \coordinate (A) at (637.5,1050); \coordinate (B) at (788,1192); \coordinate (C) at (705,1367);
+  \draw[dashes] (A) -- (637.5,1225); \draw[dashes] (B) -- (788,1369);
+  \draw[line width=1pt] (A) -- (B) -- (C);
+  \node[dot] at (B) {}; \node[dot] at (C) {};
+  \draw[pointer,line width=.7pt] (A) ++(90:60) arc[start angle=90,end angle=43.34,radius=60];
+  \draw[pointer,line width=.7pt] (B) ++(90:67.7) arc[start angle=90,end angle=115.37,radius=67.7];
+  \node[lab] at (661.5,1125) {$\theta_1$}; \node[lab] at (768,1278) {$\theta_2$};
+\end{tikzpicture}

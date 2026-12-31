@@ -1,0 +1,23 @@
+% The same event in two Lorentz frames. Angle arcs start on the z axis.
+\begin{tikzpicture}[font=\small, x=1cm,y=1cm]
+\begin{scope}[shift={(-3.52,0)}]
+\draw[axis](-3.08,0)--(-2.16,0) node[below left=1pt]{$z$};
+\draw[axis](-2.59,-.18)--(-2.59,1.43) node[left,pos=.78]{$x$};
+\draw[vector] (-1.92,0)--(-.14,0) node[below,midway]{$\vect p'_1$};
+\draw[vector] (1.92,0)--(.14,0) node[below,midway]{$\vect p'_2$};
+\draw[vector,draw=Orbit] (53:.14)--(53:2.12) node[left,pos=.74]{$\vect p'_3$};
+\draw[vector,draw=Field] (233:.14)--(233:2.12) node[right,pos=.75]{$\vect p'_4$};
+\draw (1.05,0) arc(0:53:1.05) node[pos=.55,right]{$\Theta$};
+\node[dot] at (0,0){};
+\node at (-.39,-3.11){(a) Center-of-momentum system};
+\end{scope}
+\begin{scope}[shift={(3.01,0)}]
+\draw[vector] (-3.02,0)--(-.17,0) node[below,midway]{$\vect p_1$};
+\draw (.22,0)--(3.01,0);
+\draw[vector,draw=Orbit] (25:.17)--(25:3.27) node[above,pos=.49]{$\vect p_3$};
+\draw[vector,draw=Field] (256:.17)--(256:2.83) node[right,pos=.49]{$\vect p_4$};
+\draw (1.55,0) arc(0:25:1.55) node[midway,right]{$\vartheta$};
+\node[dot] at (0,0){};
+\node at (0,-3.11){(b) Laboratory system};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,10 @@
+% Fig. 3.28: Euler's collinear solution. Coordinates: pixels of PDF p. 131.
+% Ellipses about the common focus (674,1230.5); m_1, m_2, m_3 are the exact intersections with a line of slope .598.
+\begin{tikzpicture}[scan]
+  \draw[curve,Field] (561.5,1230.5) ellipse[x radius=124.5,y radius=61.5];
+  \draw[curve,Orbit] (834.5,1230.5) ellipse[x radius=184.5,y radius=91];
+  \draw[curve,Spin] (721,1230.5) ellipse[x radius=56.7,y radius=30];
+  \draw (437,1230.5) -- (1019,1230.5); \draw (571.5,1291.8) -- (826.0,1139.6);
+  \foreach \p in {{437,1230.5},{674,1230.5},{777.7,1230.5},{1019,1230.5},{826.0,1139.6},{724.1,1200.5},{571.5,1291.8}} \fill (\p) circle[radius=3.6];
+  \node[lab,text=Orbit] at (826,1121) {$m_1$}; \node[lab,text=Spin] at (712,1185) {$m_2$}; \node[lab,text=Field] at (559,1277) {$m_3$};
+\end{tikzpicture}

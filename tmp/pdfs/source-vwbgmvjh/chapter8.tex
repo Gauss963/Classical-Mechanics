@@ -1,0 +1,1007 @@
+% Source PDF 343
+\chap{The Hamilton Equations of Motion}{The Hamilton Equations of Motion}
+\origpage{334}%
+The Lagrangian formulation of mechanics was developed largely in the first two chapters, and most of the subsequent discussion has been in the nature of application, but still within the framework of the Lagrangian procedure. In this chapter we resume the formal development of mechanics, turning our attention to an alternative statement of the structure of the theory known as the Hamiltonian formulation. Nothing new is added to the physics involved; we simply gain another (and more powerful) method of working with the physical principles already established. The Hamiltonian methods are not particularly superior to Lagrangian techniques for the direct solution of mechanical problems. Rather, the usefulness of the Hamiltonian viewpoint lies in providing a framework for theoretical extensions in many areas of physics. Within classical mechanics it forms the basis for further developments, such as Hamilton--Jacobi theory, perturbation approaches and chaos. Outside classical mechanics, the Hamiltonian formulation provides much of the language with which present-day statistical mechanics and quantum mechanics is constructed. We shall assume in the following chapters that the mechanical systems are holonomic and that the forces are monogenic, that is, derived either from a potential dependent upon position only, or from velocity-dependent generalized potentials of the type discussed in Section~\sr{1.5}.
+
+\sect{Legendre Transformations and the Hamilton Equations of Motion}{LEGENDRE TRANSFORMATIONS AND THE HAMILTON EQUATIONS OF MOTION}
+
+In the Lagrangian formulation (nonrelativistic), a system with $n$ degrees of freedom possesses $n$ equations of motion of the form
+\begin{equation}
+\frac{\dd}{\dd t} \left( \frac{\partial L}{\partial \dot{q}_i} \right) - \frac{\partial L}{\partial q_i} = 0. \eqn{8.1}
+\end{equation}
+As the equations are of second order, the motion of the system is determined for all time only when $2n$ initial values are specified, for example, the $n$ $q_i$'s and $n$ $\dot{q}_i$'s at a particular time $t_1$, or then $n$ $q_i$'s at \emph{two} times, $t_1$ and $t_2$. We represent the state of the system by a point in an $n$-dimensional \emph{configuration space} whose coordinates are the $n$ generalized coordinates $q_i$ and follow the motion of the system point in time as it traverses its path in configuration space. Physically, in the Lagrangian viewpoint a system with $n$ independent degrees of freedom is a
+% Source PDF 344
+\origpage{335}%
+problem in $n$ independent variables $q_i(t)$, and $\dot{q}_i$ appears only as a shorthand for the time derivative of $q_i$. All $n$ coordinates must be independent. In the Hamiltonian formulation there can be no constraint equations among the coordinates. If the $n$ coordinates are not independent, a reduced set of $m$ coordinates, with $m < n$, must be used for the formulation of the problem before proceeding with the following steps.
+
+The Hamiltonian formulation is based on a fundamentally different picture. We seek to describe the motion in terms of \emph{first-order} equations of motion. Since the number of initial conditions determining the motion must of course still be $2n$, there must be $2n$ independent first-order equations expressed in terms of $2n$ \emph{independent variables}. Hence, the $2n$ equations of the motion describe the behavior of the system point in a \emph{phase space} whose coordinates are the $2n$ independent variables. In thus doubling our set of independent quantities, it is natural (though not inevitable) to choose half of them to be the $n$ generalized coordinates $q_i$. As we shall see, the formulation is nearly symmetric if we choose the other half of the set to be the generalized or \emph{conjugate momenta} $p_i$ already introduced by the definition (cf.~Eq.~\er{2.44}):
+\begin{equation}
+p_i = \frac{\partial L(q_j, \dot{q}_j, t)}{\partial \dot{q}_i} \quad (\text{no sum on } j) \eqn{8.2}
+\end{equation}
+where the $j$ index shows the set of $q$'s and $\dot{q}$'s. The quantities $(q, p)$ are known as the \emph{canonical variables}.\fn{Unless otherwise specified, in this and subsequent chapters the symbol $p$ will be used only for the conjugate or canonical momentum. When the forces are velocity dependent, the canonical momentum will differ from the corresponding mechanical momentum (cf.~Eq.~\er{2.47}).}
+
+From the mathematical viewpoint, it can however be claimed that the $q$'s and $\dot{q}$'s have been treated as distinct variables. In Lagrange's equations, Eq.~\er{8.1}, the partial derivative of $L$ with respect to $q_i$ means a derivative taken with all other $q$'s and all $\dot{q}$'s constant. Similarly, in the partial derivatives with respect to $\dot{q}$, the $q$'s are kept constant. Treated strictly as a mathematical problem, the transition from Lagrangian to Hamiltonian formulation corresponds to changing the variables in our mechanical functions from $(q, \dot{q}, t)$ to $(q, p, t)$, where $p$ is related to $q$ and $\dot{q}$ by Eqs.~\er{8.2}. The procedure for switching variables in this manner is provided by the \emph{Legendre transformation}, which is tailored for just this type of change of variable.
+
+Consider a function of only two variables $f(x, y)$, so that a differential of $f$ has the form
+\begin{equation}
+\dd f = u \, \dd x + v \, \dd y, \eqn{8.3}
+\end{equation}
+where
+\begin{equation}
+u = \frac{\partial f}{\partial x}, \quad v = \frac{\partial f}{\partial y}. \eqn{8.4}
+\end{equation}
+
+% Source PDF 345
+\origpage{336}%
+We wish now to change the basis of description from $x$, $y$ to a new distinct set of variables $u$, $y$, so that differential quantities are expressed in terms of the differentials $\dd u$ and $\dd y$. Let $g$ be a function of $u$ and $y$ defined by the equation
+\begin{equation}
+g = f - ux. \eqn{8.5}
+\end{equation}
+A differential of $g$ is then given as
+\begin{equation*}
+\dd g = \dd f - u \dd x - x \dd u,
+\end{equation*}
+or, by \er{8.3}, as
+\begin{equation*}
+\dd g = v \dd y - x \dd u,
+\end{equation*}
+which is exactly in the form desired. The quantities $x$ and $v$ are now functions of the variables $u$ and $y$ given by the relations
+\begin{equation}
+x = -\frac{\partial g}{\partial u}, \quad v = \frac{\partial g}{\partial y}, \eqn{8.6}
+\end{equation}
+which are the analogues of Eqs.~\er{8.4}.
+
+The Legendre transformation so defined is used frequently in thermodynamics. The first law of thermodynamics relates the differential change in energy, $\dd U$, to the corresponding change in heat content, $\dd Q$, and the work done, $\dd W$:
+\begin{equation}
+\dd U = \dd Q - \dd W. \eqn{8.7}
+\end{equation}
+For a gas undergoing a reversible process, Eq.~\er{8.7} can be written as
+\begin{equation}
+\dd U = T \dd S - P \dd V, \eqn{8.8}
+\end{equation}
+where $U(S, V)$ is written as a function of the entropy, $S$, and the volume, $V$, where the temperature, $T$, and the gas pressure, $P$, are given by
+\begin{equation}
+T = \frac{\partial U}{\partial S} \quad \text{and} \quad P = -\frac{\partial U}{\partial V}. \eqn{8.9}
+\end{equation}
+The enthalpy, $H(S, P)$ is generated by the Legendre transformation
+\begin{equation}
+H = U + PV, \eqn{8.10}
+\end{equation}
+which gives
+\begin{equation}
+\dd H = T \dd S + V \dd P. \eqn{8.11}
+\end{equation}
+where
+\begin{equation*}
+T = \frac{\partial H}{\partial S} \quad \text{and} \quad V = \frac{\partial H}{\partial P}.
+\end{equation*}
+% Source PDF 346
+\origpage{337}%
+Additional Legendre transformations,
+\begin{equation}
+\begin{aligned} F &= U - TS \\ G &= H - TS, \end{aligned} \eqn{8.12}
+\end{equation}
+generate the Helmholtz free energy, $F(T, V)$, and the Gibbs free energy, $G(T, P)$.
+
+The transformation from $(q, \dot{q}, t)$ to $(q, p, t)$ differs from the type considered in Eqs.~\er{8.3} to \er{8.12} only in that more than one variable is to be transformed. We begin by writing the differential of the Lagrangian, $L(q, \dot{q}, t)$, as
+\begin{equation}
+\dd L = \frac{\partial L}{\partial q_i} \dd q_i + \frac{\partial L}{\partial \dot{q}_i} \dd \dot{q}_i + \frac{\partial L}{\partial t} \dd t. \eqn{8.13}
+\end{equation}
+The canonical momentum was defined in Eq.~\er{2.44} as $p_i = \partial L / \partial \dot{q}_i$; substituting this into the Lagrange equation \er{8.1}, we obtain
+\begin{equation}
+\dot{p}_i = \frac{\partial L}{\partial q_i}, \eqn{8.14}
+\end{equation}
+so Eq.~\er{8.13} can be written as
+\begin{equation}
+\dd L = \dot{p}_i \dd q_i + p_i \dd \dot{q}_i + \frac{\partial L}{\partial t} \dd t. \eqn{8.13'}
+\end{equation}
+The Hamiltonian $H(q, p, t)$ is generated by the Legendre transformation
+\begin{equation}
+H(q, p, t) = \dot{q}_i p_i - L(q, \dot{q}, t), \eqn{8.15}
+\end{equation}
+which has the differential
+\begin{equation}
+\dd H = \dot{q}_i \dd p_i - \dot{p}_i \dd q_i - \frac{\partial L}{\partial t}, \eqn{8.16}
+\end{equation}
+where the term $p_i \dd \dot{q}_i$ is removed by the Legendre transformation. Since $\dd H$ can also be written as
+\begin{equation}
+\dd H = \frac{\partial H}{\partial q_i} \dd q_i + \frac{\partial H}{\partial p_i} \dd p_i + \frac{\partial H}{\partial t} \dd t, \eqn{8.17}
+\end{equation}
+we obtain the $2n + 1$ relations
+\begin{equation}
+\left. \begin{aligned} \dot{q}_i &= \frac{\partial H}{\partial p_i} \\ -\dot{p}_i &= \frac{\partial H}{\partial q_i} \end{aligned} \right\} \eqn{8.18}
+\end{equation}
+\begin{equation}
+-\frac{\partial L}{\partial t} = \frac{\partial H}{\partial t}. \eqn{8.19}
+\end{equation}
+% Source PDF 347
+\origpage{338}%
+Equations~\er{8.18} are known as the \emph{canonical equations of Hamilton}; they constitute the desired set of $2n$ first-order equations of motion replacing the $n$ second-order Lagrange equations.\fn{Canonical is used here presumably in the sense of designating a simple, general set of standard equations. It appears that the term was first introduced by C. G. J. Jacobi in 1837 (\emph{Comptes rendus de l'Académie des Sciences de Paris}, 5, p. 61) but in a slightly different context referring to an application of Hamilton's equations of motion to perturbation theory. Although the term rapidly gained common usage, the reason for its introduction apparently remained obscure even to contemporaries. By 1879, only 45 years after Hamilton explicitly introduced his equations, Thomson (Lord Kelvin) and Tait were moved by the adjective ``canonical'' to exclaim ``Why it has been so called would be hard to say''}
+
+The first half of Hamilton's equations give the $\dot{q}_i$'s as functions of $(q, p, t)$. They form therefore the inverse of the constitutive equations \er{8.2}, which define the momenta $p_i$ as functions of $(q, \dot{q}, t)$. It may therefore be said that they provide no new information. In terms of solving mechanical problems by means of the canonical equations, the statement is correct. But within the framework of the Hamiltonian picture, where $H(q, p, t)$ is some given function obtained no matter how, the two halves of the set of Hamiltonian equations are equally independent and meaningful. The first half says how $\dot{q}$ depends on $q$, $p$, and $t$; the second says the same thing for $\dot{p}$.
+
+Of course, the Hamiltonian $H$ is constructed in the same manner, and has identically the same value, as $h$, the energy function defined in Eq.~\er{2.53}. But they are functions of different variables: Like the Lagrangian, $h$ is a function of $q$, $\dot{q}$ (and possibly $t$), while $H$ must always be expressed as a function of $q$, $p$ (and possibly $t$). It is to emphasize this difference in functional behavior that different symbols have been given to the quantities even though they have the same numerical values.
+
+Nominally, the Hamiltonian for each problem must be constructed via the Lagrangian formulation. The formal procedure calls for a lengthy sequence of steps:
+\begin{enumerate}
+\item With a chosen set of generalized coordinates, $q_i$, the Lagrangian $L(q_i, \dot{q}_i, t) = T - V$ is constructed.
+
+\item The conjugate momenta are defined as functions of $q_i$, $\dot{q}_i$, and $t$ by Eqs.~\er{8.2}.
+
+\item Equation~\er{8.15} is used to form the Hamiltonian. At this stage we have some mixed function of $q_i$, $\dot{q}_i$, $p_i$, and $t$.
+
+\item Equations~\er{8.2} are then inverted to obtain $\dot{q}_i$ as functions of $(q, p, t)$. Possible difficulties in the inversion will be discussed below.
+
+\item The results of the previous step are then applied to eliminate $\dot{q}$ from $H$ so as to express it solely as a function of $(q, p, t)$.
+\end{enumerate}
+
+Now we are ready to use the Hamiltonian in the canonical equations of motion.
+
+For many physical systems it is possible to shorten this drawn-out sequence quite appreciably. As has been described in Section~\sr{2.7}, in many problems the Lagrangian is the sum of functions each homogeneous in the generalized
+% Source PDF 348
+\origpage{339}%
+velocities of degree 0, 1, and 2, respectively. In that case, $H$ by the prescription of Eq.~\er{8.15} is given by (cf.~Eqs.~\er{2.53} and \er{2.55})
+\begin{equation}
+H = \dot{q}_i p_i - L = \dot{q}_i p_i - [L_0(q_i, t) + L_1(q_i, t)\dot{q}_k + L_2(q_i, t)\dot{q}_k\dot{q}_m] \eqn{8.20}
+\end{equation}
+(no sum on $i$ in the square brackets) where $L_0$ is the part of the Lagrangian that is independent of the generalized velocities, $L_1$ represents the coefficients of the part of the Lagrangian that is homogeneous in $\dot{q}_i$ in the first degree, and $L_2$ is the part that is homogeneous in $\dot{q}_i$ in the second degree. Further, if the equations defining the generalized coordinates don't depend on time explicitly, then $L_2\dot{q}_k\dot{q}_m = T$ (the kinetic energy), and if the forces are derivable from a conservative potential $V$ (that is, work is independent of the path), then $L_0 = -V$. When both these conditions are satisfied, the Hamiltonian is \emph{automatically} the total energy:
+\begin{equation}
+H = T + V = E. \eqn{8.21}
+\end{equation}
+If either Eq.~\er{8.20} or \er{8.21} holds, then much of the algebra in steps 3 and 4 above is eliminated.
+
+We can at times go further. In large classes of problems, it happens that $L_2$ is a quadratic function of the generalized velocities and $L_1$ is a linear function of the same variables with the following specific functional dependencies:
+\begin{equation}
+L(q_i, \dot{q}_i, t) = L_0(q, t) + \dot{q}_i a_i(q, t) + \dot{q}_i^2 T_i(q, t), \eqn{8.22}
+\end{equation}
+where the $a_i$'s and the $T_i$'s are functions of the $q$'s and $t$.
+
+The algebraic manipulations required in steps 2--5 can then be carried out, at least formally, once and for all. To show this, let us form the $\dot{q}_i$'s into a single column matrix $\dot{\vect{q}}$. Under the given assumptions the Lagrangian can be written as
+\begin{equation}
+L(q, \dot{q}, t) = L_0(q, t) + \tilde{\dot{\vect{q}}}\vect{a} + \frac{1}{2}\tilde{\dot{\vect{q}}}\mat{T}\dot{\vect{q}}, \eqn{8.23}
+\end{equation}
+where the single row matrix $\tilde{\dot{\vect{q}}}$ has been written explicitly as the transpose of a single column matrix, $\dot{\vect{q}}$. Here $\vect{a}$ is a column matrix, and $\mat{T}$ is a square $n \times n$ matrix (much like the corresponding matrix introduced in Section~\sr{6.2}). The elements of both are in general functions of $q$ and $t$. To illustrate this formalism, let us consider the special case where $q_i = \{x, y, z\}$ and $\mat{T}$ is diagonal. We would then write
+\begin{equation}
+\frac{1}{2}\tilde{\dot{\vect{q}}}\mat{T}\dot{\vect{q}} = \frac{1}{2}(\dot{x}\dot{y}\dot{z}) \begin{bmatrix} m & 0 & 0 \\ 0 & m & 0 \\ 0 & 0 & m \end{bmatrix} \begin{bmatrix} \dot{x} \\ \dot{y} \\ \dot{z} \end{bmatrix} = \frac{m}{2}(\dot{x}^2 + \dot{y}^2 + \dot{z}^2) \eqn{8.24a}
+\end{equation}
+and
+\begin{equation}
+\tilde{\dot{\vect{q}}}\vect{a} = (\dot{x}\dot{y}\dot{z}) \begin{bmatrix} a_x \\ a_y \\ a_z \end{bmatrix} = a_x\dot{x} + a_y\dot{y} + a_z\dot{z} = \vect{a} \cdot \dot{\vect{r}}. \eqn{8.24b}
+\end{equation}
+% Source PDF 349
+\origpage{340}%
+In this notation the Hamiltonian, $H = \tilde{\dot{\vect{q}}}\vect{p} - L$, becomes
+\begin{equation}
+H = \tilde{\dot{\vect{q}}}(\vect{p} - \vect{a}) - \frac{1}{2}\tilde{\dot{\vect{q}}}\mat{T}\dot{\vect{q}} - L_0. \eqn{8.24c}
+\end{equation}
+The conjugate momenta, considered as a column matrix $\vect{p}$, is then, by Eq.~\er{8.2}, given as
+\begin{equation}
+\vect{p} = \mat{T}\dot{\vect{q}} + \vect{a}, \eqn{8.25}
+\end{equation}
+which can be inverted (step 4) to the column vector $\dot{\vect{q}}$
+\begin{equation}
+\dot{\vect{q}} = \mat{T}^{-1}(\vect{p} - \vect{a}). \eqn{8.26a}
+\end{equation}
+This step presupposes that $\mat{T}^{-1}$ exists, which it normally does by virtue of the positive definite property of kinetic energy.
+
+The corresponding equation for $\tilde{\dot{\vect{q}}}$ is
+\begin{equation}
+\tilde{\dot{\vect{q}}} = (\tilde{\vect{p}} - \tilde{\vect{a}})\mat{T}^{-1}. \eqn{8.26b}
+\end{equation}
+To obtain the correct functional form for the Hamiltonian, Eqs.~\er{8.26} must be used to replace $\dot{\vect{q}}$ and $\tilde{\dot{\vect{q}}}$, yielding the final form for the Hamiltonian:
+\begin{equation}
+H(q, p, t) = \frac{1}{2}(\tilde{\vect{p}} - \tilde{\vect{a}})\mat{T}^{-1}(\vect{p} - \vect{a}) - L_0(q, t). \eqn{8.27}
+\end{equation}
+If the Lagrangian can be written in the form of Eq.~\er{8.23}, then we can immediately skip the intervening steps and write the Hamiltonian as Eq.~\er{8.27}. The inverse matrix $\mat{T}^{-1}$ can usually most easily be obtained straightforwardly as
+\begin{equation}
+\mat{T}^{-1} = \frac{\tilde{\mat{T}}_c}{|\mat{T}|}, \eqn{8.28}
+\end{equation}
+where $\mat{T}_c$ is the cofactor matrix whose elements $(\mat{T}_c)_{jk}$ are $(-1)^{j+k}$ times the determinant of the matrix obtained by striking out the $j$th row and the $k$th column of $\mat{T}$.
+
+In the example Eq.~\er{8.24a}, these three matrices are given explicitly by
+\begin{equation*}
+\mat{T} = \begin{bmatrix} m & 0 & 0 \\ 0 & m & 0 \\ 0 & 0 & m \end{bmatrix}, \quad \mat{T}^{-1} = \begin{bmatrix} \frac{1}{m} & 0 & 0 \\ 0 & \frac{1}{m} & 0 \\ 0 & 0 & \frac{1}{m} \end{bmatrix}, \quad \text{and}
+\end{equation*}
+\begin{equation*}
+\tilde{\mat{T}}_c = \begin{bmatrix} m^2 & 0 & 0 \\ 0 & m^2 & 0 \\ 0 & 0 & m^2 \end{bmatrix},
+\end{equation*}
+and the determinant $|\mat{T}| = m^3$. It is easy to see that for the usual case when $\mat{T}$ is diagonal, then $\mat{T}^{-1}$ is also diagonal with elements that are just the reciprocals of the corresponding elements of $\mat{T}$.
+% Source PDF 350
+\origpage{341}%
+A number of exercises in applying this formalism to various mechanical systems will be found in the problems at the end of the chapter. Two very simple examples are considered here because they illustrate some important aspects of the technique. First consider the spatial motion of a particle in a central force field, using spherical polar coordinates $(r, \theta, \phi)$ for the generalized coordinates. The potential energy is some function $V(r)$ and the kinetic energy is
+\begin{equation}
+T = \frac{mv^2}{2} = \frac{m}{2}(\dot{r}^2 + r^2 \sin^2 \theta \dot{\phi}^2 + r^2 \dot{\theta}^2). \eqn{8.28'}
+\end{equation}
+Clearly the Hamiltonian has the form of Eq.~\er{8.21} and corresponds to the total energy $T + V$. Since $\mat{T}$ is diagonal the form of $H$ is, by inspection,
+\begin{equation}
+H(r, \theta, p_r, p_\theta, p_\phi) = \frac{1}{2m} \left( p_r^2 + \frac{p_\theta^2}{r^2} + \frac{p_\phi^2}{r^2 \sin^2 \theta} \right) + V(r). \eqn{8.29}
+\end{equation}
+Note that the Hamiltonian would have a different functional form if the generalized coordinates were chosen to be the Cartesian coordinates $x_i$ of the particle. If we make that choice, then the kinetic energy has the form
+\begin{equation*}
+T = \frac{mv^2}{2} = \frac{m\dot{x}_i \dot{x}_i}{2},
+\end{equation*}
+so that the Hamiltonian is now
+\begin{equation}
+H(x_i, p_i) = \frac{p_i p_i}{2m} + V(r). \eqn{8.30}
+\end{equation}
+It is sometimes convenient to form the canonical momenta $p_i$ conjugate to $x_i$ into a vector $\vect{p}$ such that the Hamiltonian can be written as
+\begin{equation}
+H(x_i, p_i) = \frac{\vect{p} \cdot \vect{p}}{2m} + V(\sqrt{x_i x^i}). \eqn{8.31}
+\end{equation}
+We can of course take the components of $\vect{p}$ relative to any coordinate system we desire, curvilinear spherical coordinates, for example. But it is important not to confuse, say, $p_\theta$ with the $\theta$ component of $\vect{p}$, designated as $(\vect{p})_\theta$. The former is the canonical momentum conjugate to the coordinate $\theta$; the latter is the $\theta$ component of the momentum vector conjugate to the Cartesian coordinates. Dimensionally, it is clear they are quite separate quantities; $p_\theta$ is an angular momentum, $(\vect{p})_\theta$ is a linear momentum. \emph{Whenever a vector is used from here on to represent canonical momenta it will refer to the momenta conjugate to Cartesian position coordinates.}
+
+For a second example, let us consider a single (nonrelativistic) particle of mass $m$ and charge $q$ moving in an electromagnetic field. By Eq.~\er{1.63}, the Lagrangian for this system is
+\begin{equation*}
+L = T - V = \frac{1}{2}mv^2 - q\phi + q\vect{A} \cdot \vect{v}.
+\end{equation*}
+where the scalar potential term, $-q\phi$, is the $L_0$ term of the Lagrangian as expressed in Eq.~\er{8.22} and the vector potential term, $q\vect{A} \cdot \vect{v}$, is the $L_1$ term.
+% Source PDF 351
+\origpage{342}%
+Using Cartesian position coordinates as generalized coordinates, the Lagrangian can also be written as
+\begin{equation}
+L = \frac{m\dot{x}_i\dot{x}_i}{2} + qA_i\dot{x}_i - q\phi, \eqn{8.32}
+\end{equation}
+where the potentials $\phi$ and $\vect{A}$ are in general functions of $x_i$ and the time.
+
+There is now a linear term in the generalized velocities such that the matrix $\vect{a}$ has the elements $qA_i$. Because of this linear term in $V$, the Hamiltonian is \emph{not} $T + V$. However, it is still in this case the total energy since the ``potential'' energy in an electromagnetic field is determined by $\phi$ alone. The canonical momenta, either by Eq.~\er{8.2} or Eq.~\er{8.25}, are
+\begin{equation}
+p_i = m\dot{x}_i + qA_i, \eqn{8.33}
+\end{equation}
+and the Hamiltonian (cf.~Eq.~\er{8.27}) is
+\begin{equation}
+H = \frac{(p_i - qA_i)(p_i - qA_i)}{2m} + q\phi, \eqn{8.34}
+\end{equation}
+which is the total energy of the particle. Again, the momenta $p_i$ can be formed into a vector $\vect{p}$ and $H$ written as
+\begin{equation}
+H = \frac{1}{2m}(\vect{p} - q\vect{A})^2 + q\phi, \eqn{8.35}
+\end{equation}
+and remembering that $\vect{p}$ refers only to momenta conjugate to $x_i$.
+
+It is clear that Hamilton's equations of motion do not treat the coordinates and momenta in a completely symmetric fashion. The equation for $\dot{p}$ has a minus sign that is absent in the equation for $\dot{q}$. Considerable ingenuity has been exercised in devising nomenclature schemes that result in entirely symmetric equations, or combine the two sets into one. Most of these schemes have only curiosity value, but one has proved to be an elegant and powerful tool for manipulating the canonical equations and allied expressions.
+
+For a system of $n$ degrees of freedom, we construct a column matrix $\bvec{\eta}$ with $2n$ elements such that
+\begin{equation}
+\eta_i = q_i, \quad \eta_{i+n} = p_i; \quad i \leq n. \eqn{8.36}
+\end{equation}
+Similarly, the column matrix $\partial H / \partial \bvec{\eta}$ has the elements
+\begin{equation}
+\left( \frac{\partial H}{\partial \bvec{\eta}} \right)_i = \frac{\partial H}{\partial q_i}, \quad \left( \frac{\partial H}{\partial \bvec{\eta}} \right)_{i+n} = \frac{\partial H}{\partial p_i}; \quad i \leq n. \eqn{8.37}
+\end{equation}
+Finally, let $\mat{J}$ be the $2n \times 2n$ square matrix composed of four $n \times n$ zero and unit matrices according to the scheme
+\begin{equation}
+\mat{J} = \begin{bmatrix} \mat{0} & \mat{1} \\ -\mat{1} & \mat{0} \end{bmatrix} \eqn{8.38a}
+\end{equation}
+% Source PDF 352
+\origpage{343}%
+with the following transpose matrix, which is its inverse
+\begin{equation}
+\tilde{\mat{J}} = \begin{bmatrix} \mat{0} & -\mat{1} \\ \mat{1} & \mat{0} \end{bmatrix}, \eqn{8.38b}
+\end{equation}
+which means
+\begin{equation}
+\tilde{\mat{J}}\mat{J} = \mat{J}\tilde{\mat{J}} = \mat{1} = \begin{bmatrix} \mat{1} & \mat{0} \\ \mat{0} & \mat{1} \end{bmatrix}, \eqn{8.38c}
+\end{equation}
+so
+\begin{equation}
+\tilde{\mat{J}} = -\mat{J} = \mat{J}^{-1} \eqn{8.38d}
+\end{equation}
+and
+\begin{equation}
+\mat{J}^2 = -\mat{1}, \eqn{8.38e}
+\end{equation}
+and the determinant is
+\begin{equation}
+|\mat{J}| = +1. \eqn{8.38f}
+\end{equation}
+Here $\mat{0}$ is the $n \times n$ matrix all of whose elements is zero, and $\mat{1}$ is the standard $n \times n$ unit matrix. Hamilton's equations of motion can then be written in compact form as
+\begin{equation}
+\dot{\bvec{\eta}} = \mat{J} \frac{\partial H}{\partial \bvec{\eta}}. \eqn{8.39}
+\end{equation}
+For two coordinate variables, this has the expanded form
+\begin{equation}
+\begin{bmatrix} \dot{q}_1 \\ \dot{q}_2 \\ \dot{p}_1 \\ \dot{p}_2 \end{bmatrix} = \begin{bmatrix} 0 & 0 & 1 & 0 \\ 0 & 0 & 0 & 1 \\ -1 & 0 & 0 & 0 \\ 0 & -1 & 0 & 0 \end{bmatrix} \begin{bmatrix} -\dot{p}_1 \\ -\dot{p}_2 \\ \dot{q}_1 \\ \dot{q}_2 \end{bmatrix}, \eqn{8.40}
+\end{equation}
+where use was made of Eqs.~\er{8.37} and \er{8.18}. This method of displaying the canonical equations of motion will be referred to as Hamilton's equations in matrix or \emph{symplectic}\fn{The term \emph{symplectic} comes from the Greek for ``intertwined,'' particularly appropriate for Hamilton's equations where $\dot{q}$ is matched with a derivative with respect to $p$ and $\dot{p}$ similarly with the negative of a $q$ derivative. H. Weyl first introduced the term in 1939 in his book \emph{The Classical Groups}.} notation. In subsequent chapters we shall frequently employ this matrix form of the equations.
+
+\sect{Cyclic Coordinates and Conservation Theorems}{CYCLIC COORDINATES AND CONSERVATION THEOREMS}
+
+According to the definition given in Section~\sr{2.6}, a cyclic coordinate $q_j$ is one that does not appear explicitly in the Lagrangian; by virtue of Lagrange's equations
+% Source PDF 353
+\origpage{344}%
+its conjugate momentum $p_j$ is then a constant. But comparison of Eq.~\er{8.14} with Eq.~\er{8.16} has already told us that
+\begin{equation*}
+\dot{p}_i = \frac{\partial L}{\partial q_j} = -\frac{\partial H}{\partial q_j}.
+\end{equation*}
+A coordinate that is cyclic will thus also be absent from the Hamiltonian.\fn{This conclusion also follows from the definition of Eq.~\er{8.15}, for $H$ differs from $-L$ only by $p_i \dot{q}_i$, which does not involve $q_i$, explicitly.} Conversely if a generalized coordinate does not occur in $H$, the conjugate momentum is conserved. The momentum conservation theorems of Section~\sr{2.6} can thus be transferred to the Hamiltonian formulation with no more than a substitution of $H$ for $L$. In particular, the connection between the invariance or symmetry properties of the physical system and the constants of the motion can also be derived in terms of the Hamiltonian. For example, if a system is completely self-contained, with only internal forces between the particles, then the system can be moved as a rigid ensemble without affecting the forces or subsequent motion. The system is said to be invariant under a rigid displacement. Hence, a generalized coordinate describing such a rigid motion will not appear explicitly in the Hamiltonian, and the corresponding conjugate momentum will be conserved. If the rigid motion is a translation along some particular direction, then the conserved momentum is the corresponding Cartesian component of the total linear (canonical) momentum of the system. Since the direction is arbitrary, the total vector linear momentum is conserved. The rigid displacement may be a rotation, from whence it follows that the total angular momentum vector is conserved. Even if the system interacts with external forces, there may be a symmetry in the situation that leads to a conserved canonical momentum. Suppose the system is symmetrical about a given axis so that $H$ is invariant under rotation about that axis. Then $H$ obviously cannot involve the rotation angle about the axis and the particular angle variable must be a cyclic coordinate. It follows, as in Section~\sr{2.6}, that the component of the angular momentum about that axis is conserved.\fn{The relation between conservation laws, symmetry of the Lagrangian, (and the Hamiltonian) of the system is called Noether's theorem. The formal proof is given in Section~\sr{13.7}.}
+
+The considerations concerning $h$ in Section~\sr{2.7} have already shown that if $L$ (and in consequence of Eq.~\er{8.15}, also $H$) is not an explicit function of $t$, then $H$ is a constant of motion. This can also be seen directly from the equations of motion \er{8.18} by writing the total time derivative of the Hamiltonian as
+\begin{equation*}
+\frac{\dd H}{\dd t} = \frac{\partial H}{\partial q_i} \dot{q}_i + \frac{\partial H}{\partial p_i} \dot{p}_i + \frac{\partial H}{\partial t}.
+\end{equation*}
+In consequence of the equations of motion \er{8.18}, the first two sums on the right cancel each other, and it therefore follows that
+\begin{equation}
+\frac{\dd H}{\dd t} = \frac{\partial H}{\partial t} = -\frac{\partial L}{\partial t}. \eqn{8.41}
+\end{equation}
+
+% Source PDF 354
+\origpage{345}%
+Thus if $t$ doesn't appear explicitly in $L$, it will also not be present in $H$, and $H$ will be constant in time.
+
+Further, it was proved in Section~\sr{2.7} that if the equations of transformation that define the generalized coordinates \er{1.38},
+\begin{equation*}
+\vect{r}_m = \vect{r}_m(q_1, \dots, q_n; t),
+\end{equation*}
+do not depend explicitly upon the time, and if the potential is velocity independent, then $H$ is the total energy, $T + V$. The identification of $H$ as a constant of the motion and as the total energy are two separate matters, and the conditions sufficient for the one are not enough for the other. It can happen that the Eqs.~\er{1.38} do involve time explicitly but that $H$ does not. In this case, $H$ is a constant of the motion but it is \emph{not} the total energy. As was also emphasized in Section~\sr{2.6}, the Hamiltonian is dependent both in magnitude and in functional form upon the initial choice of generalized coordinates. For the Lagrangian, we have a specific prescription, $L = T - V$, and a change of generalized coordinates within that prescription may change the functional appearance of $L$ but cannot alter its magnitude. On the other hand, use of a different set of generalized coordinates in the definition for the Hamiltonian, Eq.~\er{8.15}, may lead to an entirely different quantity for the Hamiltonian. It may be that for one set of generalized coordinates $H$ is conserved, but that for another it varies in time.
+
+To illustrate some of these points in a simple example, we may consider a somewhat artificial one-dimensional system. Suppose a point mass $m$ is attached to a spring, of force constant $k$, the other end of which is fixed on a massless cart that is being moved uniformly by an external device with speed $v_0$ (cf.~Fig.~\fr{8.1}). If we take as generalized coordinate the position $x$ of the mass particle in the stationary system, then the Lagrangian of the system is obviously
+\begin{equation}
+L(x, \dot{x}, t) = T - V = \frac{m\dot{x}^2}{2} - \frac{k}{2}(x - v_0t)^2. \eqn{8.42}
+\end{equation}
+(For simplicity, the origin has been chosen so that the cart passes through it at $t = 0$.) The corresponding equation of motion is clearly
+\begin{equation*}
+m\ddot{x} = -k(x - v_0t).
+\end{equation*}
+\bookfig{8.1}{A harmonic oscillator fixed to a uniformly moving cart.}
+% Source PDF 355
+\origpage{346}%
+An obvious way of solving this equation is to change the unknown to $x'(t)$ defined as
+\begin{equation}
+x' = x - v_0 t, \eqn{8.43}
+\end{equation}
+and noting that $\ddot{x}' = \ddot{x}$, the equation of motion becomes
+\begin{equation}
+m\ddot{x}' = -kx'. \eqn{8.44}
+\end{equation}
+From Eq.~\er{8.43}, $x'$ is the displacement of the particle relative to the cart; Eq.~\er{8.44} says that to an observer on the cart the particle exhibits simple harmonic motion, as would be expected on the principle of equivalence in Galilean relativity.
+
+Having looked at the nature of the motion, let us consider the Hamiltonian formulation. Since $x$ is the Cartesian coordinate of the particle, and the potential does not involve generalized velocities, the Hamiltonian relative to $x$ is the sum of the kinetic and potential energies, that is, the total energy. In functional form the Hamiltonian is given by
+\begin{equation}
+H(x, p, t) = T + V = \frac{p^2}{2m} + \frac{k}{2}(x - v_0 t)^2. \eqn{8.45}
+\end{equation}
+The Hamiltonian is the total energy of the system, but since it is explicitly a function of $t$, it is \emph{not} conserved. Physically this is understandable; energy must flow into and out of the ``external physical device'' to keep the cart moving uniformly against the reaction of the oscillating particle.\fn{Put another way, the moving cart constitutes a time-dependent constraint on the particle, and the force of the constraint does do work in actual (\emph{not} virtual) displacement of the system.}
+
+Suppose now we formulated the Lagrangian from the start in terms of the relative coordinate $x'$. The same prescription gives the Lagrangian as
+\begin{equation}
+L(x', \dot{x}') = \frac{m\dot{x}'^2}{2} + m\dot{x}'v_0 + \frac{mv_0^2}{2} - \frac{kx'^2}{2}. \eqn{8.46}
+\end{equation}
+In setting up the corresponding Hamiltonian, we note there is now a term linear in $\dot{x}'$, with the single component of $\vect{a}$ being $mv_0$. The new Hamiltonian is now
+\begin{equation}
+H'(x', p') = \frac{(p' - mv_0)^2}{2m} + \frac{kx'^2}{2} - \frac{mv_0^2}{2}. \eqn{8.47}
+\end{equation}
+Note that the last term is a constant involving neither $x'$ nor $p'$; it could, if we wished, be dropped from $H'$ without affecting the resultant equations of motion. Now $H'$ is \emph{not} the total energy of the system, but it is conserved. Except for the last term, it can be easily identified as the total energy of motion of the particle relative to the moving cart. The two Hamiltonians are different in magnitude,
+% Source PDF 356
+\origpage{347}%
+time dependence, and functional behavior. But the reader can easily verify that both lead to the same motion for the particle.
+
+\bookfig{8.2}{Vibrating dumbbell under two conditions: (a) freely oscillating, and (b) oscillating with mass $m_2$ kept at a constant velocity}
+
+Additional insight into the problem of the mass cart previously discussed can be gained by considering a dumbbell of two masses connected by a spring of constant $k$. We shall consider the case where the center of mass of the dumbbell is in constant motion at a speed $v_0$ along the direction determined by the spring and allow oscillations of the masses only along this direction. This is shown in Fig.~\fr{8.2}, where C-O-M denotes the center of mass.
+
+The dumbbell is made to vibrate while its center of mass has an initial velocity $v_0$. It will continue with this velocity with uniform translational motion. This translational motion will have no effect on the oscillations. The motion of the center of mass and the motion relative to the center of mass separate as they do in the Kepler problem. Once the motion is started, energy is conserved and the Hamiltonian is the total conserved energy. The situation is different if the mass $m_2$ moves at the constant speed $v_0$ since a periodic force is applied. The center of mass and the mass $m_1$ then oscillate relative to $m_2$. Since a changing external force must be applied to the system to keep $m_2$ at the constant velocity $v_0$, the Hamiltonian is no longer conserved, nor is the Hamiltonian the total energy.
+
+\sect{Routh's Procedure}{ROUTH'S PROCEDURE}
+
+It has been remarked that the Hamiltonian formulation is not particularly helpful in the direct solution of mechanical problems. Often we can solve the $2n$ first-order equations only by eliminating some of the variables, for example, the $p$ variables, which speedily leads back to the second-order Lagrangian equations of motion. But an important exception should be noted. The Hamiltonian procedure is especially adapted to the treatment of problems involving cyclic coordinates.
+
+Let us consider the situation in Lagrangian formulation when some coordinate, say $q_n$, is cyclic. The Lagrangian as a function of $q$ and $\dot{q}$ can then be written
+\begin{equation*}
+L = L(q_1, \dots, q_{n-1}; \dot{q}_1, \dots, \dot{q}_n; t).
+\end{equation*}
+% Source PDF 357
+\origpage{348}%
+All the generalized velocities still occur in the Lagrangian and in general will be functions of the time. We still have to solve a problem of $n$ degrees of freedom, even though one degree of freedom corresponds to a cyclic coordinate. A cyclic coordinate in the Hamiltonian formulation, on the other hand, truly deserves its alternative description as ``ignorable,'' for in the same situation $p_n$ is some constant $\alpha$, and $H$ has the form
+\begin{equation*}
+H = H(q_1, \dots, q_{n-1}; p_1, \dots, p_{n-1}; \alpha; t).
+\end{equation*}
+In effect, the Hamiltonian now describes a problem involving only $n - 1$ coordinates, which may be solved completely ignoring the cyclic coordinate except as it is manifested in the constant of integration $\alpha$, to be determined from the initial conditions. The behavior of the cyclic coordinate itself with time is then found by integrating the equation of motion
+\begin{equation*}
+\dot{q}_n = \frac{\partial H}{\partial \alpha}.
+\end{equation*}
+The advantages of the Hamiltonian formulation in handling cyclic coordinates may be combined with the Lagrangian conveniences for noncyclic coordinates by a method devised by Routh. Essentially, we carry out a mathematical transformation from the $q, \dot{q}$ basis to the $q, p$ basis only for those coordinates that are cyclic, obtaining their equations of motion in the Hamiltonian form, while the remaining coordinates are governed by Lagrange equations. If the cyclic coordinates are labeled $q_{s+1}, \dots, q_n$, then a new function $R$ (known as the Routhian) may be introduced, defined as
+\begin{equation}
+R(q_1, \dots, q_n; \dot{q}_1, \dots, \dot{q}_s; p_{s+1}, \dots, p_n; t) = \sum_{i=s+1}^n p_i \dot{q}_i - L, \eqn{8.48}
+\end{equation}
+which is equivalent to writing
+\begin{equation}
+\begin{aligned} & R(q_1, \dots, q_n; \dot{q}_1, \dots, \dot{q}_s; p_{s+1}, \dots, p_n; t)\\ &\qquad = H_{\text{cycl}}(p_{s+1}, \dots, p_n) - L_{\text{noncycl}}(q_1, \dots, q_s; \dot{q}_1, \dots, \dot{q}_s). \end{aligned} \eqn{8.49}
+\end{equation}
+It is easy to show for the $s$ nonignorable coordinates, the Lagrange equations
+\begin{equation}
+\frac{\dd}{\dd t} \left( \frac{\partial R}{\partial \dot{q}_i} \right) - \frac{\partial R}{\partial q_i} = 0, \quad i = 1, \dots, s, \eqn{8.50}
+\end{equation}
+are satisfied, while for the $n - s$ ignorable coordinates, Hamilton's equations apply as
+\begin{equation}
+\frac{\partial R}{\partial q_i} = -\dot{p}_i = 0, \quad \text{and} \quad \frac{\partial R}{\partial p_i} = \dot{q}_i, \quad i = s + 1, \dots, n. \eqn{8.51}
+\end{equation}
+A simple, almost trivial, example may clarify Routh's procedure and the physical significance of the quantities involved. Consider the Kepler problem
+% Source PDF 358
+\origpage{349}%
+investigated in Section~\sr{3.7}, that of a single particle moving in a plane under the influence of the inverse-square central force $f(r)$ derived from the potential $V(r) = -k/r^n$. The Lagrangian is then
+\begin{equation*}
+L = \frac{m}{2}(\dot{r}^2 + r^2\dot{\theta}^2) + \frac{k}{r^n}.
+\end{equation*}
+As noted before, the ignorable coordinate is $\theta$, and if the constant conjugate momentum is denoted by $p_\theta$, the corresponding Routhian \er{8.49} is
+\begin{equation*}
+R(r, \dot{r}, p_\theta) = \frac{p_\theta^2}{2mr^2} - \frac{1}{2}m\dot{r}^2 - \frac{k}{r^n}.
+\end{equation*}
+Physically we see that the Routhian is the equivalent one-dimensional potential $V'(r)$ \emph{minus} the kinetic energy of radial motion.
+
+Applying the Lagrange equation \er{8.50} to the noncyclic radial coordinate $r$, we obtain the equation of motion \er{3.11}
+\begin{equation}
+\ddot{r} - \frac{p_\theta^2}{mr^3} + \frac{nk}{r^{n+1}} = 0. \eqn{8.52}
+\end{equation}
+Applying Hamilton's equation \er{8.51} to the cyclic variable $\theta$, we obtain the pair of equations
+\begin{equation}
+\dot{p}_\theta = 0 \quad \text{and} \quad \frac{p_\theta}{mr^2} = \dot{\theta}. \eqn{8.53}
+\end{equation}
+whose solution is the same as Eq.~\er{3.8},
+\begin{equation*}
+p_\theta = mr^2\dot{\theta} = l = \text{constant}.
+\end{equation*}
+Typically, Routh's procedure does not add to the physics of the analysis presented earlier in Chapter~\chr{3}, but it makes the analysis more automatic. In complicated problems with many degrees of freedom, this feature can be a considerable advantage. It is not surprising therefore that Routh's procedure finds its greatest usefulness in the direct solution of problems relating to engineering applications. But as a fundamental entity, the Routhian is a sterile hybrid, combining some of the features of both the Lagrangian and the Hamiltonian pictures. For the development of various formalisms of classical mechanics, the complete Hamiltonian formulation is more fruitful.
+
+\sect{The Hamiltonian Formulation of Relativistic Mechanics}{THE HAMILTONIAN FORMULATION OF RELATIVISTIC MECHANICS}
+
+As with the Lagrangian picture in special relativity, two attitudes can be taken to the Hamiltonian formulation of relativistic mechanics. The first makes no pretense at a covariant description but instead works in some specific Lorentz or inertial frame. Time as measured in the particular Lorentz frame is then not treated on a
+% Source PDF 359
+\origpage{350}%
+common basis with other coordinates but serves, as in nonrelativistic mechanics, as a parameter describing the evolution of the system. Nonetheless, if the Lagrangian that leads to the Hamiltonian is itself based on a relativistically invariant physical theory (for example, Maxwell's equations and the Lorentz force), then the resultant Hamiltonian picture will be relativistically correct. The second approach of course attempts a fully covariant description of the Hamiltonian picture, but the difficulties that plagued the corresponding Lagrangian approach (cf.~Section~\sr{7.9}) are even fiercer here. We shall consider the noncovariant method first.
+
+For a single-particle Lagrangian of the form of Eq.~\er{7.136},
+\begin{equation*}
+L = -mc^2\sqrt{1 - \beta^2} - V,
+\end{equation*}
+we have already shown that the Hamiltonian (in the guise of the energy function $h$) is the total energy of the system:
+\begin{equation*}
+H = T + V.
+\end{equation*}
+The energy $T$ can be expressed in terms of the canonical momenta $p_i$ (Eq.~\reflink{eq:7.139}{7.139}) through Eq.~\er{7.38}:\fn{In this section we use $T$ for the motion energy ($pc$) plus the rest energy ($mc^2$) to avoid confusing it with the total energy $T + V$}
+\begin{equation*}
+T^2 = p^2 c^2 + m^2 c^4,
+\end{equation*}
+so that a suitable form for the Hamiltonian is
+\begin{equation}
+H = \sqrt{p^2 c^2 + m^2 c^4} + V. \eqn{8.54}
+\end{equation}
+When the system consists of a single particle moving in an electromagnetic field, the Lagrangian has been given as (cf.~Eq.~\er{7.141})
+\begin{equation*}
+L = -mc^2\sqrt{1 - \beta^2} + q\vect{A} \cdot \vect{v} - q\phi.
+\end{equation*}
+The term in $L$ linear in the velocities does not appear explicitly in the Hamiltonian (cf.~Eq.~\er{8.54}), as we have seen, whereas the first term leads to the appearance of $T$ in the Hamiltonian. Thus, the Hamiltonian is again the total particle energy:
+\begin{equation}
+H = T + q\phi. \eqn{8.55}
+\end{equation}
+For this system, the canonical momenta conjugate to the Cartesian coordinates of the particle are defined by (cf.~Eq.~\er{7.142})
+\begin{equation*}
+p^i = mu^i + qA^i,
+\end{equation*}
+so that the relation between $T$ and $p^i$ is given by Eq.~\er{7.168}, and the Hamiltonian has the final form
+
+% Source PDF 360
+\origpage{351}%
+\begin{equation}
+H = \sqrt{(\vect{p} - q\vect{A})^2 c^2 + m^2 c^4} + q\phi. \eqn{8.56}
+\end{equation}
+It should be emphasized again that $\vect{p}$ here is the vector of the canonical momenta conjugate to the \emph{Cartesian} position coordinates of the particle. We may also note that $(H - q\phi)/c$ is the zeroth component of the 4-vector
+\begin{equation*}
+mu^v + qA^v
+\end{equation*}
+(cf.~Eqs.~\er{7.27}, \er{7.38'}, and \er{7.166}). While the Hamiltonian \er{8.56} is not expressed in covariant fashion, it does have a definite transformation behavior under a Lorentz transformation as being, in some Lorentz form, the zeroth component of a 4-vector.
+
+In a covariant approach to the Hamiltonian formulation, time must be treated in the same fashion as the space coordinates; that is, time must be taken as one of the canonical coordinates having an associated conjugate momentum. The foundations of such an extension of the dimensionality of phase space can in fact be constructed even in nonrelativistic mechanics. Following the pattern of Section~\sr{7.10}, the progress of the system point along its trajectory in phase space can be marked by some parameter $\theta$, and $t$ ``released,'' so to speak, to serve as an additional coordinate. If derivatives with respect to $\theta$ are denoted by a superscript prime, the Lagrangian in the $(q_1, \dots, q_n; t)$ configuration space is (cf.~Eq.~\er{7.159})
+\begin{equation}
+\Lambda(q, q', t, t') = t'L\left(q, \frac{q'}{t'}, t\right). \eqn{8.57}
+\end{equation}
+The momentum conjugate to $t$ is then
+\begin{equation*}
+p_t = \frac{\partial \Lambda}{\partial t'} = L + t' \frac{\partial L}{\partial t'}.
+\end{equation*}
+If we make explicit use of the connection $\dot{q} = q'/t'$, this relation becomes
+\begin{equation}
+p_t = L - \frac{q'_i}{t'} \frac{\partial L}{\partial \dot{q}_i} = L - \dot{q}_i \frac{\partial L}{\partial \dot{q}_i} = -H. \eqn{8.58}
+\end{equation}
+The momentum conjugate to the time ``coordinate'' is therefore the negative of the ordinary Hamiltonian.\fn{The remaining momenta are unchanged by the shift from $t$ to $\theta$, as can be seen by evaluating the corresponding derivative\[\frac{\partial \Lambda}{\partial q'_i} = t' \frac{\partial L}{\partial q'_i} = t' \left( \frac{\partial L}{\partial \dot{q}} \frac{1}{t'} \right) = p_i.\]} While the framework of this derivation is completely non-relativistic, the result is consistent with the identification of the time component of the 4-vector momentum with $E/c$. As can be seen from the definition, Eq.~\er{8.2}, if $q$ is multiplied by a constant $\alpha$, then the conjugate momentum is divided by $\alpha$. Hence, the canonical momentum conjugate to $ct$ is $H/c$.
+
+% Source PDF 361
+\origpage{352}%
+Thus, there seems to be a natural route available for constructing a relativistically covariant Hamiltonian. But the route turns out to be mined with booby traps. It will be recalled that the covariant Lagrangian used to start the process, Eq.~\er{7.159} or Eq.~\er{8.57}, is homogeneous in first degree in the generalized velocities $q'$, and for such a Lagrangian the recipe described above for constructing the Hamiltonian formulation breaks down irreparably. If $L$ is of type $L_1$, the corresponding Hamiltonian, call it $H_c(q, t, p, p_t)$, is identically zero!
+
+Fortunately, there does not seem to be any compelling reason why the covariant Lagrangian has to be homogeneous in the first degree, at least for classical relativistic mechanics. It has already been seen that for a single free particle the covariant Lagrangian
+\begin{equation*}
+\Lambda(x^\mu, u^\mu) = \frac{1}{2}mu_\mu u^\mu
+\end{equation*}
+leads to the correct equations of motion. Of course the four-velocity components, $u^\mu$, are still not all independent, but the constraint can be treated as a ``weak condition'' to be imposed only \emph{after} all the differentiations have been carried through. There is now no difficulty in obtaining a Hamiltonian from this Lagrangian, by the same route as in nonrelativistic mechanics; the result is clearly
+\begin{equation}
+H_c = \frac{p_\mu p^\mu}{2m}. \eqn{8.59}
+\end{equation}
+For a single particle in an electromagnetic field, a covariant Lagrangian has been found previously: (cf.~Eq.~\er{7.165})\fn{The Legendre transformation process is reversible: Given a Hamiltonian we can obtain the corresponding Lagrangian (cf Derivation 1). But the difficulties also arise in either direction. If a given Hamiltonian is postulated to be homogeneous in first degree in the momenta, then it is not possible to find an equivalent Lagrangian.}
+\begin{equation}
+\Lambda(x^\mu, u^\mu) = \frac{1}{2}mu_\mu u^\mu + qu^\mu A_\mu(x_\lambda), \tag{7.147}\label{eq:7.147-repeat}
+\end{equation}
+with the canonical momenta (cf.~Eq.~\er{7.167}),
+\begin{equation}
+p_\mu = mu_\mu + qA_\mu. \tag{7.149}\label{eq:7.149-repeat}
+\end{equation}
+In the corresponding Hamiltonian, the term linear in $u_\mu$ does not appear explicitly in the Hamiltonian, and the remaining $L_2$ part in terms of the canonical momenta is
+\begin{equation}
+H'_c = \frac{(p_\mu - qA_\mu)(p^\mu - qA^\mu)}{2m}. \eqn{8.60}
+\end{equation}
+Both Hamiltonians, Eqs.~\er{8.59} and \er{8.60}, are constant, with the same value, $-mc^2/2$, but to obtain the equations of motion it is the \emph{functional} dependence on the 4-vectors of position and momenta that is important. With a system of one particle, the covariant Hamiltonian leads to eight first-order equations of motion
+
+% Source PDF 362
+\origpage{353}%
+\begin{equation}
+\frac{\dd x^\nu}{\dd \tau} = \frac{\partial H'_c}{\partial p^\nu}, \quad \frac{\dd p^\nu}{\dd \tau} = -\frac{\partial H_c}{\partial x^\nu}. \eqn{8.61}
+\end{equation}
+We know that these equations cannot be all independent. The space parts of Eqs.~\er{8.61} obviously lead to the spatial equations of motion. We should expect therefore that the remaining two equations tell us nothing new, exactly as in the Lagrangian case. This can be verified by examining the $\nu = 0$ equations in some particular Lorentz frame. One of them is the constitutive equation for $p^0$:
+\begin{equation*}
+u^0 = \frac{\partial H'_c}{\partial p^0} = \frac{1}{m} (p^0 - q A^0)
+\end{equation*}
+or
+\begin{equation}
+p^0 = \frac{1}{c} (T + q\phi) = \frac{H'_c}{c}, \eqn{8.62}
+\end{equation}
+a general conclusion that has been noted before. The other can be written as
+\begin{equation*}
+\frac{1}{\sqrt{1 - \beta^2}} \frac{\dd p^0}{\dd t} = -\frac{1}{c} \frac{\partial H_c}{\partial t}
+\end{equation*}
+or
+\begin{equation}
+\frac{\dd H}{\dd t} = \sqrt{1 - \beta^2} \frac{\partial H_c}{\partial t}. \eqn{8.63}
+\end{equation}
+As with the covariant Lagrangian formulation, we have the problem of finding suitable covariant potential terms in the Lagrangian to describe the forces other than electromagnetic. In multiparticle systems we are confronted in full measure with the critical difficulties of including interactions other than with fields. In Hamiltonian language, the ``no-interaction'' theorem already referred to in Section~\sr{7.10} says that only in the absence of direct particle interactions can Lorentz invariant systems be described in terms of the usual position coordinates and corresponding canonical momenta. The scope of the relativistic Hamiltonian framework is therefore quite limited and so for the most part we shall confine ourselves to nonrelativistic mechanics.
+
+\sect{Derivation of Hamilton's Equations from a Variational Principle}{DERIVATION OF HAMILTON'S EQUATIONS FROM A VARIATIONAL PRINCIPLE}
+
+Lagrange's equations have been shown to be the consequence of a variational principle, namely, the Hamilton's principle of Section~\sr{2.1}. Indeed, the variational method is often the preferable one for deriving Lagrange's equations, for it is applicable to types of systems not usually included within the scope of mechanics. It would be similarly advantageous if a variational principle could be found that
+% Source PDF 363
+\origpage{354}%
+leads directly to the Hamilton's equations of motion. Hamilton's principle,
+\begin{equation}
+\delta I \equiv \delta \int_{t_1}^{t_2} L \, \dd t = 0, \eqn{8.64}
+\end{equation}
+lends itself to this purpose, but as formulated originally it refers to paths in configuration space. The first modification therefore is that the integral must be evaluated over the trajectory of the system point in phase space, and the varied paths must be in the neighborhood of this phase space trajectory. In the spirit of the Hamiltonian formulation, both $q$ and $p$ must be treated as independent coordinates of phase space, to be varied independently. To this end the integrand in the action integral, Eq.~\er{8.64}, must be expressed as a function of both $q$ and $p$, and their time derivatives, through Eq.~\er{8.15}. Equation~\er{8.64} then appears as
+\begin{equation}
+\delta I = \delta \int_{t_1}^{t_2} (p_i \dot{q}_i - H(q, p, t)) \, \dd t = 0. \eqn{8.65}
+\end{equation}
+As a variational principle in phase space, Eq.~\er{8.65} is sometimes referred to as the \emph{modified Hamilton's principle}. Although it will be used most frequently in connection with transformation theory (see Chapter~\chr{9}), the main interest in it here is to show that the principle leads to Hamilton's canonical equations of motion.
+
+The modified Hamilton's principle is exactly of the form of the variational problem in a space of $2n$ dimensions considered in Section~\sr{2.3} (cf.~Eq.~\er{2.14}):
+\begin{equation}
+\delta I = \delta \int_{t_1}^{t_2} f(q, \dot{q}, p, \dot{p}, t) \, \dd t = 0, \eqn{8.66}
+\end{equation}
+for which the $2n$ Euler-Lagrange equations are
+\begin{equation}
+\frac{\dd}{\dd t} \left( \frac{\partial f}{\partial \dot{q}_j} \right) - \frac{\partial f}{\partial q_j} = 0 \quad j = 1, \dots, n \eqn{8.67}
+\end{equation}
+\begin{equation}
+\frac{\dd}{\dd t} \left( \frac{\partial f}{\partial \dot{p}_j} \right) - \frac{\partial f}{\partial p_j} = 0 \quad j = 1, \dots, n. \eqn{8.68}
+\end{equation}
+The integrand $f$ as given in Eq.~\er{8.65} contains $\dot{q}_j$ only through the $p_i \dot{q}_i$ term, and $q_j$ only in $H$. Hence, Eqs.~\er{8.67} lead to
+\begin{equation}
+\dot{p}_j + \frac{\partial H}{\partial q_j} = 0. \eqn{8.69}
+\end{equation}
+On the other hand, there is no explicit dependence of the integrand in Eq.~\er{8.65} on $\dot{p}_j$. Equations~\er{8.68} therefore reduce simply to
+\begin{equation}
+\dot{q}_j - \frac{\partial H}{\partial p_j} = 0. \eqn{8.70}
+\end{equation}
+% Source PDF 364
+\origpage{355}%
+Equations~\er{8.69} and \er{8.70} are exactly Hamilton's equations of motion. Eqs.~\er{8.18}. The Euler--Lagrange equations of the modified Hamilton's principle are thus the desired canonical equations of motion.
+
+This derivation of Hamilton's equations from the variational principle is so brief as to give the appearance of a sleight-of-hand trick. One wonders whether something extra has been sneaked in while we were being misdirected by the magician's patter. Is the modified Hamilton's principle equivalent to Hamilton's principle, or does it contain some additional physics? The question is largely irrelevant; the primary justification for the modified Hamilton's principle is that it leads to the canonical equations of motion in phase space. After all, no further argument was given for the validity of Hamilton's principle than that it corresponded to the Lagrangian equations of motion. So long as Hamiltonian can be constructed, the Legendre transformation procedure shows that the Lagrangian and Hamiltonian formulations, and therefore their respective variational principles, have the same physical content.
+
+One question that can be raised however is whether the derivation puts limitations on the variation of the trajectory that are not present in Hamilton's principle. The variational principle leading to the Euler--Lagrange equations is formulated, as in Section~\sr{2.2}, such that the variations of the independent variables vanish at the end points. In phase space, that would require $\delta q_i = 0$ and $\delta p_i = 0$ at the end points, whereas Hamilton's principle requires only the vanishing of $\delta q_i$ under the same circumstances. A look at the derivation as spelled out in Section~\sr{2.2} will show however that the variation is required to be zero at the end points only in order to get rid of the integrated terms arising from the variations in the time derivatives of the independent variables. While the $f$ function in Eq.~\er{8.66} that corresponds to the modified Hamilton's principle, Eq.~\er{8.65}, is indeed a function of $\dot{q}_j$, there is no explicit appearance of $\dot{p}_j$. Equations~\er{8.68} and therefore \er{8.70} follow from Eq.~\er{8.65} without stipulating the variations of $p_j$ at the end points. The modified Hamilton's principle, with the integrand $L$ defined in terms of the Hamiltonian by Eq.~\er{8.19}, leads to Hamilton's equations under the same variation conditions as those in Hamilton's principle.\fn{It may be objected that $q$ and $p$ cannot be varied independently, because the defining Eqs.~\er{8.2} link $p$ with $q$ and $\dot{q}$. We could not then have a variation of $q$ (and $\dot{q}$) without a corresponding variation of $p$. But this entire objection is completely at variance with the ment and the spirit of the Hamiltonian picture. Once the Hamiltonian formulation has been set up, Eqs.~\er{8.2}, form no part of it. The momenta have been elevated to the status of independent variables, on an equal basis with the coordinates and connected with them and the time only through the medium of the equations of motion themselves and not by any a priori defining relationship.}
+
+Nonetheless, there are advantages to requiring that the varied paths in the modified Hamilton's principle return to the same end points in both $q$ and $p$, for we then have a more generalized condition for Hamilton's equations of motion. As with Hamilton's principle, if there is no variation at the end points we can add a total time derivative of any arbitrary (twice-differentiable) function $F(q, p, t)$ to the integrand without affecting the validity of the variational principle. Suppose, for example, we subtract from the integrand of Eq.~\er{8.65} the quantity
+
+% Source PDF 365
+\origpage{356}%
+\begin{equation*}
+\frac{\dd}{\dd t}(q_i p_i).
+\end{equation*}
+The modified Hamilton's principle would then read
+\begin{equation}
+\delta \int_{t_1}^{t_2} (-\dot{p}_i q_i - H(q, p, t)) \dd t = 0. \eqn{8.71}
+\end{equation}
+Here the $f$ integrand of Eq.~\er{8.66} is a function of $\dot{p}$, and it is easily verified that the Euler--Lagrange equations \er{8.67} and \er{8.68} with this $f$ again correspond to Hamilton's equations of motion, Eqs.~\er{8.18}. Yet the integrand in Eq.~\er{8.71} is not the Lagrangian nor can it in general be simply related to the Lagrangian by a point transformation in configuration space. By restricting the variation of both $q$ and $p$ to be zero at the end points, the modified Hamilton's principle provides an independent and general way of setting up Hamilton's equations of motion without a prior Lagrangian formulation. If you will, it does away with the necessity of a linkage between the Hamiltonian canonical variables and a corresponding Lagrangian set of generalized coordinates and velocities. This will be very important to us in the next chapter where we examine transformations of phase space variables that preserve the Hamiltonian form of the equations of motion.
+
+The requirement of independent variation of $q$ and $p$, so essential for the above derivation, highlights the fundamental difference between the Lagrangian and Hamiltonian formulations. Neither the coordinates $q_i$ nor the momenta $p_i$ are to be considered there as the more fundamental set of variables; both are equally independent. Only by broadening the field of independent variables from $n$ to $2n$ quantities are we enabled to obtain equations of motion that are of first order. In a sense, the names ``coordinates'' and ``momenta'' are unfortunate, for they bring to mind pictures of spatial coordinates and linear, or at most, angular momenta. A wider meaning must now be given to the terms. The division into coordinates and momenta corresponds to no more than a separation of the independent variables describing the motion into two groups having an almost symmetrical relationship to each other through Hamilton's equations.
+
+\sect{The Principle of Least Action}{THE PRINCIPLE OF LEAST ACTION}
+
+Another variational principle associated with the Hamiltonian formulation is known as \emph{the principle of least action}. It involves a new type of variation, which we shall call the $\Delta$-variation, requiring detailed explanation. In the $\delta$-variation process used in the discussion of Hamilton's principle in Chapter~\chr{2}, the varied path in configuration space always terminated at end points representing the system configuration at the same time $t_1$ and $t_2$ as the correct path. To obtain Lagrange's equations of motion, we also required that the varied path return to the same end points in configuration space, that is, $\delta q_1(t_1) = \delta q_1(t_2) = 0$. The $\Delta$-variation is less constrained; in general, the varied path over which an integral is evaluated may end at different times than the correct path, and there
+% Source PDF 366
+\origpage{357}%
+may be a variation in the coordinates at the end points. We can however use the same parameterization of the varied path as in the $\delta$-variation. In the notation of Section~\sr{2.3}, a family of possible varied paths is defined by functions (cf.~Eq.~\er{2.15})
+\begin{equation}
+q_i(t, \alpha) = q_i(t, 0) + \alpha \eta_i(t), \eqn{8.72}
+\end{equation}
+where $\alpha$ is an infinitesimal parameter that goes to zero for the correct path. Here the functions $\eta_i$ do not necessarily have to vanish at the end points, either the original or the varied. All that is required is that they be continuous and differentiable. Figure~\fr{8.3} illustrates the correct and varied path for a $\Delta$-variation in configuration space.
+
+Let us evaluate the $\Delta$-variation of the action integral:
+\begin{equation}
+\Delta \int_{t_1}^{t_2} L \, \dd t \equiv \int_{t_1 + \Delta t_1}^{t_2 + \Delta t_2} L(\alpha) \, \dd t - \int_{t_1}^{t_2} L(0) \, \dd t, \eqn{8.73}
+\end{equation}
+where $L(\alpha)$ means the integral is evaluated along the varied path and $L(0)$ correspondingly refers to the actual path of motion. The variation is clearly composed of two parts. One arises from the change in the limits of the integral; to first-order infinitesimals, this part is simply the integrand on the actual path times the difference in the limits in time. The second part is caused by the change in the integrand on the varied path, but now between the same time limits as the original integral. We may therefore write the $\Delta$-variation of the action integral as
+\begin{equation}
+\Delta \int_{t_1}^{t_2} L \, \dd t = L(t_2)\Delta t_2 - L(t_1)\Delta t_1 + \int_{t_1}^{t_2} \delta L \, \dd t. \eqn{8.74}
+\end{equation}
+\bookfig{8.3}{The $\Delta$-variation in configuration space.}
+
+Here the variation in the second integral can be carried out through a parameterization of the varied path, exactly as for Hamilton's principle except that the
+% Source PDF 367
+\origpage{358}%
+variation in $q_i$ does not vanish at the end points. The end point terms arising in the integration by parts must be retained, and the integral term on the right appears as
+\begin{equation*}
+\int_{t_1}^{t_2} \delta L \dd t = \int_{t_1}^{t_2} \left[ \frac{\partial L}{\partial q_i} - \frac{\dd}{\dd t} \left( \frac{\partial L}{\partial \dot{q}_i} \right) \right] \delta q_i \dd t + \frac{\partial L}{\partial \dot{q}_i} \delta q_i \Big|_1^2.
+\end{equation*}
+By Lagrange's equations the quantities in the square brackets vanish, and the $\Delta$-variation therefore takes the form
+\begin{equation}
+\Delta \int_{t_1}^{t_2} L \dd t = (L \Delta t + p_i \delta q_i) \Big|_1^2. \eqn{8.75}
+\end{equation}
+In Eq.~\er{8.75}, $\delta q_i$ refers to the variation in $q_i$ at the original end point times $t_1$ and $t_2$. We would like to express the $\Delta$-variation in terms of the change $\Delta q_i$ between $q_i$ at the end points of the actual path and $q_i$ at the end points of the varied path, including the change in end point times. It is clear from Fig.~\fr{8.3} that these two variations are connected by the relation\fn{Equation~\er{8.76} may be derived formally from the parameter form, Eq.~\er{8.72}, of the varied path. Thus, at the upper end point we have\[\Delta q_i(2) = q_i(t_2 + \Delta t_2, \alpha) - q_i(t_2, 0) = q_i(t_2 + \Delta t_2, 0) - q_i(t_2, 0) + \alpha \eta_i(t + \Delta t_2),\] which to first order in small quantities $\alpha$ and $\Delta t_2$ is\[\Delta q_i(2) = \dot{q}_i(2) \Delta t_2 + \delta q_i(2),\] which is what Eq.~\er{8.76} predicts}
+\begin{equation}
+\Delta q_i = \delta q_i + \dot{q}_i \Delta t. \eqn{8.76}
+\end{equation}
+Hence, Eq.~\er{8.75} can be rewritten as
+\begin{equation*}
+\Delta \int_{t_1}^{t_2} L \dd t = (L \Delta t - p_i \dot{q}_i \Delta t + p_i \Delta q_i) \Big|_1^2
+\end{equation*}
+or
+\begin{equation}
+\Delta \int_{t_1}^{t_2} L \dd t = (p_i \Delta q_i - H \Delta t) \Big|_1^2. \eqn{8.77}
+\end{equation}
+To obtain the principle of least action, we restrict our further considerations by three important qualifications:
+\begin{enumerate}
+\item Only systems are considered for which $L$, and therefore $H$, are not explicit functions of time, and in consequence $H$ is conserved.
+
+\item The variation is such that $H$ is conserved on the varied path as well as on the actual path.
+
+\item The varied paths are further limited by requiring that $\Delta q_i$ vanish at the end points (but not $\Delta t$).
+\end{enumerate}
+
+% Source PDF 368
+\origpage{359}%
+The nature of the resultant variation may be illustrated by noting that the varied path satisfying these conditions might very well describe the same curve in configuration space as the actual path. The difference will be the speed with which the system point traverses this curve; that is, the functions $q_i(t)$ will be altered in the varied path. In order then to preserve the same value of the Hamiltonian at all points on the varied path, the times of the end points must be changed. With these three qualifications satisfied, the $\Delta$-variation of the action integral, Eq.~\er{8.77}, reduces to
+\begin{equation}
+\Delta \int_{t_1}^{t_2} L \dd t = -H(\Delta t_2 - \Delta t_1). \eqn{8.78}
+\end{equation}
+But under the same conditions, the action integral itself becomes
+\begin{equation*}
+\int_{t_1}^{t_2} L \dd t = \int_{t_1}^{t_2} p_i \dot{q}_i \dd t - H(t_2 - t_1),
+\end{equation*}
+the $\Delta$-variation of which is
+\begin{equation}
+\Delta \int_{t_1}^{t_2} L \dd t = \Delta \int_{t_1}^{t_2} p_i \dot{q}_i \dd t - H(\Delta t_2 - \Delta t_1). \eqn{8.79}
+\end{equation}
+Comparison of Eqs.~\er{8.78} and \er{8.79} finally gives the \emph{principle of least action}:\fn{The integral in Eq.~\er{8.80} is usually referred to in the older literature as the action, or action integral, and the first edition of this book followed the same practice. It is now customary to refer to the integral in Hamilton's principle as the action, and we have accepted this usage here. Sometimes the integral in Eq.~\er{8.80} is designated as the \emph{abbreviated action}}
+\begin{equation}
+\Delta \int_{t_1}^{t_2} p_i \dot{q}_i \dd t = 0. \eqn{8.80}
+\end{equation}
+By way of caution, note that the modified Hamilton's principle can be written in a form with a superficial resemblance to Eq.~\er{8.80}. If the trajectory of the system point is described by a parameter $\theta$, as in Sections~\sr{7.10} and~\sr{8.4}, the modified Hamilton's principle appears as
+\begin{equation}
+\delta \int_{\theta_1}^{\theta_2} (p_i \dot{q}_i - H) t' \dd \theta = 0. \eqn{8.81}
+\end{equation}
+It will be recalled (cf. footnote on p.~\pgr{351}) that the momenta $p_i$ do not change under the shift from $t$ to $\theta$, and that $\dot{q}_i t' = q'_i$. Further, the momentum conjugate to $t$ is $-H$. Hence, Eq.~\er{8.81} can be rewritten as
+\begin{equation}
+\delta \int_{\theta_1}^{\theta_2} \sum_{i=1}^{n+1} p_i q'_i \dd \theta = 0, \eqn{8.82}
+\end{equation}
+where $t$ has been denoted by $q_{n+1}$. There should however be no confusion between Eq.~\er{8.82} and the principle of least action. Equations~\er{8.82} involve phase
+% Source PDF 369
+\origpage{360}%
+space of $(2n + 2)$ dimensions, as is indicated by the explicit summation to $i = n + 1$, whereas Eq.~\er{8.80} is in the usual configuration space. But most important, the principle of least action is in terms of a $\Delta$-variation for constant $H$, while Eq.~\er{8.82} employs the $\delta$-variation, and $H$ in principle could be a function of time. Equation~\er{8.82} is nothing more than the modified Hamilton's principle, and the absence of a Hamiltonian merely reflects the phenomenon that the Hamiltonian vanishes identically for the ``homogeneous problem.''
+
+The least action principle itself can be exhibited in a variety of forms. In non-relativistic mechanics, if the defining equations for the generalized coordinates do not involve the time explicitly, then the kinetic energy is a quadratic function of the $\dot{q}_i$'s (cf.~Eq.~\er{1.71}):
+\begin{equation}
+T = \frac{1}{2} M_{jk}(q) \dot{q}_j \dot{q}_k. \eqn{8.83}
+\end{equation}
+When in addition the potential is not velocity dependent, the canonical momenta are derived from $T$ only, and in consequence
+\begin{equation*}
+p_i \dot{q}_i = 2T.
+\end{equation*}
+The principle of least action for such systems can therefore be written as
+\begin{equation}
+\Delta \int_{t_1}^{t_2} T \dd t = 0. \eqn{8.84}
+\end{equation}
+If, further, there are no external forces on the system, as, for example, a rigid body with no net applied forces, then $T$ is conserved along with the total energy $H$. The least action principle then takes the special form
+\begin{equation}
+\Delta(t_2 - t_1) = 0. \eqn{8.85}
+\end{equation}
+Equation~\er{8.85} states that of all paths possible between two points, consistent with conservation of energy, the system moves along that particular path for which the time of transit is the least (more strictly, an extremum). In this form the principle of least action recalls Fermat's principle in geometrical optics that a light ray travels between two points along such a path that the time taken is the least. We discussed these considerations in Section~10--8 of the Second Edition when we considered the connection between the Hamiltonian formulation and geometrical optics.
+
+In Section~\sr{7.4} we discussed the infinitesimal interval in a metric space giving the interval as
+\begin{equation}
+\dd s^2 = g_{\mu\nu} \dd x^\mu \dd x^\nu \tag{7.32'}\label{eq:7.32'-repeat}
+\end{equation}
+where $g_{\mu\nu}$ was the metric of a possibly curvilinear space and $\dd s^2$ was the interval traversed for displacements given by $\dd x^\mu$. We can do something entirely similar here whenever $T$ is of the form of Eq.~\er{8.83}. A configuration space is therefore constructed for which the $M_{jk}$ coefficients form the metric tensor. In general, the
+% Source PDF 370
+\origpage{361}%
+space will be curvilinear and nonorthogonal. The element of path length in the space is then defined by (cf.~Eq.~\textup{(\reflink{eq:7.32'}{\numfmt{7.33'}})})
+\begin{equation}
+(\dd \rho)^2 = M_{jk} \dd q_j \dd q_k \eqn{8.86}
+\end{equation}
+so that the kinetic energy has the form
+\begin{equation}
+T = \frac{1}{2} \left( \frac{\dd \rho}{\dd t} \right)^2, \eqn{8.87}
+\end{equation}
+or equivalently
+\begin{equation}
+\dd t = \frac{\dd \rho}{\sqrt{2T}}. \eqn{8.88}
+\end{equation}
+Equation~\er{8.88} enables us to change the variable in the abbreviated action integral from $t$ to $\rho$, and the principle of least action becomes
+\begin{equation*}
+\Delta \int_{t_1}^{t_2} T \dd t = 0 = \Delta \int_{\rho_1}^{\rho_2} \sqrt{T/2} \dd \rho,
+\end{equation*}
+or, finally
+\begin{equation}
+\Delta \int_{\rho_1}^{\rho_2} \sqrt{H - V(q)} \dd \rho = 0. \eqn{8.89}
+\end{equation}
+Equation~\er{8.89} is often called \emph{Jacobi's form of the least action principle}. It now refers to the path of the system point in a special curvilinear configuration space characterized by a metric tensor with elements $M_{jk}$. The system point traverses the path in this configuration space with a speed given by $\sqrt{2T}$. If there are no forces acting on the body, $T$ is constant, and Jacobi's principle says the system point travels along the shortest path length in the configuration space. Equivalently stated, the motion of the system is then such that the system point travels along the geodesics of the configuration space.
+
+Note that the Jacobi form of the principle of least action is concerned with the \emph{path} of the system point rather than with its motion in \emph{time}. Equation~\er{8.89} is a statement about the element of path length $\dd \rho$; the time nowhere appears, since $H$ is a constant and $V$ depends upon $q_i$ only. Indeed, it is possible to use the Jacobi form of the principle to furnish the differential equations for the path, by a procedure somewhat akin to that leading to Lagrange's equations. In the form of Fermat's principle, the Jacobi version of the principle of least action finds many fruitful applications in geometrical optics and in electron optics. To go into any detail here would lead us too far afield.
+
+A host of other similar, variational principles for classical mechanics can be derived in bewildering variety. To give one example out of many, the principle of least action leads immediately to \emph{Hertz's principle of least curvature}, which states that a particle not under the influence of external forces travels along the
+% Source PDF 371
+\origpage{362}%
+path of least curvature. By Jacobi's principle such a path must be a geodesic, and the geometrical property of minimum curvature is one of the well-known characteristics of a geodesic. It has been pointed out that variational principles in themselves contain no new physical content, and they rarely simplify the practical solution of a given mechanical problem. Their value lies chiefly as starting points for new formulations of the theoretical structure of classical mechanics. For this purpose, Hamilton's principle is especially fruitful, and to a lesser extent, so also is the principle of least action.
+
+\derivations
+
+\begin{problem}{1}
+(a) Reverse the Legendre transformation to derive the properties of $L(q_i, \dot{q}_i, t)$ from $H(q_i, p_i, t)$, treating the $\dot{q}_i$ as independent quantities, and show that it leads to the Lagrangian equations of motion.
+
+(b) By the same procedure find the equations of motion in terms of the function
+\begin{equation*}
+L'(p, \dot{p}, t) = -\dot{p}_i q_i - H(q, p, t).
+\end{equation*}
+\end{problem}
+
+\begin{problem}{2}
+It has been previously noted that the total time derivative of a function of $q_i$ and $t$ can be added to the Lagrangian without changing the equations of motion. What does such an addition do to the canonical momenta and the Hamiltonian? Show that the equations of motion in terms of the new Hamiltonian reduce to the original Hamilton's equations of motion
+\end{problem}
+
+\begin{problem}{3}
+A Hamiltonian-like formulation can be set up in which $\dot{q}_i$ and $\dot{p}_i$ are the independent variables with a ``Hamiltonian'' $G(\dot{q}_i, \dot{p}_i, t)$. [Here $p_i$ is defined in terms of $q_i, \dot{q}_i$ in the usual manner] Starting from the Lagrangian formulation, show in detail how to construct $G(\dot{p}_i, \dot{p}_i, t)$, and derive the corresponding ``Hamilton's equation of motion.''
+\end{problem}
+
+\begin{problem}{4}
+Show that if $\lambda_i$ are the eigenvalues of a square matrix, then if the reciprocal matrix exists it has the eigenvalues $\lambda_i^{-1}$.
+\end{problem}
+
+\begin{problem}{5}
+Verify that the matrix $\mat{J}$ has the properties given in Eqs.~\er{8.38c} and \er{8.38e} and that its determinant has the value $+1$.
+\end{problem}
+
+\begin{problem}{6}
+Show that Hamilton's principle can be written as
+\begin{equation*}
+\delta \int_1^2 [2H(\bvec{\eta}, t) + \bvec{\eta} \mat{J} \dot{\bvec{\eta}}] \dd t = 0.
+\end{equation*}
+\end{problem}
+
+\begin{problem}{7}
+Verify that both Hamiltonians, Eq.~\er{8.45} and Eq.~\er{8.47}, lead to the same motion as described by Eq.~\er{8.44}.
+\end{problem}
+
+\begin{problem}{8}
+Show that the modified Hamilton's principle, in the form of Eq.~\er{8.71}, leads to Hamilton's equations of motion.
+\end{problem}
+
+\begin{problem}{9}
+If the canonical variables are not all independent, but are connected by auxiliary conditions of the form
+\begin{equation*}
+\psi_k(q_i, p_i, t) = 0,
+\end{equation*}
+% Source PDF 372
+\origpage{363}%
+show that the canonical equations of motion can be written
+\begin{equation*}
+\frac{\partial H}{\partial p_i} + \sum_k \lambda_k \frac{\partial \psi_k}{\partial p_i} = \dot{q}_i, \quad \frac{\partial H}{\partial q_i} + \sum_k \lambda_k \frac{\partial \psi_k}{\partial q_i} = -\dot{p}_i,
+\end{equation*}
+where the $\lambda_k$ are the undetermined Lagrange multipliers. The formulation of the Hamiltonian equations in which $t$ is a canonical variable is a case in point, since a relation exists between $p_{n+1}$ and the other canonical variables:
+\begin{equation*}
+H(q_1, \dots, q_{n+1}; p_1, \dots, p_n) + p_{n+1} = 0.
+\end{equation*}
+Show that as a result of these circumstances the $2n + 2$ Hamilton's equations of this formulation can be reduced to the $2n$ ordinary Hamilton's equations plus Eq.~\er{8.41} and the relation
+\begin{equation*}
+\lambda = \frac{\dd t}{\dd \theta}.
+\end{equation*}
+Note that while these results are reminiscent of the relativistic covariant Hamiltonian formulation, they have been arrived at entirely within the framework of nonrelativistic mechanics.
+\end{problem}
+
+\begin{problem}{10}
+Assume that the Lagrangian is a polynomial in $\dot{q}$ of no higher order than quadratic. Convert the $2n$ equations \er{8.2} and \er{8.14}
+\begin{equation*}
+p_i = \frac{\partial L}{\partial \dot{q}_i}, \quad \dot{p}_i = \frac{\partial L}{\partial q_i},
+\end{equation*}
+into $2n$ equations for $\dot{q}_i$ and $\dot{p}_i$ in terms of $q$ and $p$, using the matrix form of the Lagrangian. Show that these are the same equations as would be obtained from Hamilton's equations of motion.
+\end{problem}
+
+\exercises
+
+\begin{problem}{11}
+A particle is confined to a one-dimensional box. The ends of the box move slowly towards the middle. By slowly we mean the speed of the ends is small when compared to the speed of the particle. Solve the following using Lagrangian formulation and then using the Hamiltonian.
+
+(a) if the momentum of the particle is $p_0$ when the walls are a distance $x_0$ apart, find the momentum of the particle at any later time assuming the collisions with the wall are perfectly elastic. Also assume the motion is nonrelativistic at all times.
+
+(b) When the walls are a distance $x$ apart, what average external force must be applied to each wall in order to move it at a constant speed?
+\end{problem}
+
+\begin{problem}{12}
+Write the problem of central force motion of two mass points in Hamiltonian formulation, eliminating the cyclic variables, and reducing the problem to quadratures.
+\end{problem}
+
+\begin{problem}{13}
+Formulate the double-pendulum problem illustrated by Fig.~\fr{1.4}, in terms of the Hamiltonian and Hamilton's equations of motion. It is suggested that you find the Hamiltonian both directly from $L$ and by Eq.~\er{8.27}.
+\end{problem}
+
+% Source PDF 373
+\origpage{364}%
+\begin{problem}{14}
+The Lagrangian for a system can be written as
+\begin{equation*}
+L = a\dot{x}^2 + b\frac{\dot{y}}{x} + c\dot{x}\dot{y} + fy^2\dot{x}\dot{z} + g\dot{y} - k\sqrt{x^2 + y^2},
+\end{equation*}
+where $a, b, c, f, g$, and $k$ are constants. What is the Hamiltonian? What quantities are conserved?
+\end{problem}
+
+\begin{problem}{15}
+A dynamical system has the Lagrangian
+\begin{equation*}
+L = \dot{q}_1^2 + \frac{\dot{q}_2^2}{a + bq_1^2} + k_1q_1^2 + k_2\dot{q}_1\dot{q}_2,
+\end{equation*}
+where $a, b, k_1$, and $k_2$ are constants. Find the equations of motion in the Hamiltonian formulation.
+\end{problem}
+
+\begin{problem}{16}
+A Hamiltonian of one degree of freedom has the form
+\begin{equation*}
+H = \frac{p^2}{2\alpha} - bqpe^{-\alpha t} + \frac{ba}{2}q^2e^{-\alpha t}(\alpha + be^{-\alpha t}) + \frac{kq^2}{2},
+\end{equation*}
+where $a, b, \alpha$, and $k$ are constants.
+\begin{enumerate}[label=(\alph*)]
+\item Find a Lagrangian corresponding to this Hamiltonian.
+
+\item Find an equivalent Lagrangian that is not explicitly dependent on time.
+
+\item What is the Hamiltonian corresponding to this second Lagrangian, and what is the relationship between the two Hamiltonians?
+\end{enumerate}
+\end{problem}
+
+\begin{problem}{17}
+Find the Hamiltonian for the system described in Exercise 19 of Chapter~\chr{5} and obtain Hamilton's equations of motion for the system. Use both the direct and the matrix approach in finding the Hamiltonian.
+\end{problem}
+
+\begin{problem}{18}
+Repeat the preceding exercise except this time allow the \emph{pendulum} to move in three dimensions, that is, a spring-loaded spherical pendulum. Either the direct or the matrix approach may be used.
+\end{problem}
+
+\begin{problem}{19}
+The point of suspension of a simple pendulum of length $l$ and mass $m$ is constrained to move on a parabola $z = ax^2$ in the vertical plane. Derive a Hamiltonian governing the motion of the pendulum and its point of suspension. Obtain the Hamilton's equations of motion.
+\begin{center}\hypertarget{exercise.8.19}{}\input{figures/fig8.19}\end{center}
+\end{problem}
+
+\begin{problem}{20}
+Obtain Hamilton's equations of motion for a plane pendulum of length $l$ with mass point $m$ whose radius of suspension rotates uniformly on the circumference of a vertical circle of radius $a$. Describe physically the nature of the canonical momentum and the Hamiltonian.
+\end{problem}
+
+% Source PDF 374
+\origpage{365}%
+\begin{problem}{21}
+(a) The point of suspension of a plane simple pendulum of mass $m$ and length $l$ is constrained to move along a horizontal track and is connected to a point on the circumference of a uniform flywheel of mass $M$ and radius $a$ through a massless connecting rod also of length $a$, as shown in the figure. The flywheel rotates about a center fixed on the track. Find a Hamiltonian for the combined system and determine Hamilton's equations of motion.
+\begin{center}\hypertarget{exercise.8.21}{}\input{figures/fig8.21}\end{center}
+
+(b) Suppose the point of suspension were moved along the track according to some function of time $x = f(t)$, where $x$ reverses at $x = \pm 2a$ (relative to the center of the fly wheel). Again, find a Hamiltonian and Hamilton's equations of motion.
+\end{problem}
+
+\begin{problem}{22}
+For the arrangement described in Exercise 21 of Chapter~\chr{2}, find the Hamiltonian of the system, first in terms of coordinates in the laboratory system and then in terms of coordinates in the rotating systems. What are the conservation properties of the Hamiltonians, and how are they related to the energy of the system?
+\end{problem}
+
+\begin{problem}{23}
+(a) A particle of mass $m$ and electric charge $e$ moves in a plane under the influence of a central force potential $V(r)$ and a constant uniform magnetic field $\vect{B}$, perpendicular to the plane, generated by a static vector potential
+\begin{equation*}
+\vect{A} = \frac{1}{2} \vect{B} \times \vect{r}.
+\end{equation*}
+Find the Hamiltonian using coordinates in the observer's inertial system.
+
+(b) Repeat part (a) using coordinates rotating relative to the previous coordinate system about an axis perpendicular to the plane with an angular rate of rotation:
+\begin{equation*}
+\omega = -\frac{eB}{m}
+\end{equation*}
+\end{problem}
+
+\begin{problem}{24}
+A uniform cylinder of radius $a$ and density $\rho$ is mounted so as to rotate freely around a vertical axis. On the outside of the cylinder is a rigidly fixed uniform spiral or helical track along which a mass point $m$ can slide without friction. Suppose a particle starts
+% Source PDF 375
+\origpage{366}%
+at rest at the top of the cylinder and slides down under the influence of gravity. Using any set of coordinates, arrive at a Hamiltonian for the combined system of particle and cylinder, and solve for the motion of the system.
+\begin{center}\hypertarget{exercise.8.24}{}\input{figures/fig8.24}\end{center}
+\end{problem}
+
+\begin{problem}{25}
+Suppose that in the previous exercise the cylinder is constrained to rotate uniformly with angular frequency $\omega$. Set up the Hamiltonian for the particle in an inertial system of coordinates and also in a system fixed in the rotating cylinder. Identify the physical nature of the Hamiltonian in each case and indicate whether or not the Hamiltonians are conserved.
+\end{problem}
+
+\begin{problem}{26}
+A particle of mass $m$ can move in one dimension under the influence of two springs connected to fixed points a distance $a$ apart (see figure). The springs obey Hooke's law and have zero unstretched lengths and force constants $k_1$ and $k_2$, respectively.
+\begin{center}\hypertarget{exercise.8.26}{}\input{figures/fig8.26}\end{center}
+
+(a) Using the position of the particle from one fixed point as the generalized coordinate, find the Lagrangian and the corresponding Hamiltonian. Is the energy conserved? Is the Hamiltonian conserved?
+
+(b) Introduce a new coordinate $Q$ defined by
+\begin{equation*}
+Q = q - b \sin \omega t, \quad b = \frac{k_2 a}{k_1 + k_2}.
+\end{equation*}
+What is the Lagrangian in terms of $Q$? What is the corresponding Hamiltonian? Is the energy conserved? Is the Hamiltonian conserved?
+\end{problem}
+
+\begin{problem}{27}
+(a) The Lagrangian for a system of one degree of freedom can be written as
+\begin{equation*}
+L = \frac{m}{2} (\dot{q}^2 \sin^2 \omega t + \dot{q} q \omega \sin 2\omega t + q^2 \omega^2).
+\end{equation*}
+What is the corresponding Hamiltonian? Is it conserved?
+
+(b) Introduce a new coordinate defined by
+\begin{equation*}
+Q = q \sin \omega t.
+\end{equation*}
+Find the Lagrangian in terms of the new coordinate and the corresponding Hamiltonian. Is $H$ conserved?
+\end{problem}
+
+\begin{problem}{28}
+Consider a system of particles interacting with each other through potentials depending only on the scalar distances between them and acted upon by conservative central forces from a fixed point. Obtain the Hamiltonian of the particle with respect to a set of axes, with origin at the center of force, which is rotating around some axis in an inertial system with angular velocity $\omega$. What is the physical significance of the Hamiltonian in this case? Is it a constant of the motion?
+\end{problem}
+
+% Source PDF 376
+\origpage{367}%
+\begin{problem}{29}
+Obtain the Hamiltonian of a heavy symmetrical top with one point fixed, and from it the Hamilton's equations of motion. Relate these to the equations of motion discussed in Section~\sr{5.7} and, in particular, show how the solution may be reduced to quadratures. Also use the Routhian procedure to eliminate the cyclic coordinates.
+\end{problem}
+
+\begin{problem}{30}
+In Exercise 16 of Chapter~\chr{1}, there is given the velocity-dependent potential assumed in Weber's electrodynamics. What is the Hamiltonian for a single particle moving under the influence of such a potential?
+\end{problem}
+
+\begin{problem}{31}
+Treat the nutation of a ``fast'' top as an example of small oscillations about steady motion, here precession at constant $\theta$. Find the frequency of nutation.
+\end{problem}
+
+\begin{problem}{32}
+A symmetrical top is mounted so that it pivots about its center of mass. The pivot in turn is fixed a distance $r$ from the center of a horizontal disk free to rotate about a vertical axis. The top is started with an initial rotation about its figure axis, which is initially at an angle $\theta_0$ to the vertical. Analyze the possible nutation of the top as a case of small oscillations about steady motion.
+\end{problem}
+
+\begin{problem}{33}
+Two mass points, $m_1$ and $m_2$, are connected by a string that acts as a Hooke's-law spring with force constant $k$. One particle is free to move without friction on a smooth horizontal plane surface, the other hangs vertically down from the string through a hole in the surface. Find the condition for steady motion in which the mass point on the plane rotates uniformly at constant distance from the hole. Investigate the small oscillations in the radial distance from the hole, and in the vertical height of the second particle.
+\end{problem}
+
+\begin{problem}{34}
+A possible covariant Lagrangian for a system of one particle interacting with a field is
+\begin{equation*}
+\Lambda = \frac{1}{2}mu_\lambda u_\lambda + D_{\lambda\nu}(x_\mu)m_{\lambda\nu},
+\end{equation*}
+where $D_{\lambda\nu}(x_\mu)$ is an antisymmetric field tensor and $m_{\lambda\nu}$ is the antisymmetric angular momentum tensor,
+\begin{equation*}
+m_{\lambda\nu} = m(x_\lambda u_\nu - x_\nu u_\lambda).
+\end{equation*}
+What are the canonical momenta? What is the corresponding covariant Hamiltonian?
+\end{problem}
+
+\begin{problem}{35}
+Consider a Lagrangian of the form
+\begin{equation*}
+L = \frac{1}{2}m(\dot{x}^2 - \omega^2 x^2)e^{\gamma t},
+\end{equation*}
+where the particle of mass $m$ moves in one direction. Assume all constants are positive.
+\begin{enumerate}[label=(\alph*)]
+\item Find the equations of motion.
+
+\item Interpret the equations by giving a physical interpretation of the forces acting on the particle.
+
+\item Find the canonical momentum and construct the Hamiltonian. Is this Hamiltonian a constant of the motion?
+
+\item If initially $x(0) = 0$ and $\dd x/\dd t = 0$, what is $x(t)$ as $t$ approaches large values?
+\end{enumerate}
+\end{problem}

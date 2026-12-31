@@ -1,0 +1,1019 @@
+% Goldstein, Poole & Safko, Classical Mechanics, 3rd ed.
+% Chapter 2 (book pages 34--69, scan PDF pages 43--78)
+% Source PDF 43
+\chap{Variational Principles and Lagrange's Equations}{Variational Principles and\\ Lagrange's Equations}
+\origpage{34}%
+\sect{Hamilton's Principle}{HAMILTON'S PRINCIPLE}
+The derivation of Lagrange's equations presented in Chapter~\chr{1} started from a consideration of the instantaneous state of the system and small virtual displacements about the instantaneous state, i.e., from a ``differential principle'' such as D'Alembert's principle. It is also possible to obtain Lagrange's equations from a principle that considers the entire motion of the system between times $t_1$ and $t_2$, and small virtual variations of this motion from the actual motion. A principle of this nature is known as an ``integral principle.''
+
+Before presenting the integral principle, the meaning attached to the phrase ``motion of the system between times $t_1$ and $t_2$'' must first be stated in more precise language. The instantaneous configuration of a system is described by the values of the $n$ generalized coordinates $q_1,\ldots,q_n$, and corresponds to a particular point in a Cartesian hyperspace where the $q$'s form the $n$ coordinate axes. This $n$-dimensional space is therefore known as configuration space. As time goes on, the state of the system changes and the system point moves in configuration space tracing out a curve, described as ``the path of motion of the system.'' The ``motion of the system,'' as used above, then refers to the motion of the system point along this path in \emph{configuration space}. Time can be considered formally as a parameter of the curve; to each point on the path there is associated one or more values of the time. Note that configuration space has no necessary connection with the physical three-dimensional space, just as the generalized coordinates are not necessarily position coordinates. The path of motion in configuration space has no resemblance to the path in space of any actual particle; each point on the path represents the \emph{entire} system configuration at some given instant of time.
+
+The integral \emph{Hamilton's principle} describes the motion of those mechanical systems for which all forces (except the forces of constraint) are derivable from a generalized scalar potential that may be a function of the coordinates, velocities, and time. Such systems will be denoted as \emph{monogenic}. Where the potential is an explicit function of position coordinates only, then a monogenic system is also conservative (cf.\ Section~\sr{1.2}).
+
+For monogenic systems, Hamilton's principle can be stated as
+\begin{statement}
+The motion of the system from time $t_1$ to time $t_2$ is such that the line integral (called the \textup{action} or the \textup{action integral}),
+% Source PDF 44
+\origpage{35}%
+\begin{equation}
+  I=\int_{t_1}^{t_2}L\,\dd t, \eqn{2.1}
+\end{equation}
+where $L=T-V$, has a stationary value for the actual path of the motion.
+\end{statement}
+
+That is, out of all possible paths by which the system point could travel from its position at time $t_1$ to its position at time $t_2$, it will actually travel along that path for which the value of the integral \er{2.1} is stationary. By the term ``stationary value'' for a line integral, we mean that the integral along the given path has the same value to within first-order infinitesimals as that along all neighboring paths (i.e., those that differ from it by infinitesimal displacements). (Cf.\ Fig.~\fr{2.1}.) The notion of a stationary value for a line integral thus corresponds in ordinary function theory to the vanishing of the first derivative.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-01}
+  \figcaption{2.1}{Path of the system point in configuration space.}
+\end{figure}
+
+We can summarize Hamilton's principle by saying that the motion is such that the \emph{variation} of the line integral $I$ for fixed $t_1$ and $t_2$ is zero:
+\begin{equation}
+  \delta I=\delta\int_{t_1}^{t_2}L(q_1,\ldots,q_n,\dot q_1,\ldots,\dot q_n,t)\,\dd t=0. \eqn{2.2}
+\end{equation}
+
+Where the system constraints are holonomic, Hamilton's principle, Eq.~\er{2.2}, is both a necessary and sufficient condition for Lagrange's equations, Eqs.~\er{1.57}. Thus, it can be shown that Hamilton's principle follows directly from Lagrange's equations. Instead, however, we shall prove the converse, namely, that Lagrange's equations follow from Hamilton's principle, as being the more important theorem. That Hamilton's principle is a sufficient condition for deriving the equations of motion enables us to construct the mechanics of monogenic systems from Hamilton's principle as the basic postulate rather than Newton's laws of motion. Such a formulation has advantages; e.g., since the integral $I$ is obviously invariant to the system of generalized coordinates used to express $L$, the equations of motion must always have the Lagrangian form no matter how the generalized coordinates
+% Source PDF 45
+\origpage{36}%
+are transformed. More important, the formulation in terms of a variational principle is the route that is generally followed when we try to describe apparently nonmechanical systems in the mathematical clothes of classical mechanics, as in the theory of fields.
+
+\sect{Some Techniques of the Calculus of Variations}{SOME TECHNIQUES OF THE CALCULUS OF VARIATIONS}
+Before demonstrating that Lagrange's equations do follow from \er{2.2}, we must first examine the methods of the calculus of variations, for a chief problem of this calculus is to find the curve for which some given line integral has a stationary value.
+
+Consider first the problem in an essentially one-dimensional form: We have a function $f(y,\dot y,x)$ defined on a path $y=y(x)$ between two values $x_1$ and $x_2$, where $\dot y$ is the derivative of $y$ with respect to $x$. We wish to find a particular path $y(x)$ such that the line integral $J$ of the function $f$ between $x_1$ and $x_2$,
+\begin{align}
+  \dot y&\equiv\od{y}{x},\notag\\
+  J&=\int_{x_1}^{x_2}f(y,\dot y,x)\,\dd x, \eqn{2.3}
+\end{align}
+has a stationary value relative to paths differing infinitesimally from the correct function $y(x)$. The variable $x$ here plays the role of the parameter $t$, and we consider only such varied paths for which $y(x_1)=y_1$, $y(x_2)=y_2$. (Cf.\ Fig.~\fr{2.2}.) Note that Fig.~\fr{2.2} does \emph{not} represent configuration space. In the one-dimensional configuration space, both the correct and varied paths are the segment of the straight line connecting $y_1$ and $y_2$; the paths differ only in the functional relation between $y$ and $x$. The problem is one-dimensional, $y$ is a function of $x$ not a coordinate.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-02}
+  \figcaption{2.2}{Varied paths of the function of $y(x)$ in the one-dimensional extremum problem.}
+\end{figure}
+
+% Source PDF 46
+\origpage{37}%
+We put the problem in a form that enables us to use the familiar apparatus of the differential calculus for finding the stationary points of a function. Since $J$ must have a stationary value for the correct path relative to \emph{any} neighboring path, the variation must be zero relative to \emph{some} particular set of neighboring paths labeled by an infinitesimal parameter $\alpha$. Such a set of paths might be denoted by $y(x,\alpha)$, with $y(x,0)$ representing the correct path. For example, if we select any function $\eta(x)$ that vanishes at $x=x_1$ and $x=x_2$, then a possible set of varied paths is given by
+\begin{equation}
+  y(x,\alpha)=y(x,0)+\alpha\eta(x). \eqn{2.4}
+\end{equation}
+
+For simplicity, it is assumed that both the correct path $y(x)$ and the auxiliary function $\eta(x)$ are well-behaved functions---continuous and nonsingular between $x_1$ and $x_2$, with continuous first and second derivatives in the same interval. For any such parametric family of curves, $J$ in Eq.~\er{2.3} is also a function of $\alpha$:
+\begin{equation}
+  J(\alpha)=\int_{x_1}^{x_2}f\,(y(x,\alpha),\dot y(x,\alpha),x)\,\dd x, \eqn{2.5}
+\end{equation}
+and the condition for obtaining a stationary point is the familiar one that
+\begin{equation}
+  \left(\od{J}{\alpha}\right)_{\alpha=0}=0. \eqn{2.6}
+\end{equation}
+By the usual methods of differentiating under the integral sign, we find that
+\begin{equation}
+  \od{J}{\alpha}=\int_{x_1}^{x_2}\left(\pd{f}{y}\pd{y}{\alpha}+\pd{f}{\dot y}\pd{\dot y}{\alpha}\right)\dd x. \eqn{2.7}
+\end{equation}
+
+Consider the second of these integrals:
+\begin{equation*}
+  \int_{x_1}^{x_2}\pd{f}{\dot y}\pd{\dot y}{\alpha}\,\dd x=\int_{x_1}^{x_2}\pd{f}{\dot y}\pdm{y}{x}{\alpha}\,\dd x.
+\end{equation*}
+Integrating by parts, the integral becomes
+\begin{equation}
+  \int_{x_1}^{x_2}\pd{f}{\dot y}\pdm{y}{x}{\alpha}\,\dd x
+  =\left.\pd{f}{\dot y}\pd{y}{\alpha}\right|_{x_1}^{x_2}
+  -\int_{x_1}^{x_2}\od{}{x}\left(\pd{f}{\dot y}\right)\pd{y}{\alpha}\,\dd x. \eqn{2.8}
+\end{equation}
+The conditions on all the varied curves are that they pass through the points $(x_1,y_1)$, $(x_2,y_2)$, and hence the partial derivative of $y$ with respect to $\alpha$ at $x_1$ and $x_2$ must vanish. Therefore, the first term of \er{2.8} vanishes and Eq.~\er{2.7} reduces to
+\begin{equation*}
+  \od{J}{\alpha}=\int_{x_1}^{x_2}\left(\pd{f}{y}-\od{}{x}\pd{f}{\dot y}\right)\pd{y}{\alpha}\,\dd x.
+\end{equation*}
+The condition for a stationary value, Eq.~\er{2.6}, is therefore equivalent to the equation
+% Source PDF 47
+\origpage{38}%
+\begin{equation}
+  \int_{x_1}^{x_2}\left(\pd{f}{y}-\od{}{x}\pd{f}{\dot y}\right)\left(\pd{y}{\alpha}\right)_0\dd x=0. \eqn{2.9}
+\end{equation}
+
+Now, the partial derivative of $y$ with respect to $\alpha$ occurring in Eq.~\er{2.9} is a function of $x$ that is arbitrary except for continuity and end point conditions. For example, for the particular parametric family of varied paths given by Eq.~\er{2.4}, it is the arbitrary function $\eta(x)$. We can therefore apply to Eq.~\er{2.9} the so-called ``fundamental lemma'' of the calculus of variations, which says if
+\begin{equation}
+  \int_{x_1}^{x_2}M(x)\eta(x)\,\dd x=0 \eqn{2.10}
+\end{equation}
+for all arbitrary functions $\eta(x)$ continuous through the second derivative, then $M(x)$ must identically vanish in the interval $(x_1,x_2)$. While a formal mathematical proof of the lemma can be found in texts on the calculus of variations, the validity of the lemma is easily seen intuitively. We can imagine constructing a function $\eta$ that is positive in the immediate vicinity of any chosen point in the interval and zero everywhere else. Equation~\er{2.10} can then hold only if $M(x)$ vanishes at that (arbitrarily) chosen point, which shows $M$ must be zero throughout the interval. From Eq.~\er{2.9} and the fundamental lemma, it therefore follows that $J$ can have a stationary value only if
+\begin{equation}
+  \pd{f}{y}-\od{}{x}\left(\pd{f}{\dot y}\right)=0. \eqn{2.11}
+\end{equation}
+
+The differential quantity,
+\begin{equation}
+  \left(\pd{y}{\alpha}\right)_0\dd \alpha\equiv\delta y, \eqn{2.12}
+\end{equation}
+represents the infinitesimal departure of the varied path from the correct path $y(x)$ at the point $x$ and thus corresponds to the virtual displacement introduced in Chapter~\chr{1} (hence the notation $\delta y$). Similarly, the infinitesimal variation of $J$ about the correct path can be designated
+\begin{equation}
+  \left(\od{J}{\alpha}\right)_0\dd \alpha\equiv\delta J. \eqn{2.13}
+\end{equation}
+The assertion that $J$ is stationary for the correct path can thus be written
+\begin{equation*}
+  \delta J=\int_{x_1}^{x_2}\left(\pd{f}{y}-\od{}{x}\pd{f}{\dot y}\right)\delta y\,\dd x=0,
+\end{equation*}
+requiring that $y(x)$ satisfy the differential equation \er{2.11}. The $\delta$-notation, introduced through Eqs.~\er{2.12} and \er{2.13}, may be used as a convenient shorthand for treating the variation of integrals, remembering always that it stands for the manipulation of parametric families of varied paths such as Eq.~\er{2.4}.
+
+% Source PDF 48
+\origpage{39}%
+Some simple examples of the application of Eq.~\er{2.11} (which clearly resembles a Lagrange equation) may now be considered:
+
+\medskip
+1. \emph{Shortest distance between two points in a plane.} An element of length in a plane is
+\begin{equation*}
+  \dd s=\sqrt{\dd x^2+\dd y^2}
+\end{equation*}
+and the total length of any curve going between points 1 and 2 is
+\begin{equation*}
+  I=\int_1^2\dd s=\int_{x_1}^{x_2}\sqrt{1+\left(\od{y}{x}\right)^2}\,\dd x.
+\end{equation*}
+The condition that the curve be the shortest path is that $I$ be a minimum. This is an example of the extremum problem as expressed by Eq.~\er{2.3}, with
+\begin{equation*}
+  f=\sqrt{1+\dot y^2}.
+\end{equation*}
+Substituting in \er{2.11} with
+\begin{equation*}
+  \pd{f}{y}=0,\qquad \pd{f}{\dot y}=\frac{\dot y}{\sqrt{1+\dot y^2}},
+\end{equation*}
+we have
+\begin{equation*}
+  \od{}{x}\left(\frac{\dot y}{\sqrt{1+\dot y^2}}\right)=0
+\end{equation*}
+or
+\begin{equation*}
+  \frac{\dot y}{\sqrt{1+\dot y^2}}=c,
+\end{equation*}
+where $c$ is constant. This solution can be valid only if
+\begin{equation*}
+  \dot y=a,
+\end{equation*}
+where $a$ is a constant related to $c$ by
+\begin{equation*}
+  a=\frac{c}{\sqrt{1-c^2}}.
+\end{equation*}
+But this is clearly the equation of a straight line,
+\begin{equation*}
+  y=ax+b,
+\end{equation*}
+% Source PDF 49
+\origpage{40}%
+where $b$ is another constant of integration. Strictly speaking, the straight line has only been proved to be an extremum path, but for this problem it is obviously also a minimum. The constants of integration, $a$ and $b$, are determined by the condition that the curve pass through the two end points, $(x_1,y_1)$, $(x_2,y_2)$.
+
+In a similar fashion we can obtain the shortest distance between two points on a sphere, by setting up the arc length on the surface of the sphere in terms of the angle coordinates of position on the sphere. In general, curves that give the shortest distance between two points on a given surface are called the \emph{geodesics} of the surface.
+
+\smallskip
+2. \emph{Minimum surface of revolution.} Suppose we form a surface of revolution by taking some curve passing between two fixed end points $(x_1,y_1)$ and $(x_2,y_2)$ defining the $xy$ plane, and revolving it about the $y$ axis (cf.\ Fig.~\fr{2.3a}).\ednote{In the caption of Fig.~\fr{2.3a} read ``$x_1$ and $x_2$ having the same sign'': the rotation axis is the $y$ axis.} The problem then is to find that curve for which the surface area is a minimum. The area of a strip of the surface is $2\pi x\,\dd s=2\pi x\sqrt{1+\dot y^2}\,\dd x$, and the total area is
+\begin{equation*}
+  2\pi\int_1^2x\sqrt{1+\dot y^2}\,\dd x.
+\end{equation*}
+The extremum of this integral is again given by \er{2.11} where
+\begin{equation*}
+  f=x\sqrt{1+\dot y^2}
+\end{equation*}
+and
+\begin{equation*}
+  \pd{f}{y}=0,\qquad \pd{f}{\dot y}=\frac{x\dot y}{\sqrt{1+\dot y^2}}.
+\end{equation*}
+Equation~\er{2.11} becomes in this case
+% Source PDF 50
+\origpage{41}%
+\begin{equation*}
+  \od{}{x}\left(\frac{x\dot y}{\sqrt{1+\dot y^2}}\right)=0
+\end{equation*}
+or
+\begin{equation*}
+  \frac{x\dot y}{\sqrt{1+\dot y^2}}=a,
+\end{equation*}
+where $a$ is some constant of integration clearly smaller than the minimum value of $x$. Squaring the above equation and factoring terms, we have
+\begin{equation*}
+  \dot y^2(x^2-a^2)=a^2,
+\end{equation*}
+or solving,
+\begin{equation*}
+  \od{y}{x}=\frac{a}{\sqrt{x^2-a^2}}.
+\end{equation*}
+The general solution of this differential equation, in light of the nature of $a$, is
+\begin{equation*}
+  y=a\int\frac{\dd x}{\sqrt{x^2-a^2}}+b=a\operatorname{arc\,cosh}\frac{x}{a}+b
+\end{equation*}
+or
+\begin{equation*}
+  x=a\cosh\frac{y-b}{a},
+\end{equation*}
+which is the equation of a catenary. Again the two constants of integration, $a$ and $b$, are determined in principle by the requirements that the curve pass through the two given end points, as shown in Fig.~\fr{2.3b}.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-03a}
+  \figcaption{2.3a}{Minimum surface of revolution. Note that this figure is drawn for $y_1$ and $y_2$ having the same sign relative to the rotation axis. This is not assumed in the general solution.}
+\end{figure}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-03b}
+  \figcaption{2.3b}{General catenary solution for minimum surface of revolution.}
+\end{figure}
+
+Curves satisfying the preceding equation all scale as $x/a$ and $y/a$ with one independent parameter $b/a$. This suggests that when the solutions are examined in detail they turn out to be a great deal more complicated than these considerations
+% Source PDF 51
+\origpage{42}%
+suggest. For some pairs of end points, unique constants of integration $a$ and $b$ can be found. But for other end points, it is possible to draw two different catenary curves through the end points, while for additional cases no possible values can be found for $a$ and $b$. Further, recall that Eq.~\er{2.11} represents a condition for finding curves $y(x)$ continuous through the second derivative that render the integral stationary. The catenary solutions therefore do not always represent minimum values, but may represent ``inflection points'' where the length of the curve is stationary but not minimum.
+
+For certain combinations of end points (an example is $x_1$ and $x_2$ both positive and both much smaller than $y_2-y_1$), the absolute minimum in the surface of revolution is provided (cf.\ Exercise~\probr{2.8}) by a curve composed of straight line segments---from the first end point parallel to the $x$ axis until the $y$ axis is reached, then along the $y$ axis until the point $(0,y_2)$ and then out in a straight line to the second end point corresponding to the area $\pi(x_1^2+x_2^2)$. This curve results when $a=0$, forcing either $x=0$ or $y=\text{constant}$. Since this curve has discontinuous first derivatives, we should not expect to find it as a solution to Eq.~\er{2.11}.
+
+This example is valuable in emphasizing the restrictions that surround the derivation and the meaning of the stationary condition. Exercises~\probr{2.7} and \probr{2.8} examine the conditions for the pathological behavior for a symmetric example. More information can be found in many texts on the calculus of variations.
+
+\smallskip
+3. \emph{The brachistochrone problem.} (See Fig.~\fr{2.4a}.) This well-known problem is to find the curve joining two points, along which a particle falling from rest under the influence of gravity travels from the higher to the lower point in the least time.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-04a}
+  \figcaption{2.4a}{The brachistochrone problem.}
+\end{figure}
+
+If $v$ is the speed along the curve, then the time required to fall an arc length $\dd s$ is $\dd s/v$, and the problem is to find a minimum of the integral
+\begin{equation*}
+  t_{12}=\int_1^2\frac{\dd s}{v}.
+\end{equation*}
+% Source PDF 52
+\origpage{43}%
+If $y$ is measured down from the initial point of release, the conservation theorem for the energy of the particle can be written as
+\begin{equation*}
+  \half mv^2=mgy
+\end{equation*}
+or
+\begin{equation*}
+  v=\sqrt{2gy}.
+\end{equation*}
+Then the expression for $t_{12}$ becomes
+\begin{equation*}
+  t_{12}=\int_1^2\frac{\sqrt{1+\dot y^2}}{\sqrt{2gy}}\,\dd x,
+\end{equation*}
+and $f$ is identified as
+\begin{equation*}
+  f=\sqrt{\frac{1+\dot y^2}{2gy}}.
+\end{equation*}
+The integration of Eq.~\er{2.11} with this form for $f$ is straightforward and is left as an exercise.
+
+The solution in terms of its one parameter, $a$, given by
+\begin{equation*}
+  \frac{y}{a}=1-\cos\left[\frac{x+\sqrt{y(2a-y)}}{a}\right],
+\end{equation*}
+is sketched in Fig.~\fr{2.4b} for the first cycle ($0\le x\le2\pi a$) and the beginning of the second cycle. Three cases of solutions are indicated. A power-series expansion of the solution for the limit $y\ll a$ gives\ednote{The solution is a cycloid (not a ``catenary,'' as in the caption of Fig.~\fr{2.4b}), and for $y\ll a$ it gives $y=\frac{a}{2}(6x/a)^{2/3}$ instead of the equation printed here.}
+\begin{equation*}
+  y=\frac{x^2}{2}a.
+\end{equation*}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig2-04b}
+  \figcaption{2.4b}{Catenary solution to the brachistochrone problem showing positions on the curve for the three cases $x_2\ll y_2$, $x_2=\frac{\pi}{2}y_2$, and $x_2\gg y_2$.}
+\end{figure}
+
+The brachistochrone problem is famous in the history of mathematics, for it was the analysis of this problem by John Bernoulli that led to the formal foundation of the calculus of variations.
+
+% Source PDF 53
+\origpage{44}%
+\sect{Derivation of Lagrange's Equations from Hamilton's Principle}{DERIVATION OF LAGRANGE'S EQUATIONS FROM HAMILTON'S PRINCIPLE}
+The fundamental problem of the calculus of variations is easily generalized to the case where $f$ is a function of many independent variables $y_i$, and their derivatives $\dot y_i$. (Of course, all these quantities are considered as functions of the parametric variable $x$.) Then a variation of the integral $J$,
+\begin{equation}
+  \delta J=\delta\int_1^2f(y_1(x);y_2(x),\ldots,\dot y_1(x);\dot y_2(x),\ldots,x)\,\dd x, \eqn{2.14}
+\end{equation}
+is obtained, as before, by considering $J$ as a function of parameter $\alpha$ that labels a possible set of curves $y_1(x,\alpha)$. Thus, we may introduce $\alpha$ by setting\ednote{The scan has $y_i(\lambda,0)$ in Eq.~\er{2.15}. We use $x$, the independent variable in the next sentence.}
+\begin{equation}
+  \begin{aligned}
+    y_1(x,\alpha)&=y_1(x,0)+\alpha\eta_1(x),\\
+    y_2(x,\alpha)&=y_2(x,0)+\alpha\eta_2(x),\\
+    \vdots\quad\;\;&\hphantom{{}={}}\quad\;\;\vdots\hphantom{(x,0)+{}}\quad\vdots
+  \end{aligned} \eqn{2.15}
+\end{equation}
+where $y_1(x,0)$, $y_2(x,0)$, etc., are the solutions of the extremum problem (to be obtained) and $\eta_1$, $\eta_2$, etc., are independent functions of $x$ that vanish at the end points and that are continuous through the second derivative, but otherwise are completely arbitrary.
+
+The calculation proceeds as before. The variation of $J$ is given in terms of
+\begin{equation}
+  \pd{J}{\alpha}\,\dd \alpha=\int_1^2\sum_i\left(\pd{f}{y_i}\pd{y_i}{\alpha}\,\dd \alpha+\pd{f}{\dot y_i}\pd{\dot y_i}{\alpha}\,\dd \alpha\right)\dd x. \eqn{2.16}
+\end{equation}
+Again we integrate by parts the integral involved in the second sum of Eq.~\er{2.16}:
+\begin{equation*}
+  \int_1^2\frac{\delta f}{\partial\dot y_i}\pdm{y_i}{\alpha}{x}\,\dd x
+  =\left.\pd{f}{\dot y_i}\pd{y_i}{\alpha}\right|_1^2
+  -\int_1^2\pd{y_i}{\alpha}\od{}{x}\left(\pd{f}{\dot y_i}\right)\dd x,
+\end{equation*}
+where the first term vanishes because all curves pass through the fixed end points.\ednote{In the first integral read $\partial f$ for $\delta f$.} Substituting in \er{2.16}, $\delta J$ becomes
+\begin{equation}
+  \delta J=\int_1^2\sum_i\left(\pd{f}{y_i}-\od{}{x}\pd{f}{\dot y_i}\right)\delta y_i\,\dd x, \eqn{2.17}
+\end{equation}
+where, in analogy with \er{2.12}, the variation $\delta y_i$ is
+\begin{equation*}
+  \delta y_i=\left(\pd{y_i}{\alpha}\right)_0\dd \alpha.
+\end{equation*}
+Since the $y$ variables are independent, the variations $\delta y_i$ are independent (e.g., the functions $\eta_i(x)$ will be independent of each other). Hence, by an obvious extension of the fundamental lemma (cf.\ Eq.~\er{2.10}), the condition that $\delta J$ is zero
+% Source PDF 54
+\origpage{45}%
+requires that the coefficients of the $\delta y_i$ separately vanish:
+\begin{equation}
+  \pd{f}{y_i}-\od{}{x}\pd{f}{\dot y_i}=0,\qquad i=1,2,\ldots,n. \eqn{2.18}
+\end{equation}
+
+Equations~\er{2.18} represent the appropriate generalization of \er{2.11} to several variables and are known as the \emph{Euler-Lagrange differential equations}. Their solutions represent curves for which the variation of an integral of the form given in \er{2.14} vanishes. Further generalizations of the fundamental variational problem are easily possible. Thus, we can take $f$ as a function of higher derivatives $\ddot y$, $\dddot y$, etc., leading to equations different from \er{2.18}. Or we can extend it to cases where there are several parameters $x_j$ and the integral is then multiple, with $f$ also involving as variables derivatives of $y_i$ with respect to each of the parameters $x_j$. Finally, it is possible to consider variations in which the end points are \emph{not} held fixed.
+
+For present purposes, what we have derived here suffices, for the integral in Hamilton's principle,
+\begin{equation}
+  I=\int_1^2L(q_i,\dot q_i,t)\,\dd t, \eqn{2.19}
+\end{equation}
+has just the form stipulated in \er{2.14} with the transformation\ednote{The second argument of $L$ in Eq.~\er{2.19} is printed without a dot. The transformation below identifies it as $\dot q_i$.}
+\begin{gather*}
+  x\to t\\
+  y_i\to q_i\\
+  f(y_i,\dot y_i,x)\to L(q_i,\dot q_i,t).
+\end{gather*}
+
+In deriving Eqs.~\er{2.18}, we assumed that the $y_i$ variables are independent. The corresponding condition in connection with Hamilton's principle is that the generalized coordinates $q_i$ be independent, which requires that the constraints be holonomic. The Euler-Lagrange equations corresponding to the integral $I$ then become the Lagrange equations of motion,
+\begin{equation*}
+  \od{}{t}\pd{L}{\dot q_i}-\pd{L}{q_i}=0,\qquad i=1,2,\ldots,n,
+\end{equation*}
+and we have accomplished our original aim, to show that Lagrange's equations follow from Hamilton's principle---for monogenic systems with holonomic constraints.
+
+\sect{Extension of Hamilton's Principle to Nonholonomic Systems}{EXTENSION OF HAMILTON'S PRINCIPLE TO NONHOLONOMIC SYSTEMS}
+It is possible to extend Hamilton's principle, at least in a formal sense, to cover certain types of nonholonomic systems. In deriving Lagrange's equations from
+% Source PDF 55
+\origpage{46}%
+either Hamilton's or D'Alembert's principle, the requirement of holonomic constraints does not appear until the last step, when the variations $q_i$ are considered as independent of each other. With nonholonomic systems the generalized coordinates are not independent of each other, and it is not possible to reduce them further by means of equations of constraint of the form $f(q_1,q_2,\ldots,q_n,t)=0$. Hence, it is no longer true that the $q_i$'s are all independent.
+
+Another difference that must be considered in treating the variational principle is the manner in which the varied paths are constructed. In the discussion of Section~\sr{2.2}, we pointed out that $\delta y$ (or $\delta q$) represents a virtual displacement from a point on the actual path to some point on the neighboring varied path. But, with independent coordinates it is the final varied path that is significant, not how it is constructed. When the coordinates are not independent, but subject to constraint relations, it becomes important whether the varied path is or is not constructed by displacements consistent with the constraints. Virtual displacements, in particular, may or may not satisfy the constraints.
+
+It appears that a reasonably straightforward treatment of nonholonomic systems by a variational principle is possible only when the equations of constraint can be put in the form
+\begin{equation}
+f_\alpha(q_1,\ldots,q_n;\;\dot q_1\ldots,\dot q_n)=0, \eqn{2.20}
+\end{equation}
+when this can be done the constraints are called semi-holonomic. The index $\alpha$ indicates that there may be more than one such equation. We will assume there are $m$ equations in all, i.e., $\alpha=1,2,\ldots,m$. Equation~\er{2.20} commonly appears in the restricted form
+\begin{equation}
+\sum_k a_{ik}\,\dd q_k+a_{it}\,\dd t=0. \eqn{2.20'}
+\end{equation}
+
+We might expect that the varied paths, or equivalently, the displacements constructing the varied path, should satisfy the constraints of Eq.~\er{2.20}. However, it has been proven that no such varied path can be constructed unless Eqs.~\er{2.20} are integrable, in which case the constraints are actually holonomic. A variational principle leading to the correct equations of motion can nonetheless be obtained when the varied paths are constructed from the actual motion by virtual displacements.
+
+The procedure for eliminating these extra virtual displacements is the method of \emph{Lagrange undetermined multipliers}. If Eqs.~\er{2.20} hold, then it is also true that
+\begin{equation}
+\sum_{\alpha=1}^{m}\lambda_\alpha f_\alpha=0, \eqn{2.21}
+\end{equation}
+where the $\lambda_\alpha$, $\alpha=1,2,\ldots,m$, are some undetermined quantities, functions in general of the coordinates and of the time $t$. In addition, Hamilton's principle,
+\begin{equation}
+\delta\int_{t_1}^{t_2}L\,\dd t=0, \tag{\reflink{eq:2.2}{\numfmt{2.2}}}\label{eq:2.2-repeat}
+\end{equation}
+% Source PDF 56
+\origpage{47}%
+is assumed to hold for this semiholonomic system. Following the development of Section~\sr{2.3}, Hamilton's principle then implies that
+\begin{equation}
+\int_1^2\dd t\sum_k\left(\pd{L}{q_k}-\od{}{t}\pd{L}{\dot q_k}\right)\delta q_k=0. \eqn{2.22}
+\end{equation}
+The variation cannot be taken as before since the $q_k$ are not independent; however, combining \er{2.21} with \er{2.2} gives
+\begin{equation}
+\delta\int_{t_1}^{t_2}\left(L+\sum_{\alpha=1}^{m}\lambda_\alpha f_\alpha\right)\dd t=0 \eqn{2.23}
+\end{equation}
+The variation can now be performed with the $n\,\delta q_i$ and $m\,\lambda_\alpha$ for $m+n$ independent variables. For the simplifying assumption that $\lambda_\alpha=\lambda_\alpha(t)$, the resulting equations from $\delta q_i$ become\fn{J. Ray, \emph{Amer.\ J. Phys.}\ \textbf{34} (406--8), 1996.}\ednote{The year of volume 34 is 1966.}
+\begin{equation}
+\od{}{t}\left(\pd{L}{\dot q_k}\right)-\pd{L}{q_k}=\mathrm{Q}_k, \eqn{2.24}
+\end{equation}
+where
+\begin{equation}
+Q_k=\sum_{\alpha=1}^{m}\left\{\lambda_\alpha\left[\pd{f_\alpha}{q_k}-\od{}{t}\left(\pd{f_\alpha}{\dot q_k}\right)\right]-\od{\lambda_\alpha}{t}\pd{f_\alpha}{\dot q_k}\right\}, \eqn{2.25}
+\end{equation}
+while the $\delta\lambda_\alpha$ give the equations of constraint \er{2.20}. Equations~\er{2.24} and \er{2.20} together constitute $n+m$ equations for $n+m$ unknowns. The system can now be interpreted as an $m+n$ holonomic system with generalized forces $Q_k$. The generalization to $\lambda_\alpha=\lambda_\alpha(q_1,\ldots,q_n;\dot q_1,\ldots,\dot q_n;t)$ is straightforward.
+
+As an example, let us consider a particle whose Lagrangian is
+\begin{equation}
+L=\half m\left(\dot x^2+\dot y^2+\dot z^2\right)-V(x,y,z) \eqn{2.26}
+\end{equation}
+subject to the constraint
+\begin{equation}
+f(\dot x,\dot y,y)=\dot x\dot y+ky=0 \eqn{2.27}
+\end{equation}
+with $k$ a constant. The resulting equations of motion are
+\begin{align}
+m\ddot x+\lambda\ddot y+\dot\lambda\dot y+\pd{V}{x}&=0, \eqn{2.28}\\[3pt]
+m\ddot y+\lambda\ddot x-k\lambda+\dot\lambda\dot x+\pd{V}{y}&=0, \eqn{2.29}\\[3pt]
+m\ddot z+\pd{V}{z}&=0, \eqn{2.30}
+\end{align}
+% Source PDF 57
+\origpage{48}%
+and the equation of constraint, \er{2.20}, becomes
+\begin{equation*}
+\dot y\dot x+ky=0.
+\end{equation*}
+
+In this process we have obtained more information than was originally sought. Not only do we get the $q_k$'s we set out to find, but we also get $m\lambda_l$'s. What is the physical significance of the $\lambda_l$'s? Suppose we remove the constraints on the system, but instead apply external forces $Q_k'$ in such a manner as to keep the motion of the system unchanged. The equations of motion likewise remain the same. Clearly these extra applied forces must be equal to the forces of constraint, for they are the forces applied to the system so as to satisfy the condition of constraint. Under the influence of these forces $Q_k'$, the equations of motion are
+\begin{equation}
+\od{}{t}\pd{L}{\dot q_k}-\pd{L}{q_k}=Q_k'. \eqn{2.31}
+\end{equation}
+But these must be identical with Eqs.~\er{2.24}. Hence, we can identify \er{2.25} with $Q_k'$, the generalized forces of constraint. In this type of problem we really do not eliminate the forces of constraint from the formulation. They are supplied as part of the answer.
+
+Although it is not obvious, the version of Hamilton's principle adopted here for semiholonomic systems also requires that the constraints do no work in virtual displacements. This can be most easily seen by rewriting Hamilton's principle in the form
+\begin{equation}
+\delta\int_{t_1}^{t_2}L\,\dd t=\delta\int_{t_1}^{t_2}T\,\dd t-\delta\int_{t_1}^{t_2}U\,\dd t=0. \eqn{2.32}
+\end{equation}
+If the variation of the integral over the generalized potential is carried out by the procedures of Section~\sr{2.3}, the principle takes the form
+\begin{equation}
+\delta\int_{t_1}^{t_2}T\,\dd t=\int_{t_1}^{t_2}\sum_k\left[\pd{U}{q_k}-\od{}{t}\left(\pd{U}{\dot q_k}\right)\right]\delta q_k \dd t; \eqn{2.33}
+\end{equation}
+or, by Eq.~\er{1.58},
+\begin{equation}
+\delta\int_{t_1}^{t_2}T\,\dd t=-\int_{t_1}^{t_2}\sum_k Q_k\delta q_k \dd t. \eqn{2.34}
+\end{equation}
+In this dress, Hamilton's principle says that the difference in the time integral of the kinetic energy between two neighboring paths is equal to the negative of the time integral of the work done in the virtual displacements between the paths. The work involved is that done only by the forces derivable from the generalized potential. The same Hamilton's principle holds for both holonomic and semiholonomic systems, it must be required that the additional forces of semiholonomic constraints do no work in the displacements $\delta q_k$. This restriction parallels the earlier condition that the virtual work of the forces of holonomic constraint also be
+% Source PDF 58
+\origpage{49}%
+zero (cf.\ Section~\sr{1.4}). In practice, the restriction presents little handicap to the applications, as many problems in which the semiholonomic formalism is used relate to rolling without slipping, where the constraints are obviously workless.
+
+Note that Eq.~\er{2.20} is not the most general type of nonholonomic constraint; e.g., it does not include equations of constraint in the form of inequalities. On the other hand, it does include holonomic constraints. A holonomic equation of constraint,
+\begin{equation}
+f(q_1,q_2,q_3,\ldots,q_n,t)=0, \eqn{2.35}
+\end{equation}
+is equivalent to \er{2.20} with no dependence on $\dot q_k$. Thus, the Lagrange multiplier method can be used also for holonomic constraints when (1) it is inconvenient to reduce all the $q$'s to independent coordinates or (2) we might wish to obtain the forces of constraint.
+
+As another example of the method, let us consider the following somewhat trivial illustration---a hoop rolling, without slipping, down an inclined plane. In this example, the constraint of ``rolling'' is actually holonomic, but this fact will be immaterial to our discussion. On the other hand, the holonomic constraint that the hoop be on the inclined plane will be contained implicitly in our choice of generalized coordinates.
+
+The two generalized coordinates are $x$, $\theta$, as in Fig.~\fr{2.5}, and the equation of rolling constraint is
+\begin{equation*}
+r\,\dd \theta=\dd x.
+\end{equation*}
+\begin{figure}[htbp]\centering\input{figures/fig2-05}\figcaption{2.5}{A hoop rolling down an inclined plane.}\end{figure}
+
+The kinetic energy can be resolved into kinetic energy of motion of the center of mass plus the kinetic energy of motion about the center of mass:
+\begin{equation*}
+T=\half M\dot x^2+\half Mr^2\dot\theta^2.
+\end{equation*}
+The potential energy is
+\begin{equation*}
+V=Mg(l-x)\sin\phi,
+\end{equation*}
+where $l$ is the length of the inclined plane and the Lagrangian is
+% Source PDF 59
+\origpage{50}%
+\begin{align}
+L&=T-V\notag\\
+&=\frac{M\dot x^2}{2}+\frac{Mr^2\dot\theta^2}{2}-Mg(l-x)\sin\phi. \eqn{2.36}
+\end{align}
+Since there is one equation of constraint, only one Lagrange multiplier $\lambda$ is needed. The coefficients appearing in the constraint equation are:
+\begin{align*}
+a_\theta&=r,\\
+a_x&=-1.
+\end{align*}
+The two Lagrange equations therefore are
+\begin{align}
+M\ddot x-Mg\sin\phi+\lambda&=0, \eqn{2.37}\\
+Mr^2\ddot\theta-\lambda r&=0, \eqn{2.38}
+\end{align}
+which along with the equation of constraint,
+\begin{equation}
+r\dot\theta=\dot x, \eqn{2.39}
+\end{equation}
+constitutes three equations for three unknowns, $\theta$, $x$, $\lambda$.
+
+Differentiating \er{2.39} with respect to time, we have
+\begin{equation*}
+r\ddot\theta=\ddot x.
+\end{equation*}
+Hence, from \er{2.38}
+\begin{equation*}
+M\ddot x=\lambda,
+\end{equation*}
+and \er{2.37} becomes
+\begin{equation*}
+\ddot x=\frac{g\sin\phi}{2},
+\end{equation*}
+along with
+\begin{equation*}
+\lambda=\frac{Mg\sin\phi}{2}
+\end{equation*}
+and
+\begin{equation*}
+\ddot\theta=\frac{g\sin\phi}{2r}.
+\end{equation*}
+Thus, the hoop rolls down the incline with only one-half the acceleration it would have slipping down a frictionless plane, and the friction force of constraint is $\lambda=Mg\sin\phi/2$.
+
+% Source PDF 60
+\origpage{51}%
+\sect{Advantages of a Variational Principle Formulation}{ADVANTAGES OF A VARIATIONAL PRINCIPLE FORMULATION}
+Although we can extend the original formulation of Hamilton's principle \er{2.2} to include some nonholonomic constraints, in practice this formulation of mechanics is most useful when a Lagrangian of independent coordinates can be set up for the system. The variational principle formulation has been justly described as ``elegant,'' for in the compact Hamilton's principle is contained all of the mechanics of holonomic systems with forces derivable from potentials. The principle has the further merit that it involves only physical quantities that can be defined without reference to a particular set of generalized coordinates, namely, the kinetic and potential energies. The formulation is therefore automatically invariant with respect to the choice of coordinates for the system.
+
+From the variational Hamilton's principle, it is also obvious why the Lagrangian is always uncertain to a total time derivative of any function of the coordinates and time, as mentioned at the end of Section~\sr{1.4}. The time integral of such a total derivative between points 1 and 2 depends only on the values of the arbitrary function at the end points. As the variation at the end points is zero, the addition of the arbitrary time derivative to the Lagrangian does not affect the variational behavior of the integral.
+
+Another advantage is that the Lagrangian formulation can be easily extended to describe systems that are not normally considered in dynamics---such as the elastic field, the electromagnetic field, and field properties of elementary particles. Some of these generalizations will be considered later, but as three simple examples of its application outside the usual framework of mechanics, let us consider the cases of an $RL$ circuit, an $LC$ circuit, and coupled circuits.
+
+We consider the physical system of a battery of voltage $V$ in series with an inductance $L$ and a resistance of value $R$ and choose the electric charge $q$ as the dynamical variable. The inductor acts as the kinetic energy term since the inductive effect depends upon the time rate of change of the charge. The resistor provides a dissipative term and the potential energy is $qV$. The dynamic terms in Lagrange's equation with dissipation \er{1.70} are
+\begin{equation*}
+T=\half L\dot q^2,\quad \mathcal F=\half R\dot q^2,
+\end{equation*}
+and potential energy $=qV$. The equation of motion is
+\begin{equation}
+V=L\ddot q+R\dot q=L\dot I+RI, \eqn{2.40}
+\end{equation}
+where $I=\dot q$ is the electric current.\ednote{Equation~\er{1.70} gives \er{2.40} only if the potential energy is $-qV$; likewise it must be $-m'gy$ for the falling sphere below.} A solution for a battery connected to the circuit at time $t=0$ is
+\begin{equation*}
+I=I_0(1-e^{-Rt/L}),
+\end{equation*}
+where $I_0=V/R$ is the final steady-state current flow.
+
+The mechanical analog for this is a sphere of radius $a$ and effective mass $m'$ falling in a viscous fluid of constant density and viscosity $\eta$ under the force of
+% Source PDF 61
+\origpage{52}%
+gravity. The effective mass is the difference between the actual mass and the mass of the displaced fluid, and the direction of motion is along the $y$ axis. For this system,
+\begin{equation*}
+T=\half m'\dot y^2,\quad \mathcal F=3\pi\eta a\dot y^2,
+\end{equation*}
+and potential energy $=m'gy$, where the frictional drag force, $F_f=6\pi\eta a\dot y$, called Stokes' law, was given at the end of Section~\sr{1.5}.
+
+The equation of motion is given by Lagrange's equations \er{1.70} as
+\begin{equation*}
+m'g=m'\ddot y+6\pi\eta a\dot y.
+\end{equation*}
+Using $v=\dot y$, the solution (if the motion starts from rest at $t=0$), is
+\begin{equation*}
+v=v_o(1-e^{-t/\tau})
+\end{equation*}
+where $\tau=m'/(6\pi\eta a)$ is a measure of the time it takes for the sphere to reach $1/e$ of its terminal speed of $v_0=m'g/6\pi\eta a$.\ednote{At $t=\tau$ the speed is $(1-1/e)v_0$, not $v_0/e$.}
+
+Another example from electrical circuits is an inductance, $L$, in series with a capacitance, $C$. The capacitor acts as a source of potential energy given by $q^2/C$ where $q$ is the electric charge.\ednote{Equation~\er{2.41} requires the potential energy $q^2/2C$.} The Lagrangian produces the equation of motion,
+\begin{equation}
+L\ddot q+\frac{q}{C}=0, \eqn{2.41}
+\end{equation}
+which has the solution
+\begin{equation*}
+q=q_0\cos\omega_0t,
+\end{equation*}
+where $q_0$ is the charge stored in the capacitor at $t=0$, and the assumption is that no charge is flowing at $t=0$. The quantity
+\begin{equation*}
+\omega_0=\frac{1}{\sqrt{LC}}
+\end{equation*}
+is the resonant frequency of the system.
+
+The mechanical analog of this system is the simple harmonic oscillator described by the Lagrangian $L=\half m\dot x^2-\half kx^2$, which gives an equation of motion,
+\begin{equation*}
+m\ddot x+kx=0,
+\end{equation*}
+whose solution for the same boundary conditions is
+\begin{equation*}
+x=x_0\cos\omega_0t\qquad\text{with}\quad\omega_0=\sqrt{k/m}.
+\end{equation*}
+
+These two examples show that an inductance is an inertial term, the electrical analog of mass. Resistance is the analog of Stokes' law type of frictional drag, and the capacitance term $1/C$ represents a Hooke's law spring constant. With this
+% Source PDF 62
+\origpage{53}%
+background, a system of coupled electrical circuits of the type shown in Fig.~\fr{2.6} has a Lagrangian of the form
+\begin{equation*}
+L=\frac12\sum_jL_j\dot q_j^2+\frac12\sum_{\substack{jk\\ j\neq k}}M_{jk}\dot q_j\dot q_k-\sum_j\frac{q_j^2}{2C_j}+\sum_je_j(t)q_j,
+\end{equation*}
+and a dissipation function
+\begin{equation*}
+\mathcal F=\frac12\sum_jR_j\dot q_j^2,
+\end{equation*}
+where the mutual inductance terms, $M_{jk}\dot q_j\dot q_k$, are added to take into account the coupling between inductors. The Lagrange equations are
+\begin{equation}
+L_j\odd{q_j}{t}+\sum_{\substack{k\\ j\neq k}}M_{jk}\odd{q_k}{t}+R_j\od{q_j}{t}+\frac{q_j}{C_j}=E_j(t), \eqn{2.42}
+\end{equation}
+where the $E_j(t)$ terms are the external emf's.
+\begin{figure}[htbp]\centering\input{figures/fig2-06}\figcaption{2.6}{A system of coupled circuits to which the Lagrangian formulation can be applied.}\end{figure}
+
+This description of two different physical systems by Lagrangians of the same form means that all the results and techniques devised for investigating one of the systems can be taken over immediately and applied to the other. In this particular case, the study of the behavior of electrical circuits has been pursued intensely and some special techniques have been developed; these can be directly applied to the corresponding mechanical systems. Much work has been done in formulating equivalent electrical problems for mechanical or acoustical systems, and vice versa. Terms hitherto reserved for electrical circuits (reactance, susceptance, etc.)\ are now commonly found in treatises on the theory of vibrations of mechanical systems.
+
+% Source PDF 63
+\origpage{54}%
+Additionally, one type of generalization of mechanics is due to a subtler form of equivalence. We have seen that the Lagrangian and Hamilton's principle together form a compact invariant way of obtaining the mechanical equations of motion. This possibility is not reserved for mechanics only; in almost every field of physics variational principles can be used to express the ``equations of motion,'' whether they be Newton's equations, Maxwell's equations, or the Schr\"odinger equation. Consequently, when a variational principle is used as the basis of the formulation, all such fields will exhibit, at least to some degree, a \emph{structural analogy}. When the results of experiments show the need for alterating the physical content in the theory of one field, this degree of analogy has often indicated how similar alterations may be carried out in other fields. Thus, the experiments performed early in this century showed the need for quantization of both electromagnetic radiation and elementary particles. The methods of quantization, however, were first developed for particle mechanics, starting essentially from the Lagrangian formulation of classical mechanics. By describing the electromagnetic field by a Lagrangian and corresponding Hamilton's variational principle, it is possible to carry over the methods of particle quantization to construct a quantum electrodynamics (cf.\ Sections~\sr{13.5} and \sr{13.6}).
+
+\sect{Conservation Theorems and Symmetry Properties}{CONSERVATION THEOREMS AND SYMMETRY PROPERTIES}
+Thus far, we have been concerned primarily with obtaining the equations of motion, but little has been said about how to solve them for a particular problem once they are obtained. In general, this is a question of mathematics. A system of $n$ degrees of freedom will have $n$ differential equations that are second order in time. The solution of each equation will require two integrations resulting, all told, in $2n$ constants of integration. In a specific problem these constants will be determined by the initial conditions, i.e., the initial values of the $nq_j$'s and the $n\dot q_j$'s. Sometimes the equations of motion will be integrable in terms of known functions, but not always. In fact, the majority of problems are not completely integrable. However, even when complete solutions cannot be obtained, it is often possible to extract a large amount of information about the physical nature of the system motion. Indeed, such information may be of greater interest to the physicist than the complete solution for the generalized coordinates as a function of time. It is important, therefore, to see how much can be stated about the motion of a given system without requiring a complete integration of the problem.\fn{In this and succeeding sections it will be assumed, unless otherwise specified, the system is such that its motion is completely described by a Hamilton's principle of the form \er{2.2}.}
+
+In many problems a number of first integrals of the equations of motion can be obtained immediately; by this we mean relations of the type
+\begin{equation}
+f(q_1,q_2,\ldots,\dot q_1,\dot q_2,\ldots,t)=\text{constant}, \eqn{2.43}
+\end{equation}
+% Source PDF 64
+\origpage{55}%
+which are first-order differential equations. These first integrals are of interest because they tell us something physically about the system. They include, in fact, the conservation laws obtained in Chapter~\chr{1}.
+
+Let us consider as an example a system of mass points under the influence of forces derived from potentials dependent on position only. Then
+\begin{align*}
+\pd{L}{\dot x_i}&\equiv\pd{T}{\dot x_i}-\pd{V}{\dot x_i}=\pd{T}{\dot x_i}=\pd{}{\dot x_i}\sum\frac12m_i\left(\dot x_i^2+\dot y_i^2+\dot z_i^2\right)\\
+&=m_i\dot x_i=p_{ix},
+\end{align*}
+which is the $x$ component of the linear momentum associated with the $i$th particle. This result suggests an obvious extension to the concept of momentum. The generalized momentum associated with the coordinate $q_j$ shall be defined as
+\begin{equation}
+p_j=\pd{L}{\dot q_j}. \eqn{2.44}
+\end{equation}
+The terms \emph{canonical momentum} and \emph{conjugate momentum} are often also used for $p_j$. Notice that if $q_j$ is not a Cartesian coordinate, $p_j$ does not necessarily have the dimensions of a linear momentum. Further, if there is a velocity-dependent potential, then even with a Cartesian coordinate $q_j$ the associated \emph{generalized} momentum will not be identical with the usual \emph{mechanical} momentum. Thus, in the case of a group of particles in an electromagnetic field, the Lagrangian is (cf.\ \reflink{eq:1.63}{1.63})
+\begin{equation*}
+L=\sum_i\frac12m_i\dot r_i^2-\sum_iq_i\phi(x_i)+\sum_iq_i\vect A(x_i)\cdot\dot{\vect r}_i
+\end{equation*}
+($q_i$ here denotes charge) and the generalized momentum conjugate to $x_i$ is
+\begin{equation}
+p_{ix}=\pd{L}{\dot x_i}=m_i\dot x_i+q_iA_x, \eqn{2.45}
+\end{equation}
+i.e., mechanical momentum plus an additional term.
+
+If the Lagrangian of a system does not contain a given coordinate $q_j$ (although it may contain the corresponding velocity $\dot q_j$), then the coordinate is said to be \emph{cyclic} or \emph{ignorable}. This definition is not universal, but it is the customary one and will be used here. The Lagrange equation of motion,
+\begin{equation*}
+\od{}{t}\pd{L}{\dot q_j}-\pd{L}{q_j}=0,
+\end{equation*}
+reduces, for a cyclic coordinate, to
+\begin{equation*}
+\od{}{t}\pd{L}{\dot q_j}=0
+\end{equation*}
+% Source PDF 65
+\origpage{56}%
+or
+\begin{equation*}
+\od{p_j}{t}=0,
+\end{equation*}
+which mean that
+\begin{equation}
+p_j=\text{constant}. \eqn{2.46}
+\end{equation}
+Hence, we can state as a general conservation theorem that \emph{the generalized momentum conjugate to a cyclic coordinate is conserved.}
+
+Note that the derivation of Eq.~\er{2.46} assumes that $q_j$ is a generalized coordinate; one that is linearly independent of all the other coordinates. When equations of constraint exist, all the coordinates are not linearly independent. For example, the angular coordinate $\theta$ is not present in the Lagrangian of a hoop rolling without slipping in a horizontal plane that was previously discussed, but the angle appears in the constraint equations $rd\theta=\dd x$. As a result, the angular momentum, $p_\theta=mr^2\dot\theta$, is not a constant of the motion.
+
+Equation~\er{2.46} constitutes a first integral of the form \er{2.43} for the equations of motion. It can be used formally to eliminate the cyclic coordinate from the problem, which can then be solved entirely in terms of the remaining generalized coordinates. Briefly, the procedure, originated by Routh, consists in modifying the Lagrangian so that it is no longer a function of the generalized velocity corresponding to the cyclic coordinate, but instead involves only its conjugate momentum. The advantage in so doing is that $p_j$ can then be considered one of the constants of integration, and the remaining integrations involve only the noncyclic coordinates. We shall defer a detailed discussion of Routh's method until the Hamiltonian formulation (to which it is closely related) is treated.
+
+Note that the conditions for the conservation of generalized momenta are more general than the two momentum conservation theorems previously derived. For example, they furnish a conservation theorem for a case in which the law of action and reaction is violated, namely, when electromagnetic forces are present. Suppose we have a single particle in a field in which neither $\phi$ nor $\vect A$ depends on $x$. Then $x$ nowhere appears in $L$ and is therefore cyclic. The corresponding canonical momentum $p_x$ must therefore be conserved. From \er{1.63} this momentum now has the form
+\begin{equation}
+p_x=m\dot x+qA_x=\text{constant}. \eqn{2.47}
+\end{equation}
+In this case, it is not the mechanical linear momentum $m\dot x$ that is conserved but rather its sum with $qA_x$.\fn{It can be shown from classical electrodynamics that under these conditions, i.e., neither $\vect A$ nor $\phi$ depending on $x$, that $qA_x$ is exactly the $x$-component of the electromagnetic linear momentum of the field associated with the charge $q$.} Nevertheless, it should still be true that the conservation theorems of Chapter~\chr{1} are contained within the general rule for cyclic coordinates; with proper restrictions \er{2.46} should reduce to the theorems of Section~\sr{1.2}.
+
+% Source PDF 66
+\origpage{57}%
+We first consider a generalized coordinate $q_j$, for which a change $\dd q_j$ represents a translation of the system as a whole in some given direction. An example would be one of the Cartesian coordinates of the center of mass of the system. Then clearly $q_j$ cannot appear in $T$, for velocities are not affected by a shift in the origin, and therefore the partial derivative of $T$ with respect to $q_j$ must be zero. Further, we will assume conservative systems for which $V$ is not a function of the velocities, so as to eliminate such complications as electromagnetic forces. The Lagrange equation of motion for a coordinate so defined then reduces to
+\begin{equation}
+\od{}{t}\pd{T}{\dot q_j}\equiv\dot p_j=-\pd{V}{q_j}\equiv Q_j. \eqn{2.48}
+\end{equation}
+
+We will now show that \er{2.48} is the equation of motion for the total linear momentum, i.e., that $Q_j$ represents the component of the total force along the direction of translation of $q_j$, and $p_j$ is the component of the total linear momentum along this direction. In general, the generalized force $Q_j$ is given by Eq.~\er{1.49}:
+\begin{equation*}
+Q_j=\sum_i\vect F_i\cdot\pd{\vect r_i}{q_j}.
+\end{equation*}
+Since $\dd q_j$ corresponds to a translation of the system along some axis, the vectors $\vect r_i(q_j)$ and $\vect r_i(q_j+\dd q_j)$ are related as shown in Fig.~\fr{2.7}. By the definition of a derivative, we have
+\begin{equation}
+\pd{\vect r_i}{q_j}=\lim_{\dd q_j\to0}\frac{\vect r_i\left(q_j+\dd q_j\right)-\vect r_i\left(q_j\right)}{\dd q_j}=\frac{\dd q_j}{\dd q_j}\vect n=\vect n, \eqn{2.49}
+\end{equation}
+where $\vect n$ is the unit vector along the direction of the translation. Hence,
+\begin{equation*}
+Q_j=\sum\vect F_i\cdot\vect n=\vect n\cdot\vect F,
+\end{equation*}
+which (as was stated) is the component of the total force in the direction of $\vect n$. To prove the other half of the statement, note that with the kinetic energy in the form
+% Source PDF 67
+\origpage{58}%
+\begin{equation*}
+T=\frac12\sum m_i\dot{\vect r}_i^2,
+\end{equation*}
+the conjugate momentum is
+\begin{align*}
+p_j=\pd{T}{\dot q_j}&=\sum_im_i\dot{\vect r}_i\cdot\pd{\dot{\vect r}_i}{\dot q_j}\\
+&=\sum_im_i\vect v_i\cdot\pd{\vect r_i}{q_j},
+\end{align*}
+using Eq.~\er{1.51}. Then from Eq.~\er{2.49}
+\begin{equation*}
+p_j=\vect n\cdot\sum_im_i\vect v_i,
+\end{equation*}
+which again, as predicted, is the component of the total system linear momentum along $\vect n$.
+
+Suppose now that the translation coordinate $q_j$ that we have been discussing is cyclic. Then $q_j$ cannot appear in $V$ and therefore
+\begin{equation*}
+-\pd{V}{q_j}\equiv Q_j=0.
+\end{equation*}
+But this is simply the familiar conservation theorem for linear momentum---that if a given component of the total applied force vanishes, the corresponding component of the linear momentum is conserved.
+
+\begin{figure}[htbp]\centering\input{figures/fig2-07}\figcaption{2.7}{Change in a position vector under translation of the system.}\end{figure}
+
+In a similar fashion, it can be shown that if a cyclic coordinate $q_j$ is such that $\dd q_j$ corresponds to a rotation of the system of particles around some axis, then the conservation of its conjugate momentum corresponds to conservation of an angular momentum. By the same argument used above, $T$ cannot contain $q_j$, for a rotation of the coordinate system cannot affect the magnitude of the velocities. Hence, the partial derivative of $T$ with respect to $q_j$ must again be zero, and since $V$ is independent of $\dot q_j$, we once more get Eq.~\er{2.48}. But now we wish to show that with $q_j$ a rotation coordinate the generalized force is the component of the total applied torque about the axis of rotation, and $p_j$ is the component of the total angular momentum along the same axis.
+
+The generalized force $Q_j$ is again given by
+\begin{equation*}
+Q_j=\sum_i\vect F_i\cdot\pd{\vect r_i}{q_j},
+\end{equation*}
+only the derivative now has a different meaning. Here the change in $q_j$ must correspond to an infinitesimal rotation of the vector $\vect r_i$, keeping the magnitude of the vector constant. From Fig.~\fr{2.8}, the magnitude of the derivative can easily be obtained:
+\begin{equation*}
+|\dd \vect r_i|=r_i\sin\theta\,\dd q_j
+\end{equation*}
+% Source PDF 68
+\origpage{59}%
+and
+\begin{equation*}
+\left|\pd{\vect r_i}{q_j}\right|=r_i\sin\theta,
+\end{equation*}
+and its direction is perpendicular to both $\vect r_i$ and $\vect n$. Clearly, the derivative can be written in vector form as
+\begin{equation}
+\pd{\vect r_i}{q_j}=\vect n\times\vect r_i. \eqn{2.50}
+\end{equation}
+With this result, the generalized force becomes
+\begin{align*}
+Q_j&=\sum_i\vect F_i\cdot\vect n\times\vect r_i\\
+&=\sum_i\vect n\cdot\vect r_i\times\vect F_i,
+\end{align*}
+reducing to
+\begin{equation*}
+Q_j=\vect n\cdot\sum_i\vect N_i=\vect n\cdot\vect N,
+\end{equation*}
+which proves the first part. A similar manipulation of $p_j$ with the aid of Eq.~\er{2.50} provides proof of the second part of the statement:
+\begin{equation*}
+p_j=\pd{T}{\dot q_j}=\sum_im_i\vect v_i\cdot\pd{\vect r_i}{q_j}=\sum_i\vect n\cdot\vect r_i\times m_i\vect v_i=\vect n\cdot\sum\vect L_i=\vect n\cdot\vect L.
+\end{equation*}
+\begin{figure}[htbp]\centering\input{figures/fig2-08}\figcaption{2.8}{Change of a position vector under rotation of the system.}\end{figure}
+
+% Source PDF 69
+\origpage{60}%
+Summarizing these results, we see that if the rotation coordinate $q_j$ is cyclic, then $Q_j$, which is the component of the applied torque along $\vect n$, vanishes, and the component of $\vect L$ along $\vect n$ is constant. Here we have recovered the angular momentum conservation theorem out of the general conservation theorem relating to cyclic coordinates.
+
+The significance of cyclic translation or rotation coordinates in relation to the properties of the system deserves some comment at this point. If a generalized coordinate corresponding to a displacement is cyclic, it means that a translation of the system, as if rigid, has no effect on the problem. In other words, if the system is \emph{invariant} under translation along a given direction, the corresponding linear momentum is conserved. Similarly, the fact that a generalized rotation coordinate is cyclic (and therefore the conjugate angular momentum conserved) indicates that the system is invariant under rotation about the given axis. Thus, the momentum conservation theorems are closely connected with the \emph{symmetry properties} of the system. If the system is spherically symmetric, we can say without further ado that all components of angular momentum are conserved. Or, if the system is symmetric only about the $z$ axis, then only $L_z$ will be conserved, and so on for the other axes. These symmetry considerations can often be used with relatively complicated problems to determine by inspection whether certain constants of the motion exist. (cf.\ Noether's theorem---Sec.~\sr{13.7}.)
+
+Suppose, for example, the system consists of a set of mass points moving in a potential field generated by fixed sources uniformly distributed on an infinite plane, say, the $z=0$ plane. (The sources might be a mass distribution if the forces were gravitational, or a charge distribution for electrostatic forces.) Then the symmetry of the problem is such that the Lagrangian is invariant under a translation of the system of particles in the $x$- or $y$-directions (but not in the $z$-direction) and also under a rotation about the $z$ axis. It immediately follows that the $x$- and $y$-components of the total linear momentum, $P_x$ and $P_y$, are constants of the motion along with $L_z$, the $z$-component of the total angular momentum. However, if the sources were restricted only to the half plane, $x\geq0$, then the symmetry for translation along the $x$ axis and for rotation about the $z$ axis would be destroyed. In that case, $P_x$ and $L_z$ could not be conserved, but $P_y$ would remain a constant of the motion. We will encounter the connections between the constants of motion and the symmetry properties of the system several times in the following chapters.
+
+\sect{Energy Function and the Conservation of Energy}{ENERGY FUNCTION AND THE CONSERVATION OF ENERGY}
+
+Another conservation theorem we should expect to obtain in the Lagrangian formulation is the conservation of total energy for systems where the forces are derivable from potentials dependent only upon position. Indeed, it is possible to demonstrate a conservation theorem for which conservation of total energy represents only a special case. Consider a general Lagrangian, which will be a function of the coordinates $q_j$ and the velocities $\dot{q}_j$ and may also depend explicitly on the time. (The explicit time dependence may arise from the time variation of external
+% Source PDF 70
+\origpage{61}%
+potentials, or from time-dependent constraints.) Then the total time derivative of $L$ is
+\begin{equation}
+\od{L}{t} = \sum_j \pd{L}{q_j}\od{q_j}{t} + \sum_j \pd{L}{\dot{q}_j}\od{\dot{q}_j}{t} + \pd{L}{t}.
+\eqn{2.51}
+\end{equation}
+From Lagrange's equations,
+\begin{equation*}
+\pd{L}{q_j} = \od{}{t}\left(\pd{L}{\dot{q}_j}\right),
+\end{equation*}
+and \er{2.51} can be rewritten as
+\begin{equation*}
+\od{L}{t} = \sum_j \od{}{t}\left(\pd{L}{\dot{q}_j}\right)\dot{q}_j + \sum_j \pd{L}{\dot{q}_j}\od{\dot{q}_j}{t} + \pd{L}{t}
+\end{equation*}
+or
+\begin{equation*}
+\od{L}{t} = \sum_j \od{}{t}\left(\dot{q}_j\pd{L}{\dot{q}_j}\right) + \pd{L}{t}.
+\end{equation*}
+It therefore follows that
+\begin{equation}
+\od{}{t}\left(\sum_j \dot{q}_j\pd{L}{\dot{q}_j} - L\right) + \pd{L}{t} = 0.
+\eqn{2.52}
+\end{equation}
+The quantity in parentheses is oftentimes called the \emph{energy function}\fn{The energy function $h$ is identical in value with the Hamiltonian $H$. (See Chapter~\chr{8}.) It is given a different name and symbol here to emphasize that $h$ is considered a function of $n$ independent variables $q_j$ and their time derivatives $\dot{q}_j$ (along with the time), whereas the Hamiltonian will be treated as a function of $2n$ independent variables, $q_j$, $p_j$ (and possibly the time).} and will be denoted by $h$:
+\begin{equation}
+h(q_1,\ldots,q_n;\quad \dot{q}_1,\ldots,\dot{q}_n;\quad t) = \sum_j \dot{q}_j\pd{L}{\dot{q}_j} - L,
+\eqn{2.53}
+\end{equation}
+and Eq.~\er{2.52} can be looked on as giving the total time derivative of $h$:
+\begin{equation}
+\od{h}{t} = -\pd{L}{t}.
+\eqn{2.54}
+\end{equation}
+If the Lagrangian is not an explicit function of time, i.e., if $t$ does not appear in $L$ explicitly but only implicitly through the time variation of $q$ and $\dot{q}$, then Eq.~\er{2.54} says that $h$ is conserved. It is one of the first integrals of the motion and is sometimes referred to as Jacobi's integral.\fn{This designation is most often confined to a first integral in the restricted three-body problem. However, the integral there is merely a special case of the energy function $h$, and there is some historical precedent to apply the name Jacobi integral to the more general situation.}
+
+% Source PDF 71
+\origpage{62}%
+Under certain circumstances, the function $h$ is the total energy of the system. To determine what these circumstances are, we recall that the total kinetic energy of a system can always be written as
+\begin{equation*}
+T = T_0 + T_1 + T_2,
+\tag{\reflink{eq:1.73}{\numfmt{1.73}}}\label{eq:1.73-repeat}
+\end{equation*}
+where $T_0$ is a function of the generalized coordinates only, $T_1(q,\dot{q})$ is linear in the generalized velocities, and $T_2(q,\dot{q})$ is a quadratic function of the $\dot{q}$'s. For a very wide range of systems and sets of generalized coordinates, the Lagrangian can be similarly decomposed as regards its functional behavior in the $\dot{q}$ variables:
+\begin{equation}
+L(q,\dot{q},t) = L_0(q,t) + L_1(q,\dot{q},t) + L_2(q,\dot{q},t).
+\eqn{2.55}
+\end{equation}
+Here $L_2$ is a homogeneous function of the second degree (not merely quadratic) in $\dot{q}$, while $L_1$ is homogeneous of the first degree in $\dot{q}$. There is no reason intrinsic to mechanics that requires the Lagrangian to conform to Eq.~\er{2.55}, but in fact it does for most problems of interest. The Lagrangian clearly has this form when the forces are derivable from a potential not involving the velocities. Even with the velocity-dependent potentials, we note that the Lagrangian for a charged particle in an electromagnetic field, Eq.~\er{1.63}, satisfies Eq.~\er{2.55}. Now, recall that Euler's theorem states that if $f$ is a homogeneous function of degree $n$ in the variables $x_i$, then
+\begin{equation}
+\sum_i x_i\pd{f}{x_i} = nf.
+\eqn{2.56}
+\end{equation}
+Applied to the function $h$, Eq.~\er{2.53}, for the Lagrangians of the form \er{2.55}, this theorem implies that
+\begin{equation}
+h = 2L_2 + L_1 - L = L_2 - L_0.
+\eqn{2.57}
+\end{equation}
+If the transformation equations defining the generalized coordinates, Eqs.~\er{1.38}, do not involve the time explicitly, then by Eqs.~\er{1.73} $T = T_2$. If, further, the potential does not depend on the generalized velocities, then $L_2 = T$ and $L_0 = -V$, so that
+\begin{equation}
+h = T + V = E,
+\eqn{2.58}
+\end{equation}
+and the energy function is indeed the total energy. Under these circumstances, if $V$ does not involve the time explicitly, neither will $L$. Thus, by Eq.~\er{2.54}, $h$ (which is here the total energy), will be conserved.
+
+Note that the conditions for conservation of $h$ are in principle quite distinct from those that identify $h$ as the total energy. We can have a set of generalized coordinates such that in a particular problem $h$ is conserved but is not the total energy. On the other hand, $h$ can be the total energy, in the form $T + V$, but not be conserved. Also note that whereas the Lagrangian is uniquely fixed for each
+% Source PDF 72
+\origpage{63}%
+system by the prescription
+\begin{equation*}
+L = T - U
+\end{equation*}
+independent of the choice of generalized coordinates, the energy function $h$ depends in magnitude and functional form on the specific set of generalized coordinates. For one and the same system, various energy functions $h$ of different physical content can be generated depending on how the generalized coordinates are chosen.
+
+The most common case that occurs in classical mechanics is one in which the kinetic energy terms are all of the form $m\dot{q}_i^2/2$ or $p_i^2/2m$ and the potential energy depends only upon the coordinates. For these conditions, the energy function is both conserved and is also the total energy.
+
+Finally, note that where the system is not conservative, but there are frictional forces derivable from a dissipation function $\mathcal{F}$, it can be easily shown that $\mathcal{F}$ is related to the decay rate of $h$. When the equations of motion are given by Eq.~\er{1.70}, including dissipation, then Eq.~\er{2.52} has the form\ednote{By Eq.~\er{1.70} the right-hand side should have a minus sign; Eq.~\er{2.59} is correct.}
+\begin{equation*}
+\od{h}{t} + \pd{L}{t} = \sum_j \pd{\mathcal{F}}{\dot{q}_j}\dot{q}_j.
+\end{equation*}
+By the definition of $\mathcal{F}$, Eq.~\er{1.67}, it is a homogeneous function of the $\dot{q}$'s of degree~2. Hence, applying Euler's theorem again, we have
+\begin{equation}
+\od{h}{t} = -2\mathcal{F} - \pd{L}{t}.
+\eqn{2.59}
+\end{equation}
+If $L$ is not an explicit function of time, \emph{and} the system is such that $h$ is the same as the energy, then Eq.~\er{2.59} says that $2\mathcal{F}$ is the rate of energy dissipation,
+\begin{equation}
+\od{E}{t} = -2\mathcal{F},
+\eqn{2.60}
+\end{equation}
+a statement proved above (cf.\ Sec.~\sr{1.5}) in less general circumstances.
+
+\derivations
+
+\begin{problem}{1}
+Complete the solution of the brachistochrone problem begun in Section~\sr{2.2} and show that the desired curve is a cycloid with a cusp at the initial point at which the particle is released. Show also that if the particle is projected with an initial kinetic energy $\half mv_0^2$ that the brachistochrone is still a cycloid passing through the two points with a cusp at a height $z$ above the initial point given by $v_0^2 = 2gz$.
+\end{problem}
+
+\begin{problem}{2}
+Show that if the potential in the Lagrangian contains velocity-dependent terms, the canonical momentum corresponding to a coordinate of rotation $\theta$ of the entire system
+% Source PDF 73
+\origpage{64}%
+is no longer the mechanical angular momentum $L_\theta$ but is given by
+\begin{equation*}
+p_\theta = L_\theta - \sum_i \vect{n}\cdot\vect{r}_i\times\nabla_{\vect{v}_i}U,
+\end{equation*}
+where $\nabla_{\vect{v}}$ is the gradient operator in which the derivatives are with respect to the velocity components and $\vect{n}$ is a unit vector in the direction of rotation. If the forces are electromagnetic in character, the canonical momentum is therefore
+\begin{equation*}
+p_\theta = L_\theta + \sum_i \vect{n}\cdot\vect{r}_i\times\frac{q_i}{c}\vect{A}_i.
+\end{equation*}
+\end{problem}
+
+\begin{problem}{3}
+Prove that the shortest distance between two points in space is a straight line.
+\end{problem}
+
+\begin{problem}{4}
+Show that the geodesics of a spherical surface are great circles, i.e., circles whose centers lie at the center of the sphere.
+\end{problem}
+
+\exercises
+
+\begin{problem}{5}
+A particle is subjected to the potential $V(x) = -Fx$, where $F$ is a constant. The particle travels from $x = 0$ to $x = a$ in a time interval $t_0$. Assume the motion of the particle can be expressed in the form $x(t) = A + Bt + Ct^2$. Find the values of $A$, $B$, and $C$ such that the action is a minimum.
+\end{problem}
+
+\begin{problem}{6}
+Find the Euler--Lagrange equation describing the brachistochrone curve for a particle moving \emph{inside} a spherical Earth of uniform mass density. Obtain a first integral for this differential equation by analogy to the Jacobi integral $h$. With the help of this integral, show that the desired curve is a hypocycloid (the curve described by a point on a circle rolling on the inside of a larger circle). Obtain an expression for the time of travel along the brachistochrone between two points on Earth's surface. How long would it take to go from New York to Los Angeles (assumed to be 4800~km apart on the surface) along a brachistochrone tunnel (assuming no friction) and how far below the surface would the deepest point of the tunnel be?
+\end{problem}
+
+\begin{problem}{7}
+In Example 2 of Section~\sr{2.1} we considered the problem of the minimum surface of revolution. Examine the symmetric case $x_1 = x_2$, $y_2 = -y_1 > 0$, and express the condition for the parameter $a$ as a transcendental equation in terms of the dimensionless quantities $k = x_2/a$, and $\alpha = y_2/x_2$. Show that for $\alpha$ greater than a certain value $\alpha_0$ two values of $k$ are possible, for $\alpha = \alpha_0$ only one value of $k$ is possible, while if $\alpha < \alpha_0$ no real value of $k$ (or $a$) can be found, so that no catenary solution exists in this region.\ednote{The example is in Section~\sr{2.2}. With $\alpha = y_2/x_2$ the condition is $k = \cosh k\alpha$, which has two solutions for $\alpha < \alpha_0 = 0.663$ and none for $\alpha > \alpha_0$; the statements here and in Exercise~\probr{2.8} are true for $\alpha = x_2/y_2$, with $\alpha_0 = 1.509$.} Find the value of $\alpha_0$, numerically if necessary.
+\end{problem}
+
+\begin{problem}{8}
+The broken-segment solution described in the text (cf.\ p.~\pgr{42}), in which the area of revolution is only that of the end circles of radius $y_1$ and $y_2$, respectively,\ednote{Read $x_1$ and $x_2$, as on p.~\pgr{42}.} is known as the \emph{Goldschmidt solution}. For the symmetric situation discussed in Exercise~\probr{2.7}, obtain an expression for the ratio of the area generated by the catenary solutions to that given by the Goldschmidt solution. Your result should be a function only of the parameters $k$ and $\alpha$. Show that for sufficiently large values of $\alpha$ at least one of the catenaries gives an area below that of the Goldschmidt solution. On the other hand, show that if $\alpha = \alpha_0$, the Goldschmidt solution gives a lower area than the catenary.
+\end{problem}
+
+\begin{problem}{9}
+% Source PDF 74
+\origpage{65}%
+A chain or rope of indefinite length passes freely over pulleys at heights $y_1$ and $y_2$ above the plane surface of Earth, with a horizontal distance $x_2 - x_1$ between them. If the chain or rope has a uniform linear mass density, show that the problem of finding the curve assumed between the pulleys is identical with that of the problem of minimum surface of revolution. (The transition to the Goldschmidt solution as the heights $y_1$ and $y_2$ are changed makes for a striking lecture demonstration. See Exercise~\probr{2.8}.)
+\end{problem}
+
+\begin{problem}{10}
+Suppose it is known experimentally that a particle fell a given distance $y_0$ in a time $t_0 = \sqrt{2y_0/g}$, but the times of fall for distances other than $y_0$ is not known. Suppose further that the Lagrangian for the problem is known, but that instead of solving the equation of motion for $y$ as a function of $t$, it is guessed that the functional form is
+\begin{equation*}
+y = at + bt^2.
+\end{equation*}
+If the constants $a$ and $b$ are adjusted always so that the time to fall $y_0$ is correctly given by $t_0$, show directly that the integral
+\begin{equation*}
+\int_0^{t_0} L\,\dd t
+\end{equation*}
+is an extremum for real values of the coefficients only when $a = 0$ and $b = g/2$.
+\end{problem}
+
+\begin{problem}{11}
+When two billiard balls collide, the instantaneous forces between them are very large but act only in an infinitesimal time $\Delta t$, in such a manner that the quantity
+\begin{equation*}
+\int_{\Delta t} F\,\dd t
+\end{equation*}
+remains finite. Such forces are described as \emph{impulsive} forces, and the integral over $\Delta t$ is known as the \emph{impulse} of the force. Show that if impulsive forces are present Lagrange's equations may be transformed into
+\begin{equation*}
+\left(\pd{L}{\dot{q}_j}\right)_f - \left(\pd{L}{\dot{q}_j}\right)_i = S_j,
+\end{equation*}
+where the subscripts $i$ and $f$ refer to the state of the system before and after the impulse, $S_j$ is the impulse of the generalized impulsive force corresponding to $q_j$, and $L$ is the Lagrangian including all the nonimpulsive forces.
+\end{problem}
+
+\begin{problem}{12}
+The term \emph{generalized mechanics} has come to designate a variety of classical mechanics in which the Lagrangian contains time derivatives of $q_i$ higher than the first. Problems for which $\dddot{x} = f(x,\dot{x},\ddot{x},t)$ have been referred to as ``jerky'' mechanics. Such equations of motion have interesting applications in chaos theory (cf.\ Chapter~\chr{11}). By applying the methods of the calculus of variations, show that if there is a Lagrangian of the form $L(q_i,\dot{q}_i,\ddot{q}_i,t)$, and Hamilton's principle holds with the zero variation of both $q_i$ and $\dot{q}_i$ at the end points, then the corresponding Euler--Lagrange equations are
+\begin{equation*}
+\odd{}{t}\left(\pd{L}{\ddot{q}_i}\right) - \od{}{t}\left(\pd{L}{\dot{q}_i}\right) + \pd{L}{q_i} = 0,\qquad i = 1,2,\ldots,n.
+\end{equation*}
+Apply this result to the Lagrangian
+% Source PDF 75
+\origpage{66}%
+\begin{equation*}
+L = -\frac{m}{2}q\ddot{q} - \frac{k}{2}q^2.
+\end{equation*}
+Do you recognize the equations of motion?
+\end{problem}
+
+\begin{problem}{13}
+A heavy particle is placed at the top of a vertical hoop. Calculate the reaction of the hoop on the particle by means of the Lagrange's undetermined multipliers and Lagrange's equations. Find the height at which the particle falls off.
+\end{problem}
+
+\begin{problem}{14}
+A uniform hoop of mass $m$ and radius $r$ rolls without slipping on a fixed cylinder of radius $R$ as shown in the figure. The only external force is that of gravity. If the smaller cylinder starts rolling from rest on top of the bigger cylinder, use the method of Lagrange mulipliers to find the point at which the hoop falls off the cylinder.
+\begin{center}
+\hypertarget{exercise.2-ex14}{}\input{figures/fig2-ex14}
+\end{center}
+\end{problem}
+
+\begin{problem}{15}
+A form of the Wheatstone impedance bridge has, in addition to the usual four resistances, an inductance in one arm and a capacitance in the opposite arm. Set up $L$ and $\mathcal{F}$ for the unbalanced bridge, with the charges in the elements as coordinates. Using the Kirchhoff junction conditions as constraints on the currents, obtain the Lagrange equations of motion, and show that eliminating the $\lambda$'s reduces these to the usual network equations.
+\end{problem}
+
+\begin{problem}{16}
+In certain situations, particularly one-dimensional systems, it is possible to incorporate frictional effects without introducing the dissipation function. As an example, find the equations of motion for the Lagrangian
+\begin{equation*}
+L = e^{\gamma t}\left(\frac{m\dot{q}^2}{2} - \frac{kq^2}{2}\right).
+\end{equation*}
+How would you describe the system? Are there any constants of motion? Suppose a point transformation is made of the form\ednote{Read $s = e^{\gamma t/2}q$: only then is the Lagrangian in terms of $s$ free of $t$.}
+\begin{equation*}
+s = e^{\gamma t}q.
+\end{equation*}
+What is the effective Lagrangian in terms of $s$? Find the equation of motion for $s$. What do these results say about the conserved quantities for the system?
+\end{problem}
+
+\begin{problem}{17}
+It sometimes occurs that the generalized coordinates appear separately in the kinetic energy and the potential energy in such a manner that $T$ and $V$ may be written in the form
+\begin{equation*}
+T = \sum_i f_i(q_i)\dot{q}_i^2 \qquad\text{and}\qquad V = \sum_i V_i(q_i).
+\end{equation*}
+% Source PDF 76
+\origpage{67}%
+Show that Lagrange's equations then separate, and that the problem can always be reduced to quadratures.
+\end{problem}
+
+\begin{problem}{18}
+A point mass is constrained to move on a massless hoop of radius $a$ fixed in a vertical plane that rotates about its vertical symmetry axis with constant angular speed $\omega$. Obtain the Lagrange equations of motion assuming the only external forces arise from gravity. What are the constants of motion? Show that if $\omega$ is greater than a critical value $\omega_0$, there can be a solution in which the particle remains stationary on the hoop at a point other than at the bottom, but that if $\omega < \omega_0$, the only stationary point for the particle is at the bottom of the hoop. What is the value of $\omega_0$?
+\end{problem}
+
+\begin{problem}{19}
+A particle moves without friction in a conservative field of force produced by various mass distributions. In each instance, the force generated by a volume element of the distribution is derived from a potential that is proportional to the mass of the volume element and is a function only of the scalar distance from the volume element. For the following fixed, homogeneous mass distributions, state the conserved quantities in the motion of the particle:
+\begin{parts}
+\item The mass is uniformly distributed in the plane $z = 0$.
+\item The mass is uniformly distributed in the half-plane $z = 0$, $y > 0$.
+\item The mass is uniformly distributed in a circular cylinder of infinite length, with axis along the $z$ axis.
+\item The mass is uniformly distributed in a circular cylinder of finite length, with axis along the $z$ axis.
+\item The mass is uniformly distributed in a right cylinder of elliptical cross section and infinite length, with axis along the $z$ axis.
+\item The mass is uniformly distributed in a dumbbell whose axis is oriented along the $z$ axis.
+\item The mass is in the form of a uniform wire wound in the geometry of an infinite helical solenoid, with axis along the $z$ axis.
+\end{parts}
+\end{problem}
+
+\begin{problem}{20}
+A particle of mass $m$ slides without friction on a wedge of angle $\alpha$ and mass $M$ that can move without friction on a smooth horizontal surface, as shown in the figure. Treating the constraint of the particle on the wedge by the method of Lagrange multipliers, find the equations of motion for the particle and wedge. Also obtain an expression for the forces of constraint. Calculate the work done in time $t$ by the forces of constraint acting on the particle and on the wedge. What are the constants of motion for the system? Contrast the results you have found with the situation when the wedge is fixed. [\emph{Suggestion}: For the particle you may either use a Cartesian coordinate system with $y$ vertical, or one with $y$ normal to the wedge or, even more instructively, do it in both systems.]
+\begin{center}
+\hypertarget{exercise.2-ex20}{}\input{figures/fig2-ex20}
+\end{center}
+\end{problem}
+
+\begin{problem}{21}
+% Source PDF 77
+\origpage{68}%
+A carriage runs along rails on a rigid beam, as shown in the figure below. The carriage is attached to one end of a spring of equilibrium length $r_0$ and force constant $k$, whose other end is fixed on the beam. On the carriage, another set of rails is perpendicular to the first along which a particle of mass $m$ moves, held by a spring fixed on the beam, of force constant $k$ and zero equilibrium length. Beam, rails, springs, and carriage are assumed to have zero mass. The whole system is forced to move in a plane about the point of attachment of the first spring, with a constant angular speed $\omega$. The length of the second spring is at all times considered small compared to $r_0$.
+\begin{parts}
+\item What is the energy of the system? Is it conserved?
+\item Using generalized coordinates in the laboratory system, what is the Jacobi integral for the system? Is it conserved?
+\item In terms of the generalized coordinates relative to a system rotating with the angular speed $\omega$, what is the Lagrangian? What is the Jacobi integral? Is it conserved? Discuss the relationship between the two Jacobi integrals.
+\end{parts}
+\begin{center}
+\hypertarget{exercise.2-ex21}{}\input{figures/fig2-ex21}
+\end{center}
+\end{problem}
+
+\begin{problem}{22}
+Suppose a particle moves in space subject to a conservative potential $V(\vect{r})$ but is constrained to always move on a surface whose equation is $\sigma(\vect{r},t) = 0$. (The explicit dependence on $t$ indicates that the surface may be moving.) The instantaneous force of constraint is taken as always perpendicular to the surface. Show analytically that the energy of the particle is not conserved if the surface moves in time. What physically is the reason for nonconservation of the energy under this circumstance?
+\end{problem}
+
+\begin{problem}{23}
+Consider two particles of masses $m_1$ and $m_2$. Let $m_1$ be confined to move on a circle of radius $a$ in the $z = 0$ plane, centered at $x = y = 0$. Let $m_1$ be confined to move on a circle of radius $b$ in the $z = c$ plane, centered at $x = y = 0$.\ednote{In this sentence read $m_2$ for $m_1$.} A light (massless) spring of spring constant $k$ is attached between the two particles.
+\begin{parts}
+\item Find the Lagrangian for the system.
+\item Solve the problem using Lagrange multipliers and give a physical interpretation for each multiplier.
+\end{parts}
+\end{problem}
+
+\begin{problem}{24}
+The one-dimensional harmonic oscillator has the Lagrangian $L = m\dot{x}^2/2 - kx^2/2$. Suppose you did not know the solution to the motion, but realized that the motion must be periodic and therefore could be described by a Fourier series of the form
+\begin{equation*}
+x(t) = \sum_{j=0} a_j\cos j\omega t,
+\end{equation*}
+% Source PDF 78
+\origpage{69}%
+(taking $t = 0$ at a turning point) where $\omega$ is the (unknown) angular frequency of the motion. This representation for $x(t)$ defines a many-parameter path for the system point in configuration space. Consider the action integral $I$ for two points, $t_1$ and $t_2$ separated by the period $T = 2\pi/\omega$. Show that with this form for the system path, $I$ is an extremum for nonvanishing $x$ only if $a_j = 0$, for $j \neq 1$, and only if $\omega^2 = k/m$.
+\end{problem}
+
+\begin{problem}{25}
+A disk of radius $R$ rolls without slipping inside the stationary parabola $y = ax^2$. Find the equations of constraint. What condition allows the disk to roll so that it touches the parabola at one and only one point independent of its position?
+\end{problem}
+
+\begin{problem}{26}
+A particle of mass $m$ is suspended by a massless spring\ednote{Read ``string,'' as in the last sentence.} of length $L$. It hangs, without initial motion, in a gravitational field of strength $g$. It is struck by an impulsive horizontal blow, which introduces an angular velocity $\omega$. If $\omega$ is sufficiently small, it is obvious that the mass moves as a simple pendulum. If $\omega$ is sufficiently large, the mass will rotate about the support. Use a Lagrange multiplier to determine the conditions under which the string becomes slack at some point in the motion.
+\end{problem}

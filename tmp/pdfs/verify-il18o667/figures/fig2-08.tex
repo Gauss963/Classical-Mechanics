@@ -1,0 +1,25 @@
+% Fig. 2.8: change of a position vector under rotation. Coordinates: pixels of PDF p. 68.
+% Circle seen as an ellipse, centre K=(688.5,283), semi-axes 122.5 and 42; the tips of the two
+% vectors are its points at the parameters 64 deg (A) and 27.7 deg (B).
+\begin{tikzpicture}[scan]
+  \coordinate (K) at (688.5,283); \coordinate (O) at (688.5,533);
+  \coordinate (A) at ($(K)+({122.5*cos(64)},{42*sin(64)})$);
+  \coordinate (B) at ($(K)+({122.5*cos(27.7)},{42*sin(27.7)})$);
+  \draw (688.5,153) -- (688.5,321) (688.5,328) -- (O);
+  \draw (O) -- (853,533) (O) -- (649,592);
+  \draw[dashes] (K) ++({122.5*cos(272)},{42*sin(272)}) arc[start angle=272,end angle=627,x radius=122.5,y radius=42];
+  \draw[vector] (K) -- (688.5,199);
+  \draw (A) -- (K) -- (B);
+  \draw[vector] (A) -- (B);
+  \draw[vector] (O) -- (A);
+  \draw[vector] (O) -- (B);
+  % both angle arcs end on the lines
+  \draw[pointer] ($(K)!.5!(A)$) .. controls +(8,-1) and +(-6,4) .. ($(K)!.44!(B)$);
+  \draw[pointer] (688.5,465) .. controls +(6,-.7) and +(-6,-.7) .. ($(O)!.3224!(A)$);
+  \node[lab] at (704,210) {$\vect n$};
+  \node[lab] at (743,277) {$\dd q_j$};
+  \node[lab] at (762,334) {\fontsize{9}{9}\selectfont$\dd \vect r_i$};
+  \node[lab] at (707.8,349) {\fontsize{6.6}{7}\selectfont$\vect r_i(q_j)$};
+  \node[lab] at (814,389) {\fontsize{9}{9}\selectfont$\vect r_i(q_j+\dd q_j)$};
+  \node[lab] at (699,445) {$\theta$};
+\end{tikzpicture}

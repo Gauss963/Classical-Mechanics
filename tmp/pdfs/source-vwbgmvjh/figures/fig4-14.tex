@@ -1,0 +1,14 @@
+% Fig. 4.14: deflection of wind by the Coriolis effect. Coordinates: pixels of PDF p. 187.
+% Isobars and deflected path are Bezier curves fitted to the scan; the undeflected direction is one straight
+% line from (649.5,400.5) to (741.5,182), and the deflected path leaves it as a tangent at D.
+\begin{tikzpicture}[scan]
+  \draw[curve] (632,152.3) .. controls (696.1,210.9) and (773.8,234.3) .. (856,254.3);
+  \draw[curve] (546.5,256) .. controls (639.3,321.6) and (737.9,350.9) .. (848,375.5);
+  \coordinate (A) at (649.5,400.5); \coordinate (B) at (741.5,182);
+  \coordinate (D) at ($(A)!.39!(B)$);
+  \draw[pointer,line width=.8pt] (A) -- (D) .. controls (695.4,291.3) and (735,255.5) .. (791.5,273);
+  \draw[pointer,line width=.7pt,dash pattern=on 5pt off 2pt] (D) -- (B);
+  \node[lab] at (592,211) {Isobars};
+  \node[lab,anchor=west] at (861,258.5) {Low};
+  \node[lab,anchor=west] at (853,377) {High};
+\end{tikzpicture}

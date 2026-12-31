@@ -1,0 +1,30 @@
+% Fig. 5.8: f(u) with three real roots. Coordinates: pixels of PDF p. 223; the curve is traced from the scan
+% (it is not to scale in the book) and passes exactly through the marked roots.
+\begin{tikzpicture}[scan]
+  \draw (451,245.3) -- (964,245.3); \draw (660.7,153) -- (660.7,350);
+  \foreach \x in {539,683.5,738.5,781.5,873} \draw (\x,238.3) -- (\x,252.3);
+  \draw[curve] (628,349.1)
+    .. controls (634.7,335.5) and (641.3,321.8) .. (648,308.3)
+    .. controls (654.8,294.6) and (661.7,281.2) .. (668.5,269.2)
+    .. controls (673.5,260.4) and (678.5,252.2) .. (683.5,245.3)
+    .. controls (692,233.5) and (700.5,226.1) .. (709,226.5)
+    .. controls (715.8,226.8) and (722.7,231.6) .. (729.5,237.3)
+    .. controls (732.5,239.9) and (735.5,242.6) .. (738.5,245.3)
+    .. controls (742.2,248.6) and (745.8,251.9) .. (749.5,255)
+    .. controls (756.3,260.8) and (763.2,265.9) .. (770,270.5)
+    .. controls (776.8,275.1) and (783.7,279.1) .. (790.5,282.1)
+    .. controls (797.2,285) and (803.8,286.9) .. (810.5,287.1)
+    .. controls (817.3,287.4) and (824.2,286) .. (831,283)
+    .. controls (837.8,280) and (844.7,275.4) .. (851.5,269.5)
+    .. controls (858.7,263.3) and (865.8,255.3) .. (873,245.3)
+    .. controls (879.3,236.5) and (885.7,226.2) .. (892,215.7)
+    .. controls (898.8,204.4) and (905.7,192.9) .. (912.5,181.5);
+  \draw[line width=.6pt,-{Latex[length=1.7mm,width=1.1mm]}] (941,258) -- (959,258);
+  \node[lab] at (638,164) {$f\mkern-2mu(u)$};
+  \node[lab] at (545,226) {$u\mkern2mu=\mkern2mu-1$};
+  \node[lab] at (786,227) {$u\mkern2mu=\mkern2mu+1$};
+  \node[lab] at (686,266) {$u_1$};
+  \node[lab] at (739.5,267) {$u_2$};
+  \node[lab] at (875,267.5) {$u_3$};
+  \node[lab] at (933,258.5) {$u$};
+\end{tikzpicture}

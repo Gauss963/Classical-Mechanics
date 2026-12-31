@@ -1528,7 +1528,8 @@ LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/b/n' will be
  [35] [36] (figures/fig2-05) [37] [38] [39] (figures/fig2-06) [40] [41]
 [42] [43] (figures/fig2-07) [44] (figures/fig2-08
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 7.0pt on input line 22.
+(Font)              scaled to size 6.6pt on input line 22.
+LaTeX Font Info:    Calculating math sizes for size <6.6> on input line 22.
 ) [45] [46] [47] [48] [49]
 (figures/fig2-ex14) [50] (figures/fig2-ex20) (figures/fig2-ex21) [51])
 (chapter3 [52]
@@ -1542,7 +1543,7 @@ Chapter 3.
 [66] [67] (figures/fig3-13) [68] [69] [70] [71] (figures/fig3-14)
 (figures/fig3-15
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 9.3pt on input line 10.
+(Font)              scaled to size 9.3pt on input line 11.
 ) (figures/fig3-16) (figures/fig3-17) [72] [73] [74] [75]
 [76] [77] (figures/fig3-18) [78] [79] (figures/fig3-19) [80] (figures/fig3-20)
 [81] [82] (figures/fig3-21) [83] (figures/fig3-22) [84] (figures/fig3-23)
@@ -1633,11 +1634,11 @@ LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
 LaTeX Font Info:    Calculating math sizes for size <7.5> on input line 56.
 )
 [184] [185] [186] [187] [188] (figures/fig6-03) [189] [190] (figures/fig6-04)
-[191] [192] (figures/fig6-05) [193] [194] [195] [196] [197] (figures/fig6-06)
-[198] (figures/fig6-07) [199] (figures/fig6-08) (figures/fig6-09) [200]
-(figures/fig6-10) [201] (figures/fig6-11) [202] (figures/fig6-ex06) [203]
-(figures/fig6-ex11) (figures/fig6-ex12) [204] (figures/fig6-ex13)
-(figures/fig6-ex14) [205]) (chapter7 [206]
+[191] (figures/fig6-05) [192] [193] [194] [195] [196] (figures/fig6-06)
+[197] [198] (figures/fig6-07) [199] (figures/fig6-08) (figures/fig6-09)
+(figures/fig6-10) [200] (figures/fig6-11) [201] [202] (figures/fig6-ex06)
+[203] (figures/fig6-ex11) (figures/fig6-ex12) (figures/fig6-ex13)
+(figures/fig6-ex14) [204] [205]) (chapter7 [206]
 Chapter 7.
 (figures/fig7.1) [207
 
@@ -1833,6 +1834,6 @@ LaTeX Font Info:    Calculating math sizes for size <8.7> on input line 17.
 ] [468] [469] [470] [471] [472] [473]
 [474] [475] [476] [477]) [478] (main.aux (cover.aux))
 Package rerunfilecheck Info: File `main.out' has not changed.
-(rerunfilecheck)             Checksum: BC74067CDAEA93BAE9EEAEA985997C0E;36562.
+(rerunfilecheck)             Checksum: 2C09AFC696805192913DFAE1C25B7DFC;36563.
  )
-Output written on main.xdv (488 pages, 15810304 bytes).
+Output written on main.xdv (488 pages, 15824264 bytes).

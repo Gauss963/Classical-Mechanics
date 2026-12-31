@@ -1,0 +1,27 @@
+% Chapter 6, Exercise 6: five-atom linear molecule (no number in the book). Coordinates: pixels of PDF p. 281.
+% The springs are trochoids (loops of half width 4.7 and half height 8.2).
+\begin{tikzpicture}[scan,line width=.9pt]
+  \draw (415.4,1235) -- plot[smooth,samples=205,domain=-95.6:2975.6,variable=\u] ({454.27+0.02127*\u+4.70*sin(\u)},{1234.20-8.20*cos(\u)})
+    -- (554.5,1235);
+  \draw (554.5,1235) -- plot[smooth,samples=205,domain=-95.6:2975.6,variable=\u] ({596.05+0.02139*\u+4.70*sin(\u)},{1234.20-8.20*cos(\u)})
+    -- (696.2,1235);
+  \draw (696.2,1235) -- plot[smooth,samples=205,domain=-95.6:2975.6,variable=\u] ({734.77+0.02127*\u+4.70*sin(\u)},{1234.20-8.20*cos(\u)})
+    -- (833.4,1235);
+  \draw (833.4,1235) -- plot[smooth,samples=205,domain=-95.6:2975.6,variable=\u] ({872.10+0.02056*\u+4.70*sin(\u)},{1234.20-8.20*cos(\u)})
+    -- (981.6,1235);
+  \foreach \x in {415.4,554.5,696.2,833.4,981.6} \fill (\x,1235) circle[radius=4.6];
+  \node[lab] at (415.4,1220.5) {$m$};
+  \node[lab] at (554.5,1220.5) {$M$};
+  \node[lab] at (696.2,1220.5) {$m$};
+  \node[lab] at (833.4,1220.5) {$M$};
+  \node[lab] at (981.6,1220.5) {$m$};
+  \node[lab] at (414.9,1263) {1};
+  \node[lab] at (554,1263) {2};
+  \node[lab] at (695.7,1263) {3};
+  \node[lab] at (832.9,1263) {4};
+  \node[lab] at (981.1,1263) {5};
+  \node[lab] at (485,1263) {$b$};
+  \node[lab] at (628.3,1263) {$b$};
+  \node[lab] at (763.7,1263) {$b$};
+  \node[lab] at (902,1263) {$b$};
+\end{tikzpicture}

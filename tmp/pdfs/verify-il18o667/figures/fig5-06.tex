@@ -1,0 +1,23 @@
+% Fig. 5.6: precession of the angular velocity about the symmetry axis. Coordinates: pixels of PDF p. 216.
+% Circle described by the tip of omega: ellipse with centre (708,220.3), semiaxes 114.5 and 49; the tip (781,258.0) lies on it.
+% The body is a slightly bulged ellipse with centre (707.5,521), semiaxes 162.5 and 127.5.
+\begin{tikzpicture}[scan]
+  \pgfdeclareradialshading{bodyfivesix}{\pgfpoint{-1bp}{4bp}}{%
+    color(0bp)=(Orbit!2); color(6bp)=(Orbit!6); color(13bp)=(Orbit!27); color(19bp)=(Orbit!36); color(25bp)=(Orbit!46); color(50bp)=(Orbit!46)}
+  \shade[shading=bodyfivesix] (545,521) .. controls (545,447.5) and (613.5,393.5) .. (707.5,393.5)
+    .. controls (801.5,393.5) and (870,447.5) .. (870,521) .. controls (870,594.5) and (801.5,648.5) .. (707.5,648.5)
+    .. controls (613.5,648.5) and (545,594.5) .. (545,521) -- cycle;
+  \fill[Orbit!58] (705,423) ellipse [x radius=46,y radius=15.5];
+  \draw[Orbit,line width=1.5pt] (708,220.3) ellipse [x radius=114.5,y radius=49];
+  % omega_3 passes behind the front of the circle; dashed inside the body
+  \draw[line width=1pt,dash pattern=on 4pt off 2pt] (706,522) -- (706,438.5) (706,522) -- (729.8,438.5);
+  \draw[line width=1.5pt] (706,438.5) -- (706,269);
+  \draw[line width=1.5pt,line cap=butt,-{Latex[length=3.2mm,width=2.2mm]}] (706,266) -- (706,221);
+  \draw[Spin,line width=1.5pt,-{Latex[length=3.2mm,width=2.2mm]}] (729.8,438.5) -- (781,258);
+  \draw[Field,line width=.9pt,-{Latex[length=2.6mm,width=1.7mm]}] (706,221) -- (781,258);
+  \node[dot] at (706,221) {};
+  \draw[Field,line width=.9pt,-{Latex[length=2.2mm,width=1.5mm]}] (650,163) .. controls (629,168) and (609,177) .. (592,187.5);
+  \node[lab,Field] at (615,158) {$\Omega$};
+  \node[lab,Field] at (766,221) {$\omega_1\vect{i}+\omega_2\vect{j}$};
+  \node[lab] at (688,343) {$\omega_3$}; \node[lab,Spin] at (771,341) {$\bvec{\omega}$};
+\end{tikzpicture}

@@ -1,0 +1,30 @@
+% Chapter 6, Exercise 13: two particles and three springs between walls (no number in the book).
+% Coordinates: pixels of PDF p. 283. The springs are trochoids (half width of the loops 4.6, half height 6.9).
+\begin{tikzpicture}[scan,line width=.9pt]
+  \draw[line width=1.3pt] (489.3,477.3) -- (489.3,578.5) (933.3,477.3) -- (933.3,578.5);
+  \begin{scope}
+    \clip (465.3,476.9) rectangle (489.3,578.5);
+    \foreach \k in {-5,...,8} \draw (465.3,{525.5+10.2*\k}) -- +(24,-24.48);
+  \end{scope}
+  \begin{scope}
+    \clip (933.3,476.9) rectangle (953.3,578.5);
+    \foreach \k in {-6,...,6} \draw (933.3,{536+10.6*\k}) -- +(20,-18.4);
+  \end{scope}
+  \draw (489.3,522.3) -- plot[smooth,samples=181,domain=-108.6:2628.6,variable=\u] ({535.97+0.02241*\u+4.60*sin(\u)},{520.10-6.90*cos(\u)})
+    -- (633.6,522.3);
+  \draw (633.6,522.3) -- plot[smooth,samples=205,domain=-108.6:2988.6,variable=\u] ({670.23+0.02206*\u+4.60*sin(\u)},{520.10-6.90*cos(\u)})
+    -- (774.3,522.3);
+  \draw (774.3,522.3) -- plot[smooth,samples=205,domain=-108.6:2988.6,variable=\u] ({813.64+0.02202*\u+4.60*sin(\u)},{520.10-6.90*cos(\u)})
+    -- (933.3,522.3);
+  \foreach \x in {633.6,774.3} \fill (\x,522.3) circle[radius=4.6];
+  \node[lab] at (564.4,499.5) {$k$};
+  \node[lab] at (703.8,500.5) {$k$};
+  \node[lab] at (845.8,500.5) {$k$};
+  \node[lab] at (634.3,507) {$m$};
+  \node[lab] at (774.3,507.5) {$m$};
+  \node[lab] at (632,543.5) {$+q$};
+  \node[lab] at (773.4,543.5) {$+q$};
+  \node[lab] at (563.1,551) {$a$};
+  \node[lab] at (703.2,551) {$a$};
+  \node[lab] at (846.8,551) {$a$};
+\end{tikzpicture}

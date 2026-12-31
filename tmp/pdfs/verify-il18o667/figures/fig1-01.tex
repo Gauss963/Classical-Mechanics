@@ -1,0 +1,15 @@
+% Fig. 1.1: center of mass of a system of particles. Coordinates: pixels of PDF p. 15.
+\begin{tikzpicture}[scan]
+  \draw (560,153) -- (560,478); \draw (531,449.5) -- (882,449.5);
+  \node[lab] at (547,461) {$O$};
+  \foreach \p in {(722,156),(827,159),(765,176),(801,185.5),(835.5,194),(735,203),(775.5,219),
+    (710,234.5),(692,254.5),(723.5,253.5),(817,274),(770,270),(757,294.5),(730,298.5)} \node[dot] at \p {};
+  \coordinate (O) at (560,449.5); \coordinate (i) at (707,189.5);
+  \coordinate (C) at (761,236.5); \coordinate (j) at (803,286);
+  \draw[vector,shorten >=2pt] (O) -- (i); \draw[vector,shorten >=2pt] (O) -- (C); \draw[vector,shorten >=2pt] (O) -- (j);
+  \foreach \p in {i,C,j} \node[dot] at (\p) {};
+  \draw[pointer] (797,250) -- (785,250) -- (765.5,239);
+  \node[lab,anchor=west] at (800,245) {\small Center of mass};
+  \node[lab] at (687,183) {$m_i$}; \node[lab] at (819,299) {$m_j$};
+  \node[lab] at (624,300) {$\vect{r}_i$}; \node[lab] at (689,290) {$\vect{R}$}; \node[lab] at (717,364) {$\vect{r}_j$};
+\end{tikzpicture}

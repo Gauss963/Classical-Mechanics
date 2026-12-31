@@ -1,0 +1,14 @@
+% Chapter 5, Exercise 13: two hinged rods held by a thread (no number in the book). Coordinates: pixels
+% of PDF p. 244. Rods at exactly 30 degrees: half base 140, height 140 tan 30 = 80.83.
+\begin{tikzpicture}[scan]
+  \draw[axis] (482,619.5) -- (941.5,619.5); \draw[axis] (706,649) -- (706,467.5);
+  \draw[curve,line width=1.4pt] (566,619.5) -- (706,538.67) -- (846,619.5);
+  \draw (669.9,559.5) -- (742.1,559.5);
+  \draw (601,619.5) arc[start angle=0,end angle=-30,radius=35];
+  \draw (811,619.5) arc[start angle=180,end angle=210,radius=35];
+  \draw[pointer,line width=.6pt] (796,550.5) .. controls (794,555.5) and (788,554) .. (782,553)
+    .. controls (775,551.5) and (766,550) .. (763.8,555.5) .. controls (762.5,562) and (765.5,569) .. (764.8,576)
+    .. controls (763,583) and (752,583.5) .. (745.5,577.5) .. controls (739,572) and (734,567) .. (725.5,561);
+  \node[lab] at (623,607) {$30^\circ$}; \node[lab] at (789,607) {$30^\circ$};
+  \node[lab] at (819,540.5) {thread}; \node[lab] at (693,475) {$y$}; \node[lab] at (932.5,631.5) {$x$};
+\end{tikzpicture}

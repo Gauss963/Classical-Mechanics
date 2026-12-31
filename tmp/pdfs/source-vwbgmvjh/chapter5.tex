@@ -1,0 +1,1491 @@
+% Goldstein, Poole & Safko, Classical Mechanics, 3rd ed.
+% Chapter 5 (book pages 184--237, scan PDF pages 193--246)
+\chap{The Rigid Body Equations of Motion}{The Rigid Body Equations\\ of Motion}
+% Source PDF 193
+\origpage{184}%
+Chapter~\chr{4} presents all the kinematical tools needed in the discussion of rigid body motion. In the Euler angles we have a set of three coordinates, defined rather unsymmetrically it is true, yet suitable for use as the generalized coordinates describing the orientation of the rigid body. In addition, the method of orthogonal transformations, and the associated matrix algebra, furnish a powerful and elegant technique for investigating the characteristics of rigid body motion. We have already had one application of the technique in deriving Eq.~\er{4.86}, the relation between the states of change of a vector as viewed in the space system and in the body system. These tools will now be applied to obtain the Euler dynamical equations of motion of the rigid body in their most convenient form. With the help of the equations of motion, some simple but highly important problems of rigid body motion can be discussed.
+
+\sect{Angular Momentum and Kinetic Energy of Motion about a Point}{ANGULAR MOMENTUM AND KINETIC ENERGY OF MOTION ABOUT A POINT}
+Chasles' theorem states that any general displacement of a rigid body can be represented by a translation plus a rotation. The theorem suggests that it ought to be possible to split the problem of rigid body motion into two separate phases, one concerned solely with the translational motion of the body, the other, with its rotational motion. Of course, if one point of the body is fixed, the separation is obvious, for then there is only a rotational motion about the fixed point, without any translation. But even for a general type of motion such a separation is often possible. The six coordinates needed to describe the motion have already been formed into two sets in accordance with such a division: the three Cartesian coordinates of a point fixed in the rigid body to describe the translational motion and, say, the three Euler angles for the motion about the point. If, further, the origin of the body system is chosen to be the center of mass, then by Eq.~\er{1.28} the total angular momentum divides naturally into contributions from the translation of the center of mass and from the rotation about the center of mass. The former term will involve only the Cartesian coordinates of the center of mass, the latter only the angle coordinates. By Eq.~\er{1.31}, a similar division holds for the total kinetic energy $T$, which can be written in the form
+\begin{equation*}
+  T = \half Mv^2 + T'(\phi, \theta, \psi),
+\end{equation*}
+% Source PDF 194
+\origpage{185}%
+as the sum of the kinetic energy of the entire body as if concentrated at the center of mass, plus the kinetic energy of motion about the center of mass.
+
+Often the potential energy can be similarly divided, each term involving only one of the coordinate sets, either the translational or rotational. Thus, the potential energy in a uniform gravitational field will depend only upon the Cartesian vertical coordinate of the center of gravity.\fn{The center of gravity of course coincides with the center of mass in a uniform gravitational field.} Or if the force on a body is due to a uniform magnetic field, $\vect{B}$, acting on its magnetic dipole moment, $\vect{M}$, then the potential is proportional to $\vect{M} \cdot \vect{B}$, which involves only the orientation of the body. Certainly, almost all problems soluble in practice will allow for such a separation. In such a case, the entire mechanical problem does indeed split into two. The Lagrangian, $L = T - V$, divides into two parts, one involving only the translational coordinates, the other only the angle coordinates. These two groups of coordinates will then be completely separated, and the translational and rotational problems can be solved independently of each other.
+
+It is of obvious importance therefore to obtain expressions for the angular momentum and kinetic energy of the motion about some point fixed in the body. To do so, we will make abundant use of Eq.~\er{4.86} linking derivatives relative to a coordinate system fixed at some point in the rigid body. It is intuitively obvious that the rotation angle of a rigid body displacement, as also the instantaneous angular velocity vector, is independent of the choice of origin of the body system of axes. The essence of the rigid body constraint is that all particles of the body move and rotate together. However, a formal proof is easily constructed.
+
+Let $\vect{R}_1$ and $\vect{R}_2$ be the position vectors, relative to a fixed set of coordinates, of the origins of two sets of body coordinates (cf. Fig.~\fr{5.1}). The difference vector is denoted by $\vect{R}$:
+\begin{equation*}
+  \vect{R}_2 = \vect{R}_1 + \vect{R}.
+\end{equation*}
+% Source PDF 195
+\origpage{186}%
+If the origin of the second set of axes is considered as a point defined relative to the first, then the time derivative of $\vect{R}_2$ relative to the space axes is given by
+\begin{equation*}
+  \left(\od{\vect{R}_2}{t}\right)_s = \left(\od{\vect{R}_1}{t}\right)_s + \left(\od{\vect{R}}{t}\right)_s
+  = \left(\od{\vect{R}_1}{t}\right)_s + \bvec{\omega}_1 \times \vect{R}.
+\end{equation*}
+The last step follows from Eq.~\er{4.86}, recalling that the derivatives of $\vect{R}$ relative to any rigid body axes must vanish, and with $\bvec{\omega}_1$ as being the angular velocity vector appropriate to the first coordinate system. Alternatively, the origin of the first coordinate system can be considered as fixed in the second system with the position vector $-\vect{R}$. In the same manner, then, the derivative of the position vector $\vect{R}_1$ to this origin relative to the fixed-space axes can be written as
+\begin{equation*}
+  \left(\od{\vect{R}_1}{t}\right)_s = \left(\od{\vect{R}_2}{t}\right)_s - \left(\od{\vect{R}}{t}\right)_s
+  = \left(\od{\vect{R}_2}{t}\right)_s - \bvec{\omega}_2 \times \vect{R}.
+\end{equation*}
+A comparison of these two expressions shows $(\bvec{\omega}_1 - \bvec{\omega}_2) \times \vect{R} = 0$. Any difference in the angular velocity vectors at two arbitrary points must lie along the line joining the two points. Assuming the $\bvec{\omega}$ vector field is continuous, the only possible solution for all pairs of points is that the two angular velocity vectors must be equal:
+\[
+  \bvec{\omega}_1 = \bvec{\omega}_2.\mbox{\footnotemark}
+\]\footnotetext{See also N. A. Lemos, \emph{Am.\ Jr.\ Phys.}, \textbf{68}(7) 2000, pp.~668--669.}%
+The angular velocity vector is the same for all coordinate systems fixed in the rigid body.
+
+\begin{figure}[htbp]
+  \centering
+  \input{figures/fig5-01}
+  \figcaption{5.1}{Vectorial relation between sets of rigid body coordinates with different origins.}
+\end{figure}
+
+When a rigid body moves with one point stationary, the total angular momentum about that point is
+\begin{equation}
+  \vect{L} = m_i(\vect{r}_i \times \vect{v}_i), \eqn{5.1}
+\end{equation}
+(employing the summation convention) where $\vect{r}_i$ and $\vect{v}_i$ are the radius vector and velocity, respectively, of the $i$th particle relative to the given point. Since $\vect{r}_i$ is a fixed vector relative to the body, the velocity $\vect{v}_i$ with respect to the space set of axes arises solely from the rotational motion of the rigid body about the fixed point. From Eq.~\er{4.86}, $\vect{v}_i$ is then
+\begin{equation}
+  \vect{v}_i = \bvec{\omega} \times \vect{r}_i. \eqn{5.2}
+\end{equation}
+Hence, Eq.~\er{5.1} can be written as
+\begin{equation*}
+  \vect{L} = m_i\left[\vect{r}_i \times (\bvec{\omega} \times \vect{r}_i)\right],
+\end{equation*}
+or, expanding the triple cross product,
+\begin{equation}
+  \vect{L} = m_i\left[\bvec{\omega} r_i^2 - \vect{r}_i(\vect{r}_i \cdot \bvec{\omega})\right]. \eqn{5.3}
+\end{equation}
+% Source PDF 196
+\origpage{187}%
+Again expanding, the $x$-component of the angular momentum becomes
+\begin{equation}
+  L_x = \omega_x m_i(r_i^2 - x_i^2) - \omega_y m_i x_i y_i - \omega_z m_i x_i z_i, \eqn{5.4}
+\end{equation}
+with similar equations for the other components of $\vect{L}$. Thus, each component of the angular momentum is a linear function of all the components of the angular velocity. \emph{The angular momentum vector is related to the angular velocity by a linear transformation.} To emphasize the similarity of \er{5.4} with the equations of a linear transformation, \er{4.12}, we may write $L_x$ as
+\begin{equation*}
+  L_x = I_{xx}\omega_x + I_{xy}\omega_y + I_{xz}\omega_z.
+\end{equation*}
+Analogously, for $L_y$ and $L_z$ we have
+\begin{align}
+  L_y &= I_{yx}\omega_x + I_{yy}\omega_y + I_{yz}\omega_z, \eqn{5.5}\\
+  L_z &= I_{zx}\omega_x + I_{zy}\omega_y + I_{zz}\omega_z. \notag
+\end{align}
+The nine coefficients $I_{xx}$, $I_{xy}$, etc., are the nine elements of the transformation matrix. The diagonal elements are known as \emph{moment of inertia coefficients}, and have the following form
+\begin{equation}
+  I_{xx} = m_i(r_i^2 - x_i^2), \eqn{5.6}
+\end{equation}
+while the off-diagonal elements are designated as \emph{products of inertia}, a typical one being
+\begin{equation}
+  I_{xy} = -m_i x_i y_i. \eqn{5.7}
+\end{equation}
+
+In Eqs.~\er{5.6} and \er{5.7}, the matrix elements appear in the form suitable if the rigid body is composed of discrete particles. For continuous bodies the summation is replaced by a volume integration, with the particle mass becoming a mass density. Thus, the diagonal element $I_{xx}$ appears as
+\begin{equation}
+  I_{xx} = \int_V \rho(\vect{r})(r^2 - x^2)\,\dd V. \eqn{5.6'}
+\end{equation}
+With a slight change in notation, an expression for all matrix elements can be stated for continuous bodies. If the coordinate axes are denoted by $x_j$, $j = 1, 2, 3$, then the matrix element $I_{jk}$ can be written
+\begin{equation}
+  I_{jk} = \int_V \rho(\vect{r})(r^2\delta_{jk} - x_j x_k)\,\dd V. \eqn{5.8}
+\end{equation}
+
+% Source PDF 197
+\origpage{188}%
+Thus far, the coordinate system used in resolving the components of $\vect{L}$ has not been specified. From now on, we will take it to be a system fixed in the body.\fn{In Chapter~\chr{4}, such a system was denoted by primes. As components along spatial axes are rarely used here, this convention will be dropped from now on to simplify the notation. Unless otherwise specified, all coordinates used for the rest of the chapter refer to systems fixed in the rigid body.} The various distances $x_i$, $y_i$, $z_i$ are then constant in time, so that the matrix elements are likewise constants, peculiar to the body involved, and dependent on the origin and orientation of the particular body set of axes in which they are expressed.
+
+Equations \er{5.5} relating the components of $\vect{L}$ and $\bvec{\omega}$ can be summarized by a single operator equation,
+\begin{equation}
+  \vect{L} = \mat{I}\bvec{\omega}, \eqn{5.9}
+\end{equation}
+where the symbol $\mat{I}$ stands for the operator whose matrix elements are the inertia coefficients appearing in \er{5.5}, and $\bvec{\omega}$ and $\vect{L}$ are column matrices. Of the two interpretations that have been given to the operator of a linear transformation (cf. Section~\sr{4.2}), it is clear that here $\mat{I}$ must be thought of as acting upon the vector $\bvec{\omega}$, and not upon the coordinate system. The vectors $\vect{L}$ and $\bvec{\omega}$ are two physically different vectors, having different dimensions, and are not merely the same vector expressed in two different coordinate systems. Unlike the operator of rotation, $\mat{I}$ will have dimensions---mass times length squared---and it is not restricted by any orthogonality conditions. Equation \er{5.9} is to be read as the operator $\mat{I}$ acting upon the vector $\bvec{\omega}$ results in the physically new vector $\vect{L}$.
+
+While full use will be made of the matrix algebra techniques developed in the discussion of the rotation operator, more attention must be paid here to the nature and physical character of the operator per se. However, a certain amount of preliminary mathematical formalism needs first to be discussed. Those already familiar with tensors can proceed immediately to Section~\sr{5.3}.
+
+\sect{Tensors}{TENSORS}
+The quantity $\mat{I}$ may be considered as defining the quotient of $\vect{L}$ and $\bvec{\omega}$ for the product of $\mat{I}$ and $\bvec{\omega}$ gives $\vect{L}$. Now, the quotient of two quantities is often not a member of the same class as the dividing factors, but may belong to a more complicated class. Thus, the quotient of two integers is in general not an integer but rather a rational number. Similarly, the quotient of two vectors, as is well known, cannot be defined consistently within the class of vectors. It is not surprising, therefore to find that $\mat{I}$ is a new type of quantity, a \emph{tensor of the second rank.}
+
+In a Cartesian three-dimensional space, a tensor $\mat{T}$ of the $N$th rank may be defined for our purposes as a quantity having $3^N$ components $T_{ijk\ldots}$ (with $N$ indices) that transform under an orthogonal transformation of coordinates, $\mat{A}$, according to
+% Source PDF 198
+\origpage{189}%
+the following scheme:\fn{In a Cartesian space (that is, with orthogonal straight-line axes) there is no distinction between ``covariant'' and ``contravariant'' indices, and the terminology will not be needed. Indeed, strictly speaking the tensors defined here should be denoted as ``Cartesian tensors.'' As this is the only type of tensor that will be used in this book (except in Chapters~\chr{7} and \chr{13}), the adjective will be omitted in subsequent discussions.}
+\begin{equation}
+  T'_{ijk}(\vect{x}') = a_{il}a_{jm}a_{kn}\ldots T_{lmn}(\vect{x}). \eqn{5.10}
+\end{equation}
+By this definition, a tensor of the zero rank has one component, which is invariant under an orthogonal transformation. Hence, a \emph{scalar is a tensor of zero rank.} A tensor of the first rank has three components transforming as
+\begin{equation*}
+  T'_i = a_{ij}T_j.
+\end{equation*}
+Comparison with the transformation equations for a vector, \er{4.12'}, shows that a \emph{tensor of the first rank is completely equivalent to a vector.}\fn{A \emph{pseudotensor} in three dimensions transforms as a tensor except under inversion. In general, the transformation equation for a pseudotensor $\mat{T}^*$ of the $N$th rank is (cf. Eq.~\er{4.74})
+\begin{equation*}
+  T^{*\prime}_{ijk\ldots} = |\mat{A}|a_{il}a_{jm}a_{kn}\ldots T^*_{lmn\ldots},
+\end{equation*}
+and the parity operation $P$ gives
+\begin{equation*}
+  \mat{P}\mat{T}^* = (-1)^{N+1}\mat{T}^*.
+\end{equation*}
+As rigid body motion involves only proper rotations, no further use will be made here of the general pseudotensor.} Finally, the nine components of a tensor of the second rank transform as
+\begin{equation}
+  T'_{ij} = a_{ik}a_{jl}T_{kl}. \eqn{5.11}
+\end{equation}
+
+Rigorously speaking, we must distinguish between a second-rank tensor $\mat{T}$ and the square matrix formed from its components. A tensor is defined only in terms of its transformation properties under orthogonal coordinate transformations. On the other hand, a matrix is in no way restricted in the types of transformations it may undergo and indeed may be considered entirely independently of its properties under some particular class of transformations. Nevertheless, the distinction must not be stressed unduly. Within the restricted domain of orthogonal transformations, there is a practical identity. The tensor components and the matrix elements are manipulated in the same fashion; for every tensor equation there will be a corresponding matrix equation, and vice versa. By Eq.~\er{4.41}, the components of a square matrix $\mat{T}$ transform under a linear change of coordinates defined by the matrix $\mat{A}$ according to a similarity transformation:
+\begin{equation*}
+  \mat{T}' = \mat{A}\mat{T}\mat{A}^{-1}.
+\end{equation*}
+For an orthogonal transformation, we therefore have
+\begin{equation}
+  \mat{T}' = \mat{A}\mat{T}\tilde{\mat{A}} \eqn{5.12}
+\end{equation}
+% Source PDF 199
+\origpage{190}%
+or
+\begin{equation}
+  T'_{ij} = a_{ik}T_{kl}a_{jl}. \eqn{5.13}
+\end{equation}
+Comparison with Eq.~\er{5.11} thus shows that the matrix components transform identically, under an orthogonal transformation, with the components of a tensor of the second rank. All the terminology and operations of matrix algebra, such as ``transpose'' and ``antisymmetrical'' can be applied to tensors without change. The equivalence between the tensor and the matrix is not restricted to tensors of the second rank. For example, we already know that the components of a vector, which is a tensor of the first rank, form a column or row matrix and vector manipulation may be treated completely in terms of these associated matrices.
+
+Two vectors can be used to construct a second-rank tensor, $\mat{T}$. Let $\vect{A}$ and $\vect{B}$ be vectors with components $A_i$ and $B_i$ and construct the tensor $\mat{T}$, by
+\begin{equation}
+  \mat{T}_{ij} = A_i B_j. \eqn{5.14}
+\end{equation}
+For example, if $\vect{A}$ and $\vect{B}$ are two-dimensional vectors,\fn{To distinguish between matrices which are transformations and tensors which are physical quantities we use [\;] for matrices and (\;) for tensors.}
+\begin{equation*}
+  \mat{T} = \begin{pmatrix} T_{xx} & T_{xy}\\ T_{yx} & T_{yy} \end{pmatrix}
+  = \begin{pmatrix} A_xB_x & A_xB_y\\ A_yB_x & A_yB_y \end{pmatrix}.
+\end{equation*}
+Since each individual vector transforms as a vector under a Cartesian transformation, each component of $\mat{T}$ will transform as required by Eq.~\er{5.10}. For example,
+\begin{equation*}
+  \mat{T}'_{xy} = \sum_{i=1}^{3}\sum_{j=1}^{3} a_{xi}a_{yj}T_{ij} = a_{xi}a_{yj}A_iB_j = a_{ai}A_ia_{yj}B_j = A'_xB'_y,
+\end{equation*}
+so $\mat{T}$ is a tensor.\ednote{The coefficient $a_{ai}$ should read $a_{xi}$.}
+
+The types of operations performed with vectors can be combined with tensors in an obvious way. There is a unit tensor, $\mat{1}$, whose components are
+\begin{equation}
+  \mat{1}_{ij} = \delta_{ij} \eqn{5.15}
+\end{equation}
+where $\delta_{ij}$ is the delta function (also called the Kronecker delta), $\delta_{ij} = 1$ if $i = j$, and zero otherwise. The dot product on the right of a tensor $\mat{T}$ with a vector $\vect{C}$ is defined as the vector $\vect{D}$ by
+\begin{equation*}
+  \vect{D} = \mat{T} \cdot \vect{C} \qquad\text{where } D_i = \sum_{j=1}^{3} T_{ij}C_j = T_{ij}C_j,
+\end{equation*}
+% Source PDF 200
+\origpage{191}%
+and the dot product on the left with a vector $\vect{F}$ is defined as the vector $\vect{E}$ by
+\begin{equation*}
+  \vect{E} = \vect{F} \cdot \mat{T} \qquad\text{where } E_i = \sum_{j=1}^{3} F_jT_{ji} = F_jT_{ji}.
+\end{equation*}
+A scalar $S$ can be constructed by a double dot product
+\begin{equation*}
+  S = \vect{F} \cdot \mat{T} \cdot \vect{C} \quad\text{where}\quad S = \sum_{i=1}^{3}\sum_{j=1}^{3} F_iT_{ij}C_j = F_iT_{ij}C_j.
+\end{equation*}
+These processes are termed contraction. If the tensor $\mat{T}$ is constructed of two vectors $\vect{A}$ and $\vect{B}$ as in Eq.~\er{5.14}, then
+\begin{equation*}
+  \mat{T} \cdot \vect{C} = \vect{A}(\vect{B} \cdot \vect{C}) = (\vect{B} \cdot \vect{C})\vect{A}, \qquad\text{and}\qquad
+  \vect{F} \cdot \mat{T} = (\vect{F} \cdot \vect{A})\vect{B} = (\vect{A} \cdot \vect{F})\vect{B}.
+\end{equation*}
+
+\sect{The Inertia Tensor and the Moment of Inertia}{THE INERTIA TENSOR AND THE MOMENT OF INERTIA}
+Considered as a linear operator that transforms $\bvec{\omega}$ into $L$, the matrix $\mat{I}$ has elements that behave as the elements of a second-rank tensor. The quantity $\mat{I}$ is therefore identified as a second-rank tensor and is usually called the \emph{moment of inertia tensor} or briefly the \emph{inertia tensor.}
+
+The kinetic energy of motion about a point is
+\begin{equation*}
+  T = \half m_iv_i^2,
+\end{equation*}
+where $\vect{v}_i$ is the velocity of the $i$th particle relative to the fixed point as measured in the space axes. By Eq.~\er{5.2}, $T$ may also be written as
+\begin{equation*}
+  T = \half m_i\vect{v}_i \cdot (\bvec{\omega} \times \vect{r}_i),
+\end{equation*}
+which, upon permuting the vectors in the triple dot product, becomes
+\begin{equation*}
+  T = \frac{\bvec{\omega}}{2} \cdot m_i(\vect{r}_i \times \vect{v}_i).
+\end{equation*}
+The quantity summed over $i$ will be recognized as the angular momentum of the body about the origin, and in consequence the kinetic energy can be written in the form
+\begin{equation}
+  T = \frac{\bvec{\omega} \cdot \vect{L}}{2} = \frac{\bvec{\omega} \cdot \mat{I} \cdot \bvec{\omega}}{2}. \eqn{5.16}
+\end{equation}
+
+Let $\vect{n}$ be a unit vector in the direction of $\bvec{\omega}$ so that $\bvec{\omega} = \omega\vect{n}$. Then an alternative form for the kinetic energy is
+% Source PDF 201
+\origpage{192}%
+\begin{equation}
+  T = \frac{\omega^2}{2}\vect{n} \cdot \mat{I} \cdot \vect{n} = \frac{1}{2}I\omega^2, \eqn{5.17}
+\end{equation}
+where $I$ is a scalar, defined by
+\begin{equation}
+  I = \vect{n} \cdot \mat{I} \cdot \vect{n} = m_i\left[r_i^2 - (\vect{r}_i \cdot \vect{n})^2\right], \eqn{5.18}
+\end{equation}
+and known as the \emph{moment of inertia about the axis of rotation.}
+
+In the usual elementary discussions, the moment of inertia about an axis is defined as the sum, over the particles of the body, of the product of the particle mass and the square of the perpendicular distance from the axis. It must be shown that this definition is in accord with the expression given in Eq.~\er{5.18}. The perpendicular distance is equal to the magnitude of the vector $\vect{r}_i \times \vect{n}$ (cf. Fig.~\fr{5.2}). Therefore, the customary definition of $I$ may be written as
+\begin{equation}
+  I = m_i(\vect{r}_i \times \vect{n}) \cdot (\vect{r}_i \times \vect{n}). \eqn{5.19}
+\end{equation}
+Multiplying and dividing by $\omega^2$, this definition of $I$ may also be written as
+\begin{equation*}
+  I = \frac{m_i}{\omega^2}(\bvec{\omega} \times \vect{r}_i) \cdot (\bvec{\omega} \times \vect{r}_i).
+\end{equation*}
+But each vector in the dot product is exactly the relative velocity $\vect{v}_i$ as measured in the space system of axes. Hence, $I$ so defined is related to the kinetic energy by
+\begin{equation*}
+  I = \frac{2T}{\omega^2},
+\end{equation*}
+which is the same as Eq.~\er{5.17}, and therefore $I$ must be identical with the scalar defined by Eq.~\er{5.19}.\ednote{The reference should be to Eq.~\er{5.18}.}
+
+\begin{figure}[htbp]
+  \centering
+  \input{figures/fig5-02}
+  \figcaption{5.2}{The definition of the moment of inertia.}
+\end{figure}
+
+The value of the moment of inertia depends upon the direction of the axis of rotation. As $\bvec{\omega}$ usually changes its direction with respect to the body in the course
+% Source PDF 202
+\origpage{193}%
+of time, the moment of inertia must also be considered a function of time. When the body is constrained so as to rotate only about a fixed axis, then the moment of inertia is a constant. In such a case, the kinetic energy \er{5.16} is almost in the form required to fashion the Lagrangian and the equations of motion. The one further step needed is to express $\omega$ as the time derivative of some angle, which can usually be done without difficulty.
+
+Along with the inertia tensor, the moment of inertia also depends upon the choice of origin of the body set of axes. However, the moment of inertia about some given axis is related simply to the moment about a parallel axis through the center of mass. Let the vector from the given origin $O$ to the center of mass be $\vect{R}$, and let the radii vectors from $O$ and the center of mass to the $i$th particle be $\vect{r}_i$ and $\vect{r}'_i$, respectively. The three vectors so defined are connected by the relation (cf. Fig.~\fr{5.3})
+\begin{equation}
+  \vect{r}_i = \vect{R} + \vect{r}'_i. \eqn{5.20}
+\end{equation}
+The moment of inertia about the axis $a$ is therefore
+\begin{equation*}
+  I_a = m_i(\vect{r}_i \times \vect{n})^2 = m_i[(\vect{r}'_i + \vect{R}) \times \vect{n}]^2
+\end{equation*}
+or
+\begin{equation*}
+  I_a = M(\vect{R} \times \vect{n})^2 + m_i(\vect{r}'_i \times \vect{n})^2 + 2m_i(\vect{R} \times \vect{n}) \cdot (\vect{r}'_i \times \vect{n}),
+\end{equation*}
+where $M$ is the total mass of the body. The last term in this expression can be rearranged as
+\begin{equation*}
+  -2(\vect{R} \times \vect{n}) \cdot (\vect{n} \times m_i\vect{r}'_i).
+\end{equation*}
+% Source PDF 203
+\origpage{194}%
+By the definition of center of mass, the summation $m_i\vect{r}'_i$ vanishes. Hence, $I_a$ can be expressed in terms of the moment about the parallel axis $b$ as
+\begin{align}
+  I_a &= I_b + M(\vect{R} \times \vect{n})^2 \eqn{5.21}\\
+      &= I_b + MR^2\sin^2\theta. \notag
+\end{align}
+The magnitude of $\vect{R} \times \vect{n}$, which has the value $R\sin\theta$, where $\theta$ is the angle between $\vect{R}$ and $\vect{n}$, is the perpendicular distance of the center of mass from the axis passing through $O$. Consequently, the moment of inertia about a given axis is equal to the moment of inertia about a parallel axis through the center of mass plus the moment of inertia of the body, as if concentrated at the center of mass, with respect to the original axis.
+
+\begin{figure}[htbp]
+  \centering
+  \input{figures/fig5-03}
+  \figcaption{5.3}{The vectors involved in the relation between moments of inertia about parallel axes.}
+\end{figure}
+
+The inertia tensor is defined in general from the kinetic energy of rotation about an axis, and is written as
+\begin{equation*}
+  T_{\text{rotation}} = \half m_i(\bvec{\omega} \times \vect{r}_i)^2 = \half\omega_\alpha\omega_\beta m_i(\delta_{\alpha\beta}r_i^2 - r_{i\alpha}r_{i\beta}),
+\end{equation*}
+where Greek letters indicate the components of $\bvec{\omega}$ and $\vect{r}_i$. In an inertial frame, the sum is over the particles in the body, and $r_{i\alpha}$ is the $\alpha$th component of the position of the $i$th particle. Because $T_{\text{rotation}}$ is a bilinear form in the components of $\bvec{\omega}$, it can be written as
+\begin{equation*}
+  T_{\text{rotation}} = \half I_{\alpha\beta}\omega_\alpha\omega_\beta,
+\end{equation*}
+where
+\begin{equation}
+  I_{\alpha\beta} = m_i(\delta_{\alpha\beta}r_i^2 - r_{i\alpha}r_{i\beta}) \eqn{5.22}
+\end{equation}
+is the moment of inertia tensor. To get the moment of inertia about an axis through the center of mass, choose the rotation about this axis. For a body with a continuous distribution of density $\rho(r)$, the sums in the components of the moment of inertia tensor in Eq.~\er{5.22} reduce to
+\begin{equation}
+  I_{\alpha\beta} = \int_V \rho(r)(\delta_{\alpha\beta}r^2 - r_\alpha r_\beta)\,\dd V. \eqn{5.23}
+\end{equation}
+
+As an example, let us consider a homogeneous cube of density $\rho$, mass $M$, and side $a$. Choose the origin to be at one corner and the three edges adjacent to that corner to lie on the $+x$, $+y$, and $+z$ axes. If we define $b = Ma^2$, then straightforward integration of Eq.~\er{5.23} gives
+\begin{equation*}
+  \mat{I} = \begin{pmatrix*}[r]
+    \tfrac{2}{3}b & -\tfrac{1}{4}b & -\tfrac{1}{4}b\\[.4ex]
+    -\tfrac{1}{4}b & \tfrac{2}{3}b & -\tfrac{1}{4}b\\[.4ex]
+    -\tfrac{1}{4}b & -\tfrac{1}{4}b & \tfrac{2}{3}b
+  \end{pmatrix*}.
+\end{equation*}
+Thus, both the moment of inertia and the inertia tensor possess a type of revolution, relative to the center of mass, very similar to that found for the linear and angular momentum and the kinetic energy in Section~(\sr{1.2}).
+
+% Source PDF 204
+\origpage{195}%
+\sect[The Eigenvalues of the Inertia Tensor]{The Eigenvalues of the Inertia Tensor and the Principal Axis Transformation}{THE EIGENVALUES OF THE INERTIA TENSOR AND THE PRINCIPAL AXIS TRANSFORMATION}
+The preceding discussion emphasizes the important role the inertia tensor plays in the discussion of the motion of rigid bodies. An examination, at this point, of the properties of this tensor and its associated matrix will therefore prove of considerable interest. From the defining equation, \er{5.7}, it is seen that the components of the tensor are symmetrical; that is
+\begin{equation}
+  I_{xy} = I_{yx}. \eqn{5.24}
+\end{equation}
+This means that, while the inertia tensor will in general have nine components, only six of them will be independent---the three along the diagonal plus three of the off-diagonal elements.
+
+The inertia coefficients depend both upon the location of the origin of the body set of axes and upon the orientation of these axes with respect to the body. This symmetry suggests that there exists a set of coordinates in which the tensor is diagonal with the three principal values $I_1$, $I_2$, and $I_3$. In this system, the components of $\vect{L}$ would involve only the corresponding component of $\bvec{\omega}$, thus\fn{With an eye to future applications, components relative to these axes will be denoted by subscripts 1, 2, 3.}
+\begin{equation}
+  L_1 = I_1\omega_1, \qquad L_2 = I_2\omega_2, \qquad L_3 = I_3\omega_3. \eqn{5.25}
+\end{equation}
+A similar simplification would also occur in the form of the kinetic energy:
+\begin{equation}
+  T = \frac{\bvec{\omega} \cdot \mat{I} \cdot \bvec{\omega}}{2} = \frac{1}{2}I_1\omega_1^2 + \frac{1}{2}I_2\omega_2^2 + \frac{1}{2}I_3\omega_3^2. \eqn{5.26}
+\end{equation}
+We can show that it is always possible to find such axes, and the proof is based essentially on the symmetric nature of the inertia tensor.
+
+There are several ways to understand vectors and tensors. For example, a vector is a quantity defined by its transformation properties. In any set of coordinates, a vector is specified by its three components, e.g.,
+\begin{equation}
+  \vect{V} = V_x\vect{i} + V_y\vect{j} + V_z\vect{k}, \eqn{5.27}
+\end{equation}
+or by its magnitude and direction. In any frame, the magnitude is given by $\sqrt{V_x^2 + V_y^2 + V_z^2}$, and the direction is given by the polar angles $\theta$ and $\phi$. An alternative is to use the first two Euler angles to specify a new $z$ axis chosen such that the vector's direction is along that axis. Since the vector lies along that $z$ axis, the third Euler angle is not needed.
+
+An approach similar to this latter method can be used for the symmetric moment of inertia tensor. Consider the moment of inertia of a body about an axis passing through the center of mass of the body. A similarity transformation per%
+% Source PDF 205
+\origpage{196}%
+formed by a rotation matrix $\mat{R}$ can be chosen such that
+\begin{equation}
+  \mat{I}_D = \mat{R}\mat{I}\tilde{\mat{R}}. \eqn{5.28}
+\end{equation}
+This rotation can be expressed in terms of the Euler angles $\phi$, $\theta$, and $\psi$ as shown in Eqs.~\er{4.46} and \er{4.47}. A proper choice of these angles will transform $\mat{I}$ into its diagonal form
+\begin{equation}
+  \mat{I}_D = \begin{pmatrix} I_1 & 0 & 0\\ 0 & I_2 & 0\\ 0 & 0 & I_3 \end{pmatrix} \eqn{5.29}
+\end{equation}
+where $I_1$, $I_2$, and $I_3$, which are the eigenvalues of $\mat{I}$, are referred to as the components of the \emph{principal moment of inertia} tensor. The directions of $x'$, $y'$, and $z'$ defined by the rotation matrix in Eq.~\er{5.28} are called the \emph{principal axes}, or \emph{eigenvectors} of the inertia tensor. These eigenvectors lie along the directions $x'$, $y'$, and $z'$.
+
+Once the principal moments and their directions relative to the surface of a body are known, the inertia tensor relative to any other set of axis through the center of mass can be found by a similarity transformation defined by the Euler angles relating the two coordinate systems. If $\mat{S}$ is that transformation, then
+\begin{equation}
+  \mat{I} = \mat{S}\mat{I}_D\tilde{\mat{S}}, \eqn{5.30}
+\end{equation}
+gives the moment of inertia in that frame. Equation \er{5.21} can then be used to transform the rotation center to any desired location. The principal values of $\mat{I}$ can be determined by the methods of matrix algebra.
+
+The three principal values of the moment of inertia tensor in Eq.~\er{5.29} can be found by solving the cubic equation for $\mat{I}$ that arises from the determinant
+\begin{equation}
+  \begin{vmatrix}
+    I_{xx} - I & I_{xy} & I_{zx}\\
+    I_{xy} & I_{yy} - I & I_{yz}\\
+    I_{zx} & I_{yz} & I_{zz} - I
+  \end{vmatrix} = 0, \eqn{5.31}
+\end{equation}
+where the symmetry of $\mat{I}$ has been displayed explicitly. Equation \er{5.31} is the secular equation, whose three roots are the desired principal moments. For each of these roots, Eqs.~\er{5.28} can be solved to obtain the direction of the corresponding principal axis. In most of the easily soluble problems in rigid dynamics, the principal axes can be determined by inspection. For example, we often have to deal with rigid bodies that are solids of revolution about some axis, with the origin of the body system on the symmetry axis. All directions perpendicular to the axis of symmetry are then alike, which is the mark of a double root to the secular equation. The principal axes are then the symmetry axis and any two perpendicular axes in the plane normal to the symmetry axis.
+
+The principal moments of inertia cannot be negative, because as the diagonal elements in the principal axes system they have the form of sums of squares. Thus,
+% Source PDF 206
+\origpage{197}%
+$I_{xx}$ is given by (cf. Eq.~\er{5.6})
+\begin{equation*}
+  I_{xx} = m_i(y_i^2 + z_i^2).
+\end{equation*}
+For one of the principal moments to vanish, all points of the body must be such that two coordinates of each particle are zero. Clearly this can happen only if all points of the body are collinear with the principal axis corresponding to the zero principal moment. Any two axes perpendicular to the line of the body will then be the other principal axes. Indeed, this is clearly a limiting case of a body with an axis of symmetry passing through the origin.
+
+We can also understand the concept of principal axes through some geometrical considerations that historically formed the first approach to the subject. The moment of inertia about a given axis has been defined as $I = \vect{n} \cdot \mat{I} \cdot \vect{n}$. Let the direction cosines of the axis be $\alpha$, $\beta$, and $\gamma$ so that
+\begin{equation*}
+  \vect{n} = \alpha\vect{i} + \beta\vect{j} + \gamma\vect{k};
+\end{equation*}
+$I$ then can be written as
+\begin{equation}
+  I = I_{xx}\alpha^2 + I_{yy}\beta^2 + I_{zz}\gamma^2 + 2I_{xy}\alpha\beta + 2I_{yz}\beta\gamma + 2I_{zx}\gamma\alpha, \eqn{5.32}
+\end{equation}
+using the symmetry of $\mat{I}$ explicitly. It is convenient to define a vector $\bvec{\rho}$ by the equation
+\begin{equation}
+  \bvec{\rho} = \frac{\vect{n}}{\sqrt{I}}. \eqn{5.33}
+\end{equation}
+The magnitude of $\bvec{\rho}$ is thus related to the moment of inertia about the axis whose direction is given by $\vect{n}$. In terms of the components of this new vector, Eq.~\er{5.32} takes on the form
+\begin{equation}
+  1 = I_{xx}\rho_1^2 + I_{yy}\rho_2^2 + I_{zz}\rho_3^2 + 2I_{xy}\rho_1\rho_2 + 2I_{yz}\rho_2\rho_3 + 2I_{zx}\rho_3\rho_1. \eqn{5.34}
+\end{equation}
+
+Considered as a function of the three variables $\rho_1$, $\rho_2$, $\rho_3$, Eq.~\er{5.34} is the equation of some surface in $\rho$ space.\ednote{The scan shows a minus sign before $2I_{zx}\rho_3\rho_1$ in Eq.~\er{5.34}.} In particular, Eq.~\er{5.34} is the equation of an ellipsoid designated as the \emph{inertial ellipsoid.} We can always transform to a set of Cartesian axes in which the equation of an ellipsoid takes on its normal form:
+\begin{equation}
+  1 = I_1{\rho'}_1^2 + I_2{\rho'}_2^2 + I_3{\rho'}_3^2, \eqn{5.35}
+\end{equation}
+with the principal axes of the ellipsoid along the new coordinate axes. But \er{5.35} is simply the form Eq.~\er{5.34} has in a system of coordinates in which the inertia tensor $\mat{I}$ is diagonal. Hence, the coordinate transformation that puts the equation of ellipsoid into its normal form is exactly the principal axis transformation previously discussed. The principal moments of inertia determine the lengths of the axes of the inertia ellipsoid. If two of the roots of the secular equation are equal, the inertia ellipsoid thus has two equal axes and is an ellipsoid of revolution. If all three principal moments are equal, the inertia ellipsoid is a sphere.
+
+% Source PDF 207
+\origpage{198}%
+A quantity closely related to the moment of inertia is the \emph{radius of gyration}, $R_0$, defined by the equation
+\begin{equation}
+  I = MR_0^2. \eqn{5.36}
+\end{equation}
+In terms of the radius of gyration, the vector $\bvec{\rho}$ can be written as
+\begin{equation*}
+  \bvec{\rho} = \frac{\vect{n}}{R_0\sqrt{M}}.
+\end{equation*}
+The radius vector to a point on the inertia ellipsoid is thus inversely proportional to the radius of gyration about the direction of the vector.
+
+It is worth reemphasizing that the inertia tensor $\mat{I}$ and all the quantities associated with it---principal axes, principal moments, inertia ellipsoid, etc.---are only relative to some particular point fixed in the body. If the point is shifted elsewhere in the body, all the quantities will in general be changed. Thus, Eq.~\er{5.21} gives the effect of moving the reference point from the center of mass to some other point. The principal axis transformation that diagonalizes $\mat{I}'$ at the center of mass will not necessarily diagonalize $\mat{I}$ about another axis, and hence is not in general the principal axis transformation for the shifted tensor $\mat{I}$. Only if the shift vector $\vect{R}$ is along one of the principal axes relative to the center of mass will the difference tensor be diagonal in that system. The new inertia tensor $\mat{I}$ will in that special case have the same principal axes as at the center of mass. However, the principal moments of inertia are changed, except for that corresponding to the shift axis, where the diagonal element of the difference tensor is clearly zero. The ``parallel axis'' theorem for the diagonalized form of the inertia tensor thus has a rather specialized and restricted form.
+
+\sect{Solving Rigid Body Problems and the Euler Equations of Motion}{SOLVING RIGID BODY PROBLEMS AND THE EULER EQUATIONS OF MOTION}
+
+Practically all the tools necessary for setting up and solving problems in rigid body dynamics have by now been assembled. If nonholonomic constraints are present, then special means must be taken to include the effects of these constraints in the equations of motion. For example, if there are ``rolling constraints,'' these must be introduced into the equations of motion by the method of Lagrange undetermined multipliers, as in Section~\sr{2.4}. As discussed in Section~\sr{5.1}, we usually seek a particular reference point in the body such that the problem can be split into two separate parts, one purely translational and the other purely rotational about the reference point. Of course, if one point of the rigid body is fixed in an inertial system, then that is the obvious reference point. All that has to be considered then is the rotational problem about the fixed point.
+
+For bodies without a fixed point, the most useful reference point is almost always the center of mass. We have already seen that the total kinetic energy and angular momentum then split neatly into one term relating to the translational
+% Source PDF 208
+\origpage{199}%
+motion of the center of mass and another involving rotation \emph{about} the center of mass. Thus, Eq.~\er{1.31} can now be written
+\begin{equation*}
+  T = \half Mv^2 + \half I\omega^2.
+\end{equation*}
+
+For many problems (certainly all those that will be considered here), a similar sort of division can be made for the potential energy. We can then solve individually for the translational motion of the center of mass and for the rotational motion about the center of mass. For example, the Newtonian equations of motion can be used directly: Eq.~\er{1.22} for the motion of the center of mass and Eq.~\er{1.26} for the motion about that point.
+
+With holonomic conservative systems, the Lagrangian formulation is available, with the Lagrangian taking the form
+\begin{equation*}
+  L(q,\dot{q}) = L_c(q_c,\dot{q}_c) + L_b(q_b,\dot{q}_b).
+\end{equation*}
+Here $L_c$ is that part of the Lagrangian involving the generalized coordinates $q_c$ (and velocities $\dot{q}_c$) of the center of mass, and $L_b$ the part relating to the orientation of the body about the center of mass, as described by $q_b$, $\dot{q}_b$. In effect then, there are two distinct problems, one with Lagrangian $L_c$ and the other with Lagrangian $L_b$.
+
+In both the Newtonian and Lagrangian formulations, it is convenient to work in terms of the principal axes system of the point of reference, so that the kinetic energy of rotation takes the simple form given in Eq.~\er{5.26}. So far, the only suitable generalized coordinates we have for the rotational motion of the rigid body are the Euler angles. Of course, the motion is often effectively confined to two dimensions, as in the motion of a rigid lamina in a plane. The axis of rotation is then fixed in the direction perpendicular to the plane; only one angle of rotation is necessary and we may dispense with the cumbersome machinery of the Euler angles.
+
+For the rotational motion about a fixed point or the center of mass, the direct Newtonian approach leads to a set of equations known as Euler's equations of motion. We consider either an inertial frame whose origin is at the fixed point of the rigid body, or a system of space axes with origin at the center of mass. In these two situations, Eq.~\er{1.26} holds, which here appears simply as
+\begin{equation*}
+  \left(\od{\vect{L}}{t}\right)_s = \vect{N}.
+\end{equation*}
+The subscript $s$ is used because the time derivative is with respect to axes that do not share the rotation of the body. However, Eq.~\er{4.86} can be used to obtain the derivatives with respect to axes fixed in the body:
+\begin{equation*}
+  \left(\od{\vect{L}}{t}\right)_s = \left(\od{\vect{L}}{t}\right)_b + \bvec{\omega}\times\vect{L}.
+\end{equation*}
+% Source PDF 209
+\origpage{200}%
+or, by dropping the ``body'' subscript:
+\begin{equation}
+  \od{\vect{L}}{t} + \bvec{\omega}\times\vect{L} = \vect{N}. \eqn{5.37}
+\end{equation}
+Equation~\er{5.37} is thus the appropriate form of the Newtonian equation of motion relative to body axes. The $i$th component of Eq.~\er{5.37} can be written
+\begin{equation}
+  \od{L_i}{t} + \epsilon_{ijk}\omega_j L_k = N_i. \eqn{5.38}
+\end{equation}
+
+If now the body axes are taken as the principal axes relative to the reference point, then the angular momentum components are $L_i = I_i\omega_i$. By Eq.~\er{5.25}, Eq.~\er{5.38} takes the form (no summation on $i$\fn{It should be obvious that Eq.~\er{5.39}, as the $i$th component of a vector equation, does not involve a summation over $i$, although summation is implied over the repeated indices $j$ and $k$.})
+\begin{equation}
+  I_i\od{\omega_i}{t} + \epsilon_{ijk}\omega_j\omega_k I_k = N_i, \eqn{5.39}
+\end{equation}
+since the principal moments of inertia are of course time independent. In expanded form, the three equations making up Eq.~\er{5.39} look like
+\begin{equation}
+  \begin{aligned}
+    I_1\dot{\omega}_1 - \omega_2\omega_3(I_2 - I_3) &= N_1\\
+    I_2\dot{\omega}_2 - \omega_3\omega_1(I_3 - I_1) &= N_2\\
+    I_3\dot{\omega}_3 - \omega_1\omega_2(I_1 - I_2) &= N_3.
+  \end{aligned} \eqn{5.39'}
+\end{equation}
+Equations~\er{5.39} or \er{5.39'} are Euler's equations of motion for a rigid body with one point fixed. They can also be derived from Lagrange's equations in the form of Eq.~\er{1.53} where the generalized forces $Q_j$ are the torques, $N_j$, corresponding to the Euler angles of rotation. However, only one of the Euler angles has its associated torque along one of the body axes, and the remaining two Euler's equations must be obtained by cyclic permutation (cf.\ Derivation~\probr{5.4}).
+
+Consider the case where $I_1 = I_2 \neq I_3$. A torque with components $N_1$ or $N_2$ will cause both $\omega_1$ and $\omega_2$ to change without affecting $\omega_3$. We shall return to a discussion of this in Section~\sr{5.7} when we consider the heavy symmetric top with one point fixed. Let us first consider the torque-free motion of a rigid body.
+
+\sect{Torque-free Motion of a Rigid Body}{TORQUE-FREE MOTION OF A RIGID BODY}
+
+One problem in rigid dynamics where Euler's equations are applicable is in the motion of a rigid body not subject to any net forces or torques. The center of mass is then either at rest of moving uniformly, and it does not decrease the generality of the solution to discuss the rotational motion in a reference frame in which the center of mass is stationary. In such a case, the angular momentum arises only from rotation about the center of mass, and Euler's equations are the equations of
+% Source PDF 210
+\origpage{201}%
+motion for the complete system. In the absence of any net torques, they reduce to
+\begin{equation}
+  \begin{aligned}
+    I_1\dot{\omega}_1 &= \omega_2\omega_3(I_2 - I_3)\\
+    I_2\dot{\omega}_2 &= \omega_3\omega_1(I_3 - I_1)\\
+    I_3\dot{\omega}_3 &= \omega_1\omega_2(I_1 - I_2).
+  \end{aligned} \eqn{5.40}
+\end{equation}
+
+The same equations, of course, will also describe the motion of a rigid body when one point is fixed and there are no net applied torques. We know two immediate integrals of the motion, for both the kinetic energy and the total angular momentum vector must be constant in time. With these two integrals it is possible to integrate \er{5.40} completely in terms of elliptic functions, but such a treatment is not very illuminating. However, it is also possible to derive an elegant geometrical description of the motion, known as Poinsot's construction, without requiring a complete solution to the problem.
+
+Let us consider a coordinate system oriented along the principal axes of the body but whose axes measure the components of a vector $\bvec{\rho}$ along the instantaneous axis of rotation as defined by Eq.~\er{5.33}. For our purposes, it is convenient to make use of Eq.~\er{5.17} for the kinetic energy (here constant) and write the definition of $\bvec{\rho}$ in the form
+\begin{equation}
+  \bvec{\rho} = \frac{\bvec{\omega}}{\omega\sqrt{I}} = \frac{\bvec{\omega}}{\sqrt{2T}}. \eqn{5.41}
+\end{equation}
+
+In this $\bvec{\rho}$ space, we define a function
+\begin{equation}
+  F(\rho) = \bvec{\rho}\cdot\mat{I}\cdot\bvec{\rho} = \rho_i^2 I_i, \eqn{5.42}
+\end{equation}
+where the surfaces of constant $F$ are ellipsoids, the particular surface $F = 1$ being the inertia ellipsoid. As the direction of the axis of rotation changes in time, the parallel vector $\bvec{\rho}$ moves accordingly, its tip always defining a point on the inertia ellipsoid. The gradient of $F$, evaluated at this point, furnishes the direction of the corresponding normal to the inertia ellipsoid. From Eq.~\er{5.42} for $F(\rho)$, the gradient of $F$ with respect to $\rho$ has the form
+\begin{equation*}
+  \nabla_\rho F = 2\mat{I}\cdot\bvec{\rho} = \frac{2\mat{I}\cdot\bvec{\omega}}{\sqrt{2T}},
+\end{equation*}
+or
+\begin{equation}
+  \nabla_\rho F = \sqrt{\frac{2}{T}}\,\vect{L}. \eqn{5.43}
+\end{equation}
+Thus, the $\bvec{\omega}$ vector will always move such that the corresponding normal to the inertia ellipsoid is in the direction of the angular momentum. In the particular case under discussion, the direction of $\vect{L}$ is fixed in space, and it is the inertia ellipsoid (fixed with respect to the body) that must move in space in order to preserve this connection between $\bvec{\omega}$ and $\vect{L}$ (cf.\ Fig.~\fr{5.4}).
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-04}
+  \figcaption{5.4}{The motion of the inertia ellipsoid relative to the invariable plane.}
+\end{figure}
+
+% Source PDF 211
+\origpage{202}%
+It can also be shown that the distance between the origin of the ellipsoid and the plane tangent to it at the point $\bvec{\rho}$ must similarly be constant in time. This distance is equal to the projection of $\bvec{\rho}$ on $\vect{L}$ and is given by
+\begin{equation*}
+  \frac{\bvec{\rho}\cdot\vect{L}}{L} = \frac{\bvec{\omega}\cdot\vect{L}}{L\sqrt{2T}}
+\end{equation*}
+or
+\begin{equation}
+  \frac{\bvec{\rho}\cdot\vect{L}}{L} = \frac{\sqrt{2T}}{L}, \eqn{5.44}
+\end{equation}
+where use has been made of Eq.~\er{5.16}. Both $T$, the kinetic energy, and $\vect{L}$, the angular momentum, are constants of the motion, and the tangent plane is therefore always a fixed distance from the origin of the ellipsoid. Since the normal to the plane, being along $\vect{L}$, also has a fixed direction, the tangent plane is known as the \emph{invariable plane}. We can picture the force-free motion of the rigid body as being such that the inertia ellipsoid rolls, without slipping, on the invariable plane, with the center of the ellipsoid a constant height above the plane. The rolling occurs without slipping because the point of contact is defined by the position of $\bvec{\rho}$, which, being along the instantaneous axis of rotation, is the one direction in the body momentarily at rest. The curve traced out by the point of contact on the inertia ellipsoid is known as the \emph{polhode}, while the similar curve on the invariable plane is called the \emph{herpolhode}.\fn{Hence, the jabberwockian-sounding statement: the polhode rolls without slipping on the herpolhode lying in the invariable plane.}
+
+Poinsot's geometrical discussion is quite adequate to describe completely the force-free motion of the body. The direction of the invariable plane and the height of the inertia ellipsoid above it are determined by the values of $T$ and $\vect{L}$, which are among the initial conditions of the problem. It is then a matter of geometry to
+% Source PDF 212
+\origpage{203}%
+trace out the polhode and the herpolhode.\fn{The herpolhode is always concave to the origin, belying its name, which means ``snakelike.''} The direction of the angular velocity in space is given by the direction of $\bvec{\rho}$, while the instantaneous orientation of the body is provided by the orientation of the inertia ellipsoid, which is fixed in the body. Many elaborate descriptions of force-free motion obtained in this fashion can be found in the literature.
+
+In the special case of a symmetrical body, the inertia ellipsoid is an ellipsoid of revolution, so that the polhode on the ellipsoid is clearly a circle about the symmetry axis. The herpolhode on the invariable plane is likewise a circle. An observer fixed in the body sees the angular velocity vector $\bvec{\omega}$ move on the surface of a cone---called the \emph{body cone}---whose intersection with the inertia ellipsoid is the polhode. Correspondingly, an observer fixed in the space axes sees $\bvec{\omega}$ move on the surface of a \emph{space cone} whose intersection with the invariable plane is the herpolhode. Thus, the free motion of the symmetrical rigid body is sometimes described as the rolling of the body cone on the space cone. If the moment of inertia about the symmetry axis is less than that about the other two principal axes, then from Eq.~\er{5.35} the inertia ellipsoid is prolate, i.e., football shaped---somewhat as is shown in Fig.~\fr{5.4}. In that case, the body cone is outside the space cone. When the moment of inertia about the symmetry axis is the greater, the ellipsoid is oblate and the body cone rolls around the inside of the space cone.\ednote{In the oblate case the body cone encloses the space cone: the inside of the body cone rolls around the space cone.} In either case, the physical description of the motion is that the direction of $\bvec{\omega}$ \emph{precesses} in time about the axis of symmetry of the body.\looseness=-1 % keeps the long footnote at the end of the section on one page
+
+The Poinsot construction shows how $\bvec{\omega}$ moves, but gives no information as to how the $\vect{L}$ vector appears to move in the body system of axes. Another geometrical description is available however to describe the path of the $\vect{L}$ vector as seen by an observer in the principal axes system. Equations~\er{5.25} and \er{5.26} imply that in this system the kinetic energy is related to the components of the angular momentum by the equation
+\begin{equation}
+  T = \frac{L_x^2}{2I_1} + \frac{L_y^2}{2I_2} + \frac{L_z^2}{2I_3}. \eqn{5.45}
+\end{equation}
+Since $T$ is constant, this relation defines an ellipsoid, referred to as the \emph{Binet} ellipsoid, also fixed in the body axes but \emph{not} the same as the inertia ellipsoid.
+
+If we adopt the convention
+\begin{equation*}
+  I_3 \leq I_2 \leq I_1,
+\end{equation*}
+and write the equations for the ellipsoid in the standard form
+\begin{equation}
+  \frac{L_x^2}{2TI_1} + \frac{L_y^2}{2TI_2} + \frac{L_z^2}{2TI_3} = 1 \eqn{5.45'}
+\end{equation}
+then we see that the ellipsoid sketched on Fig.~\fr{5.5}a has semimajor axes, in order of decreasing size, of $\sqrt{2TI_1}$, $\sqrt{2TI_2}$, and $\sqrt{2TI_3}$. The conservation of the total
+% Source PDF 213
+\origpage{204}%
+angular momentum, $L$, gives us
+\begin{equation}
+  \frac{L_x^2 + L_y^2 + L_z^2}{L^2} = 1, \eqn{5.46}
+\end{equation}
+the equation for a sphere in $L_xL_yL_z$ space. The vector $\vect{L}$ moves in such a way that it describes a path on both the ellipsoid of Eq.~\er{5.45} and the sphere of Eq.~\er{5.46}. In other words, the path of $\vect{L}$ is the intersection of the ellipsoid and the sphere. The components $\vect{L}$ satisfy the equation
+\begin{equation*}
+  \frac{L_x^2}{2TI_1} + \frac{L_y^2}{2TI_2} + \frac{L_z^2}{2TI_3} = \frac{L_x^2 + L_y^2 + L_z^2}{L^2}.
+\end{equation*}
+
+It is easy to show that these two surfaces will intersect for values of $L$ larger than the ellipsoid semiminor axis and less than the semimajor axis, that is,
+\begin{equation*}
+  \sqrt{2TI_3} < L < \sqrt{2TI_1}.
+\end{equation*}
+The sphere is outside the ellipsoid on the $L_z$ axis and inside the ellipsoid along $L_x$. Figure~\fr{5.5} depicts curves where the sphere intersects the ellipsoid for various values of $L$. Fig.~\fr{5.5}a shows a perspective view and Fig.~\fr{5.5}b shows the view as seen from the $L_y$ axis. The curves that appear as straight lines on Fig.~\fr{5.5}b correspond to the case where $L = \sqrt{2TI_2}$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-05}
+  \figcaption{5.5}{(a) The kinetic energy, or Binet, ellipsoid fixed in the body axes, and some possible paths of the $\vect{L}$ vector in its surface. (b) Side view of Binet ellipsoid.}
+\end{figure}
+
+With the help of this geometrical construction, something can be said about the possible motions of a free asymmetric body. It is easy to see that a steady rotation
+% Source PDF 214
+\origpage{205}%
+of such a body is possible only about one of the principal axes. From the Euler equations \er{5.40}, all the components of $\omega$ can be constant only if
+\begin{equation*}
+  \omega_1\omega_2(I_1 - I_2) = \omega_2\omega_3(I_2 - I_3) = \omega_3\omega_1(I_3 - I_1) = 0,
+\end{equation*}
+which requires that at least two of the components $\omega_i$ be zero; i.e., $\bvec{\omega}$ is along only one of the principal axes. However, not all of these possible motions are stable---that is, not moving far from the principal axis under small perturbation. For example, steady motion about the $L_z$ axis will occur when $L^2 = 2TI_3$. When there are slight deviations from this condition, the radius of the angular momentum sphere is just slightly smaller than this value, and the intersection with the kinetic energy ellipsoid is a small circle about the $L_z$ axis.\ednote{Since $\sqrt{2TI_3}$ is the smallest possible $L$, the radius is slightly \emph{larger} here; in the next paragraph the axis is that of \emph{largest} $I$, and the radius is slightly \emph{smaller} than the \emph{largest} semimajor axis.} The motion is thus stable, the $\vect{L}$ vector never being far from the axis.
+
+Similarly, at the other extreme, when the motion about the axis of smallest $I$ is perturbed, the radius of the angular momentum sphere is just slightly larger than the smallest semimajor axis. The intersection is again a small closed figure around the principal axis, and the motion is stable. However, the motion about the intermediate axis is \emph{unstable}. This is clearly shown in Fig.~\fr{5.5}. For the intermediate ($L_y$) axis, the kinetic energy has two orbits that encircle the ellipsoid and cross each other where the $\pm L_y$ pass through the ellipsoid. Hence, there are two different orbits with values slightly less than $\sqrt{2TI_2}$ and two other distinctly different orbits with values slightly exceeding $\sqrt{2TI_2}$, all four of which have quite long paths on the surface.
+
+This behavior can be best understood by recognizing that at the intermediate axis the radius of curvature of the ellipsoid in one direction is greater than that of the contact sphere, and less in the perpendicular direction. At the other two extremes, the radii of curvature are either greater or smaller than the sphere radius in all directions. These conclusions on the stability of free-body motion have been known for a long time, but applications, e.g., to the stability of spinning spacecraft, have brought them out of the obscurity of old monographs on rigid body dynamics.\fn{If there are dissipative mechanisms present, these stability arguments have to be modified. It is easy to see that for a body with constant $L$, but slowly decreasing $T$, the only stable rotation is about the principal axis with the largest moment of inertia. The kinetic energy of rotation about the $i$th principal axis for given $L$ is $T = L^2/2I_i$, which is least for the axis with the largest $I_i$. If a body is set spinning about any other principal axis, the effect of a slowly decreasing kinetic energy is to cause the angular velocity vector to shift until the spinning is about the axis requiring the least value of $T$ for the given $L$. Such dissipative effects are present in spacecraft because of the flexing of various members in the course of the motion, especially of the long booms carried by many of them. These facts were learned the hard way by the early designers of spacecraft!}
+
+For a symmetrical rigid body, the analytical solution for the force-free motion is not difficult to obtain, and we can directly confirm the precessing motion predicted by the Poinsot construction. Let the symmetry axis be taken as the $L_z$ principal axis so that $I_1 = I_2$. Euler's equations \er{5.40} reduce then to
+% Source PDF 215
+\origpage{206}%
+\begin{equation}
+  \begin{aligned}
+    I_1\dot{\omega}_1 &= (I_1 - I_3)\omega_3\omega_2\\
+    I_1\dot{\omega}_2 &= (I_1 - I_3)\omega_3\omega_1\\
+    I_3\dot{\omega}_3 &= 0.
+  \end{aligned} \eqn{5.47}
+\end{equation}
+The last of these equations states that $\omega_3$ is a constant, and it can therefore be treated as one of the known initial conditions of the problem.\ednote{The right-hand side of the second of Eqs.~\er{5.47} should read $(I_3 - I_1)\omega_3\omega_1$.} The remaining two equations can now be written
+\begin{equation}
+  \dot{\omega}_1 = -\Omega\omega_2, \qquad \dot{\omega}_2 = \Omega\omega_1, \eqn{5.48}
+\end{equation}
+where $\Omega$ is an angular frequency
+\begin{equation}
+  \Omega = \frac{I_3 - I_1}{I_1}\omega_3. \eqn{5.49}
+\end{equation}
+Elimination of $\omega_2$ between Eqs.~\er{5.48} leads to the standard differential equation for simple harmonic motion
+\begin{equation*}
+  \ddot{\omega}_1 = -\Omega^2\omega_1,
+\end{equation*}
+with the typical solution
+\begin{equation*}
+  \omega_1 = A\cos\Omega t.
+\end{equation*}
+
+The corresponding solution for $\omega_2$ can be found by substituting this expression for $\omega_1$, back in the first of Eqs.~\er{5.48}:
+\begin{equation*}
+  \omega_2 = A\sin\Omega t.
+\end{equation*}
+The solutions for $\omega_1$ and $\omega_2$ show that the vector $\omega_1\vect{i} + \omega_2\vect{j}$ has a constant magnitude and rotates uniformly about the $z$ axis of the body with the angular frequency $\Omega$ (cf.\ Fig.~\fr{5.6}). Hence, the total angular velocity $\bvec{\omega}$ is also constant in magnitude and \emph{precesses} about the $z$ axis with the same frequency, exactly as predicted by the Poinsot construction.\fn{The precession can be demonstrated in another fashion by defining a vector $\bvec{\Omega}$ lying along the $z$ axis with magnitude given by \er{5.49}. Equations~\er{5.47} are then essentially equivalent to the vector equation
+\begin{equation*}
+  \dot{\bvec{\omega}} = \bvec{\omega}\times\bvec{\Omega},
+\end{equation*}
+which immediately reveals the precession of $\bvec{\omega}$ with the frequency $\Omega$.}\ednote{In the footnote the vector product should read $\bvec{\Omega}\times\bvec{\omega}$, by Eqs.~\er{5.48}.} Recall that the precession described here is relative to the body axes, which are themselves rotating in space with the larger frequency $\bvec{\omega}$. From Eq.~\er{5.49}, it is seen that the closer $I_1$ is to $I_3$, the slower will be the precession frequency $\Omega$ compared to the rotation frequency $\omega$. The constants $A$ (the amplitude of the precession) and $\omega_3$ can be evaluated in terms of the more usual constants of the motion, namely, the kinetic energy and the magnitude of the angular momentum. Both $T$ and $L^2$ can be written as functions of $A$ and $\omega_3$:
+% Source PDF 216
+\origpage{207}%
+\begin{align*}
+  T &= \half I_1A^2 + \half I_3\omega_3^2,\\
+  L^2 &= I_1^2A^2 + I_3^2\omega_3^2,
+\end{align*}
+and these relations in turn may be solved for $A$ and $\omega_3$ in terms of $T$ and $L$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-06}
+  \figcaption{5.6}{Precession of the angular velocity about the axis of symmetry in the force-free motion of a symmetrical rigid body.}
+\end{figure}
+
+We would expect that Earth's axis of rotation should exhibit this precession, for the external torques acting on Earth are so weak that the \emph{rotational} motion may be considered as that of a free body. Earth is approximately symmetrical about the polar axis and slightly flattened at the poles so that $I_1$ is less than $I_3$. Numerically, the ratio of the moments is such that
+\begin{equation*}
+  \frac{I_3 - I_1}{I_1} = 0.00327,
+\end{equation*}
+and the magnitude of the precession angular frequency should therefore be
+\begin{equation*}
+  \Omega = \frac{\omega_3}{305.81039} \approx \frac{\omega_3}{306}.
+\end{equation*}
+
+Since $\omega_3$ is practically the same as the magnitude of $\bvec{\omega}$, this result predicts a period of precession of approximately 306 days or about 10 months. If some circumstance disturbed the axis of rotation from the figure axis of Earth, we would therefore expect the axis of rotation to precess around the figure axis (i.e., around the north pole) once every 10 months. Practically, such a motion should show up
+% Source PDF 217
+\origpage{208}%
+as a periodic change in the apparent latitude of points on Earth's surface. Careful measurements of latitude at a network of locations around the world, carried out now for about a century, show that the rotation axis is indeed moving about the pole with an amplitude of the order of a few tenths of a second of latitude (about 10~m). But the situation is far more complicated (and interesting) than the above simple analysis would suggest.
+
+The deviations between the figure and rotation axes are very irregular so that it's more a ``wobble'' than a precession. Careful frequency analysis shows the existence of an annual period in the motion, thought to arise from the annual cycle of seasons and the corresponding mean displacement of atmospheric masses about the globe. Additionally, a strong frequency component is centered about a period of 420 days, known as the \emph{Chandler wobble}. The present belief is that this motion represents the free-body precession derived above. It is thought that the difference in period arises from the fact that Earth is not a rigid body but is to some degree elastic. In effect, some part of Earth follows along with the shift in the rotation axis, which has the effect of reducing the difference in the principal moments of inertia and therefore increasing the period. (If, for example, Earth were completely fluid, then the figure axis would instantaneously adjust to the rotation axis and there could be no precession.)
+
+There are still other obscure features to the observed wobble. The frequency analysis indicates strong damping effects are present, believed to arise from either tidal friction or dissipative effects in the coupling between the mantle and the core. The damping period ought to be on the order of 10--20 years. But no such decay of the amplitude of the Chandler wobble has been observed; some sort of random excitation must be present to keep the wobble going. Various sources of the excitation have been suggested. Present speculation points to deep earthquakes, or the mantle phenomena underlying them, as possibly producing discontinuous changes in the inertia tensor large enough to keep exciting the free-body precession.\fn{The free precession of Earth's axis is not to be confused with its slow precession about the normal to the ecliptic. This \emph{astronomical} precession of the equinoxes is due to the gravitational torques of the Sun and Moon, which were considered negligible in the above discussion. That the assumption is justified is shown by the long period of the precession of the equinoxes (26,000 years) compared to a period of roughly one year for the force-free precession. The astronomical precession is discussed further below.}
+
+\sect{The Heavy Symmetrical Top with One Point Fixed}{THE HEAVY SYMMETRICAL TOP WITH ONE POINT FIXED}
+
+As a further and more complicated example of the application of the methods of rigid dynamics, let us consider the motion of a symmetrical body in a uniform gravitational field when one point on the symmetry axis is fixed in space. A wide variety of physical systems, ranging from a child's top to complicated gyroscopic navigational instruments, are approximated by such a \emph{heavy symmetrical top}. Both for its practical applications and as an illustration of many of the
+% Source PDF 218
+\origpage{209}%
+techniques previously developed, the motion of the heavy symmetrical top deserves a detailed exposition.
+
+The symmetry axis is of course one of the principal axes and will be chosen as the $z$ axis of the coordinate system fixed in the body.\fn{Only the body axes need specific identification here, it will therefore be convenient to designate them in this section as the $xyz$ axes, without fear of confusing them with the space axes, which will be designated by the $x'y'z'$ axes.} Since one point is stationary, the configuration of the top is completely specified by the three Euler angles: $\theta$ gives the inclination of the $z$ axis from the vertical, $\phi$ measures the azimuth of the top about the vertical, while $\psi$ is the rotation angle of the top about its own $z$ axis (cf.\ Fig.~\fr{5.7}). The distance of the center of gravity (located on the symmetry axis) from the fixed point will be denoted by $l$.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-07}
+  \figcaption{5.7}{Euler's angles specifying the orientation of a symmetrical top.}
+\end{figure}
+
+The rate of change of these three angles give the characteristic motions of the top as
+\begin{align*}
+  \dot{\psi} &= \text{rotation of the top about its own figure axis, $z$}\\
+  \dot{\phi} &= \text{precession or rotation of the figure axis $z$ about the vertical axis $z'$}\\
+  \dot{\theta} &= \text{nutation or bobbing up and down of the $z$ figure axis relative to the vertical space axis $z'$.}
+\end{align*}
+For many cases of interest such as the top and the gyroscope, we have $\dot{\psi} \gg \dot{\theta} \gg \dot{\phi}$. Since $I_1 = I_2 \neq I_3$, Euler's equations \er{5.39'} become
+% Source PDF 219
+\origpage{210}%
+\begin{gather*}
+  I_1\dot{\omega}_1 + \omega_2\omega_3(I_3 - I_2) = N_1,\\
+  I_2\dot{\omega}_2 + \omega_1\omega_3(I_1 - I_3) = N_2,
+\end{gather*}
+and
+\begin{equation*}
+  I_3\dot{\omega}_3 = N_3.
+\end{equation*}
+
+Let us consider the case where initially $N_3 = 0 = N_2$, $N_1 \neq 0$, and $\omega_1 = \omega_2 = 0$, $\omega_3 \neq 0$, then $\omega_3$ will be constant. The torque $N_1$ will cause $\omega_1$ to change since $\dot{\omega}_1 \neq 0$. Since $\omega_1$ is no longer zero, the second equation requires that $\omega_2$ begin to change also. What this means in terms of an observation is not obvious. We observe the changes in the Euler angles $\dot{\psi}$, $\dot{\phi}$, $\dot{\theta}$ and their associated angles in the $x'$, $y'$, $z'$ laboratory frame rather than the $\dot{\omega}_1$, $\dot{\omega}_2$, $\dot{\omega}_3$ and their associated angles in the principal axis system. This suggests that the Euler equations may not provide the most useful description of the motion.
+
+The Lagrangian procedure, rather than Euler's equations, will be used to obtain a solution for the motion of the top. Since the body is symmetrical, the kinetic energy can be written as
+\begin{equation*}
+  T = \half I_1(\omega_1^2 + \omega_2^2) + \half I_3\omega_3^2,
+\end{equation*}
+or, in terms of Euler's angles, and using Eqs.~\er{4.87}, as
+\begin{equation}
+  T = \frac{I_1}{2}(\dot{\theta}^2 + \dot{\phi}^2\sin^2\theta) + \frac{I_3}{2}(\dot{\psi} + \dot{\phi}\cos\theta)^2, \eqn{5.50}
+\end{equation}
+where the $\dot{\phi}$, $\dot{\theta}$ cross terms in $\omega_1^2$ and $\omega_2^2$ cancel.
+
+It is a well-known elementary theorem that in a constant gravitational field the potential energy is the same as if the body were concentrated at the center of mass. We will however give a brief formal proof here. The potential energy of the body is the sum over all the particles:
+\begin{equation*}
+  V = -m_i\vect{r}_i \cdot \vect{g},
+\end{equation*}
+where $\vect{g}$ is the constant vector for the acceleration of gravity. By Eq.~\er{1.21}, defining the center of mass, this is equivalent to
+\begin{equation}
+  V = -M\vect{R} \cdot \vect{g}, \eqn{5.51}
+\end{equation}
+which proves the theorem. In terms of the Euler angles,
+\begin{equation}
+  V = Mgl\cos\theta, \eqn{5.51'}
+\end{equation}
+so that the Lagrangian is
+\begin{equation}
+  L = \frac{I_1}{2}(\dot{\theta}^2 + \dot{\phi}^2\sin^2\theta) + \frac{I_3}{2}(\dot{\psi} + \dot{\phi}\cos\theta)^2 - Mgl\cos\theta. \eqn{5.52}
+\end{equation}
+
+% Source PDF 220
+\origpage{211}%
+Note that $\phi$ and $\psi$ do not appear explicitly in the Lagrangian; they are therefore cyclic coordinates, indicating that the corresponding generalized momenta are constant in time. Now, we have seen that the momentum conjugate to a rotation angle is the component of the total angular momentum along the axis of rotation, which for $\phi$ is the vertical axis, and for $\psi$, the $z$ axis in the body. We can in fact show from elementary principles that these components of the angular momentum must be constant in time. Since the torque of gravity is along the line of nodes, there is no component of the torque along either the vertical or the body $z$ axis, for by definition both of these axes are perpendicular to the line of nodes. Hence, the components of the angular momentum along these two axes must be constant in time.
+
+We therefore have two immediate first integrals of the motion:
+\begin{equation}
+  p_\psi = \pd{L}{\dot{\psi}} = I_3(\dot{\psi} + \dot{\phi}\cos\theta) = I_3\omega_3 = I_1a \eqn{5.53}
+\end{equation}
+and
+\begin{equation}
+  p_\phi = \pd{L}{\dot{\phi}} = (I_1\sin^2\theta + I_3\cos^2\theta)\dot{\phi} + I_3\dot{\psi}\cos\theta = I_1b. \eqn{5.54}
+\end{equation}
+Here the two constants of the motion are expressed in terms of new constants $a$ and $b$. There is one further first integral available; since the system is conservative, the total energy $E$ is constant in time:
+\begin{equation}
+  E = T + V = \frac{I_1}{2}(\dot{\theta}^2 + \dot{\phi}^2\sin^2\theta) + \frac{I_3}{2}\omega_3^2 + Mgl\cos\theta. \eqn{5.55}
+\end{equation}
+
+Only three additional quadratures are needed to solve the problem, and they are easily obtained from these three first integrals without directly using the Lagrange equations. From Eq.~\er{5.53}, $\dot{\psi}$ is given in terms of $\dot{\phi}$ by
+\begin{equation}
+  I_3\dot{\psi} = I_1a - I_3\dot{\phi}\cos\theta, \eqn{5.56}
+\end{equation}
+and this result can be substituted in \er{5.54} to eliminate $\dot{\psi}$:
+\begin{equation*}
+  I_1\dot{\phi}\sin^2\theta + I_1a\cos\theta = I_1b,
+\end{equation*}
+or
+\begin{equation}
+  \dot{\phi} = \frac{b - a\cos\theta}{\sin^2\theta}. \eqn{5.57}
+\end{equation}
+Thus, if $\theta$ were known as a function of time, Eq.~\er{5.57} could be integrated to furnish the dependence of $\phi$ on time. Substituting Eq.~\er{5.57} back in Eq.~\er{5.56} results in a corresponding expression for $\dot{\psi}$:
+% Source PDF 221
+\origpage{212}%
+\begin{equation}
+  \dot{\psi} = \frac{I_1a}{I_3} - \cos\theta\frac{b - a\cos\theta}{\sin^2\theta}. \eqn{5.58}
+\end{equation}
+which furnishes $\psi$ if $\theta$ is known. Finally, Eqs.~\er{5.57} and \er{5.58} can be used to eliminate $\dot{\phi}$ and $\dot{\psi}$ from the energy equation, resulting in a differential equation involving $\theta$ alone.
+
+First notice that Eq.~\er{5.53} says $\omega_3$ is constant in time and equal to $(I_1/I_3)a$. Therefore, $E - I_3\omega_3^2/2$ is a constant of the motion, which we shall designate as $E'$. Making use of Eq.~\er{5.57}, the energy equation can thus be written as
+\begin{equation}
+  E' = \frac{I_1\dot{\theta}^2}{2} + \frac{I_1}{2}\frac{(b - a\cos\theta)^2}{\sin^2\theta} + Mgl\cos\theta. \eqn{5.59}
+\end{equation}
+Equation \er{5.59} has the form of an equivalent one-dimensional problem in the variable $\theta$, with the effective potential $V'(\theta)$ given by
+\begin{equation}
+  V'(\theta) = Mgl\cos\theta + \frac{I_1}{2}\left(\frac{b - a\cos\theta}{\sin\theta}\right)^2. \eqn{5.60}
+\end{equation}
+Thus, we have four constants associated with the motion, the two angular momenta $p_\psi$ and $p_\phi$, the energy term $E - \half I_3\omega_3^2$, and the potential energy term $Mgl$. It is common to define four normalized constants of the motion as
+\begin{align}
+  \alpha &= \frac{2E - I_3\omega_3^2}{I_1} \notag\\
+  \beta &= \frac{2Mgl}{I_1} \eqn{5.61}\\
+  a &= \frac{p_\psi}{I_1} \notag\\
+  b &= \frac{p_\phi}{I_1}. \notag
+\end{align}
+In terms of these constants, the energy equation \er{5.55} can be written as
+\begin{equation}
+  \alpha = \dot{\theta}^2 + \frac{(b - a\cos\theta)^2}{\sin^2\theta} + \beta\cos\theta. \eqn{5.62}
+\end{equation}
+
+We will use this one-dimensional problem to discuss the motion in $\theta$, very similarly to what was done in Section~\sr{3.3} in describing the radial motion for the central force problem. It is more convenient to change variables as we did for the central force problem. Using the variable $u = \cos\theta$, rewrite Eq.~\er{5.62} as
+\begin{equation}
+  \dot{u}^2 = (1 - u^2)(\alpha - \beta u) - (b - au)^2, \eqn{5.62'}
+\end{equation}
+which can be reduced immediately to a quadrature:
+% Source PDF 222
+\origpage{213}%
+\begin{equation}
+  t = \int_{u(0)}^{u(t)} \frac{\dd u}{\sqrt{(1 - u^2)(\alpha - \beta u) - (b - au)^2}}. \eqn{5.63}
+\end{equation}
+
+With this result, and Eqs.~\er{5.57} and \er{5.58}, $\phi$ and $\psi$ can also be reduced to quadratures. However, the polynomial in the radical is a cubic so that we have to deal with elliptic integrals. These solutions can be generated on current desk-top computers. In the case of the force-free motion, the physics tends to be obscured in the profusion of mathematics. Fortunately, the general nature of the motion can be discovered without actually performing the integrations.
+
+Before proceeding with the study of the possible solutions of Eq.~\er{5.63}, a few comments on the constants defined in Eqs.~\er{5.61} will be useful. Figure~\fr{5.7} shows the case where the fixed point is not at the center of mass. If the top is spinning on a horizontal surface, both $\alpha$ and $\beta$ are greater than zero. If the top is supported by a stand that allows it to dip below horizontal, $\beta$ is still larger than zero, but $\alpha$ could be positive or negative. Another common application is the gyroscope where the center of mass is the fixed point. In terms of Fig.~\fr{5.7}, $\alpha$ is the energy in the system excluding the $x_3$ angular kinetic energy. For the gyroscope, $\beta = 0$ and $\alpha \geq 0$. We shall restrict our attention to situations in which the rotational kinetic energy about the $x_3$ axis is much larger than the kinetic energy about the other two axes.
+
+It is convenient to designate the right-hand side of Eq.~\er{5.62'} as a function $f(u)$ and discuss the behavior of the cubic equation
+\begin{equation*}
+  f(u) = \beta u^3 - (\alpha + a^2)u^2 + (2ab - \beta)u + (\alpha - b^2).
+\end{equation*}
+For the gyroscope, $f(u)$ is only a quadratic equation since $\beta = 0$, while for the top the full cubic equation must be considered. Since many of the applications of the gyroscope use torque-free mountings, precession and nutations are suppressed so the gyroscope motions are trivial. To understand the general motions of a spinning body, we will consider only cases where $\beta > 0$.
+
+The roots of the cubic polynomial furnish the angles at which $\dot{\theta}$ changes sign, that is, the ``turning angles'' in $\theta$. Knowing these angles will give qualitative information about the motion. There are three roots to a cubic equation and three possible combinations of solutions. There can be one real root and a complex conjugate pair of roots; there can be three real roots, two of which are equal; and there can be three real and unequal roots. These possibilities depend upon the relative signs and magnitudes of the four constants in Eqs.~\er{5.61}. There is also the physical constraint that the solution $u$ must satisfy $-1 < u \leq 1$. We will draw all figures as if $u > 0$, which would be the case if the top is supported by a horizontal surface. Recall that a point support could allow the smallest root to be less than zero.
+
+For $u$ large, the dominant term in $f(u)$ is $\beta u^3$. Since $\beta$ (cf.\ Eqs.~\er{5.61}) is always a positive constant $f(u)$ is positive for large positive $u$ and negative for large negative $u$. At points $u = \pm 1$, $f(u)$ becomes equal to $-(b \mp a)^2$ and is therefore always negative, except for the unusual case where $u = \pm 1$ is a root
+% Source PDF 223
+\origpage{214}%
+(corresponding to a vertical top). Hence, at least one root must lie in the region $u > 1$, a region that does not correspond to real angles. Indeed, physical motion of the top can occur only when $\dot{u}^2$ is positive somewhere in the interval between $u = -1$ and $u = +1$, that is, $\theta$ between 0 and $+\pi$. We must conclude therefore that for any actual top $f(u)$ will have two roots, $u_1$ and $u_2$, between $-1$ and $+1$ (cf.\ Fig.~\fr{5.8}), and that the top moves such that $\cos\theta$ always remains between these two roots. The location of these roots, and the behavior of $\dot{\phi}$ and $\dot{\psi}$ for values of $\theta$ between them, provide much qualitative information about the motion of the top.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-08}
+  \figcaption{5.8}{Illustrating the location of the turning angles of $\theta$ in the motion of a heavy symmetric top supported on a horizontal plane. A point support could allow one of the roots to be negative.}
+\end{figure}
+
+It is customary to depict the motion of the top by tracing the curve of the intersection of the figure axis on a sphere of unit radius about the fixed point. This curve is known as the \emph{locus} of the figure axis. The polar coordinates of a point on the locus are identical with the Euler angles $\theta$, $\phi$ for the body system. From the discussion in the preceding paragraph, we can see that the locus lies between the two bounding circles of colatitude $\theta_1 = \arccos u_1$ and $\theta_2 = \arccos u_2$, with $\dot{\theta}$ vanishing at both circles. The shape of the locus curve is in large measure determined by the value of the root of $b - au$, which we denote by $u'$:
+\begin{equation}
+  u' = \frac{b}{a}. \eqn{5.64}
+\end{equation}
+
+Suppose, for example, the initial conditions are such that $u'$ is larger than $u_2$. Then, by Eq.~\er{5.57}, $\dot{\phi}$ will always have the same sign for the allowed inclination angles between $\theta_1$ and $\theta_2$. Hence, the locus of the figure axis must be tangent to the bounding circles in such a manner that $\dot{\phi}$ is in the same direction at both $\theta_1$ and $\theta_2$, as is shown in Fig.~\fr{5.9}(a). Since $\phi$ therefore increases secularly in one direction or the other, the axis of the top may be said to \emph{precess} about the vertical axis. But it is not the regular precession encountered in force-free motion, for as the figure axis goes around, it nods up and down between the bounding angles $\theta_1$ and $\theta_2$---the top \emph{nutates} during the precession.
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-09}
+  \figcaption{5.9}{The possible shapes for the locus of the figure axis on the unit sphere.}
+\end{figure}
+
+Should $b/a$ be such that $u'$ lies between $u_1$ and $u_2$, the direction of the precession will be different at the two bounding circles, and the locus of the figure axis exhibits loops, as shown in Fig.~\fr{5.9}(b). The average of $\dot{\phi}$ will not vanish however so that there is always a net precession in one direction or the other. It can
+% Source PDF 224
+\origpage{215}%
+also happen that $u'$ coincides with one of the roots of $f(u)$. At the corresponding bounding circles, both $\dot{\theta}$ and $\dot{\phi}$ must then vanish, which requires that the locus have cusps touching the circle, as shown in Fig.~\fr{5.9}(c).
+
+This last case is not as exceptional as it sounds; it corresponds in fact to the initial conditions usually stipulated in elementary discussions of tops: We assume that initially the symmetrical top is spinning about its figure axis, which is fixed in some direction $\theta_0$. At time $t = 0$, the figure axis is released and the problem is to describe the subsequent motion. Explicitly, these initial conditions are that at $t = 0$, $\theta = \theta_0$ and $\dot{\theta} = \dot{\phi} = 0$. The quantity $u_0 = \cos\theta_0$ must therefore be one of the roots of $f(u)$; in fact, it corresponds to the upper circle:
+\begin{equation}
+  u_0 = u_2 = u' = \frac{b}{a}. \eqn{5.65}
+\end{equation}
+For proof, note that with these initial conditions $E'$ is equal to $Mgl\cos\theta_0$, and that the terms in $E'$ derived from the top's kinetic energy can never be negative. Hence, as $\dot{\theta}$ and $\dot{\phi}$ begin to differ from their initial zero values, energy can be conserved only by a decrease in $Mgl\cos\theta$, i.e., by an increase in $\theta$. The initial $\theta_0$ is therefore the same as $\theta_2$, the minimum value $\theta$ can have. When released in this manner, \emph{the top always starts to fall}, and continues to fall until the other bounding angle $\theta_1$ is reached, precessing the meanwhile. The figure axis then begins to rise again to $\theta_2$, the complete motion being as shown in Fig.~\fr{5.9}(c).
+
+Some quantitative predictions can be made about the motion of the top under these initial conditions of vanishing $\dot{\theta}$ and $\dot{\phi}$, provided that the initial kinetic energy of rotation about the $z$-axis is assumed large compared to the maximum change in potential energy:
+\begin{equation}
+  \half I_3\omega_3^2 \gg 2Mgl. \eqn{5.66}
+\end{equation}
+The effects of the gravitational torques, namely, the precession and accompanying nutation, will then be only small perturbations on the dominant rotation of the top about its figure axis. In this situation, we speak of the top as being a ``fast top.''
+% Source PDF 225
+\origpage{216}%
+With this assumption we can obtain expressions for the extent of the nutation, the nutation frequency, and the average frequency of precession.
+
+The extent of the nutation under these given initial conditions is given by $u_1 - u_0$, where $u_1$ is the other physical root of $f(u)$. The initial conditions $E' = Mgl\cos\theta_0$ is equivalent to the equality
+\begin{equation*}
+  \alpha = \beta u_0.
+\end{equation*}
+With this relation, and the conditions of Eq.~\er{5.65}, $f(u)$ can be rewritten more simply as
+\begin{equation}
+  f(u) = (u_0 - u)\left[\beta(1 - u^2) - a^2(u_0 - u)\right]. \eqn{5.67}
+\end{equation}
+The roots of $f(u)$ other than $u_0$ are given by the roots of the quadratic expression in the brackets, and the desired root $u_1$ therefore satisfies the equation
+\begin{equation}
+  (1 - u_1^2) - \frac{a^2}{\beta}(u_0 - u_1) = 0. \eqn{5.68}
+\end{equation}
+Denoting $u_0 - u$ by $x$ and $u_0 - u_1$ by $x_1$, Eq.~\er{5.68} can be rewritten as
+\begin{equation}
+  x_1^2 + px_1 - q = 0, \eqn{5.69}
+\end{equation}
+where
+\begin{equation*}
+  p = \frac{a^2}{\beta} - 2\cos\theta_0, \quad q = \sin^2\theta_0.
+\end{equation*}
+
+The condition for a ``fast'' top, Eq.~\er{5.66}, implies that $p$ is much larger than $q$. This can be seen by writing the ratio $a^2/\beta$ as
+\begin{equation*}
+  \frac{a^2}{\beta} = \left(\frac{I_3}{I_1}\right)\frac{I_3\omega_3^2}{2Mgl}.
+\end{equation*}
+Except in the case that $I_3 \ll I_1$ (which would correspond to a top in the unusual shape of a cigar), the ratio is much greater than unity, and $p \gg q$. To first order in the small quantity $q/p$, the only physically realizable root of Eq.~\er{5.68} is then
+\begin{equation*}
+  x_1 = \frac{q}{p}.
+\end{equation*}
+Neglecting $2\cos\theta_0$ compared to $a^2/\beta$, this result can be written
+\begin{equation}
+  x_1 = \frac{\beta\sin^2\theta_0}{a^2} = \frac{I_1}{I_3}\frac{2Mgl}{I_3\omega_3^2}\sin^2\theta_0. \eqn{5.70}
+\end{equation}
+Thus, the extent of the nutation, as measured by $x_1 = u_0 - u_1$, goes down as $1/\omega_3^2$. The faster the top is spun, the less is the nutation.
+
+% Source PDF 226
+\origpage{217}%
+The \emph{frequency} of nutation likewise can easily be found for the ``fast'' top. Since the amount of nutation is small, the term $(1 - u^2)$ in Eq.~\er{5.67} can be replaced by its initial value, $\sin^2\theta_0$. Equation \er{5.67} then reads, with the help of Eq.~\er{5.70},
+\begin{equation*}
+  f(u) = \dot{x}^2 = a^2x(x_1 - x).
+\end{equation*}
+If we shift the origin of $x$ to the midpoint of its range, by changing variable to
+\begin{equation*}
+  y = x - \frac{x_1}{2},
+\end{equation*}
+then the differential equation becomes
+\begin{equation*}
+  \dot{y}^2 = a^2\left(\frac{x_1^2}{4} - y^2\right),
+\end{equation*}
+which on differentiation again reduces to the familiar equation for simple harmonic motion
+\begin{equation*}
+  \ddot{y} = -a^2y.
+\end{equation*}
+In view of the initial condition $x = 0$ at $t = 0$, the complete solution is
+\begin{equation}
+  x = \frac{x_1}{2}(1 - \cos at), \eqn{5.71}
+\end{equation}
+where $x_1$ is given by \er{5.70}. The angular frequency of nutation of the figure axis between $\theta_0$ and $\theta_1$ is therefore
+\begin{equation}
+  a = \frac{I_3}{I_1}\omega_3, \eqn{5.72}
+\end{equation}
+which \emph{increases} the faster the top is spun initially.
+
+Finally, the angular velocity of precession, from \er{5.57}, is given by
+\begin{equation*}
+  \dot{\phi} = \frac{a(u_0 - u)}{\sin^2\theta} \approx \frac{ax}{\sin^2\theta_0},
+\end{equation*}
+or, substituting Eqs.~\er{5.72} and \er{5.70},
+\begin{equation}
+  \dot{\phi} = \frac{\beta}{2a}(1 - \cos at). \eqn{5.73}
+\end{equation}
+The rate of precession is therefore not uniform but varies harmonically with time, with the same frequency as the nutation. The \emph{average} precession frequency however is
+\begin{equation}
+  \overline{\dot{\phi}} = \frac{\beta}{2a} = \frac{Mgl}{I_3\omega_3}, \eqn{5.74}
+\end{equation}
+% Source PDF 227
+\origpage{218}%
+which indicates that the rate of precession decreases as the initial rotational velocity of the top is increased.
+
+We are now in a position to present a complete picture of the motion of the fast top when the figure axis initially has zero velocity. Immediately after the figure axis is released, the initial motion of the top is always to fall under the influence of gravity. But as it falls, the resultant torque around the axis of fall causes the top to pick up a precession velocity, directly proportional to the extent of its fall, which starts the figure axis moving sideways about the vertical. The initial fall results in a periodic nutation of the figure axis in addition to the precession. As the top is spun faster and faster, the extent of the nutation decreases rapidly, although the frequency of nutation increases, while at the same time the precession about the vertical becomes slower. In practice, for a sufficiently fast top the nutation is damped out by the friction at the pivot and becomes unobservable. The top then \emph{appears} to precess uniformly about the vertical axis. Because the precession is regular only in appearance, Klein and Sommerfeld have dubbed it a \emph{pseudoregular} precession. In most of the elementary discussions of precession, the phenomenon of nutation is neglected. As a consequence, such derivations seem to lead to the paradoxical conclusion that upon release the top \emph{immediately} begins to precess uniformly, a motion that is \emph{normal} to the forces of gravity that are the ultimate cause of the precession. Our discussion of pseudoregular precession serves to resolve the paradox; the precession builds up continuously from rest without any infinite accelerations, and the initial tendency of the top \emph{is} to move in the direction of the forces of gravity.
+
+It is of interest to determine exactly what initial conditions will result in a true regular precession. In such a case, the angle $\theta$ remains constant at its initial value $\theta_0$, which means that $\theta_1 = \theta_2 = \theta_0$. In other words, $f(u)$ must have a double root at $u_0$ (cf.\ Fig.~\fr{5.10}), or
+\begin{equation*}
+  f(u) = \dot{u}^2 = 0, \qquad \od{f}{u} = 0; \qquad u = u_0.
+\end{equation*}
+The first of these conditions, from Eq.~\er{5.62'} with $\dot{u} = 0$, implies
+\begin{equation}
+  (\alpha - \beta u_0) = \frac{(b - au_0)^2}{1 - u_0^2}, \eqn{5.75}
+\end{equation}
+% Source PDF 228
+\origpage{219}%
+the second corresponds to
+\begin{equation}
+  \frac{\beta}{2} = \frac{a(b - au_0)}{1 - u_0^2} - u_0\frac{(\alpha - \beta u_0)}{1 - u_0^2}. \eqn{5.76}
+\end{equation}
+Substitution of Eq.~\er{5.75} in Eq.~\er{5.76} leads, in view of Eq.~\er{5.57} for $\dot{\phi}$, to a quadratic equation for $\dot{\phi}$:
+\begin{equation}
+  \frac{\beta}{2} = a\dot{\phi} - \dot{\phi}^2\cos\theta_0. \eqn{5.76'}
+\end{equation}
+With the definitions of $\beta$ and $a$, Eq.~\er{5.61}, this can be written in two alternative forms, depending on whether $a$ is expressed in terms of $\omega_3$ or the (constant) $\dot{\psi}$ and $\dot{\phi}$
+\begin{equation}
+  Mgl = \dot{\phi}(I_3\omega_3 - I_1\dot{\phi}\cos\theta_0), \eqn{5.77}
+\end{equation}
+or
+\begin{equation}
+  Mgl = \dot{\phi}(I_3\dot{\psi} - (I_1 - I_3)\dot{\phi}\cos\theta_0). \eqn{5.77'}
+\end{equation}
+
+\begin{figure}[htbp]
+  \centering\input{figures/fig5-10}
+  \figcaption{5.10}{Appearance of $f(u)$ for a regular precession.}
+\end{figure}
+
+The initial conditions for the problem of the heavy top require the specification of $\theta$, $\phi$, $\psi$, $\dot{\theta}$, $\dot{\phi}$, and, say, either $\dot{\psi}$ or $\omega_3$ at the time $t = 0$. Because they are cyclic, the initial values of $\phi$ and $\psi$ are largely irrelevant, and in general we can choose any desired value for each of the four others. But if in addition we require that the motion of the figure axis be one of uniform precession without nutation, then our choice of these four initial values is no longer completely unrestricted. Instead, they must satisfy either of Eqs.~\er{5.77}. For $\dot{\theta} = 0$, we may still choose initial values of $\theta$ and $\omega_3$, almost arbitrarily, but the value of $\dot{\phi}$ is then determined. The phrase ``almost arbitrarily'' is used because Eqs.~\er{5.77} are quadratic, and for $\dot{\phi}$ to be real, the discriminant of Eq.~\er{5.77} must be positive:
+\begin{equation}
+  I_3^2\omega_3^2 > 4MglI_1\cos\theta_0. \eqn{5.78}
+\end{equation}
+For $\theta_0 > \pi/2$ (a top mounted so its center of mass is below the fixed point), then any value of $\omega_3$ can lead to uniform precession. But for $\theta_0 < \pi/2$, $\omega_3$ must be chosen to be above a minimum value $\omega_3'$,
+\begin{equation}
+  \omega_3 > \omega_3' = \frac{2}{I_3}\sqrt{MglI_1\cos\theta_0} \eqn{5.79}
+\end{equation}
+to achieve the same situation. Similar conditions can be obtained from Eq.~\er{5.77'} for the allowable values of $\dot{\psi}$. As a result of the quadratic nature of Eq.~\er{5.77}, there will in general be two solutions for $\dot{\phi}$, known as the ``fast'' and ``slow'' precession. Also note that \er{5.77} can never be satisfied by $\dot{\phi} = 0$ for finite $\dot{\psi}$ or $\omega_3$; to obtain uniform precession, we must always give the top a shove to start it on its
+% Source PDF 229
+\origpage{220}%
+way. Without this correct initial precessional velocity, we can obtain at best only a pseudoregular precession.
+
+If the precession is slow, so that $\dot{\phi}\cos\theta_0$ may be neglected compared to $a$, then an approximate solution for $\dot{\phi}$ is
+\begin{equation*}
+  \dot{\phi} \approx \frac{\beta}{2a} = \frac{Mgl}{I_3\omega_3} \qquad \text{(slow)},
+\end{equation*}
+which agrees with the average rate of pseudoregular precession for a fast top. This result is to be expected of course; if the rate of precession is slow, there is little difference between starting the gyroscope off with a little shove or with no shove at all. Note that with this value of $\dot{\phi}$, the neglect of $\dot{\phi}\cos\theta_0$ compared to $a$ is equivalent to requiring that $\omega_3$ be much greater than the minimum allowed value. For such large values of $\omega_3$, the ``fast'' precession is obtained when $\dot{\phi}$ is so large that $Mgl$ is small compared to the other terms in Eq.~\er{5.77}:
+\begin{equation*}
+  \dot{\phi} = \frac{I_3\omega_3}{I_1\cos\theta_0} \qquad \text{(fast)}.
+\end{equation*}
+The fast precession is independent of the gravitational torques and can in fact be related to the precession of a free body (see Derivation~\probr{5.6}a in the Exercises).
+
+One further case deserves some attention, namely, when $u = 1$ corresponds to one of the roots of $f(u)$.\fn{Note that this must be treated as a special case, since in the previous discussions factors of $\sin^2\theta$ were repeatedly divided out of the expressions.} Suppose, for instance, a top is set spinning with its figure axis initially vertical. Clearly then $b = a$, for $I_1b$ and $I_1a$ are the constant components of the angular momentum about the vertical axis and the figure axis respectively, and these axes are initially coincident. Since the initial angular velocity is only about the figure axis, the energy equation \er{5.59} evaluated at time $t = 0$ states that
+\begin{equation*}
+  E' = E - \half I_3\omega_3^2 = Mgl.
+\end{equation*}
+By the definitions of $\alpha$ and $\beta$ (Eq.~\er{5.61}), it follows that $\alpha = \beta$.
+
+The energy equation at any angle may therefore be written as
+\begin{equation*}
+  \dot{u}^2 = (1 - u^2)\beta(1 - u) - a^2(1 - u)^2
+\end{equation*}
+or
+\begin{equation*}
+  \dot{u}^2 = (1 - u)^2\left[\beta(1 + u) - a^2\right].
+\end{equation*}
+The form of the equation indicates that $u = 1$ is always a double root, with the third root given by
+\begin{equation*}
+  u_3 = \frac{a^2}{\beta} - 1.
+\end{equation*}
+
+% Source PDF 230
+\origpage{221}%
+If $a^2/\beta > 2$ (which corresponds to the condition for a ``fast'' top), $u_3$ is larger than 1 and the only possible motion is for $u = 1$; the top merely continues to spin about the vertical. For this state of affairs, the plot of $f(u)$ appears as shown in Fig.~\fr{5.11}(a). On the other hand, if $a^2/\beta < 2$, the third root $u_1$ is then less than 1, $f(u)$ takes on the form shown in Fig.~\fr{5.11}(b), and the top will nutate between $\theta = 0$ and $\theta = \theta_3$.\ednote{The third root is $u_3$, not $u_1$; $\theta_3 = \arccos u_3$.} There is thus a critical angular velocity, $\omega'$, above which only vertical motion is possible, whose value is given by
+\begin{equation*}
+  \frac{a^2}{\beta} = \left(\frac{I_3}{I_1}\right)\frac{I_3\omega'^2}{2Mgl} = 2
+\end{equation*}
+or
+\begin{equation}
+  \omega'^2 = 4\frac{MglI_1}{I_3^2}, \eqn{5.80}
+\end{equation}
+which is identical with Eq.~\er{5.79} for the minimum frequency for uniform precession with $\theta_0 = 0$.
+
+\begin{figure}[htbp]
+  \centering
+  \begin{minipage}[b]{.48\linewidth}\centering\input{figures/fig5-11a}\end{minipage}\hfill
+  \begin{minipage}[b]{.48\linewidth}\centering\input{figures/fig5-11b}\end{minipage}
+  \figcaption{5.11}{Plot of $f(u)$ when the figure axis is initially vertical.}
+\end{figure}
+
+In practice, if a top is started spinning with its axis vertical and with $\omega_3$ greater than the critical angular velocity, it will continue to spin quietly for a while about the vertical (hence the designation as a ``sleeping'' top). However, friction gradually reduces the frequency of rotation below the critical value, and the top then begins to wobble in ever larger amounts as it slows down.
+
+The effects of friction (which of course cannot be directly included in the Lagrangian framework) can give rise to unexpected phenomena in the behavior of tops. A notable example is the ``tippie-top,'' which consists basically of somewhat more than half a sphere with a stem added on the flat surface. When set rotating with the spherical surface downwards on a hard surface, it proceeds to skid and nutate until it eventually turns upside down, pivoting on the stem, where it then behaves as a normal ``sleeping'' top. The complete reversal of the angular momentum vector is the result of frictional torque occurring as the top skids on its spherical surface.
+
+% Source PDF 231
+\origpage{222}%
+A large and influential technology is based on the applications of rapidly spinning rigid bodies, particularly through the use of what are called ``gyroscopes.'' Basically, a three-frame gyroscope is a symmetrical top rotated very rapidly by external means about the figure axis and mounted in gimbals so that the motion of the figure axis is unrestricted about three perpendicular spatial axes while the center of gravity remains stationary. The figure axis maintains the same direction in space no matter how the mounting is reoriented, a phenomenon called gyroscopic inertia. Such an instrument can indicate the roll, pitch, and attitude directions of an airplane flying ``blind'' by using the $xyz$ Euler angle convention described in Section~\sr{4.4} and Appendix~A.
+
+If external torques are suitably exerted on the gyroscope, it will undergo the precession and nutation motions described earlier for the heavy top. However, the condition for the ``fast'' top is abundantly satisfied, so that the extent of the nutation is always very small, and moreover is deliberately damped out by the method of mounting. The only gyroscopic phenomenon then observed is precession, and the mathematical treatment required to describe this precession can be greatly simplified. We can see how to do this by generalization from the case of the heavy symmetrical top.
+
+If $\vect{R}$ is the radius vector along the figure axis from the fixed point to the center of gravity, then the gravitational torque exerted on the top is
+\begin{equation}
+  \vect{N} = \vect{R} \times M\vect{g}, \eqn{5.81}
+\end{equation}
+where $\vect{g}$ is the \emph{downward} vector of the acceleration of gravity. If $\vect{L}_3$ is the vector along the figure axis, describing the angular momentum of rotation about the figure axis, and $\bvec{\omega}_p$, known as the precession vector, is aligned along the vertical with magnitude equal to the mean precession angular velocity $\overline{\dot{\phi}}$, Eq.~\er{5.74}, then the sense and magnitude of the (pseudoregular) precession is given by
+\begin{equation}
+  \bvec{\omega}_p \times \vect{L}_3 = \vect{N}. \eqn{5.82}
+\end{equation}
+Since any torque about the fixed point or center of mass can be put in the form $\vect{R} \times \vect{F}$, similar to Eq.~\er{5.81}, the resulting average precession rate for a ``fast'' top can always be derived from Eq.~\er{5.82}, with the direction of the force $\vect{F}$ defining the precession axis. Almost all engineering applications of gyroscopes involve the equilibrium behavior (i.e., neglecting transients) which can be derived from Eq.~\er{5.82}.
+
+Free from any torques, a gyroscope spin axis will always preserve its original direction relative to an inertial system. Gyros can therefore be used to indicate or maintain specific directions, e.g., provide stabilized platforms. As indicated by Eq.~\er{5.82}, through the precession phenomena they can sense and measure angular rotation rates and applied torques. Note from Eq.~\er{5.82} that the precession rate is proportional to the torque, whereas in a nonspinning body it is the angular acceleration that is given by the torque. Once the torque is removed, a nonspinning
+% Source PDF 232
+\origpage{223}%
+body will continue to move; under similar conditions a gyro simply continues spinning without precessing.
+
+The gyrocompass involves more complicated considerations because here we are dealing with the behavior of a gyroscope fixed in a noninertial system, while Earth rotates underneath it. In a gyrocompass, an additional precession is automatically applied by an external torque at a rate just enough to balance Earth's rotation rate. Once set in the direction of Earth's rotation, i.e., the north direction, the gyrocompass then preserves this direction, at least in slowly moving vehicles. What has been presented here is admittedly an oversimplified, highly compressed view of the fascinating technological uses of fast spinning bodies. To continue further in this direction would regrettably lead us too far afield.
+
+There are however two examples of precession phenomena in nature for which a somewhat fuller discussion would be valuable, both for the great interest in the phenomena themselves and as examples of the techniques derived in this chapter. The first concerns the types of precession that arise from the torques induced by Earth's equatorial ``bulge,'' and the second is the precession of moving charges in a magnetic field. The next two sections are concerned with these examples.
+
+\sect{Precession of the Equinoxes and of Satellite Orbits}{PRECESSION OF THE EQUINOXES AND OF SATELLITE ORBITS}
+
+It has been mentioned previously that Earth is a top whose figure axis is precessing about the normal to the ecliptic, the plane of Earth's orbit, a motion known astronomically as the precession of the equinoxes. Were Earth completely spherical, none of the other members of the solar system could exert a gravitational torque on it. But, as has been pointed out, Earth deviates slightly from a sphere, being closely approximated by an oblate spheroid of revolution. It is just the net torque on the resultant equatorial ``bulge'' arising from gravitational attraction, chiefly of the Sun and Moon, that sets Earth's axis precessing in space.
+
+To calculate the rate of this precession, a slight excursion into potential theory is needed to find the mutual gravitational potential of a mass point (representing the sun or the moon) and a nonspherical distribution of matter. We will find the properties of the inertia tensor as obtained above very useful in the derivation of this potential.
+
+Consider a distribution of mass points forming one body, and a single mass point, mass $M$, representing the other (cf.\ Fig.~\fr{5.12}). If $r_i$ is the distance between the $i$th point in the distribution and the mass point $M$, then the mutual gravitational potential between the two bodies is\fn{It may be worth a reminder that summation is implied over repeated subscripts.}
+\begin{equation}
+V = -\frac{GMm_i}{r_i} = -\frac{GMm_i}{r\sqrt{1+\left(\frac{r'_i}{r}\right)^2-2\frac{r'_i}{r}\cos\psi_i}}. \eqn{5.83}
+\end{equation}
+% Source PDF 233
+\origpage{224}%
+In this last expression the terminology of Fig.~\fr{5.12} is used: $\vect{r}'_i$ is the radius vector to the $i$th particle from a particular point, which will later be taken to be the center of mass of the first body, $\vect{r}$ is the corresponding radius vector to the mass point $M$, and $\psi_i$ is the angle between the two vectors. It is well known that a simple expansion in terms of Legendre polynomials can be given for Eq.~\er{5.83}; in fact, the reciprocal of the square root in Eq.~\er{5.83} is known as the \emph{generating function} for Legendre polynomials, so that
+\begin{equation}
+V = -\frac{GM}{r}\sum_{n=0} m_i\left(\frac{r'_i}{r}\right)^n P_n(\cos\psi_i), \eqn{5.84}
+\end{equation}
+providing $r$, the distance from the origin to $M$, is much greater than any $r'_i$. We shall make use of only the first three Legendre polynomials that, for reference, are
+\begin{equation}
+P_0(x) = 1, \qquad P_1(x) = x, \qquad P_2(x) = \half(3x^2-1). \eqn{5.85}
+\end{equation}
+
+For a continuous spherical body, with only a radial variation of density, all terms except the first in Eq.~\er{5.84} can easily be shown to vanish. Thus, the $n$th term inside the summation, for a body with spherical symmetry and mass density $\rho(r')$, can be written
+\begin{equation*}
+\iiint \dd V'\rho(r')\left(\frac{r'}{r}\right)^n P_n(\cos\psi).
+\end{equation*}
+Using spherical polar coordinates, with the polar axis along $\vect{r}$, this becomes
+\begin{equation*}
+\int r'^2\,\dd r'\,\rho(r')\left(\frac{r'}{r}\right)^n\int_{-1}^{+1}\dd (\cos\psi)P_n(\cos\psi).
+\end{equation*}
+From the orthonormal properties of $P_n$ with respect to $P_0$, the integral over $\cos\psi$ vanishes except for $n=0$, which proves the statement.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-12}
+\figcaption{5.12}{Geometry involved in gravitational potential between an extended body and a mass point.}
+\end{figure}
+
+If the body deviates only slightly from spherical symmetry, as is the case with Earth, we would expect the terms in Eq.~\er{5.84} beyond $n=0$ to decrease rapidly
+% Source PDF 234
+\origpage{225}%
+with increasing $n$. It will therefore be sufficient to retain only the first nonvanishing correction term in Eq.~\er{5.48} to the potential for a sphere.\ednote{The expansion meant is Eq.~\er{5.84}, not \er{5.48}.} Now, the choice of the center of mass as origin causes the $n=1$ term to vanish identically, since it can be written
+\begin{equation*}
+-\frac{GM}{r^2}m_ir'_i\cos\psi_i = -\frac{GM}{r^3}\vect{r}\cdot m_i\vect{r}'_i,
+\end{equation*}
+which is zero, by definition of the center of mass. The next term, for $n=2$, can be written
+\begin{equation*}
+\frac{GM}{2r^3}m_ir_i'^2(1-3\cos^2\psi_i).
+\end{equation*}
+Simple tensor manipulation gives the complete second-order approximation to the nonspherical potential as
+\begin{equation*}
+V = -\frac{GMm}{r}+\frac{GM}{2r^3}(3I_r-\operatorname{Tr}\mat{I}),
+\end{equation*}
+where $m$ is the mass of the first body (Earth), $I_r$ is the moment of inertia about the direction of $\vect{r}$, and $I$ is the moment of inertia tensor in the principal axis system. From the diagonal representation of the inertia tensor in the principal axis system, its trace is just the sum of the principal moments of inertia, so that $V$ can be written as
+\begin{equation}
+V = -\frac{GMm}{r}+\frac{GM}{2r^3}[3I_r-(I_1+I_2+I_3)]. \eqn{5.86}
+\end{equation}
+
+Equation \er{5.86} is sometimes known as \emph{MacCullagh's formula}. So far, no assumption of rotational symmetry has been made. Let us now take the axis of symmetry to be along the third principal axis, so that $I_1=I_2$. If $\alpha$, $\beta$, $\gamma$ are the direction cosines of $\vect{r}$ relative to the principal axes, then the moment of inertia $I_r$ can be expressed as
+\begin{equation}
+I_r = I_1(\alpha^2+\beta^2)+I_3\gamma^2 = I_1+(I_3-I_1)\gamma^2. \eqn{5.87}
+\end{equation}
+With this form for $I_r$, the potential, Eq.~\er{5.86}, becomes
+\begin{equation*}
+V = -\frac{GMm}{r}+\frac{GM(I_3-I_1)}{2r^3}(3\gamma^2-1),
+\end{equation*}
+or
+\begin{equation}
+V = -\frac{GMm}{r}+\frac{GM(I_3-I_1)}{r^3}P_2(\gamma). \eqn{5.88}
+\end{equation}
+
+The general form of Eq.~\er{5.88} could have been foretold from the start, for the potential from a mass distribution obeys Poisson's equation. The solution appropriate to the symmetry of the body, as is well known, is an expansion of terms
+% Source PDF 235
+\origpage{226}%
+of the form $P_n(\gamma)/r^{n+1}$, of which Eq.~\er{5.88} shows the first two nonvanishing terms. However, this approach does not give the coefficients of the terms any more simply than the derivation employed here. It should also be remarked that the expansion of $V$ is the gravitational analog of the multipole expansion of, say, the electrostatic potential of an arbitrary charged body. The $n=1$ term is absent here because there is only one sign of gravitational ``charge'' and there can be no gravitational dipole moment. Further, the inertia tensor is defined analogously to the quadrupole moment tensor. Therefore, the mechanical effects we are seeking can be said to arise from the gravitational quadrupole moment of the oblate Earth.\fn{Note that so far nothing in the argument restricts the potential of Eq.~\er{5.88} to \emph{rigid} bodies. The constraint of rigidity enters only when we require from here on that the principal axes be fixed in the body and the associated moments of inertia be constant in time.}
+
+Of the terms in Eq.~\er{5.88} for the potential, the only one that depends on the orientation of the body, and thus could give rise to torques, is
+\begin{equation}
+V_2 = \frac{GM(I_3-I_1)}{r^3}P_2(\gamma). \eqn{5.89}
+\end{equation}
+For the example of Earth's precession, it should be remembered that $\gamma$ is the direction cosine between the figure axis of Earth and the radius vector from Earth's center to the Sun or Moon. As these bodies go around their apparent orbits, $\gamma$ will change. The relation of $\gamma$ to the more customary astronomical angles can be seen from Fig.~\fr{5.13} where the orbit of the Sun or Moon is taken as being in the $xy$ plane, and the figure axis of the body in the $xz$ plane. The angle $\theta$ between the figure axis and the $z$ direction is the obliquity of the figure axis. The dot product of a unit vector along the figure axis with the radius vector to the celestial body involves only the products of their $x$-components, so that
+\begin{equation*}
+\gamma = \sin\theta\cos\eta.
+\end{equation*}
+Hence, $V_2$ can be written
+\begin{equation*}
+V_2 = \frac{GM(I_3-I_1)}{2r^3}(3\sin^2\theta\cos^2\eta-1).
+\end{equation*}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-13}
+\figcaption{5.13}{Figure axis of Earth relative to orbit of mass point.}
+\end{figure}
+
+% Source PDF 236
+\origpage{227}%
+As we shall see, the orbital motion is very rapid compared to the precessional motion, and for the purpose of obtaining the mean precession rate, it will be adequate to average $V_2$ over a complete orbital period of the celestial body considered. Since the apparent orbits of the Sun and Moon have low eccentricities, $r$ can be assumed constant and the only variation is in $\cos\eta$. The average of $\cos^2\eta$ over a complete period is $\half$, and the averaged potential is then
+\begin{equation*}
+\overline{V}_2 = \frac{GM(I_3-I_1)}{2r^3}\left(\frac{3}{2}\sin^2\theta-1\right) = \frac{GM(I_3-I_1)}{2r^3}\left(\frac{1}{2}-\frac{3}{2}\cos^2\theta\right),
+\end{equation*}
+or, finally,
+\begin{equation}
+\overline{V}_2 = -\frac{GM(I_3-I_1)}{2r^3}P_2(\cos\theta). \eqn{5.90}
+\end{equation}
+
+The torque derived from Eq.~\er{5.90} is perpendicular to both the figure axis and the normal to the orbit (which plays the same role as the vertical axis for the heavy top). Hence, the precession is about the direction of the orbit normal vector. The magnitude of the precession rate can be obtained from Eq.~\er{5.82}, but because the potential differs in form from that for the heavy top, it may be more satisfying to obtain a more formal derivation. For any symmetric body in which the potential is a function of $\cos\theta$ only, the Lagrangian can be written, following Eq.~\er{5.52}, as
+\begin{equation}
+L = \frac{I_1}{2}(\dot{\theta}^2+\dot{\phi}^2\sin^2\theta)+\frac{I_3}{2}(\dot{\psi}+\dot{\phi}\cos\theta)^2-V(\cos\theta). \eqn{5.91}
+\end{equation}
+
+If we are to assume only uniform precession and are not concerned about the necessary initial conditions, we can simply take $\dot{\theta}$ and $\ddot{\theta}$ to be zero in the equations of motion. The Lagrange equation corresponding to $\theta$ is then
+\begin{equation*}
+\pd{L}{\theta} = I_1\dot{\phi}^2\sin\theta\cos\theta-I_3\dot{\phi}\sin\theta(\dot{\psi}+\dot{\phi}\cos\theta)-\pd{V}{\theta} = 0
+\end{equation*}
+or
+\begin{equation}
+I_3\omega_3\dot{\phi}-I_1\dot{\phi}^2\cos\theta = \pd{V}{(\cos\theta)}, \eqn{5.92}
+\end{equation}
+which is the analog of Eq.~\er{5.76'} for a more general potential. For slow precession, which means basically that $\dot{\phi}\ll\omega_3$, the $\dot{\phi}^2$ terms in Eq.~\er{5.92} can be neglected, and the rate of uniform precession is given by
+\begin{equation}
+\dot{\phi} = \frac{1}{I_3\omega_3}\pd{V}{(\cos\theta)}. \eqn{5.93}
+\end{equation}
+From Eq.~\er{5.51'} we see that for the heavy top Eq.~\er{5.93} agrees with the average result of Eq.~\er{5.74}. With the potential of Eq.~\er{5.90}, the precession rate is
+% Source PDF 237
+\origpage{228}%
+\begin{equation}
+\dot{\phi} = -\frac{3GM}{2\omega_3r^3}\frac{I_3-I_1}{I_3}\cos\theta. \eqn{5.94}
+\end{equation}
+
+For the case of the precession due to the Sun, this formula can be put in a simpler form, by taking $r$ as the semimajor axis of Earth's orbit and using Kepler's law, Eq.~\er{3.71}, in the form
+\begin{equation*}
+\omega_0^2 = \left(\frac{2\pi}{\tau}\right)^2 = \frac{GM}{r^3}.
+\end{equation*}
+The precession rate, relative to the orbital angular velocity, $\omega_0$, is then
+\begin{equation}
+\frac{\dot{\phi}}{\omega_0} = -\frac{3}{2}\frac{\omega_0}{\omega_3}\frac{I_3-I_1}{I_3}\cos\theta. \eqn{5.95}
+\end{equation}
+With the value of $(I_3-I_1)/I_3$ as given in Section~\sr{5.6}, and $\theta=23^\circ27'$, Eq.~\er{5.95} says that the solar-induced precession would be such as to cause a complete rotation of the figure axis about the normal to the ecliptic (plane of Earth's orbit) in about 81,000 years.
+
+The Moon is far less massive than the Sun, but it is also much closer; the net result is that the lunar-induced precession rate is over twice that caused by the Sun. Since the lunar orbit is close to the ecliptic and has the same sense as the apparent solar orbit, the two precessions nearly add together arithmetically, and the combined lunisolar precession rate is $50.25''$/year, or one complete rotation in about 26,000 years. Note that this rate of precession is so slow that the approximation of neglecting $\dot{\phi}$ compared to $\omega_3$ is abundantly satisfied. Because the Sun, Moon, and Earth are in constant relative motion, and the Moon's orbit is inclined about $5^\circ$ to the ecliptic, the precession exhibits irregularities designated as \emph{astronomical nutation}. The extent of these periodic irregularities is not large---about $9''$ of arc in $\theta$ and about $18''$ in $\phi$. Even so, they are far larger than the true nutation that, as Klein and Sommerfeld have shown, is manifested by the Chandler wobble whose amplitude is never more than a few tenths of an arc second.
+
+One further application can be made of the potential, Eq.~\er{5.88}, and associated uniform precession rate, Eq.~\er{5.93}. It has been stressed that the potential represents a \emph{mutual} gravitational interaction; if it results in torques acting on the spinning Earth, it also gives rise to (noncentral) forces acting on the mass point $M$. The effect of these small forces appears as a precession of the plane of the orbit of the mass point, relative to an inertial frame. It is possible to obtain an approximate formula for this precession by an argument again based on the behavior of spinning rigid bodies.
+
+Since the precession rates are small compared to the orbital angular velocity, we can again average over the orbit. The averaging in effect replaces the particle by a rigid ring of mass $M$ with the same radius as the (assumed circular) orbit, spinning about the figure axis of the ring with the orbital frequency. Equation \er{5.90} gives the potential field in which this ring is located, with $\theta$ the angle
+% Source PDF 238
+\origpage{229}%
+between the figure axes of the ring and Earth. The average precession rate is still given by Eq.~\er{5.93}, \emph{but now $I_3$ and $\omega_3$ refer to the spinning ring and not Earth.} It would therefore be better to rewrite Eq.~\er{5.93} for this application as
+\begin{equation}
+\dot{\phi} = \frac{\tau}{2\pi Mr^2}\pd{V}{(\cos\theta)}, \eqn{5.93'}
+\end{equation}
+and Eq.~\er{5.94} appears as
+\begin{equation}
+\dot{\phi} = -\frac{\tau}{2\pi}\frac{3}{2}\frac{G(I_3-I_1)}{r^5}\cos\theta. \eqn{5.94'}
+\end{equation}
+Equation \er{5.94'} could be used, for example, to find the precession of the orbit of the Moon due to Earth's oblateness. A more current application would be to the precession of nearly circular orbits of artificial satellites revolving about Earth. The fraction of a complete precession rotation in one period of the satellite is
+\begin{equation*}
+\frac{\dot{\phi}\tau}{2\pi} = -\left(\frac{\tau}{2\pi}\right)^2\frac{3}{2}\frac{G(I_3-I_1)}{r^5}\cos\theta.
+\end{equation*}
+An application of Kepler's law, this time for the period of the satellite, reduces this result to
+\begin{equation}
+\frac{\dot{\phi}\tau}{2\pi} = -\frac{3}{2}\frac{I_3-I_1}{mr^2}\cos\theta, \eqn{5.96}
+\end{equation}
+where $m$ is Earth's mass. If Earth were a uniform sphere, then the principal moments of inertia would be
+\begin{equation*}
+I_3 \sim I_1 = \tfrac{2}{5}mR^2,
+\end{equation*}
+with $R$ Earth's radius. Because the core is much more dense than the outer layers, the moment of inertia is smaller, such that in fact\fn{The best values of $I_3$ are now obtained from observation of just such effects on satellite orbits.}
+\begin{equation*}
+I_3 = 0.331mR^2 \approx \tfrac{1}{3}mR^2.
+\end{equation*}
+
+The approximate precession is thus given by
+\begin{equation}
+\frac{\dot{\phi}\tau}{2\pi} = -\frac{1}{2}\frac{I_3-I_1}{I_3}\left(\frac{R}{r}\right)^2\cos\theta. \eqn{5.97}
+\end{equation}
+For a ``close'' satellite where $r$ is very close to $R$, and the inclination of the satellite orbit to the equator is, say, $30^\circ$, Eq.~\er{5.97} says that the plane of the orbit precesses completely around $2\pi$ in about 700 orbits of the satellite. Since the period of a close satellite is about $1\half$ hours, complete rotation of the orbital plane occurs in a little over six weeks time. Clearly the effect is quite significant. We shall rederive the precession of the satellite orbit later on, when we discuss the subject of perturbation theory (cf.\ Section~\sr{12.3}).
+
+% Source PDF 239
+\origpage{230}%
+\sect{Precession of Systems of Charges in a Magnetic Field}{PRECESSION OF SYSTEMS OF CHARGES IN A MAGNETIC FIELD}
+
+The motion of systems of charged particles in magnetic fields does not normally involve rigid body motion. In a number of particular instances, the motion is however most elegantly discussed using the techniques developed here for rigid body motion. For this reason, and because of their importance in atomic and nuclear physics, a few examples will be given here.
+
+The \emph{magnetic moment} of a system of moving charges (relative to a particular origin) is defined as
+\begin{equation}
+\vect{M} = \frac{1}{2}q_i(\vect{r}_i\times\vect{v}_i) \to \frac{1}{2}\int \dd V\,\rho_e(\vect{r})(\vect{r}\times\vect{v}). \eqn{5.98}
+\end{equation}
+Here the first expression is a sum over discrete particles with charge $q_i$, while the second is the corresponding generalization to a continuous distribution of charge density $\rho_e(\vect{r})$. The angular momentum of the system under corresponding conventions is
+\begin{equation*}
+\vect{L} = m_i(\vect{r}_i\times\vect{v}_i) \to \int \dd V\,\rho_m(\vect{r})(\vect{r}\times\vect{v}).
+\end{equation*}
+
+Both the magnetic moment and the angular momentum have a similar form. We shall restrict the discussion to situations in which $\vect{M}$ is directly proportional to $\vect{L}$:
+\begin{equation}
+\vect{M} = \gamma\vect{L}, \eqn{5.99}
+\end{equation}
+most naturally by having a uniform $q/m$ ratio for all particles or at all points in the continuous system. In such cases, the \emph{gyromagnetic ratio} $\gamma$ is given by
+\begin{equation}
+\gamma = \frac{q}{2m}, \eqn{5.100}
+\end{equation}
+but, with an eye to models of particle and atomic spin, $\gamma$ will often be left unspecified. The forces and torques on a magnetic dipole may be considered as derived from a potential
+\begin{equation}
+V = -(\vect{M}\cdot\vect{B}). \eqn{5.101}
+\end{equation}
+
+It is implied along with Eq.~\er{5.101} that the magnetic field is substantially constant over the system. Indeed, the picture applies best to a pointlike magnetic moment whose magnitude is not affected by the motion it undergoes---a picture appropriate to permanent magnets or systems on an atomic or small scale. With uniform $\vect{B}$, the potential depends only on the orientation of $\vect{M}$ relative to $\vect{B}$; no forces are exerted on the magnetic moment, but there is a torque
+\begin{equation}
+\vect{N} = \vect{M}\times\vect{B}. \eqn{5.102}
+\end{equation}
+% Source PDF 240
+\origpage{231}%
+(Compare with Eq.~\er{5.81}.) The time rate of change of the total angular momentum is equal to this torque, so that in view of Eq.~\er{5.99} we can write
+\begin{equation}
+\od{\vect{L}}{t} = \gamma\vect{L}\times\vect{B}. \eqn{5.103}
+\end{equation}
+But this is exactly the equation of motion for a vector of constant magnitude rotating in space about the direction of $\vect{B}$ with an angular velocity $\bvec{\omega}=-\gamma\vect{B}$. The effect of a uniform magnetic field on a permanent magnetic dipole is to cause the angular momentum vector (and the magnetic moment) to \emph{precess} uniformly.
+
+For the classical gyromagnetic ratio, Eq.~\er{5.100}, the precession angular velocity is
+\begin{equation}
+\bvec{\omega}_l = -\frac{q\vect{B}}{2m}, \eqn{5.104}
+\end{equation}
+known as the \emph{Larmor frequency}. For electrons $q$ is negative, and the Larmor precession is counterclockwise around the direction of $\vect{B}$.
+
+As a second example, consider a collection of moving charged particles, without restrictions on the nature of their motion, but assumed to all have the same $q/m$ ratio, and to be in a region of uniform constant magnetic field. It will also be assumed that any interaction potential between particles depends only on the scalar distance between the particles. The Lagrangian for the system can be written (cf.\ Eq.~\er{1.63})
+\begin{equation}
+L = \frac{1}{2}m_iv_i^2+\frac{q}{m}m_i\vect{v}_i\cdot\vect{A}_i(\vect{r}_i)+V(|\vect{r}_i-\vect{r}_j|), \eqn{5.105}
+\end{equation}
+where the constant magnetic field $\vect{B}$ is generated by a vector potential $\vect{A}$:\ednote{In Eqs.~\er{5.105}, \er{5.107}, and \er{5.110} the potential energy $V$ should have a minus sign.}
+\begin{equation}
+\vect{A} = \half\vect{B}\times\vect{r}. \eqn{5.106}
+\end{equation}
+In terms of $\vect{B}$, the Lagrangian has the form (permuting dot and cross products)
+\begin{equation}
+L = \frac{1}{2}m_iv_i^2+\frac{q\vect{B}}{2m}\cdot(\vect{r}_i\times m_i\vect{v}_i)+V(|\vect{r}_i-\vect{r}_j|). \eqn{5.107}
+\end{equation}
+The interaction term with the magnetic field can be variously written (cf.\ Eqs.~\er{5.101} and \er{5.104})
+\begin{equation}
+\frac{q\vect{B}\cdot\vect{L}}{2m} = \vect{M}\cdot\vect{B} = -\bvec{\omega}_l\cdot(\vect{r}_i\times m_i\vect{v}_i). \eqn{5.108}
+\end{equation}
+
+Suppose now we express the Lagrangian in terms of coordinates relative to ``primed'' axes having a common origin with the original set, but rotating uniformly about the direction of $\vect{B}$ with angular velocity $\bvec{\omega}_l$. Distance vectors from the origin are unchanged as of course are scalar distances such as $|\vect{r}_i-\vect{r}_j|$. However, velocities relative to the new axes differ from the original velocities by the relation
+\begin{equation*}
+\vect{v}_i = \vect{v}'_i+\bvec{\omega}_l\times\vect{r}_i.
+\end{equation*}
+
+% Source PDF 241
+\origpage{232}%
+The two terms in the Lagrangian affected by the transformation are
+\begin{align*}
+\frac{m_iv_i^2}{2} &= \frac{m_iv_i'^2}{2}+m_i\vect{v}'_i\cdot(\bvec{\omega}_l\times\vect{r}_i)+\frac{m_i}{2}(\bvec{\omega}_l\times\vect{r}_i)\cdot(\bvec{\omega}_l\times\vect{r}_i),\\
+-\bvec{\omega}_l\cdot\vect{r}_i\times m_i\vect{v}_i &= -\bvec{\omega}_l\cdot(\vect{r}_i\times m_i\vect{v}'_i)-\bvec{\omega}_l\cdot(\vect{r}_i\times m_i(\bvec{\omega}_l\times\vect{r}_i)).
+\end{align*}
+By permuting dot and cross product, we can see that the terms linear in $\bvec{\omega}_l$ and $\vect{v}'_i$ are just equal and opposite and therefore cancel in the Lagrangian. A similar permutation in the terms quadratic in $\omega_l$ show that they are of the same form and are related to the moment of inertia of the system about the axis defined by $\bvec{\omega}_l$ (cf.\ Section~\sr{5.3}). The quadratic term in the Lagrangian can in fact be written as
+\begin{equation}
+-\frac{m_i}{2}(\bvec{\omega}_l\times\vect{r}_i)\cdot(\bvec{\omega}_l\times\vect{r}_i) = -\frac{1}{2}\bvec{\omega}_l\cdot\mat{I}\cdot\bvec{\omega}_l = -\frac{1}{2}I_l\omega_l^2, \eqn{5.109}
+\end{equation}
+where $I_l$ denotes the moment of inertia about the axis of $\bvec{\omega}_l$. In terms of coordinates in the rotating system, the Lagrangian thus has the simple form
+\begin{equation}
+L = \half m_iv_i'^2+V(|\vect{r}_i-\vect{r}_j|)-\half I_l\omega_l^2, \eqn{5.110}
+\end{equation}
+from which all linear terms in the magnetic field have disappeared.
+
+We can get an idea of the relative magnitude of the quadratic term by considering a situation in which the motion of the system consists of a rotation with some frequency $\omega$, e.g., an electron revolving around the atomic nucleus. Then for systems not too far from spherical symmetry, the kinetic energy is approximately $\half I\omega^2$ (without subscripts on the moment of inertia) and the linear term in $\omega_l$ is on the order of $\bvec{\omega}_l\cdot\vect{L}\approx I\omega_l\omega$. Hence, the quadratic term in Eq.~\er{5.110} is on the order of $(\omega_l/\omega)^2$ compared to the kinetic energy, and on the order of $(\omega_l/\omega)$ relative to the linear term.
+
+In most systems on the atomic or smaller scale, the natural frequencies are much larger than the Larmor frequency. Compare, for example, the frequency of a spectral line (which is a difference of natural frequencies) to the frequency shift in the simple Zeeman effect, which is proportional to the Larmor frequency. Thus, for such systems the motion in the rotating system is the same as in the laboratory system when there is no magnetic field. What we have is \emph{Larmor's theorem}, which states that to first order in $\vect{B}$, the effect of a constant magnetic field on a classical system is to superimpose on its normal motion a uniform precession with angular frequency $\bvec{\omega}_l$.
+
+\derivations
+
+\begin{problem}{1}
+If $\mat{R}_i$ is an antisymmetric matrix associated with the coordinates of the $i$th mass point of a system, with elements $R_{mn}=\epsilon_{mnl}x_l$ show that the matrix of the inertia tensor can be written as
+\begin{equation*}
+\mat{I} = -m_i(\mat{R}_i)^2.
+\end{equation*}
+\end{problem}
+
+% Source PDF 242
+\origpage{233}%
+\begin{problem}{2}
+Show directly by vector manipulation that the definition of the moment of inertia as
+\begin{equation*}
+I = m_i(\vect{r}_i\times\vect{n})\cdot(\vect{r}_i\times\vect{n})
+\end{equation*}
+reduces to Eq.~\er{5.18}.
+\end{problem}
+
+\begin{problem}{3}
+Prove that for a general rigid body motion about a fixed point, the time variation of the kinetic energy $T$ is given by
+\begin{equation*}
+\od{T}{t} = \bvec{\omega}\cdot\vect{N}.
+\end{equation*}
+\end{problem}
+
+\begin{problem}{4}
+Derive Euler's equations of motion, Eq.~\er{5.39'}, from the Lagrange equation of motion, in the form of Eq.~\er{1.53}, for the generalized coordinate $\psi$.
+\end{problem}
+
+\begin{problem}{5}
+Equation \er{5.38} holds for the motions of systems that are not rigid, relative to a chosen rotating set of coordinates. For general nonrigid motion, if the rotating axes are chosen to coincide with the (instantaneous) principal axes of the continuous system, show that Eqs.~\er{5.39} are to be replaced by
+\begin{equation*}
+\frac{\dd (I_i\omega_i)}{\dd t}+\epsilon_{ijk}\omega_j\omega_kI_k-\omega_i\od{I_i}{t} = N_i, \quad i=1,2,3,
+\end{equation*}
+where
+\begin{equation*}
+I_i = \int \dd V\,\rho(\vect{r})\epsilon_{ijk}x_jv'_k
+\end{equation*}
+with $\rho(\vect{r})$ the mass density at point $\vect{r}$, and $\vect{v}'$ the velocity of the system point at $\vect{r}$ relative to the rotating axes.\ednote{The integral is an angular momentum, not a moment of inertia. With $l_i=\int \dd V\,\rho(\vect{r})\epsilon_{ijk}x_jv'_k$ and $L_i=I_i\omega_i+l_i$, Eq.~\er{5.38} gives $\frac{\dd (I_i\omega_i)}{\dd t}+\epsilon_{ijk}\omega_j\omega_kI_k+\frac{\dd l_i}{\dd t}+\epsilon_{ijk}\omega_jl_k=N_i$.} These equations are sometimes known as the \emph{Liouville equations} and have applications for discussing almost-rigid motion, such as that of Earth including the atmosphere and oceans.
+\end{problem}
+
+\begin{problem}{6}
+\begin{parts}
+\item Show that the angular momentum of the torque-free symmetrical top rotates in the body coordinates about the symmetry axis with an angular frequency $\Omega$. Show also that the symmetry axis rotates in space about the fixed direction of the angular momentum with the angular frequency
+\begin{equation*}
+\dot{\phi} = \frac{I_3\omega_3}{I_1\cos\theta},
+\end{equation*}
+where $\phi$ is the Euler angle of the line of nodes with respect to the angular momentum as the space $z$ axis.
+\item Using the results of Exercise~\probr{4.15}, Chapter~\chr{4}, show that $\bvec{\omega}$ rotates in space about the angular momentum with the same frequency $\dot{\phi}$, but that the angle $\theta'$ between $\bvec{\omega}$ and $\vect{L}$ is given by
+\begin{equation*}
+\sin\theta' = \frac{\Omega}{\dot{\phi}}\sin\theta'',
+\end{equation*}
+where $\theta''$ is the inclination of $\bvec{\omega}$ to the symmetry axis. Using the data given in Section~\sr{5.6}, show therefore that Earth's rotation axis and the axis of angular momentum are never more than 1.5 cm apart on Earth's surface.
+% Source PDF 243
+\origpage{234}%
+\item Show from parts (a) and (b) that the motion of the force-free symmetrical top can be described in terms of the rotation of a cone fixed in the body whose axis is the symmetry axis, rolling on a fixed cone in space whose axis is along the angular momentum. The angular velocity vector is along the line of contact of the two cones. Show that the same description follows immediately from the Poinsot construction in terms of the inertia ellipsoid.
+\end{parts}
+\end{problem}
+
+\begin{problem}{7}
+For the general asymmetrical rigid body, verify analytically the stability theorem shown geometrically above on p.~\pgr{204} by examining the solution of Euler's equations for small deviations from rotation about each of the principal axes. The direction of $\bvec{\omega}$ is assumed to differ so slightly from a principal axis that the component of $\bvec{\omega}$ along the axis can be taken as constant, while the product of components perpendicular to the axis can be neglected. Discuss the boundedness of the resultant motion for each of the three principal axes.
+\end{problem}
+
+\begin{problem}{8}
+When the rigid body is not symmetrical, an analytic solution to Euler's equation for the torque-free motion cannot be given in terms of elementary functions. Show, however, that the conservation of energy and angular momentum can be used to obtain expressions for the body components of $\bvec{\omega}$ in terms of elliptic integrals.
+\end{problem}
+
+\begin{problem}{9}
+Apply Euler's equations to the problem of the heavy symmetrical top, expressing $\omega_i$ in terms of the Euler angles. Show that the two integrals of motion, Eqs.~\er{5.53} and \er{5.54}, can be obtained directly from Euler's equations in this form.
+\end{problem}
+
+\begin{problem}{10}
+Obtain from Euler's equations of motion the condition \er{5.77} for the uniform precession of a symmetrical top in a gravitational field, by imposing the requirement that the motion be a uniform precession without nutation.
+\end{problem}
+
+\begin{problem}{11}
+Show that the magnitude of the angular momentum for a heavy symmetrical top can be expressed as a function of $\theta$ and the constants of the motion only. Prove that as a result the angular momentum vector precesses uniformly only when there is uniform precession of the symmetry axis.
+\end{problem}
+
+\begin{problem}{12}
+\begin{parts}
+\item Consider a primed set of axes coincident in origin with an inertial set of axes but rotating with respect to the inertial frame with fixed angular velocity $\bvec{\omega}_0$. If a system of mass points is subject to forces derived from a conservative potential $V$ depending only on the distance to the origin, show that the Lagrangian for the system in terms of coordinates relative to the primed set can be written as
+\begin{equation*}
+L = T'+\bvec{\omega}_0\cdot\vect{L}'+\half\bvec{\omega}_0\cdot\mat{I}'\cdot\bvec{\omega}_0-V,
+\end{equation*}
+where primes indicate the quantities evaluated relative to the primed set of axes. What is the physical significance of each of the two additional terms?
+\item suppose that $\bvec{\omega}_0$ is in the $x'_2x'_3$ plane, and that a symmetric top is constrained to move with its figure axis in the $x'_3x'_1$ plane, so that only two Euler angles are needed to describe its orientation. If the body is mounted so that the center of mass is fixed at the origin and $V=0$, show that the figure axis of the body oscillates about the $x'_3$ axis according to the plane-pendulum equation of motion and find the frequency of small oscillations. This illustrates the principle of the gyro compass.
+\end{parts}
+\end{problem}
+
+% Source PDF 244
+\origpage{235}%
+\exercises
+
+\begin{problem}{13}
+Two thin rods each of mass $m$ and length $l$ are connected to an ideal (no friction) hinge and a horizontal thread. The system rests on a smooth surface as shown in the figure. At time $t=0$, the thread is cut. Neglecting the mass of the hinge and the thread, and considering only motion in the $xy$ plane
+\begin{parts}
+\item Find the speed at which the hinge hits the floor.
+\item Find the time it takes for the hinge to hit the floor.
+\end{parts}
+\begin{center}
+\hypertarget{exercise.5-ex13}{}\input{figures/fig5-ex13}
+\end{center}
+\end{problem}
+
+\begin{problem}{14}
+What is the height-to-diameter ratio of a right cylinder such that the inertia ellipsoid at the center of the cylinder is a sphere?
+\end{problem}
+
+\begin{problem}{15}
+Find the principal moments of inertia about the center of mass of a flat rigid body in the shape of a $45^\circ$ right triangle with uniform mass density. What are the principal axes?
+\end{problem}
+
+\begin{problem}{16}
+Three equal mass points are located at $(a,0,0)$, $(0,a,2a)$, $(0,2a,a)$. Find the principal moments of inertia about the origin and a set of principal axes.
+\end{problem}
+
+\begin{problem}{17}
+A uniform right circular cone of height $h$, half-angle $\alpha$, and density $\rho$ rolls on its side without slipping on a uniform horizontal plane in such a manner that it returns to its original position in a time $\tau$. Find expressions for the kinetic energy and the components of the angular momentum of the cone.
+\end{problem}
+
+\begin{problem}{18}
+\begin{parts}
+\item A bar of negligible weight and length $l$ has equal mass points $m$ at the two ends. The bar is made to rotate uniformly about an axis passing through the center of the bar and making an angle $\theta$ with the bar. From Euler's equations find the components along the principal axes of the bar of the torque driving the bar.
+\item From the fundamental torque equation \er{1.26} find the components of the torque along axes fixed in space. Show that these components are consistent with those found in part (a).
+\end{parts}
+\end{problem}
+
+\begin{problem}{19}
+A uniform bar of mass $M$ and length $2l$ is suspended from one end by a spring of force constant $k$. The bar can swing freely only in one vertical plane, and the spring is constrained to move only in the vertical direction. Set up the equations of motion in the Lagrangian formulation.
+\end{problem}
+
+% Source PDF 245
+\origpage{236}%
+\begin{problem}{20}
+A plane pendulum consists of a uniform rod of length $l$ and negligible thickness with mass $m$, suspended in a vertical plane by one end. At the other end a uniform disk of radius $a$ and mass $M$ is attached so it can rotate freely in its own plane, which is the vertical plane. Set up the equations of motion in the Lagrangian formulation.
+\begin{center}
+\hypertarget{exercise.5-ex20}{}\input{figures/fig5-ex20}
+\end{center}
+\end{problem}
+
+\begin{problem}{21}
+A compound pendulum consists of a rigid body in the shape of a lamina suspended in the vertical plane at a point other than the center of gravity. Compute the period for small oscillations in terms of the radius of gyration about the center of gravity and the separation of the point of suspension from the center of gravity. Show that if the pendulum has the same period for two points of suspension at unequal distances from the center of gravity, then the sum of these distances is equal to the length of the equivalent simple pendulum.
+\end{problem}
+
+\begin{problem}{22}
+A uniform rod slides with its ends inside a smooth vertical circle. If the rod subtends an angle of $120^\circ$ at the center of the circle, show that the equivalent simple pendulum has a length equal to the radius of the circle.
+\end{problem}
+
+\begin{problem}{23}
+An automobile is started from rest with one of its doors initially at right angles. If the hinges of the door are toward the front of the car, the door will slam shut as the automobile picks up speed. Obtain a formula for the time needed for the door to close if the acceleration $f$ is constant, the radius of gyration of the door about the axis of rotation is $r_0$, and the center of mass is at a distance $a$ from the hinges. Show that if $f$ is 0.3 m/s$^2$ and the door is a uniform rectangle 1.2 m wide, the time will be approximately 3.04 s.
+\end{problem}
+
+\begin{problem}{24}
+A wheel rolls down a flat inclined surface that makes an angle $\alpha$ with the horizontal. The wheel is constrained so that its plane is always perpendicular to the inclined plane, but it may rotate about the axis normal to the surface. Obtain the solution for the two-dimensional motion of the wheel, using Lagrange's equations and the method of undetermined multipliers.
+\end{problem}
+
+\begin{problem}{25}
+\begin{parts}
+\item Express in terms of Euler's angles the constraint conditions for a uniform sphere rolling without slipping on a flat horizontal surface. Show that they are nonholonomic.
+\item Set up the Lagrangian equations for this problem by the method of Lagrange multipliers. Show that the translational and rotational parts of the kinetic energy are separately conserved. Are there any other constants of motion?
+\end{parts}
+\end{problem}
+
+\begin{problem}{26}
+For the axially symmetric body precessing uniformly in the absence of torques, find analytical solutions for the Euler angles as a function of time.
+\end{problem}
+
+% Source PDF 246
+\origpage{237}%
+\begin{problem}{27}
+In Section~\sr{5.6}, the precession of Earth's axis of rotation about the pole was calculated on the basis that there were no torques acting on Earth. Section~\sr{5.8}, on the other hand, showed that Earth is undergoing a forced precession due to the torques of the Sun and Moon. Actually both results are valid: The motion of the axis of rotation about the symmetry axis appears as the nutation of the Earth in the course of its forced precession. To prove this statement, calculate $\theta$ and $\dot{\phi}$ as a function of time for a heavy symmetrical top that is given an initial velocity $\dot{\phi}_0$, which is large compared with the net precession velocity $\beta/2a$, but which is small compared with $\omega_3$. Under these conditions, the bounding circles for the figure axis still lie close together, but the orbit of the figure axis appears as in Fig.~\fr{5.9}(b), that is, shows large loops that move only slowly around the vertical. Show for this case that \er{5.71} remains valid but now
+\begin{equation*}
+x_1 = \left(\frac{\beta}{a^2}-\frac{2\dot{\phi}_0}{a}\right)\sin^2\theta_0.
+\end{equation*}
+From these values of $\theta$ and $\dot{\phi}$, obtain $\omega_1$ and $\omega_2$, and show that for $\beta/2a$ small compared with $\dot{\phi}_0$, the vector $\bvec{\omega}$ precesses around the figure axis with an angular velocity
+\begin{equation*}
+\Omega = \frac{I_3-I_1}{I_1}\bvec{\omega}_3
+\end{equation*}
+in agreement with Eq.~\er{5.49}.\ednote{The bold $\bvec{\omega}_3$ is as printed; the component $\omega_3$ is meant.} Verify from the numbers given in Section~\sr{5.6} that $\dot{\phi}_0$ corresponds to a period of about 1600 years, so that $\dot{\phi}_0$ is certainly small compared with the daily rotation and is sufficiently large compared with $\beta/2a$, which corresponds to the precession period of 26,000 years.
+\end{problem}
+
+\begin{problem}{28}
+Suppose that in a symmetrical top each element of mass has a proportionate charge associated with it, so that the $e/m$ ratio is constant---the so-called charged symmetric top. If such a body rotates in a uniform magnetic field the Lagrangian, from \er{5.108}, is
+\begin{equation*}
+L = T-\bvec{\omega}_l\cdot\vect{L}.
+\end{equation*}
+Show that $T$ is a constant (which is a manifestation of the property of the Lorentz force that a magnetic field does no work on a moving charge) and find the other constants of motion. Under the assumption that $\omega_l$ is much smaller than the initial rotational velocity about the figure axis, obtain expressions for the frequencies and amplitudes of nutation and precession. From where do the kinetic energies of nutation and precession come?
+\end{problem}
+
+\begin{problem}{29}
+A homogeneous cube of sides $l$ is initially at rest in unstable equilibrium with one edge in contact with a horizontal plane. The cube is given a small angular displacement and allowed to fall. What is the angular velocity of the cube when one face contacts the plane if:
+\begin{parts}
+\item the edge in contact with the plane cannot slide?
+\item the plane is frictionless so the edge can slide?
+\end{parts}
+\end{problem}
+
+\begin{problem}{30}
+A door is constructed of a thin homogeneous material. It has a height of 2 m and a width of 0.9 m. If the door is opened by $90^\circ$ and released from rest, it is observed that the door closes itself in 3 s. Assuming that the hinges are frictionless, what angle do these hinges make with the vertical?
+\end{problem}

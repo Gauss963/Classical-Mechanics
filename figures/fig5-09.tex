@@ -4,9 +4,9 @@
 \begin{tikzpicture}[scan]
   \draw[line width=1.1pt] (465,281.7) circle [radius=84];
   \draw[line width=1.1pt] (465.2,154) -- (465.2,207) (465.2,365.7) -- (465.2,424);
-  \draw[line width=1.6pt] (522.4,220.4) arc[start angle=13.32,end angle=166.68,x radius=59,y radius=22.5];
-  \draw[line width=1.6pt] (546.5,261.4) arc[start angle=22.13,end angle=157.87,x radius=88,y radius=39.4];
-  \draw[line width=1pt] (388.5,247)
+  \draw[Orbit,line width=1.6pt] (522.4,220.4) arc[start angle=13.32,end angle=166.68,x radius=59,y radius=22.5];
+  \draw[Orbit,line width=1.6pt] (546.5,261.4) arc[start angle=22.13,end angle=157.87,x radius=88,y radius=39.4];
+  \draw[Spin,line width=1.2pt] (388.5,247)
     .. controls (387.1,250.1) and (386.6,253.6) .. (386.8,257)
     .. controls (387.1,260.7) and (387.5,265.4) .. (390.5,267.6)
     .. controls (392.1,268.7) and (394.6,268.7) .. (396.5,268)
@@ -45,9 +45,9 @@
   \node[lab] at (465,434) {(a)};
   \draw[line width=1.1pt] (700.5,281.7) circle [radius=84];
   \draw[line width=1.1pt] (701,152) -- (701,203) (701,365.7) -- (701,423);
-  \draw[line width=1.6pt] (757.7,220.2) arc[start angle=14.14,end angle=165.86,x radius=59,y radius=22.5];
-  \draw[line width=1.6pt] (782.2,262.2) arc[start angle=21.79,end angle=158.21,x radius=88,y radius=39.4];
-  \draw[line width=1pt] (622.7,250)
+  \draw[Orbit,line width=1.6pt] (757.7,220.2) arc[start angle=14.14,end angle=165.86,x radius=59,y radius=22.5];
+  \draw[Orbit,line width=1.6pt] (782.2,262.2) arc[start angle=21.79,end angle=158.21,x radius=88,y radius=39.4];
+  \draw[Spin,line width=1.2pt] (622.7,250)
     .. controls (625.3,243.6) and (632.6,240.3) .. (637,235)
     .. controls (640.2,231.2) and (649.6,226.6) .. (646,223.3)
     .. controls (644.3,221.7) and (641.5,224.7) .. (639.5,226)
@@ -127,14 +127,14 @@
   \node[lab] at (767,204.5) {$\theta_2$};
   \node[lab] at (797.5,261) {$\theta_1$};
   \node[lab] at (701,433) {(b)};
-  \draw[line width=.7pt,-{Latex[length=1.7mm,width=1.1mm]}] (705.5,226.5) -- (683.5,226.5);
-  \draw[line width=.7pt,-{Latex[length=1.7mm,width=1.1mm]}] (670.5,296) -- (692.5,296);
-  \draw[line width=.7pt,-{Latex[length=1.7mm,width=1.1mm]}] (714,296) -- (735,296);
+  \draw[Spin,line width=.7pt,-{Latex[length=1.7mm,width=1.1mm]}] (705.5,226.5) -- (683.5,226.5);
+  \draw[Spin,line width=.7pt,-{Latex[length=1.7mm,width=1.1mm]}] (670.5,296) -- (692.5,296);
+  \draw[Spin,line width=.7pt,-{Latex[length=1.7mm,width=1.1mm]}] (714,296) -- (735,296);
   \draw[line width=1.1pt] (941.3,281.3) circle [radius=84];
   \draw[line width=1.1pt] (939.8,150) -- (939.8,205) (939.8,365.3) -- (939.8,421);
-  \draw[line width=1.6pt] (998.9,220.1) arc[start angle=12.65,end angle=167.35,x radius=59,y radius=22.5];
-  \draw[line width=1.6pt] (1022.7,260.4) arc[start angle=22.40,end angle=157.60,x radius=88,y radius=39.4];
-  \draw[line width=1pt] (864.2,248)
+  \draw[Orbit,line width=1.6pt] (998.9,220.1) arc[start angle=12.65,end angle=167.35,x radius=59,y radius=22.5];
+  \draw[Orbit,line width=1.6pt] (1022.7,260.4) arc[start angle=22.40,end angle=157.60,x radius=88,y radius=39.4];
+  \draw[Spin,line width=1.2pt] (864.2,248)
     .. controls (862.9,251.1) and (862.7,254.7) .. (863.3,258)
     .. controls (863.9,261.2) and (864.8,265) .. (867.5,266.9)
     .. controls (869.5,268.3) and (872,269.3) .. (874.5,269.2)
@@ -142,7 +142,7 @@
     .. controls (884.4,264.6) and (886.7,261.9) .. (889,259.5)
     .. controls (891.1,257.3) and (893.3,255.1) .. (895,252.5)
     .. controls (899,246.5) and (899.2,238.7) .. (901,231.6);
-  \draw[line width=1pt] (901,231.6)
+  \draw[Spin,line width=1.2pt] (901,231.6)
     .. controls (899.3,238.3) and (896.5,244.7) .. (895.6,251.5)
     .. controls (895.1,255.6) and (894.4,259.9) .. (895,264)
     .. controls (895.5,267.3) and (896.2,270.7) .. (898,273.5)
@@ -152,7 +152,7 @@
     .. controls (926,278.7) and (928.6,275.5) .. (931,272.5)
     .. controls (933.5,269.3) and (935.5,265.7) .. (937,262)
     .. controls (940.1,254.4) and (939.8,245.8) .. (939.8,237.7);
-  \draw[line width=1pt] (939.8,237.7)
+  \draw[Spin,line width=1.2pt] (939.8,237.7)
     .. controls (939.8,246.2) and (939.7,255.1) .. (943,263)
     .. controls (944.5,266.7) and (946.4,270.4) .. (949,273.5)
     .. controls (951.3,276.2) and (953.9,278.7) .. (957,280.5)
@@ -162,7 +162,7 @@
     .. controls (982,270.7) and (983.2,267.3) .. (984,264)
     .. controls (984.9,260.4) and (985.2,256.7) .. (985,253)
     .. controls (984.7,245.9) and (980.4,239.5) .. (978.7,232.6);
-  \draw[line width=1pt] (978.7,232.6)
+  \draw[Spin,line width=1.2pt] (978.7,232.6)
     .. controls (980.3,239) and (980.9,246) .. (984.5,251.5)
     .. controls (986.3,254.3) and (988.5,256.8) .. (991,259)
     .. controls (993.7,261.4) and (996.7,263.5) .. (1000,265)

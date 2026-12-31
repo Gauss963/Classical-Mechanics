@@ -170,38 +170,28 @@ def sections():
         for u,v,n in random: points(ax,hh(E,u,v,n),red,1.35)
         save(f'11.8{"abc"[k]}')
 
-def henon(x,y,n):
-    # Coordinates of the five islands in the source figure correspond
-    # to cos(alpha)=.24. The prose on page 504 instead reports .4.
-    c=.24
-    s=(1-c*c)**.5
-    p=np.empty((n,2))
-    for i in range(n):
-        if max(abs(x),abs(y))>1.2: return p[:i]
-        p[i]=x,y
-        x,y=c*x-s*(y-x*x),s*x+c*(y-x*x)
-    return p
 def quadratic():
-    fig,ax=plt.subplots(figsize=(4.4,4.4))
-    box(ax,(-1,1),(-1,1),.5,.5)
-    ax.set(xlabel='$X$',ylabel='$Y$')
-    ax.plot([-1,1],[-.7829,.7829],lw=.55,c='.3',ls='--')
-    for x,y,n,r in [(0,.19,2000,.85),(0,.32,260,.85),(0,.42,350,.85),
-                    (.563,.15,14000,.7),(.58,.15,16000,.75),(.588,.45,4200,.83),
-                    (.58,.54,1800,.95),(.68,.15,280,.98),(.8,.2,800,1.1)]:
-        points(ax,henon(x,y,n),green if x>.57 else blue,r)
-    ax.plot(0,0,'.',color=red,ms=3)
-    ax.text(0,-.06,r'$i_1$',fontsize=8)
-    save('11.10a')
-    fig,ax=plt.subplots(figsize=(4.4,4.4))
-    box(ax,(.52,.62),(.1,.2),.025,.025)
-    ax.set(xlabel='$X$',ylabel='$Y$')
-    for x,y in [(.551,.15),(.562,.15),(.563,.15),(.61,.19),
-                (.58,.113),(.58,.124),(.58,.1275),(.572,.125),(.594,.17),(.593,.184),(.578,.13),(.58,.126),(.61,.155),(.591,.161),(.595,.167),(.585,.185),(.593,.178),(.61,.195)]:
-        p=henon(x,y,20000)
-        p=p[(p[:,0]>.52)&(p[:,0]<.62)&(p[:,1]>.1)&(p[:,1]<.2)]
-        if x<.564 or np.ptp(p[:,0])<.069: points(ax,p,green if x>.569 else blue,.73)
-    save('11.10b')
+    # Measurements of the plotted points and centre lines in Goldstein,
+    # Poole & Safko, Fig. 11.10, calibrated to each panel's ticks. The
+    # original scan and 2011 adaptation show the same island chains.
+    for panel in 'ab':
+        fig,ax=plt.subplots(figsize=(4.4,4.4))
+        x,y,line=np.loadtxt(base/f'islands-{panel}.csv',delimiter=',',unpack=True)
+        if panel=='a':
+            box(ax,(-1,1),(-1,1),.5,.5)
+            ax.plot([-1,1],[-.7829,.7829],lw=.55,c='.3',ls='--')
+            ax.plot(0,0,'o',color=red,ms=2.5)
+            ax.text(0,-.07,r'$I_1$',fontsize=8)
+            groups=np.where(line>0,0,1)
+        else:
+            box(ax,(.52,.62),(.1,.2),.025,.025)
+            groups=np.where(x<.57,0,np.where(y>.13+(x-.62)*.45,2,1))
+            groups[(x<.59)&((y>.19)|(y<.133))]=1
+        ax.set(xlabel='$X$',ylabel='$Y$')
+        for j,color in enumerate([blue,green,red]):
+            keep=groups==j
+            points(ax,np.column_stack([x[keep],y[keep]]),color,.8 if j==0 else 1.04)
+        save('11.10'+panel)
 
 if __name__=='__main__':
     sections()

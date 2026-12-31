@@ -136,7 +136,11 @@
 \makeatother
 \newcommand{\numfmt}[1]{\ensuremath{\mathrm{#1}}}   % so that 1.57' gets a proper prime
 \newcommand{\eqn}[1]{\tag{\numfmt{#1}}\label{eq:#1}}
-\newcommand{\er}[1]{\textup{(\reflink{eq:#1}{\numfmt{#1}})}}
+% A citation of the whole group, e.g. (9.14), points to its first part.
+\makeatletter
+\newcommand{\er}[1]{\textup{(\@ifundefined{r@eq:#1}%
+  {\reflink{eq:#1a}{\numfmt{#1}}}{\reflink{eq:#1}{\numfmt{#1}}})}}
+\makeatother
 \newcommand{\fr}[1]{\reflink{fig:#1}{#1}}
 \newcommand{\tr}[1]{\reflink{tab:#1}{#1}}
 \newcommand{\sr}[1]{\reflink{sec:#1}{#1}}
@@ -218,8 +222,8 @@
 \hypersetup{pageanchor=true}
 \input{publication}
 \setcounter{page}{5}
-\makeatletter\renewcommand*\@mkboth[2]{\markboth{Contents}{Contents}}\makeatother
-\tableofcontents
+\begingroup\makeatletter\renewcommand*\@mkboth[2]{\markboth{Contents}{Contents}}\makeatother
+\tableofcontents\clearpage\endgroup
 \input{preface}
 \clearpage
 \ifodd\value{page}\else\thispagestyle{empty}\null\clearpage\fi

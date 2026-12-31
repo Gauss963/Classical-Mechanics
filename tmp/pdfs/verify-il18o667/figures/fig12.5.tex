@@ -1,0 +1,15 @@
+% Exercise 5. Identical springs with common horizontal displacement.
+\begin{tikzpicture}[font=\small,thick]
+\foreach \y in {-1,1}{
+ \draw (-3,2*\y)--(3,2*\y);
+ \foreach \x in {-3,-2.8,...,2.82}
+  \draw[RefLine,thin] (\x,2*\y)--++(.26,.35*\y);
+ \draw[Latex-Latex] (-2.55,0)--(-2.55,2*\y) node[midway,fill=white]{$a$};
+ \draw[Orbit] (-.43,2*\y)--(0,1.57*\y)
+   decorate[decoration={coil,aspect=.52,amplitude=3.6pt,segment length=4pt}]{--(1.14,.43*\y)}
+   --(1.57,0);
+ \node[Orbit] at (.96,1.27*\y){$k$};
+}
+\draw (-3,0)--(3,0);
+\fill[Spin] (1.57,0) circle (2.7pt) node[above right=2pt]{$m$};
+\end{tikzpicture}

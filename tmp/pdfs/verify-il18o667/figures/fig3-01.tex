@@ -1,0 +1,13 @@
+% Fig. 3.1: coordinates for the two-body problem. Coordinates: pixels of PDF p. 79.
+% The tip of R lies on the line from m_1 to m_2.
+\begin{tikzpicture}[scan]
+  \draw (601.5,1091) -- (601.5,1380);
+  \draw (572,1350.5) -- (876,1350.5);
+  \draw[vector] (601.5,1350.5) -- (791,1130.3);
+  \node[dot] (a) at (757,1101) {}; \node[dot] (b) at (859,1189) {};
+  \draw[vector] (a) -- (b);
+  \node[lab] at (738,1087) {$m_1$};
+  \node[lab] at (816,1135) {$\vect r$};
+  \node[lab] at (870,1207) {$m_2$};
+  \node[lab] at (698,1212) {$\vect R$};
+\end{tikzpicture}

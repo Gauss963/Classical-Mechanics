@@ -30,7 +30,7 @@ img{display:block;width:var(--zoom,100%);background:white;box-shadow:0 1px 5px #
 <div class="panel"><h2><a id="oldLink" target="_blank"></a><span id="folio"></span></h2><div class="pane" id="left"><img id="old" alt="原稿掃描頁"></div></div>
 <div class="panel"><h2><a id="newLink" target="_blank"></a><span id="range"></span><button id="back" aria-label="新版上一頁">‹</button><button id="forward" aria-label="新版下一頁">›</button></h2><div class="pane" id="right"><img id="new" alt="新版頁面"><div id="blank" class="blank" hidden>原稿此頁留白，重排時已合併。</div></div></div>
 </main>
-<div id="note">← → 切換原稿掃描頁，右欄的 ‹ › 可獨立翻動新版。頁碼範圍包含跨頁文字與浮動插圖。點上方公式或圖名可切到對應頁，點欄名可開啟該頁原圖。新版第 1、2 頁為 TikZ 封面與留白。可輸入「頁 382」「7.32′」「圖 11.8」「表 B.3」「題 8.19」。目錄頁次依新版更新，索引保留原書頁碼。點選索引數字可在新版 PDF 跳到相應段落。</div>
+<div id="note">← → 切換原稿掃描頁，右欄的 ‹ › 可獨立翻動新版。頁碼範圍包含跨頁文字與浮動插圖。點上方公式或圖名可切到對應頁，點欄名可開啟該頁原圖。新版第 1、2 頁為 TikZ 封面與留白。可輸入「頁 382」「節 7.2」「題圖 12.5」「7.32′」「圖 11.8」「表 B.3」「題 8.19」。目錄頁次依新版更新，索引保留原書頁碼。點選索引數字可在新版 PDF 跳到相應段落。</div>
 <script>
 const data=__DATA__;
 const el=id=>document.getElementById(id), opt=(id,label,v)=>el(id).add(new Option(label,v));
@@ -70,6 +70,7 @@ function refresh(){
  for(const [v,label,q] of data.sections)if(v===n&&q!==anchor)hit(label,q);
  if(n===2)hit('留白',4);if(n===1){hit('TikZ 封面',1);hit('留白',2)}
  for(const [t,v,j] of data.eqs)if(v===n)hit('('+t+')',j);
+ for(const [t,v,j] of data.subsections)if(v===n)hit('§ '+t,j);
  for(const [t,v,,j] of data.figures)if(v===n)hit(t,j);
 }
 function step(dir){if(n+dir>0&&n+dir<=__SCANS__)jump(n+dir)}
@@ -81,17 +82,19 @@ el('graph').onchange=e=>{if(e.target.value)jump(...e.target.value.split('/'))};
 el('search').onsubmit=e=>{
  e.preventDefault();
  const t=el('tag').value.replace(/[′’]/g,"'").replace(/[()\s]/g,'').toLowerCase(),err=el('error');
- const match=t.match(/^(圖|表|頁|原頁|題|習題|式|公式|fig(?:ure)?\.?|table|problem|p\.?)?(.+)$/);
+ const match=t.match(/^(題圖|圖|節|§|diagram|表|頁|原頁|題|習題|式|公式|fig(?:ure)?\.?|table|problem|p\.?)?(.+)$/);
  if(!match)return;
  const [,prefix='',id]=match;
  let a=[];
  if(['頁','原頁','p','p.'].includes(prefix)){
   a=data.pages.filter(r=>String(r[1])===id).map(r=>[r[0],r[4]]);
+ }else if(['節','§'].includes(prefix)){
+  a=data.subsections.filter(r=>r[0].toLowerCase()===id).map(r=>r.slice(1));
  }else if(['','式','公式'].includes(prefix)){
   a=data.eqs.filter(r=>r[0].toLowerCase()===id).map(r=>r.slice(1));
   if(!a.length)a=data.eqs.filter(r=>r[0].toLowerCase()===id+'a').map(r=>r.slice(1));
  }else{
-  const type=({圖:'fig.',表:'table',題:'problem',習題:'problem',fig:'fig.',figure:'fig.','figure.':'fig.'})[prefix]||prefix;
+  const type=({題圖:'diagram',圖:'fig.',表:'table',題:'problem',習題:'problem',fig:'fig.',figure:'fig.','figure.':'fig.'})[prefix]||prefix;
   const key=type+id;
   a=data.figures.filter(r=>{
    const caption=r[0].toLowerCase().replace(/[()\s]/g,'');
@@ -100,6 +103,7 @@ el('search').onsubmit=e=>{
   }).map(r=>[r[1],r[3]]);
  }
  err.replaceChildren();
+ a=a.filter(([v,j],i)=>a.findIndex(([x,y])=>x===v&&y===j)===i);
  if(a.length===1)jump(...a[0]);
  else {
   err.textContent=a.length?'請選擇原書頁碼　':'查無此項，請參考頁底的輸入範例。';

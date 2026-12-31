@@ -1,0 +1,276 @@
+27 1.47 δδδδ | δδ : Similarly, the arbitrary virtual displacement δri can be connected with the virtualdisplacements δqi byδri =j∂ri∂q jδq j. :: δri=Õj∂ri∂qjδqj.
+54 2.18 δ |  : requires that the coefficients of the δyi separately vanish:∂f∂yi-ddx∂f∂ ̇yi= 0,i = 1, 2, . . . , n. :: ∂f∂yi-ddx∂f∂¤yi= 0,i= 1, 2, . . . , n.
+55 2.22 αλ | δ : ddt∂L∂ ̇qk-∂L∂qk+mα=1λa∂fa∂qk= 0, :: 1dtÕk ∂L∂qk-ddt∂L∂¤qkδqk= 0.
+55 2.23 αλ | αααδλ : ddt∂L∂ ̇qk-∂L∂qk= -mα=1λa∂fa∂qk= Qk, :: δ∫t2t1 L+mÕα=1λαfα!dt= 0
+56 2.24 α |  : fα(q1, . . . , qn;  ̇q1, . . . ,  ̇qn; t) = 0, :: ddt ∂L∂¤qk-∂L∂qk= Qk,
+56 2.25 α | ααααααλλ : fα =nk=1aak  ̇qk + a0 = 0, :: Qk=mÕα=1λα ∂fα∂qk-ddt ∂fα∂¤qk-dλαdt∂fα∂¤qk,
+56 2.27 αμ |  : ddt∂L∂ ̇qk-∂L∂qk= Qk = -mα=1μa∂fa∂ ̇qk, :: f( ¤x, ¤y, y) = ¤x¤y+ ky= 0
+57 2.28  | λλ : L = 12m( ̇x2 +  ̇y2 +  ̇z2) -V (x, y, z) :: m¥x+ λ¥y+ ¤λ¤y+ ∂V∂x= 0,
+57 2.29  | λλλ : subject to the nonholonomic constraintf (x,  ̇x, y,  ̇y, z) =  ̇x y2 + x  ̇y + kz = 0, :: m¥y+ λ¥x-kλ+ ¤λ¤x+ ∂V∂y= 0,
+84 3.20 θθθθ | θθ : If the initial value of θ is θ0, then the integral of (3.19) is simplyθ = l t0dtmr2(t) + θ0. :: θ= l∫t0dtmr2(t) + θ0.
+93 3.25 ττ | ττττ : 2T +iFi ? ri = 1τ [G(τ) -G(0)] . :: 1τ∫τ0dGdtdt≡dGdt= 2T+ÕiFi· rior2T+ÕiFi· ri= 1τ[G(τ) -G(0)].
+96 3.31 θθ | θ : change dθ:l dt = mr2 dθ. :: ldt= mr2 dθ.
+115 3.89 π | ΘΘΩπ : d = 2π sin  d, :: dΩ = 2πsin Θ dΘ,
+116 3.91 ππσ | ΘΘΘππσ : 2π Is|ds| = 2πσ()I sin  | d|. :: 2πIs|ds| = 2πσ(Θ)Isin Θ |dΘ|.
+116 3.92  | Θ : s = s(, E), :: s= s(Θ, E),
+117 3.93 σ | ΘΘΘσ : σ() =ssin dsd . :: σ(Θ) =ssin ΘdsdΘ .
+117 3.94 π | ΘΨπ :  = π -2, :: Θ = π-2Ψ,
+117 3.95  | Ψ :  = ∞rmdrr22mEl2-2mVl2-1r2. :: Ψ =∫∞rmdrr2q2mEl2-2mVl2-1r2.
+117 3.96 π | Θπ : (s) = π -2 ∞rms drrr21 -V (r)E-s2, :: Θ(s) = π-2∫∞rmsdrrrr21 -V(r)E-s2,
+117 3.97 π | Θπ : (s) = π -2 um0s du1 -V (u)E-s2u2. :: Θ(s) = π-2∫um0sduq1 -V(u)E-s2u2.
+119 3.101  | Θ : s = Z Z'e22Ecot 2 , :: s= ZZ'e22Ecot Θ2 ,
+119 3.102 σ | ΘΘσ : σ() = 14Z Z'e22E	2csc4 2 . :: σ(Θ) = 14 ZZ'e22E2csc4 Θ2 .
+120 3.103 σ | ΘΘΘσ : σ() =isisin dsdi, :: σ(Θ) =Õisisin ΘdsdΘi,
+126 3.106 θ | ΘΘθθ : v1 cos θ = v'1 cos  + V. :: v1 sin θ= v'1 sin Θandv1 cos θ= v'1 cos Θ + V.
+126 3.107 θρ | ΘΘθρ : tan θ =sin cos  + ρ , :: tan θ=sin Θcos Θ + ρ,
+126 3.108 μρρ | μρ : where ρ is defined asρ ≡μm2v0v'1. :: ρ≡μm2v0v'1.
+126 3.110 θρρρ | ΘΘθρρρ : When this is used to eliminate v1 from Eq. (3.106) and V is expressed in terms ofv0 by Eq. (3.105), we findcos θ =cos  + ρ1 + 2ρ cos  + ρ2 . :: cos θ=cos Θ + ρp1 + 2ρcos Θ + ρ2 .
+128 3.115 θθθθσσσ | ΘΘΘΘΘθθθθσσσ : σ '(θ) = σ()sin sin θddθ = σ()d(cos )d(cos θ) , :: orσ'(θ) = σ(Θ) sin Θsin θdΘdθ = σ(Θ)d(cos Θ)d(cos θ) ,
+128 3.116 θρρρσσ | ΘΘΘθρρρσσ : σ '(θ) = σ()(1 + 2ρ cos  + ρ2)3/21 + ρ cos . :: σ'(θ) = σ(Θ) (1 + 2ρcos Θ + ρ2)3/21 + ρcos Θ.
+129 3.117' ρρρ | Θρρρ : E1E0= 1 + 2ρ cos  + ρ2(1 + ρ)2,(elastic collision) :: E1E0= 1 + 2ρcos Θ + ρ2(1 + ρ)2,(elastic collision)
+146 4.2 θθ | θθθθ : 4.1The Independent Coordinates of a Rigid Body137cos θ21 = cos(j' ? i) = j' ? i = i ? j'cos θ22 = cos(j' ? j) = j' ? j = j ? j' :: cos θ11 = cos(i' · i) = i' · i = i · i'cos θ12 = cos(i' · j) = i' · j = j · i'cos θ21 = cos(j' · i) = j' · i = i · j'cos θ22 = cos(j' · j) = j' · j = j · j'
+166 4.51 λλ | λλλ : (a11 -λ)X + a12Y + a13Z = 0a21X + (a22 -λ)Y + a23Z = 0 :: (a11 -λ)X+ a12Y+ a13Z= 0a21X+ (a22 -λ)Y+ a23Z= 0a31X+ a32Y+ (a33 -λ)Z= 0.
+167 4.54 λλλ | λλλλ : l =⎡⎣λ1000λ2000λ3⎤⎦. :: λ=λ1000λ2000λ3.
+167 4.55  | λ : X-1AX = l. :: X-1AX = λ.
+169 4.61  | Φ : TrA = aii = 1 + 2 cos , :: Tr A = aii= 1 + 2 cos Φ,
+171 4.62  | ΦΦΦ : A slight rearrangement of terms leads to the final result:r' = r cos  + n(n ? r)(1 -cos ) + (r 3 n) sin . :: r' = r cos Φ + n(n · r)(1 -cos Φ) + (r × n) sin Φ.
+172 4.63 θψ | Φθψ : cos 2 = cos φ + ψ2cos θ2, :: cos Φ2 = cos φ+ ψ2cos θ2,
+173 4.66 δ |  : The quantity δi j will be recognized as the element of the unit matrix, andEq. (4.65) appears in matrix notation asx' = (1 + e)x. :: x' = (1 + ε)x.
+175 4.69  | ΩΩΩΩΩΩ : e =⎡⎣0d3-d2-d30d1d2-d10⎤⎦. :: ε=0dΩ3-dΩ2-dΩ30dΩ1dΩ2-dΩ10
+175 4.71  | ΩΩΩΩΩΩ : dx1 = x2 d3 -x3 d2dx2 = x3 d1 -x1 d3 :: dx1 = x2 dΩ3 -x3 dΩ2dx2 = x3 dΩ1 -x1 dΩ3dx3 = x1 dΩ2 -x2 dΩ1.
+175 4.72  | Ω : dr = r 3 d. :: dr = r × dΩ.
+176 4.74  | ΩΩ : d'i = |B|bi jd j. :: dΩ'i= |B|bijdΩ j.
+176 4.76  | ΦΩ : d = n d. :: dΩ= n dΦ.
+179 4.75'  | ΦΦΩ : and the corresponding infinitesimal rotation, Eq. (4.75), appears asdr' = d 3 r = (n 3 r)d = -(r × n) d. :: dr' = dΩ× r = (n × r)dΦ = -(r × n) dΦ.
+179 4.69'  | ΦΩΩΩΩΩΩ : e =⎡⎣0-d3d2d30-d1-d2d10⎤⎦=⎡⎣0-n3n2n30-n1-n2n10⎤⎦d, :: ε=0-dΩ3dΩ2dΩ30-dΩ1-dΩ2dΩ10=0-n3n2n30-n1-n2n10dΦ,
+179 4.78  | Φ : drd = -Nr, :: drdΦ = -Nr,
+181 4.81  | Ω : (dG)space = (dG)body + d 3 G. :: (dG)space = (dG)body + dΩ× G.
+181 4.83  | Ωω : v dt = d. :: ωdt= dΩ.
+182 4.85  | Ω : dGi = dG'i + (d 3 G)i, :: dGi= dG'i+ (dΩ× G)i,
+183 4.88  | ω : vs = vr + v 3 r, :: vs= vr+ ω× r,
+184 4.90  | ωωω : F -2m(v 3 vr) -mv 3 (v 3 r) = mar. :: F -2m(ω× vr) -mω× (ω× r) = mar.
+184 4.91  | ωωω : Feff = F -2m(v 3 vr) -mv 3 (v 3 r). :: Feff = F -2m(ω× vr) -mω× (ω× r).
+195 5.2  | ω : vi = v 3 ri. :: vi= ω× ri.
+196 5.3  | ωω : or, expanding the triple cross product,L = mivr2i -ri(ri ? v). :: L = miωr2i-ri(ri· ω).
+197 5.9  | ω : L = Iv, :: L = Iω,
+204 5.26 ωωω | ωωωωω : T = v ? I ? v2= 12 I1ω21 + 12 I2ω22 + 12 I3ω23. :: T= ω· I · ω2= 12 I1ω21 + 12 I2ω22 + 12 I3ω23.
+206 5.33  | ρ : r =n√I. :: ρ= n√I.
+209 5.37  | ω : dLdt + v 3 L = N. :: dLdt+ ω× L = N.
+209 5.39' ωωωωωω | ωωωωωωωωω : I1  ̇ω1 -ω2ω3(I2 -I3) = N1I2  ̇ω2 -ω3ω1(I3 -I1) = N2 :: I1 ¤ω1 -ω2ω3(I2 -I3) = N1I2 ¤ω2 -ω3ω1(I3 -I1) = N2I3 ¤ω3 -ω1ω2(I1 -I2) = N3.
+210 5.40 ωωωωωω | ωωωωωωωωω : I1  ̇ω1 = ω2ω3(I2 -I3)I2  ̇ω2 = ω3ω1(I3 -I1) :: I1 ¤ω1 = ω2ω3(I2 -I3)I2 ¤ω2 = ω3ω1(I3 -I1)I3 ¤ω3 = ω1ω2(I1 -I2).
+210 5.42 ρρ | ρρρρ : F(ρ) = r ? I ? r = ρ2i Ii, :: F(ρ) = ρ· I · ρ= ρ2iIi,
+210 5.43 ρ | ρρρω : ∇ρ F =2T L. :: ∇ρF= 2I · ρ= 2I · ω√2T,or∇ρF=r2TL.
+211 5.44  | ρω : r ? LL=√2TL, :: L= ω· LL√2Torρ· LL=√2TL,
+215 5.47 ωωωωωω | ωωωωωωω : I1  ̇ω1 = (I1 -I3)ω3ω2I1  ̇ω2 = (I3 -I1)ω3ω1 :: I1 ¤ω1 = (I1 -I3)ω3ω2I1 ¤ω2 = (I1 -I3)ω3ω1I3 ¤ω3 = 0.
+215 5.48 ωωωω | ΩΩωωωω : ̇ω1 = -ω2, ̇ω2 = ω1, :: ¤ω1 = -Ωω2,¤ω2 = Ωω1,
+215 5.49 ω | Ωω : = I3 -I1I1ω3. :: Ω = I3 -I1I1ω3.
+220 5.57 θθ | θθθθ : ̇φ = b -a cos θsin2 θ. :: I1 ¤φsin2 θ+ I1acos θ= I1b,or¤φ= b-acos θsin2 θ.
+225 5.70 ββθθθω | βθθω : Neglecting 2 cos θ0 compared to a2/β, this result can be writtenx1 = β sin2 θ0a2= I1I32MglI3ω23sin2 θ0. :: x1 = βsin2 θ0a2= I1I32MglI3ω23sin2 θ0.
+226 5.72 θθω | ω : where x1 is given by (5.70). The angular frequency of nutation of the figure axisbetween θ0 and θ1 is thereforea = I3I1ω3, :: a= I3I1ω3,
+230 5.80 ω | βωω : ω'2 = 4 MglI1I 23, :: β= I3I1 I3ω'22Mgl= 2orω'2 = 4 MglI1I23,
+231 5.82  | ω : vp 3 L3 = N. :: ωp× L3 = N.
+240 5.108  | ω : The interaction term with the magnetic field can be variously written (cf.Eqs. (5.101) and (5.104))qB · L2m= M ? B = -vi ? (ri 3 mivi). :: qB · L2m= M · B = -ωl· (ri× mivi).
+241 5.109 ω | ωωωωω : -mi2 (vl 3 ri) ? (vl 3 ri) = -12vl ? I ? vl = -12 Ilω2l , :: -mi2 (ωl× ri) · (ωl× ri) = -12ωl· I · ωl= -12 Ilω2l,
+252 6.19  | ααααββββ : a†kTak =  ̃akTak +  ̃bkTbk + i(  ̃akTbk - ̃bkTak). :: a†kTak=  ̃αkTαk+  ̃βkTβk+ i(  ̃αkTβk- ̃βkTαk).
+252 6.20  | ηη : T = 12  ̃ ̇hT  ̇h. :: T= 12  ̃¤ηT ¤η.
+254 6.25  | λ : VA = TAl. :: VA = TAλ.
+254 6.26  | λ : ̃AVA = l. :: ̃AVA = λ.
+254 6.26'  | λ : |V -l1| = 0. :: |V -λ1| = 0.
+260 6.37'  | η : h(0) = A Re C. :: η(0) = A Re C.
+260 6.41'  | ζη : h = Az. :: η= Aζ.
+260 6.42  | ηη : V = 12  ̃hVh. :: V= 12  ̃ηVη.
+261 6.44 ζζ | ζζζζ : T = 12 ̃ ̇z ̇z = 12  ̇ζi  ̇ζi. :: T= 12  ̃¤ζ¤ζ= 12 ¤ζi¤ζi.
+261 6.46 ζζζω | ζζω : so that the Lagrange equations for ζk are ̈ζk + ω2kζk = 0. :: ¥ζk+ ω2kζk= 0.
+271 6.75 γκπω | γκνπω : γ = -iω = -κ -2πiv, :: γ= -iω= -κ-2πiν,
+273 6.83 κκππω | κκννννππω : D(ω) = Gni=1(2π(v -vi) + iκi) (2π(v + vi) + iκi) . :: D(ω) = GnÖi=1(2π(ν-νi) + iκi) (2π(ν+ νi) + iκi).
+273 6.84 κκππωω | κκννννππωω : D∗(ω)D(ω) = GG∗ni=1(4π2(v -vi)2 + κ2i )(4π2(v + vi)2 + κ2i ). :: D∗(ω)D(ω) = GG∗nÖi=1(4π2(ν-νi)2 + κ2i)(4π2(ν+ νi)2 + κ2i).
+279 6.99 αωω | Ωαωω : ω(t) ≈⟨ω⟩+ α sin t, :: ω(t) ≈⟨ω⟩+ αsin Ωt,
+287 7.4  | Δ : (s)2 = c2(time interval)2 -(space interval)2, :: (Δs)2 = c2(time interval)2 -(space interval)2,
+288 7.6 τ | ττ : ordt =dτ1 -v2c2 :: c2(dτ)2 = c2(dt)2 -v2(dt)2 = c2(dt)21 -v2c2ordt=dτq1 -v2c2
+290 7.9 βγγγ | βββββγγγ : ct' = γ (ct -b ? r)r' = r + (b ? r)b(γ -1)β2-bγ ct, :: ct' = γ(ct-β· r)r' = r + (β· r)β(γ-1)β2-βγct,
+294 7.24 γ | Ωγω : v = ddt = -(γ -1)v 3 av2 :: ω= dΩdt= -(γ-1) v × av2
+297 7.32 ααζ | Δααζ : dζ = xαeα. :: dζ= Δxαeα.
+299 7.42 ααα | αα : So∂α = ∂eα =∂∂xα . :: So∂α= ∂eu=∂∂xα.
+299 7.44 ααββδ | ααββδω : provides a set of basis 1-forms since⟨vα, eβ⟩= δαβ, :: ⟨ωα, eβ⟩= δαβ,
+300 7.45 ααηη | ααηηω : η = ηαvα. :: η= ηαωα.
+300 7.49 αααααββββ | ααααββββ : we can convert vectors (uα) to 1-forms (ua) and conversely asuα = gαβuβanduα = gαβuβ. :: uα= gαβuβanduα= gαβuβ.
+303 7.58 λ | λλσσ : (u ⊗v)(s, l) = ⟨s, u⟩⟨λ, v⟩. :: (u ⊗v)(σ, λ) = ⟨σ, u⟩⟨λ, v⟩.
+305 7.61 αα | ααω : related basis vector in the third slot, and summing over the basis set. Formally,R(eα, u, wα, v) = M(u, v), :: R(eα, u, ωα, v) = M(u, v),
+305 7.62 ααμμμμννν | ααμμμμνννν : or in component formMμvuμvν = Rαμανuμvν, :: Mμνuμvν= Rαμανuμvν,
+306 7.67a μμ | μ : they separately satisfy the wave equations of the form (where μ0ε0 = 1/c2)□2A = =2A = 1c2∂2A∂t2 -∇2A = μ0j :: □2A = ∇2A = 1c2∂2A∂t2 -∇2A = μ0j
+307 7.68 μμμττ | μμμννττ : dpμdτ = q∂(uv Av)∂xμ-d Aμdτ. :: dpμdτ= e ∂(uνAν)∂xμ-dAμdτ.
+310 7.81 γγ | ββγγ : m1γ '1b'1c + m2γ '2b'2c = 0, :: m1γ'1β'1c+ m2γ'2β'2c= 0,
+312 7.86 μμμμμμ | μμμμ : But for the initial particles, PμPμ can be evaluated asPμPμ = (m21 + m22)c2 -2p1μ pμ2 . :: PμPμ= (m21 + m22)c2 -2p1μpμ2 .
+313 7.93 γ | Σγ : γ + p = 0 + K +, :: γ+ p= Σ0 + K+,
+316 7.99 βγ | ββγγ : 7.7Relativistic Kinematics of Collisions and Many-Particle Systems307E'1c = p01' = γ E1c -βp1. :: 1 in the C-O-M system are given byp'1 = p3'1 = γp1 -βE1cE'1c= p0'1 = γ E1c-βp1.
+316 7.100  | ΘΘ : p1'3 = p'1 sin ,p33' = p'1 cos ,p03' = p01' = E'1c . :: p1'3 = p'1 sin Θ,p3'3 = p'1 cos Θ,p0'3 = p0'1 =E'1c.
+316 7.101 ββββγγγγ | ΘΘΘββββγγγγ : p13 = p13' = p'1 sin p33 = γ (p33' -β p03') = γp'1 cos  + βE'1cp03 = γ (p03' + β p33') = γ E'1c + βp'1 cos . :: p13 = p1'3 = p'1 sin Θp33 = γ(p3'3 -βp0'3 ) = γp'1 cos Θ +βE'1cp03 = γ(p0'3 + βp3'3 ) = γ E'1c+ βp'1 cos Θ.
+316 7.102 ββγ | Θββγ : E3 = E1 -γ 2β(1 -cos )(p1c -βE1). :: E3 = E1 -γ2β(1 -cos Θ)(p1c-βE1).
+316 7.105 ρρρ | Θρρρ : T3T1= 1 -2ρ(1 -E1/2)(1 + ρ)2 + 2ρE1(1 -cos ), :: T3T1= 1 -2ρ(1 -E1/2)(1 + ρ)2 + 2ρE1(1 -cos Θ),
+317 7.110 βγθ | ΘΘβγθ : tan θ = p31p33=sin γcos  + βE'1p'1c. :: tan θ= p31p33=sin Θγcos Θ +βE'1p'1c .
+318 7.112 ββγθθ | ΘΘββγθ : so that tan θ can also be writtentan θ =sin γ (cos  + β/β'1). :: tan θ=sin Θγ(cos Θ + β/β'1) .
+318 7.116 γθθρρ | ΘΘγθρρ : The final expression for tan θ can then be written astan θ =sin γ [cos  + ρg(ρ, E1)], :: tan θ=sin Θγ[cos Θ + ρg(ρ, E1)] ,
+318 7.117 ρρρρ | ρρρ : where g(ρ, E1) is the functiong(ρ, E1) = 1 + ρ(1 + E1)(1 + E1) + ρ , :: g(ρ, E1) = 1 + ρ(1 + E1)(1 + E1) + ρ,
+318 7.118 γγρρρρ | γρρρρ : and γ , by Eq. (7.97), takes the formγ (ρ, E1) =1 + E1 + ρ(1 + ρ)2 + 2ρE1. :: γ(ρ, E1) =1 + E1 + ρp(1 + ρ)2 + 2ρE1.
+319 7.120 μμμνν | μμμννν : whose elements would bemμν = xμ pv -xν pμ. :: mμν= xμpν-xνpμ.
+326 7.151 ττ | ΔΔννττ : vv0= -ττ0≃316kb2mc2 = 38E. :: Δνν0= -Δττ0≃316kb2mc2 = 38E.
+327 7.154 γ | Ωγ :  = q Bmγ :: Ω = qBmγ
+329 7.159 μμμ | Λμμμ : (xμ, x'μ) = x'0c Lxμ, c x' jx'0. :: Λ(xμ, x'μ) = x'0cLxμ, cx' jx'0.
+330 7.162 μμ | Λμμ : By the transformation of Eq. (7.159), a possible covariant Lagrangian is then = -mcx'μx'μ. :: Λ = -mcqx'μx'μ.
+330 7.163 νντ | ΛΛνντ : ddτ ∂∂uν-∂∂xν = 0. :: ddτ ∂Λ∂uν-∂Λ∂xν= 0.
+331 7.164 νν | Λνν :  = 12muνuν. :: Λ = 12muνuν.
+331 7.165 λμμμμμμ | Λλμμμμμμ : (xμ, uμ) = 12muμuμ + quμ Aμ(xλ). :: Λ(xμ, uμ) = 12muμuμ+ quμAμ(xλ).
+332 7.166 μμμμμμμνν | Λμμμμμμ : Pμ:Pμ = gμν ∂∂uν = muμ + q Aμ = pμ + q Aμ :: Pμ= ∂Λ∂uμ= muμ+ qAμ= pμ+ qAμ
+335 7.169 ξ | ξξ : d2jidt2 = Rξi, :: d2ξidt2 = Rξi,
+336 7.170 ξ | ξξ : =u=uj + Riemann(. . . , u, ξ, u) = 0, :: ∇u∇uξ+ Riemann(. . . , u, ξ, u) = 0,
+336 7.171 ααββγγδδξξττ | ααββγγδδξξτττ : d2ξαds2 + Rαβγ δdxβdτ ξγ dxδdτ = 0. :: dτ2 . In component notation, Eq. (7.170) isd2ξαds2 + Rαβγδdxβdτξγdxδdτ= 0.
+336 7.172 ααν | αα : Ricci(u, ν) = Riemann(wα, u, eα, v), :: Ricci(u, v) = Riemann(wα, u, eα, v),
+336 7.173 ααμμν | ααμμνν : Rμν = Rαμαv. :: Rμν= Rαμαν.
+337 7.178  | Λ : G + g = kT. :: G+ Λg= kT.
+351 8.37  | ηη : Similarly, the column matrix ∂H/∂h has the elements∂H∂hi= ∂H∂qi,∂H∂hi+n= ∂H∂pi;i ≤n. ::  ∂H∂ηi= ∂H∂qi, ∂H∂ηi+n= ∂H∂pi;i≤n.
+358 8.53 θθθθ | θθθ : Applying Hamilton's equation (8.51) to the cyclic variable θ, we obtain the pairof equations ̇pθ = 0andpθmr2 =  ̇θ, :: ¤pθ= 0andpθmr2 = ¤θ.
+366 8.73 α | ΔΔΔα :  t2t1L dt ≡ t2+t2t1+t1L(α) dt - t2t1L(0) dt, :: Δ∫t2t1Ldt≡∫t2+Δt2t1+Δt1L(α) dt-∫t2t1L(0) dt,
+366 8.74 δ | ΔΔΔδ :  t2t1L dt = L(t2)t2 -L(t1)t1 + t2t1δL dt. :: Δ∫t2t1Ldt= L(t2)Δt2 -L(t1)Δt1 +∫t2t1δLdt.
+366 8.75 δ | ΔΔδ :  t2t1L dt = (Lt + piδqi)21. :: Δ∫t2t1Ldt= (LΔt+ piδqi)21.
+367 8.76 δ | ΔΔδ : qi = δqi +  ̇qit. :: Δqi= δqi+ ¤qiΔt.
+367 8.77  | ΔΔΔΔΔΔΔ : Hence, Eq. (8.75) can be rewritten as t2t1L dt = (Lt -pi  ̇qit + piqi)21or t2t1L dt = (piqi -H t)21. :: Δ∫t2t1Ldt= (LΔt-pi¤qiΔt+ piΔqi)21orΔ∫t2t1Ldt= (piΔqi-HΔt)21.
+368 8.80  | Δ : Comparison of Eqs. (8.78) and (8.79) finally gives the principle of least action:* t2t1pi  ̇qi dt = 0. :: Δ∫t2t1pi¤qidt= 0.
+369 8.84  | Δ : The principle of least action for such systems can therefore be written as t2t1T dt = 0. :: Δ∫t2t1Tdt= 0.
+369 8.85  | Δ : (t2 -t1) = 0. :: Δ(t2 -t1) = 0.
+391 9.49  | ζζη : z = z(h). :: ζ= ζ(η).
+391 9.52  | ζη : Making use of the equations of motion for h, Eq. (9.50) becomes ̇z = MJ ∂H∂h . :: ¤ζ= MJ∂H∂η.
+392 9.53  | ζη : ∂H∂h = M∂H∂z . :: ∂H∂η=  ̃M∂H∂ζ.
+392 9.54  | ζζ : ̇z = MJM ∂H∂z . :: ¤ζ= MJ  ̃M∂H∂ζ.
+392 9.54'  | ζζ : ̇z = J∂H∂z . :: ¤ζ= J∂H∂ζ.
+394 9.59  | ζζη : z = z(h, t) :: ζ= ζ(η, t)
+394 9.60a  | ζη : h →z(t) :: η→ζ(t)
+394 9.60b  | ζη : h →z(t0). :: η→ζ(t0).
+394 9.60c  | ζζ : z(t0) →z(t) :: ζ(t0) →ζ(t)
+394 9.61c δ | δζηη : z = h + δh. :: ζ= η+ δη.
+395 9.63c δ | δηη : δh = ε J∂G∂h . :: δη= εJ∂G∂η.
+395 9.64  | ζζ : z(t0) →z(t0 + dt), :: ζ(t0) →ζ(t0 + dt),
+396 9.65  | δζηηηηη : M = 1 + εJ ∂2G∂h ∂h. :: M ≡∂ζ∂η= 1 + ∂δη∂η,or by Eq. (9.63c)M = 1 + εJ ∂2G∂η∂η.
+396 9.66  | ηη : M = 1 -ε ∂2G∂h ∂hJ. :: ̃M = 1 -ε∂2G∂η∂ηJ.
+397 9.68  | ηηη : [u, v]h =∂u∂hJ ∂v∂h. :: [u, v]η=f∂u∂ηJ ∂v∂η.
+397 9.70  | ηηη : [h, h]h = J. :: [η, η]η= J.
+398 9.72  | ζζη : [z, z]h = J, :: [ζ, ζ]η= J,
+398 9.73  | ζζζ : [z, z]z = J, :: [ζ, ζ]ζ= J,
+398 9.74  | ζζζη : If the transformation is canonical, the symplectic condition in the form ofEq. (9.55) holds, and we then have[u, v]h =∂u∂z J ∂v∂z ≡[u, v]z. :: [u, v]η=g∂u∂ζJ ∂v∂ζ≡[u, v]ζ.
+402 9.80  | ηηη : {u, v}h =∂h∂u J ∂h∂v . :: {u, v}η= ∂ ̃η∂uJ∂η∂v.
+402 9.82  | ηη : {h, h} = J. :: {η, η} = J.
+406 9.95b  | ηη : ̇h = [h, H]. :: ¤η= [η, H].
+406 9.96  | ηη : [h, H] = J ∂H∂h , :: [η, H] = J∂H∂η,
+407 9.98 δ | δζηη : z = h + δh :: ζ= η+ δη
+407 9.99  | ηη : [h, u] = J ∂u∂h :: [η, u] = J∂u∂η
+408 9.100 δ | δηη : δh = ε[h, G]. :: δη= ε[η, G].
+408 9.101 δ | δηηηη : δh = dt[h, H] =  ̇h dt = dh. :: δη= dt[η, H] = ¤ηdt= dη.
+412 9.110 η | ηη : Gl = (Jh)l = Jlrηr, :: Gl= (Jη)l= Jlrηr,
+421 9.130 θθθ | θθ : The elements, Q(θi), of the associated Lie group are related to the elements ofthe Lie algebra byQ(θi) = exp i2θiui. :: Q(θi) = exp i2Õθiui.
+448 10.35' ααββωωω | ααωωω : x =2αmω2 sin(ωt + β),px =√2mα cos(ωt + β), :: y=r2αmω2 sin ωtpy=√2mαcos ωt,
+448 10.40 αβωωω | αββθθθωωωωω : r =2αmω2	sin2 ωt + sin2(ωt + β),pr = m ̇r,and :: r=r2αmω2qsin2 ωt+ sin2(ωt+ β),pr= m¤r,andθ= tan-1sin ωtsin(ωt+ β),pθ= mr2 ¤θ.
+448 10.41 ααωωω | ααθθπωωω : r =4αmω2 sin ωt,pr =√2mα cos ωt,and :: r=r4αmω2 sin ωt,pr=√2mαcos ωt,andθ= π4 ,pθ= 0.
+451 10.47 β | βν : Qi = vit + βi. :: Qi= νit+ βi.
+458 10.67 αααψψψψ | ααψ : where αψ is the constant angular momentum pψ conjugate to ψ. The Hamilton-Jacobi equation then becomes∂W1∂r2+α2ψr2 + 2mV (r) = 2mα1, :: ∂r2+α2ψr2 + 2mV(r) = 2mα1,
+459 10.73 ααθθθ | αθθθ : where αφ is a constant of integration. In terms of this form for W, the Hamilton-Jacobi equation reduces to∂Wr∂r2+ 1r2∂Wθ∂θ2+α2φsin2 θ+ 2mV (r) = 2mE, :: ∂r2+ 1r2" ∂Wθ∂θ2+α2φsin2 θ#+ 2mV(r) = 2mE,
+460 10.74' ααθθθθθ | αθθθθ : To identify αθ we use Eq. (10.44) to rewrite Eq. (10.74) asp2θ +p2θsin2 θ= α2θ, :: p2θ+p2θsin2 θ= α2θ,
+464 10.86  | ν : ̇w = ∂H(J)∂J= v(J), :: ¤w= ∂H(J)∂J= ν(J),
+464 10.89  | Δ : By Eq. (10.85), this can also be writtenw =∂2W∂q∂J dq. :: Δw=∮∂2W∂q∂Jdq.
+464 10.90  | Δ : w = dd J ∂W∂q dq = dd Jp dq = 1, :: Δw= ddJ∮∂W∂qdq= ddJ∮pdq= 1,
+465 10.91 τ | ντ : v = 1τ , :: ν= 1τ,
+466 10.95 ππω | νππω : ∂H∂J = v = ω2π = 12πkm , :: ∂H∂J= ν= ω2π= 12πrkm,
+466 10.99 ααα | αα : which provides each pi as a function of the qi and the n integration constants α j:pi = pi(qi; α1, . . . , αn). :: pi= pi(qi; α1, . . . , αn).
+468 10.105  | ν : ̇wi = ∂H(J1, . . . , Jn)∂Ji= vi(J1, . . . , Jn). :: ¤wi= ∂H(J1, . . . , Jn)∂Ji= νi(J1, . . . , Jn).
+468 10.106 β | βν : wi = vit + βi. :: wi= νit+ βi.
+469 10.108  | Δ : maneuver is thereforewi =j∂∂Jim jp j(q j, J) dq j. :: Δwi=Õj∂∂Ji∮mjpj(qj, J)dqj.
+469 10.109  | Δ : wi = mi. :: Δwi= mi.
+469 10.109'  | Δ : w = m. :: Δw = m.
+469 10.106'  | βν : w = vt + b, :: w = νt+ β,
+470 10.111 π | βνπ : then the time dependence of qk appears in the formqk(t) =ja(k)j e2πij·(vt+b),(libration). :: qk(t) =Õja(k)je2πj·(νt+β),(libration).
+470 10.114 βπ | ββννπ : orqk = q0k(vkt + βk) +ja(k)j e2πij·(vt+b),(rotation). :: orqk= q0k(νkt+ βk) +Õja(k)je2πij·(νt+β),(rotation).
+471 10.118 ββββππππ | ββββννννππππ : x' =1√2[x0 cos 2π(vxt + βx) + y0 cos 2π(vyt + βy)],y' =1√2[y0 cos 2π(vyt + βy) -x0 cos 2π(vxt + βx)]. :: x' = 1√2[x0 cos 2π(νxt+ βx) + y0 cos 2π(νyt+ βy)],y' = 1√2[y0 cos 2π(νyt+ βy) -x0 cos 2π(νxt+ βx)].
+472 10.119  | ν : Limt→∞mT = vk. :: limt→∞mT= νk.
+473 10.121  | νν : jivi = jkvk,(no sum) :: jiνi= jkνk,(no sum)
+474 10.125  | ννν : v'k =  ̇w'k =ni=1jkivi = 0k = 1, . . . , m,= vkk = m + 1, . . . , n. :: ν'k= ¤w'k=nÕi=1jkiνi= 0k= 1, . . . , m,= νkk= m+ 1, . . . , n.
+476 10.129b ααθθθθθθθ | ααθθθθθθ : Similarly, on the basis of Eq. (10.74), Jθ is given byJθ = ∂W∂θ dθ = α2θ -α2φsin2 θdθ. :: Jθ=∮∂W∂θdθ=∮sα2θ-α2φsin2 θdθ.
+479 10.138 ππ | π : Expansion about z = 0 now furnishes the residueR∞= -B√A.The total integral is -2πi times the sum of the residues:Jr = 2πi√-C +B√A, :: Jr= 2πi√-C+ B√A,
+479 10.141 θθπ | θθνπ : v = ∂H∂Jr= ∂H∂Jθ= ∂H∂Jφ=4π2mk2(Jr + Jθ + Jφ)3 . :: ν= ∂H∂Jr= ∂H∂Jθ= ∂H∂Jφ=4π2mk2(Jr+ Jθ+ Jφ)3 .
+480 10.145 θ | θθ : J1 = Jφ,J2 = Jφ + Jθ, :: J1 = Jφ,J2 = Jφ+ Jθ,J3 = Jφ+ Jθ+ Jr.
+481 10.148 θθθθψ | θθθψ : where p (≡l) is the magnitude of the total angular momentum. Hence, the defi-nition for Jθ can also be written asJθ ≡pθ dθ =p dψ -pφ dφ. :: Jθ≡∮pθdθ=∮pdψ-∮pφdφ.
+481 10.150 θ | θν : 2Tv3= Jr + Jθ + Jφ = J3, :: 2  ̄Tν3= Jr+ Jθ+ Jφ= J3,
+481 10.151  | ν : -2J3= v3H = 1Hd Hd J3, :: -2J3= ν3H= 1HdHdJ3,
+485 10.165 π | Ωπ : 2πw1 = . :: 2πw1 = Ω.
+497 11.8  | Δ : H = H0 + 	H. :: H = H0 + ΔH.
+497 11.9  | ΔΔ : ∂∂P 	K0(P, Q) =  ̇Q1,∂∂Q 	K0(P, Q) = - ̇P1. :: ∂∂PΔK0(P, Q) = ¤Q1∂∂QΔK0(P, Q) = -¤P1.
+497 11.10  | ΔΔ : ∂∂P1	Ki(Pi, Qi) =  ̇Qi+1,∂∂Qi	Ki(Pi, Qi) = - ̇Pi+1. :: ∂∂P1ΔKi(Pi, Qi) = ¤Qi+1,∂∂QiΔKi(Pi, Qi) = -¤Pi+1.
+515 11.29 θωω | θθωωωω : dφdt = ωD,dθdt = ω, :: dφdt= ωDdθdt= ωdωdt= -1qω-sin θ+ gcos φ
+523 11.40 αα | α : and the ratio of successive vertical spacings also converges to a limit α:α = limn→∞xn -xn-1xn+1 -xn= 2.50290787 . . . . :: α= limn→∞xn-xn-1xn+1 -xn= 2.50290787 . . .
+530 11.54 λ | Δλ : A(t) = a20e-2|λ1|t, :: ΔA(t) = a20e-2|λ1|t,
+530 11.55 λλλλλ | Δλλλλλ : N(t) =A(t)	A(t) = a20e(λ2-|λ1|)ta20e-2|λ1|t= e(λ2+|λ1|)t. :: N(t) = A(t)ΔA(t) =a20e(λ2-|λ1|)ta20e-2|λ1|t= e(λ2+|λ1|)t.
+536 12.1  | Δ : H(q, p, t) = H0(q, p, t) + H(q, p, t). :: H(q, p, t) = H0(q, p, t) + ΔH(q, p, t).
+536 12.3 ααααββββ | ΔΔααααββββ : ̇αi = -∂H(α, β, t)∂βi, ̇βi = ∂H(α, β, t)∂αi. :: ¤αi= -∂ΔH(α, β, t)∂βi,¤βi= ∂ΔH(α, β, t)∂αi.
+537 12.4 ααααββββ | ΔΔααααββββ : ̇α1i = -∂H(α, β, t)∂βi0, ̇β1i = ∂H(α, β, t)∂αi0. :: ¤α1i= -∂ΔH(α, β, t)∂βi0,¤β1i= ∂ΔH(α, β, t)∂αi0.
+537 12.5  | Δγγγ : ̇gi = J∂H(g, t)∂g0, :: ¤γi= J∂ΔH(γ, t)∂γ0,
+537 12.6  | Δγγγ : ̇gn = J ∂H(g, t)∂gn-1. :: ¤γn= J∂ΔH(γ, t)∂γn-1.
+538 12.10 ω | Δω : H = mω2x22, :: ΔH= mω2x22,
+538 12.11 ω | Δω : H = H0 + H = 12m (p2 + m2ω2x2). :: H= H0 + ΔH= 12m(p2 + m2ω2x2).
+538 12.12 αβω | Δαβω : H = mω22αtm + β2. :: ΔH= mω22αtm+ β2.
+538 12.13a αααββω | ααβω : In the perturbed system, the equations of motion for α, β are (cf. Eqs. (12.3)) ̇α = -mω2αtm + β, :: ¤α= -mω2 αtm+ β,
+539 12.19 αβωω | αααβωωωω : ̇β2 = α0ω2mt2 -ω2t46, :: ¤α2 = -α0ω2t-ω2t36,¤β2 = α0ω2mt2 -ω2t46,
+541 12.23  | Δ : ̇ci = [ci, K] = [ci, H]. :: ¤ci= [ci, K] = [ci, ΔH].
+541 12.24  | Δ : ̇ci = [ci, c j] ∂H∂c j. :: ¤ci= [ci, cj] ∂ΔH∂cj.
+542 12.25  | Δ : -∂H∂c j= {c j, ci} ̇ci. :: -∂ΔH∂cj= {cj, ci} ¤ci.
+544 12.33 βθνππ | Δβθνππ : H = -mgl24 θ4 = -J 224π2ml2 sin4 2π(νt + β). :: ΔH= -mgl24 θ4 = -J224π2ml2 sin4 2π(νt+ β).
+544 12.34 ββ | ΔΔββ : ̇β = ∂H∂J , ̇J = -∂H∂β , :: ¤β= ∂ΔH∂J,¤J= -∂ΔH∂β,
+545 12.39 βθννν | Δβθννν : νν= ̇βν = -θ2116, :: Δνν=¤βν= -θ2116,
+545 12.41  | Δ : H = -hrn ,n ≥2. :: ΔH= -hrn,n≥2.
+545 12.42 πω | ΔΔπω : ̇ω = 2π ∂H∂J2= ∂H∂l, :: ¤ω= 2π∂ΔH∂J2= ∂ΔH∂l,
+546 12.43 ττω | ΔΔττω : ̇ω = ∂∂l1τ τ0H dt= ∂H∂l. :: ¤ω= ∂∂l1τ∫τ0ΔHdt= ∂ΔH∂l.
+546 12.44 ττ | Δττ : H = -h 1rn= -hτ τ0dtrn . :: ΔH= -h 1rn!= -hτ∫τ0dtrn.
+546 12.45 πτψ | Δπτψ : H = -mhlτ 2π0dψrn-2 :: ΔH= -mhlτ∫2π0dψrn-2
+547 12.47 πτω | Δππττω : ̇ω = 6πm2hkl4τ. :: ΔH= -2πm2hkl3τand¤ω= 6πm2hkl4τ.
+548 12.54 θ | Δθ : H = k I3 -I12Mr3 (3 cos2 θ -1). :: ΔH= kI3 -I12Mr3 (3 cos2 θ-1).
+549 12.57 θππττττψψψ | ΔΔΔθππττττψψψ : H ≡1τ τ0H dt = mlτ 2π0r2H dψ= m2k2(I3 -I1)2Ml3τ 2π0(1 + e cos ψ)(3 cos2 θ -1) dψ. :: ΔH≡1τ∫τ0ΔHdt= mlτ∫2π0r2ΔHdψ= m2k2(I3 -I1)2Ml3τ∫2π0(1 + ecos ψ)(3 cos2 θ-1) dψ.
+549 12.58 πτ | Δπτ : H = πm2k2(I3 -I1)2Ml3τ(1 -3 cos2 i). :: ΔH= πm2k2(I3 -I1)2Ml3τ(1 -3 cos2 i).
+550 12.59 πτ | Ωπτ : Finally, using Eq. (12.50), the average fractional change in  per unperturbedrevolution is ̇τ2π = -32I3 -I1Ma2cos i(1 -e2)2 , :: ¤Ωτ2π= -32I3 -I1Ma2cosi(1 -e2)2 ,
+551 12.64 αα | αανν : n = n0 + ε ∂α1∂J + ε2∂α2∂J + · · · . :: ν= ν0 + ε∂α1∂J + ε2∂α2∂J + . . .
+552 12.71b α | αν : α1 = v0∂Y1∂w0+ H1(w0, J), :: α1 = ν0∂Y1∂w0+ H1(w0, J),
+552 12.71c α | Φαν : α2 = v0∂Y2∂w0+ 2(w0, J), :: α2 = ν0∂Y2∂w0+ Φ2(w0, J),
+552 12.72  | Φ : where2(w0, J) = H2(w0, J) + ∂Y1∂w0∂H1∂J + 12∂Y1∂w0∂2H0∂J ∂J∂Y1∂w0. :: Φ2(w0, J) = H2(w0, J) + ∂Y1∂w0∂H1∂J + 12∂Y1∂w0∂2H0∂J∂J∂Y1∂w0.
+552 12.75c α | Φα : α2(J) = 2(w0, J), :: α2(J) = Φ2(w0, J),
+552 12.75' α | Φα : αi(J) = i(w0, J), :: αi(J) = Φi(w0, J),
+553 12.76  | ΦΦν : where 0 = H0 and 1 = H1. In addition, Eqs. (12.71) have counterpartsperiodic in w0 with zero mean:n0∂Yi∂w0= i -i. :: ν0∂Yi∂w0=  ̄Φi-Φi.
+553 12.79 π | νπ : From Eqs. (12.76) and (12.77), the coefficients in the series for Y1 can be obtainedasB(1)j(J) =Cj(J)2πi(j ? n0),j ̸= 0. :: B(1)j(J) =Cj(J)2πi(j · ν0) ,j ≠0.
+555 12.83 ν | Φν : 2 = -12ν0∂H21∂J . :: Φ2 = -12ν0∂H21∂J.
+555 12.84 ππ | Φππ : 2(w0, J) = -3J 24π2mq20sin6 2πw0. :: Φ2(w0, J) = -3J24π2mq20sin6 2πw0.
+556 12.88 νν | Δνν : In terms of this reference amplitude, Eq. (12.86) is equivalent to saying that thesecond-order fractional shift in the frequency is simplyνν0= -1516ε2. :: Δνν0= -1516ε2.
+560 12.97 πππωωωω | ππωω : ∂W ∗∂ω = mq22cot 2πw0,or, using Eq. (10.96) as a function of w0, J0, and ω,∂W ∗∂ω =J04πω sin 4πw0. :: ∂W∗∂ω=J04πωsin 4πw0.
+561 12.99' πππωωω | πππω : where t is measured from the start of the period interval, at which time ω(0) = ω0.Equation (12.99) now looks like ̇w0 = ω2π + ε4π sin 4πw0. :: ¤w0 = ω2π+ ε4πsin 4πw0.
+562 12.105 δ | Δδ : JJ= δ22 . :: ΔJJ= δ22 .
+563 12.112 θθθθ | θθ : Since θ is cyclic in the Lagrangian, the corresponding canonical momentum pθ,pθ = mr2  ̇θ + q Br22, :: pθ= mr2 ¤θ+ qBr22,
+563 12.114 θθθω | θω : A steady-motion solution to Eqs. (12.112) and (12.113) corresponds to r and  ̇θconstant, with  ̇θ having the cyclotron value ̇θ = ωc ≡-q Bm , :: ¤θ= ωc≡-qBm,
+563 12.115 θθθθθπ | θθθπ : in agreement with Eq. (12.107). In this case, pθ = -(q Br2/2) and the actionvariable corresponding to θ isJθ =pθ dθ = -πq Br2. :: Jθ=∮pθdθ= -πqBr2.
+563 12.116 θθππωω | θππω : By (12.110), we can writeqr2 = 2Mωc(as Mz is equal to M for this motion), and therefore Jθ can also be written asJθ = -2π M Bωc= 2πmqM. :: Jθ= -2πMBωc= 2πmqM.
+569 13.7 ηηημ | ηημ : which clearly defines a second derivative of η. Hence, the equation of motion forthe continuous elastic rod isμd2ηdt2 -Y d2ηdx2 = 0, :: μd2ηdt2 -Yd2ηdx2 = 0,
+588 13.85 μμμ | μμ : Let us consider a related set Pμ defined asPμ = 1c Rμ. :: Pμ= 1cRμ.
+591 13.92 λλμμμννν | λλμμνν : which is antisymmetric in μ and ν. The corresponding global or integral quantityisMμν =Mμνλ dSλ, :: Mμν=∫MμνλdSλ,
+593 13.100 ημμρ | μμ : Similarly, from the symmetry of L, the field equation obtained when ηρ = φ∗is(□2 + μ20)φ∗= (=2 + μ20)φ∗= 0. :: (□2 + μ20)φ∗= (∇2 + μ20)φ∗= 0.
+594 13.106 μωω | μω : where ωk is related to k through the dispersion relationω2k = c2(k2 + μ20). :: ω2k= c2(k2 + μ20).
+601 13.134 δδ | δδδδδδδδ : - a+δaa( f (x) + δf (x)) dx. :: ∫b+δba+δa( f(x) + δf(x))dx-∫baf(x)dx=∫baδf(x)dx+∫b+δbb( f(x) + δf(x))dx-∫a+δaa( f(x) + δf(x))dx.
+601 13.135 δδδδ | δδδδδ : a+δa( f (x) + δf (x)) dx - baf (x) dx = baδf (x) dx + f (x) δxba, :: ∫b+δba+δa( f(x) + δf(x))dx-∫baf(x)dx=∫baδf(x)dx+ f(x)δxba,
+602 13.137 δημμ | ΩΩΩδηηηηημμμμμμ : +SL(η)δxμ dSμ = 0. :: Ω' L(η', x'μ)dx'4 -∫ΩL(η, xμ)dx4 =∫Ω[L(η', xμ) -L(η, xμ)]dx4+∫SL(η)δxμdSμ= 0.
+602 13.138 δηηημμν | Ωδηηημμν : 0 =dx4L(η', xμ) -L(η, xμ)+ ddx (L(η, x) δxν). :: 0 =∫Ωdx4[L(η', xμ) -L(η, xμ)] + ddx(L(η, x)δxν).
+603 13.144 δννρ | Ψδννρ : Xνr = δνr ,rρ = 0. :: Xνr= δνr,Ψrρ= 0.
+603 13.146 δηηρρρσσ | Ψδηηρρρσσ : δηρ = εr(rρ -ηρ,σ Xσr ). :: ̄δηρ= εr(Ψrρ-ηρ,σXσr).
+603 13.147 δηηηννννρρρρσσσ | Ψδηηηννννρρρρσσσ : Substituting Eqs. (13.143) and (13.146) in the invariance condition, Eq. (13.128),we haveεrddxν ∂L∂ηρ,νηρ,σ -LδνσXσr -∂L∂ηρ,νrρ	dx4 = 0. :: ∫εrddxν ∂L∂ηρ,νηρ,σ-LδνσXσr-∂L∂ηρ,νΨrρdx4 = 0.
+603 13.148 δηηηννννρρρρσσσ | Ψδηηηννννρρρρσσσ : ddxν ∂L∂ηρ,νηρ,σ -LδνσXσr -∂L∂ηρ,νrρ= 0. :: ddxν ∂L∂ηρ,νηρ,σ-LδνσXσr-∂L∂ηρ,νΨrρ= 0.
+604 13.152 ηηννρρρ | Θηηννρρρ : whereν = cρ∂L∂ηρ,νηρ. :: Θν= cρ∂L∂ηρ,νηρ.
+606 13.157 δδ | Ψδδ : δt = εr Xr,δqk = εrrk. :: δt= εrXr,δqk= εrΨrk.
+606 13.158  | Ψ : Equation (13.148), the statement of the conservation theorems resulting from theinvariance, now becomesddt ∂L∂ ̇qk ̇qk -LXr -∂L∂ ̇qkrk	= 0. :: ddt ∂L∂¤qk¤qk-LXr-∂L∂¤qkΨrk= 0.
+606 13.159 δ | Ψδ : Xr = δr1,rk = 0. :: Xr= δr1,Ψrk= 0.
+607 13.160 δδ | Ψδδ : Xr = 0,rk = δklδrl :: Xr= 0,Ψrk= δklδrl
+621 B.19 θθ | θθσ : Q = I cos θ2 + in ? s sin θ2. :: Q= Icos θ2 + in · σsin θ2.
+621 B.20 θ | θσ : Q = e[i(θ/2)n ? s]. :: Q= e[i(θ/2)n·σ].
+622 B.21 σσσ | σσσσ : n ? s = nxσx + nyσy + nzσz :: n · σ= nxσx+ nyσy+ nzσz
+623 B.25 γγγγγσσσσσσ | γγγγσσσσσσ : The γi can be expressed as direct products of Pauli matrices and the unit matrix Ias follows:γ1 = 0σ1σ10γ2 = 0σ2σ20γ3 = 0σ3σ30γ4 =I00-I :: γ1 = 0σ1σ10γ2 = 0σ2σ20γ3 = 0σ3σ30γ4 =I00-I
+623 B.26d γγ | βγγ : special Lorentz transformation([{γ -1}/2]1/2, -b[{γ + 1}/2]1/2|0, 0) :: special Lorentz transformation([{γ-1}/2]1/2, -β[{γ+ 1}/2]1/2|0, 0)
+624 B.28  | ΓΓΓΓ : 1 + 8 + 8 + 10 = 1 + 8 + 8 + 10 = 27 :: Γ1 + Γ8 + Γ8 + Γ10 = 1 + 8 + 8 + 10 = 27

@@ -105,8 +105,14 @@ for i in range(1,648):
     pp=[anchor,*start]+[p for k,p in hits+figs]
     if 3<=i<=6:
         pp+=[5,6] if i==3 else [5,6,7] if i==4 else [6,7] if i==5 else [7,8]
+    elif i==630:
+        pp.append(pages[631][2]-1)
+    elif i==647:
+        pp.append(len(d))
     elif i<647 and pages[i+1][1]==title:
         pp.append(pages[i+1][2])
+    elif 7<=i<647 and i!=631:
+        pp.append(pages[i+1][2]-1)
     rows.append([i,folio,title,next(t for n,t,p in reversed(sections) if n<=i),anchor,min(pp),max(pp),file,line,', '.join(k for k,p in hits),', '.join(k for k,p in figs)])
 dump('pages','scan folio title part pdf_anchor pdf_first pdf_last source line equations items',rows)
 dump('equations','equation scan pdf source line',eqs)
@@ -114,7 +120,7 @@ dump('sections','section scan pdf source line',sections_all)
 dump('items','item scan folio pdf source line drawing',items)
 for category,tag in [('figures',('Fig.','Diagram')),('tables',('Table',))]:
     dump(category,'item scan folio pdf source line drawing',[x for x in items if x[0].startswith(tag)])
-data={'sections':sections,'pages':rows,'eqs':[v[:3] for v in eqs],'figures':[v[:4] for v in items]}
+data={'subsections': [v[:3] for v in sections_all], 'sections':sections,'pages':rows,'eqs':[v[:3] for v in eqs],'figures':[v[:4] for v in items]}
 s=(root/'tools/compare.tpl').read_text().replace('__DATA__',json.dumps(data,ensure_ascii=False,separators=(',',':')).replace('</','<\\/'))
 (root/'compare.html').write_text(s.replace('__SCANS__',str(len(rows))).replace('__LENGTH__',str(len(d))))
 print(len(d),'PDF pages,',len(rows),'scans,',len(eqs),'equation tags,',len(illustrations),'figures,',len(items),'items')

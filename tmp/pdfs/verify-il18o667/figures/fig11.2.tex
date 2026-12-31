@@ -1,0 +1,11 @@
+\begin{tikzpicture}[font=\small]
+\draw (0,2.4)--(0,0)--(4.9,-.16) node[below]{$p_1$} (0,0)--(-3.2,-2.44) node[below]{$q_1$};
+\draw[curve] (0,0) ellipse (4 and 1.03);
+\begin{scope}[shift={(-2.72,-.76)}]
+\filldraw[fill=Shade,fill opacity=.67,draw=Field] (-.4,-.48)--(.4,-.98)--(.4,.44)--(-.4,.94)--cycle;
+\draw[Field] (0,-1.25)--(0,1.26) node[left]{$p_2$}
+ (-.92,-.59)--(.87,.56) node[above]{$q_2$};
+\end{scope}
+\draw[Spin,thick] plot[domain=0:4.85,samples=180,smooth] ({-2.1+.4*\x-.17*sin(360*\x)},{-.9-.03*\x+.52*cos(360*\x)});
+\draw[vector] (-1.94,-1.64)--(-.28,-1.75) node[midway,below]{$v=\omega_1r_1$};
+\end{tikzpicture}

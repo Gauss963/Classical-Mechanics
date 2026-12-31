@@ -1,0 +1,505 @@
+item	scan	folio	pdf	source	line	drawing
+Fig. 1.1	15	6	15	chapter1.tex	160	figures/fig1-01.tex
+Fig. 1.2	16	7	15	chapter1.tex	198	figures/fig1-02.tex
+Fig. 1.3	17	8	17	chapter1.tex	243	figures/fig1-03.tex
+Fig. 1.4	23	14	20	chapter1.tex	374	figures/fig1-04.tex
+Fig. 1.5	24	15	21	chapter1.tex	405	figures/fig1-05.tex
+Fig. 1.6	36	27	30	chapter1.tex	770	figures/fig1-06.tex
+Fig. 1.7	37	28	30	chapter1.tex	776	figures/fig1-07.tex
+Problem 1.1	38	29	32	chapter1.tex	833	
+Problem 1.2	38	29	32	chapter1.tex	844	
+Problem 1.3	39	30	32	chapter1.tex	853	
+Problem 1.4	39	30	32	chapter1.tex	857	
+Problem 1.5	39	30	32	chapter1.tex	869	
+Problem 1.6	39	30	32	chapter1.tex	882	
+Problem 1.7	39	30	33	chapter1.tex	886	
+Problem 1.8	39	30	33	chapter1.tex	894	
+Problem 1.9	40	31	33	chapter1.tex	904	
+Problem 1.10	40	31	33	chapter1.tex	913	
+Problem 1.11	40	31	33	chapter1.tex	927	
+Problem 1.12	40	31	33	chapter1.tex	935	
+Problem 1.13	40	31	33	chapter1.tex	939	
+Problem 1.14	41	32	34	chapter1.tex	950	
+Problem 1.15	41	32	34	chapter1.tex	954	
+Problem 1.16	41	32	34	chapter1.tex	967	
+Problem 1.17	41	32	34	chapter1.tex	975	
+Problem 1.18	41	32	34	chapter1.tex	979	
+Problem 1.19	42	33	34	chapter1.tex	990	
+Problem 1.20	42	33	34	chapter1.tex	994	
+Problem 1.21	42	33	35	chapter1.tex	1002	
+Problem 1.22	42	33	35	chapter1.tex	1006	
+Problem 1.23	42	33	35	chapter1.tex	1010	
+Problem 1.24	42	33	35	chapter1.tex	1014	
+Fig. 2.1	44	35	37	chapter2.tex	27	figures/fig2-01.tex
+Fig. 2.2	45	36	38	chapter2.tex	52	figures/fig2-02.tex
+Fig. 2.3a	49	40	41	chapter2.tex	209	figures/fig2-03a.tex
+Fig. 2.3b	50	41	41	chapter2.tex	214	figures/fig2-03b.tex
+Fig. 2.4a	51	42	42	chapter2.tex	231	figures/fig2-04a.tex
+Fig. 2.4b	52	43	43	chapter2.tex	269	figures/fig2-04b.tex
+Fig. 2.5	58	49	47	chapter2.tex	440	figures/fig2-05.tex
+Fig. 2.6	62	53	50	chapter2.tex	576	figures/fig2-06.tex
+Fig. 2.7	66	57	54	chapter2.tex	686	figures/fig2-07.tex
+Fig. 2.8	68	59	55	chapter2.tex	721	figures/fig2-08.tex
+Problem 2.1	72	63	58	chapter2.tex	828	
+Problem 2.2	72	63	58	chapter2.tex	832	
+Problem 2.3	73	64	58	chapter2.tex	846	
+Problem 2.4	73	64	58	chapter2.tex	850	
+Problem 2.5	73	64	58	chapter2.tex	856	
+Problem 2.6	73	64	58	chapter2.tex	860	
+Problem 2.7	73	64	58	chapter2.tex	864	
+Problem 2.8	73	64	59	chapter2.tex	868	
+Problem 2.9	73	64	59	chapter2.tex	872	
+Problem 2.10	74	65	59	chapter2.tex	878	
+Problem 2.11	74	65	59	chapter2.tex	890	
+Problem 2.12	74	65	59	chapter2.tex	902	
+Problem 2.13	75	66	60	chapter2.tex	916	
+Problem 2.14	75	66	60	chapter2.tex	920	
+Diagram 2.14	75	66	60	chapter2.tex	923	figures/fig2-ex14.tex
+Problem 2.15	75	66	60	chapter2.tex	927	
+Problem 2.16	75	66	60	chapter2.tex	931	
+Problem 2.17	75	66	60	chapter2.tex	943	
+Problem 2.18	76	67	61	chapter2.tex	953	
+Problem 2.19	76	67	61	chapter2.tex	957	
+Problem 2.20	76	67	61	chapter2.tex	970	
+Diagram 2.20	76	67	61	chapter2.tex	973	figures/fig2-ex20.tex
+Problem 2.21	76	67	61	chapter2.tex	977	
+Diagram 2.21	77	68	62	chapter2.tex	987	figures/fig2-ex21.tex
+Problem 2.22	77	68	62	chapter2.tex	991	
+Problem 2.23	77	68	62	chapter2.tex	995	
+Problem 2.24	77	68	62	chapter2.tex	1003	
+Problem 2.25	78	69	62	chapter2.tex	1013	
+Problem 2.26	78	69	62	chapter2.tex	1017	
+Fig. 3.1	79	70	63	chapter3.tex	14	figures/fig3-01.tex
+Fig. 3.2	82	73	65	chapter3.tex	98	figures/fig3-02.tex
+Fig. 3.3	87	78	69	chapter3.tex	235	figures/fig3-03.tex
+Fig. 3.4	88	79	69	chapter3.tex	237	figures/fig3-04.tex
+Fig. 3.5	88	79	70	chapter3.tex	239	figures/fig3-05.tex
+Fig. 3.6	89	80	70	chapter3.tex	243	figures/fig3-06.tex
+Fig. 3.7	89	80	71	chapter3.tex	245	figures/fig3-07.tex
+Fig. 3.8	90	81	71	chapter3.tex	258	figures/fig3-08.tex
+Fig. 3.9	91	82	72	chapter3.tex	273	figures/fig3-09.tex
+Fig. 3.10	91	82	72	chapter3.tex	288	figures/fig3-10.tex
+Fig. 3.11	92	83	73	chapter3.tex	290	figures/fig3-11.tex
+Fig. 3.12	97	88	76	chapter3.tex	424	figures/fig3-12.tex
+Fig. 3.13	100	91	79	chapter3.tex	521	figures/fig3-13.tex
+Fig. 3.14	105	96	82	chapter3.tex	666	figures/fig3-14.tex
+Fig. 3.15	105	96	83	chapter3.tex	671	figures/fig3-15.tex
+Table 3.1	106	97	83	chapter3.tex	687	
+Fig. 3.16	106	97	83	chapter3.tex	705	figures/fig3-16.tex
+Fig. 3.17	107	98	84	chapter3.tex	710	figures/fig3-17.tex
+Fig. 3.18	113	104	88	chapter3.tex	879	figures/fig3-18.tex
+Fig. 3.19	116	107	90	chapter3.tex	940	figures/fig3-19.tex
+Fig. 3.20	117	108	91	chapter3.tex	978	figures/fig3-20.tex
+Fig. 3.21	120	111	93	chapter3.tex	1041	figures/fig3-21.tex
+Fig. 3.22	121	112	94	chapter3.tex	1051	figures/fig3-22.tex
+Fig. 3.23	123	114	96	chapter3.tex	1077	figures/fig3-23.tex
+Fig. 3.24	124	115	96	chapter3.tex	1089	figures/fig3-24.tex
+Fig. 3.25	125	116	97	chapter3.tex	1096	figures/fig3-25.tex
+Fig. 3.26	125	116	98	chapter3.tex	1146	figures/fig3-26.tex
+Fig. 3.27	130	121	101	chapter3.tex	1259	figures/fig3-27.tex
+Fig. 3.28	131	122	101	chapter3.tex	1282	figures/fig3-28.tex
+Fig. 3.29	132	123	102	chapter3.tex	1296	figures/fig3-29.tex
+Fig. 3.30	133	124	103	chapter3.tex	1312	figures/fig3-30.tex
+Problem 3.1	135	126	104	chapter3.tex	1340	
+Problem 3.2	135	126	104	chapter3.tex	1347	
+Problem 3.3	135	126	104	chapter3.tex	1354	
+Problem 3.4	135	126	105	chapter3.tex	1369	
+Problem 3.5	136	127	105	chapter3.tex	1382	
+Problem 3.6	136	127	105	chapter3.tex	1389	
+Problem 3.7	136	127	105	chapter3.tex	1397	
+Problem 3.8	136	127	105	chapter3.tex	1403	
+Problem 3.9	136	127	105	chapter3.tex	1409	
+Problem 3.10	136	127	106	chapter3.tex	1416	
+Problem 3.11	137	128	106	chapter3.tex	1421	
+Problem 3.12	137	128	106	chapter3.tex	1424	
+Problem 3.13	137	128	106	chapter3.tex	1435	
+Problem 3.14	137	128	106	chapter3.tex	1443	
+Problem 3.15	137	128	106	chapter3.tex	1449	
+Problem 3.16	138	129	106	chapter3.tex	1455	
+Problem 3.17	138	129	106	chapter3.tex	1458	
+Problem 3.18	138	129	107	chapter3.tex	1461	
+Problem 3.19	138	129	107	chapter3.tex	1464	
+Problem 3.20	138	129	107	chapter3.tex	1475	
+Problem 3.21	139	130	107	chapter3.tex	1489	
+Problem 3.22	139	130	108	chapter3.tex	1506	
+Problem 3.23	139	130	108	chapter3.tex	1509	
+Problem 3.24	139	130	108	chapter3.tex	1512	
+Problem 3.25	139	130	108	chapter3.tex	1519	
+Problem 3.26	140	131	108	chapter3.tex	1529	
+Problem 3.27	140	131	108	chapter3.tex	1532	
+Problem 3.28	140	131	108	chapter3.tex	1539	
+Problem 3.29	140	131	108	chapter3.tex	1549	
+Problem 3.30	140	131	109	chapter3.tex	1552	
+Problem 3.31	140	131	109	chapter3.tex	1555	
+Problem 3.32	140	131	109	chapter3.tex	1562	
+Problem 3.33	141	132	109	chapter3.tex	1580	
+Problem 3.34	141	132	109	chapter3.tex	1583	
+Problem 3.35	141	132	109	chapter3.tex	1591	
+Problem 3.36	141	132	109	chapter3.tex	1599	
+Fig. 4.1	144	135	112	chapter4.tex	29	figures/fig4-01.tex
+Fig. 4.2	145	136	112	chapter4.tex	41	figures/fig4-02.tex
+Fig. 4.3	145	136	113	chapter4.tex	62	figures/fig4-03.tex
+Fig. 4.4	150	141	117	chapter4.tex	239	figures/fig4-04.tex
+Fig. 4.5	152	143	118	chapter4.tex	259	figures/fig4-05.tex
+Fig. 4.6	159	150	123	chapter4.tex	518	figures/fig4-06.tex
+Fig. 4.7	161	152	124	chapter4.tex	551	figures/fig4-07.tex
+Fig. 4.8	171	162	132	chapter4.tex	848	figures/fig4-08.tex
+Fig. 4.9	173	164	133	chapter4.tex	869	figures/fig4-09.tex
+Fig. 4.10	173	164	133	chapter4.tex	874	figures/fig4-10.tex
+Fig. 4.11	177	168	136	chapter4.tex	994	figures/fig4-11.tex
+Fig. 4.12	179	170	137	chapter4.tex	1055	figures/fig4-12.tex
+Fig. 4.13	186	177	142	chapter4.tex	1272	figures/fig4-13.tex
+Fig. 4.14	187	178	143	chapter4.tex	1283	figures/fig4-14.tex
+Fig. 4.15	187	178	143	chapter4.tex	1289	figures/fig4-15.tex
+Problem 4.1	189	180	144	chapter4.tex	1332	
+Problem 4.2	189	180	145	chapter4.tex	1336	
+Problem 4.3	189	180	145	chapter4.tex	1344	
+Problem 4.4	189	180	145	chapter4.tex	1348	
+Problem 4.5	189	180	145	chapter4.tex	1359	
+Problem 4.6	189	180	145	chapter4.tex	1363	
+Problem 4.7	189	180	145	chapter4.tex	1373	
+Problem 4.8	190	181	145	chapter4.tex	1383	
+Problem 4.9	190	181	145	chapter4.tex	1390	
+Problem 4.10	190	181	145	chapter4.tex	1394	
+Problem 4.11	190	181	145	chapter4.tex	1408	
+Problem 4.12	190	181	146	chapter4.tex	1416	
+Problem 4.13	190	181	146	chapter4.tex	1420	
+Problem 4.14	190	181	146	chapter4.tex	1427	
+Problem 4.15	190	181	146	chapter4.tex	1440	
+Problem 4.16	191	182	146	chapter4.tex	1451	
+Problem 4.17	191	182	146	chapter4.tex	1459	
+Problem 4.18	191	182	146	chapter4.tex	1466	
+Problem 4.19	191	182	146	chapter4.tex	1477	
+Problem 4.20	191	182	146	chapter4.tex	1489	
+Problem 4.21	191	182	147	chapter4.tex	1495	
+Problem 4.22	191	182	147	chapter4.tex	1499	
+Problem 4.23	192	183	147	chapter4.tex	1509	
+Problem 4.24	192	183	147	chapter4.tex	1513	
+Problem 4.25	192	183	147	chapter4.tex	1517	
+Fig. 5.1	194	185	149	chapter5.tex	45	figures/fig5-01.tex
+Fig. 5.2	201	192	154	chapter5.tex	240	figures/fig5-02.tex
+Fig. 5.3	202	193	155	chapter5.tex	276	figures/fig5-03.tex
+Fig. 5.4	211	202	161	chapter5.tex	500	figures/fig5-04.tex
+Fig. 5.5	213	204	163	chapter5.tex	556	figures/fig5-05.tex
+Fig. 5.6	216	207	165	chapter5.tex	618	figures/fig5-06.tex
+Fig. 5.7	218	209	166	chapter5.tex	650	figures/fig5-07.tex
+Fig. 5.8	223	214	169	chapter5.tex	787	figures/fig5-08.tex
+Fig. 5.9	224	215	170	chapter5.tex	799	figures/fig5-09.tex
+Fig. 5.10	227	218	173	chapter5.tex	932	figures/fig5-10.tex
+Fig. 5.11a	230	221	175	chapter5.tex	992	figures/fig5-11a.tex
+Fig. 5.11b	230	221	175	chapter5.tex	993	figures/fig5-11b.tex
+Fig. 5.12	233	224	177	chapter5.tex	1058	figures/fig5-12.tex
+Fig. 5.13	235	226	178	chapter5.tex	1114	figures/fig5-13.tex
+Problem 5.1	241	232	183	chapter5.tex	1292	
+Problem 5.2	242	233	183	chapter5.tex	1301	
+Problem 5.3	242	233	183	chapter5.tex	1309	
+Problem 5.4	242	233	183	chapter5.tex	1316	
+Problem 5.5	242	233	183	chapter5.tex	1320	
+Problem 5.6	242	233	183	chapter5.tex	1332	
+Problem 5.7	243	234	184	chapter5.tex	1350	
+Problem 5.8	243	234	184	chapter5.tex	1354	
+Problem 5.9	243	234	184	chapter5.tex	1358	
+Problem 5.10	243	234	184	chapter5.tex	1362	
+Problem 5.11	243	234	184	chapter5.tex	1366	
+Problem 5.12	243	234	184	chapter5.tex	1370	
+Problem 5.13	244	235	185	chapter5.tex	1385	
+Diagram 5.13	244	235	185	chapter5.tex	1392	figures/fig5-ex13.tex
+Problem 5.14	244	235	185	chapter5.tex	1396	
+Problem 5.15	244	235	185	chapter5.tex	1400	
+Problem 5.16	244	235	185	chapter5.tex	1404	
+Problem 5.17	244	235	185	chapter5.tex	1408	
+Problem 5.18	244	235	185	chapter5.tex	1412	
+Problem 5.19	244	235	185	chapter5.tex	1419	
+Problem 5.20	245	236	185	chapter5.tex	1425	
+Diagram 5.20	245	236	185	chapter5.tex	1428	figures/fig5-ex20.tex
+Problem 5.21	245	236	186	chapter5.tex	1432	
+Problem 5.22	245	236	186	chapter5.tex	1436	
+Problem 5.23	245	236	186	chapter5.tex	1440	
+Problem 5.24	245	236	186	chapter5.tex	1444	
+Problem 5.25	245	236	186	chapter5.tex	1448	
+Problem 5.26	245	236	186	chapter5.tex	1455	
+Problem 5.27	246	237	186	chapter5.tex	1461	
+Problem 5.28	246	237	187	chapter5.tex	1473	
+Problem 5.29	246	237	187	chapter5.tex	1481	
+Problem 5.30	246	237	187	chapter5.tex	1489	
+Fig. 6.1	248	239	189	chapter6.tex	23	figures/fig6-01.tex
+Fig. 6.2	256	247	194	chapter6.tex	281	figures/fig6-02.tex
+Fig. 6.3	262	253	199	chapter6.tex	471	figures/fig6-03.tex
+Fig. 6.4	265	256	201	chapter6.tex	566	figures/fig6-04.tex
+Fig. 6.5	267	258	203	chapter6.tex	600	figures/fig6-05.tex
+Fig. 6.6	274	265	208	chapter6.tex	776	figures/fig6-06.tex
+Fig. 6.7	277	268	210	chapter6.tex	848	figures/fig6-07.tex
+Fig. 6.8	278	269	211	chapter6.tex	878	figures/fig6-08.tex
+Fig. 6.9	278	269	211	chapter6.tex	883	figures/fig6-09.tex
+Fig. 6.10	279	270	212	chapter6.tex	895	figures/fig6-10.tex
+Fig. 6.11	280	271	212	chapter6.tex	906	figures/fig6-11.tex
+Problem 6.1	281	272	212	chapter6.tex	916	
+Problem 6.2	281	272	213	chapter6.tex	920	
+Problem 6.3	281	272	213	chapter6.tex	926	
+Problem 6.4	281	272	213	chapter6.tex	935	
+Problem 6.5	281	272	213	chapter6.tex	939	
+Problem 6.6	281	272	213	chapter6.tex	946	
+Diagram 6.6	281	272	213	chapter6.tex	950	figures/fig6-ex06.tex
+Problem 6.7	282	273	213	chapter6.tex	963	
+Problem 6.8	282	273	214	chapter6.tex	972	
+Problem 6.9	282	273	214	chapter6.tex	976	
+Problem 6.10	282	273	214	chapter6.tex	980	
+Problem 6.11	282	273	214	chapter6.tex	988	
+Diagram 6.11	282	273	214	chapter6.tex	991	figures/fig6-ex11.tex
+Problem 6.12	283	274	214	chapter6.tex	998	
+Diagram 6.12	283	274	214	chapter6.tex	1001	figures/fig6-ex12.tex
+Problem 6.13	283	274	214	chapter6.tex	1006	
+Diagram 6.13	283	274	214	chapter6.tex	1009	figures/fig6-ex13.tex
+Problem 6.14	283	274	214	chapter6.tex	1014	
+Diagram 6.14	283	274	215	chapter6.tex	1017	figures/fig6-ex14.tex
+Problem 6.15	283	274	215	chapter6.tex	1021	
+Problem 6.16	284	275	215	chapter6.tex	1039	
+Problem 6.17	284	275	215	chapter6.tex	1043	
+Problem 6.18	284	275	215	chapter6.tex	1051	
+Problem 6.19	284	275	215	chapter6.tex	1055	
+Problem 6.20	284	275	215	chapter6.tex	1059	
+Problem 6.21	284	275	216	chapter6.tex	1063	
+Problem 6.22	284	275	216	chapter6.tex	1067	
+Problem 6.23	284	275	216	chapter6.tex	1071	
+Fig. 7.1	286	277	218	chapter7.tex	22	figures/fig7.1.tex
+Fig. 7.2	289	280	220	chapter7.tex	85	figures/fig7.2.tex
+Table 7.1	296	287	225	chapter7.tex	247	
+Fig. 7.3	299	290	227	chapter7.tex	345	figures/fig7.3.tex
+Table 7.2	299	290	228	chapter7.tex	363	
+Fig. 7.4	315	306	239	chapter7.tex	851	figures/fig7.4.tex
+Fig. 7.5	335	326	253	chapter7.tex	1368	figures/fig7.5.tex
+Problem 7.1	337	328	254	chapter7.tex	1423	
+Problem 7.2	337	328	254	chapter7.tex	1428	
+Problem 7.3	337	328	254	chapter7.tex	1433	
+Problem 7.4	337	328	255	chapter7.tex	1445	
+Problem 7.5	338	329	255	chapter7.tex	1454	
+Problem 7.6	338	329	255	chapter7.tex	1461	
+Problem 7.7	338	329	255	chapter7.tex	1466	
+Problem 7.8	338	329	255	chapter7.tex	1475	
+Problem 7.9	338	329	255	chapter7.tex	1480	
+Problem 7.10	338	329	255	chapter7.tex	1489	
+Problem 7.11	338	329	255	chapter7.tex	1494	
+Problem 7.12	338	329	256	chapter7.tex	1499	
+Problem 7.13	339	330	256	chapter7.tex	1518	
+Problem 7.14	339	330	256	chapter7.tex	1525	
+Problem 7.15	339	330	256	chapter7.tex	1530	
+Problem 7.16	339	330	256	chapter7.tex	1539	
+Problem 7.17	339	330	256	chapter7.tex	1544	
+Problem 7.18	339	330	256	chapter7.tex	1549	
+Problem 7.19	340	331	256	chapter7.tex	1557	
+Problem 7.20	340	331	257	chapter7.tex	1564	
+Problem 7.21	340	331	257	chapter7.tex	1569	
+Problem 7.22	340	331	257	chapter7.tex	1580	
+Problem 7.23	340	331	257	chapter7.tex	1587	
+Problem 7.24	341	332	257	chapter7.tex	1602	
+Problem 7.25	341	332	257	chapter7.tex	1607	
+Problem 7.26	341	332	257	chapter7.tex	1612	
+Problem 7.27	341	332	258	chapter7.tex	1617	
+Problem 7.28	341	332	258	chapter7.tex	1626	
+Problem 7.29	341	332	258	chapter7.tex	1631	
+Problem 7.30	341	332	258	chapter7.tex	1636	
+Problem 7.31	342	333	258	chapter7.tex	1647	
+Problem 7.32	342	333	258	chapter7.tex	1651	
+Fig. 8.1	354	345	267	chapter8.tex	344	figures/fig8.1.tex
+Fig. 8.2	356	347	268	chapter8.tex	376	figures/fig8.2.tex
+Fig. 8.3	366	357	276	chapter8.tex	630	figures/fig8.3.tex
+Problem 8.1	371	362	279	chapter8.tex	751	
+Problem 8.2	371	362	279	chapter8.tex	760	
+Problem 8.3	371	362	279	chapter8.tex	764	
+Problem 8.4	371	362	279	chapter8.tex	768	
+Problem 8.5	371	362	279	chapter8.tex	772	
+Problem 8.6	371	362	279	chapter8.tex	776	
+Problem 8.7	371	362	279	chapter8.tex	783	
+Problem 8.8	371	362	279	chapter8.tex	787	
+Problem 8.9	371	362	280	chapter8.tex	791	
+Problem 8.10	372	363	280	chapter8.tex	813	
+Problem 8.11	372	363	280	chapter8.tex	823	
+Problem 8.12	372	363	280	chapter8.tex	831	
+Problem 8.13	372	363	280	chapter8.tex	835	
+Problem 8.14	373	364	280	chapter8.tex	841	
+Problem 8.15	373	364	281	chapter8.tex	849	
+Problem 8.16	373	364	281	chapter8.tex	857	
+Problem 8.17	373	364	281	chapter8.tex	872	
+Problem 8.18	373	364	281	chapter8.tex	876	
+Problem 8.19	373	364	281	chapter8.tex	880	
+Diagram 8.19	373	364	281	chapter8.tex	882	figures/fig8.19.tex
+Problem 8.20	373	364	281	chapter8.tex	885	
+Problem 8.21	374	365	281	chapter8.tex	891	
+Diagram 8.21	374	365	282	chapter8.tex	893	figures/fig8.21.tex
+Problem 8.22	374	365	282	chapter8.tex	898	
+Problem 8.23	374	365	282	chapter8.tex	902	
+Problem 8.24	374	365	282	chapter8.tex	915	
+Diagram 8.24	375	366	282	chapter8.tex	920	figures/fig8.24.tex
+Problem 8.25	375	366	282	chapter8.tex	923	
+Problem 8.26	375	366	282	chapter8.tex	927	
+Diagram 8.26	375	366	283	chapter8.tex	929	figures/fig8.26.tex
+Problem 8.27	375	366	283	chapter8.tex	940	
+Problem 8.28	375	366	283	chapter8.tex	954	
+Problem 8.29	376	367	283	chapter8.tex	960	
+Problem 8.30	376	367	283	chapter8.tex	964	
+Problem 8.31	376	367	283	chapter8.tex	968	
+Problem 8.32	376	367	283	chapter8.tex	972	
+Problem 8.33	376	367	283	chapter8.tex	976	
+Problem 8.34	376	367	284	chapter8.tex	980	
+Problem 8.35	376	367	284	chapter8.tex	992	
+Table 9.1	382	373	289	chapter9.tex	144	
+Fig. 9.1	389	380	294	chapter9.tex	354	figures/fig9.1.tex
+Fig. 9.2	409	400	308	chapter9.tex	939	figures/fig9.2.tex
+Fig. 9.3	409	400	308	chapter9.tex	945	figures/fig9.3.tex
+Fig. 9.4	429	420	322	chapter9.tex	1441	figures/fig9.4.tex
+Problem 9.1	430	421	323	chapter9.tex	1466	
+Problem 9.2	431	422	323	chapter9.tex	1476	
+Problem 9.3	431	422	323	chapter9.tex	1487	
+Problem 9.4	431	422	323	chapter9.tex	1491	
+Problem 9.5	431	422	323	chapter9.tex	1499	
+Problem 9.6	431	422	324	chapter9.tex	1507	
+Problem 9.7	431	422	324	chapter9.tex	1523	
+Problem 9.8	431	422	324	chapter9.tex	1531	
+Problem 9.9	432	423	324	chapter9.tex	1544	
+Problem 9.10	432	423	324	chapter9.tex	1559	
+Problem 9.11	432	423	324	chapter9.tex	1567	
+Problem 9.12	432	423	324	chapter9.tex	1578	
+Problem 9.13	432	423	325	chapter9.tex	1585	
+Problem 9.14	432	423	325	chapter9.tex	1589	
+Problem 9.15	433	424	325	chapter9.tex	1602	
+Problem 9.16	433	424	325	chapter9.tex	1614	
+Problem 9.17	433	424	325	chapter9.tex	1622	
+Problem 9.18	433	424	325	chapter9.tex	1633	
+Problem 9.19	433	424	325	chapter9.tex	1637	
+Problem 9.20	433	424	325	chapter9.tex	1645	
+Problem 9.21	433	424	325	chapter9.tex	1653	
+Problem 9.22	434	425	326	chapter9.tex	1675	
+Problem 9.23	434	425	326	chapter9.tex	1687	
+Problem 9.24	435	426	326	chapter9.tex	1703	
+Problem 9.25	435	426	326	chapter9.tex	1713	
+Problem 9.26	435	426	327	chapter9.tex	1723	
+Problem 9.27	435	426	327	chapter9.tex	1733	
+Problem 9.28	436	427	327	chapter9.tex	1756	
+Problem 9.29	436	427	327	chapter9.tex	1774	
+Problem 9.30	436	427	328	chapter9.tex	1782	
+Problem 9.31	436	427	328	chapter9.tex	1792	
+Problem 9.32	437	428	328	chapter9.tex	1802	
+Problem 9.33	437	428	328	chapter9.tex	1814	
+Problem 9.34	437	428	328	chapter9.tex	1818	
+Problem 9.35	437	428	328	chapter9.tex	1822	
+Problem 9.36	437	428	328	chapter9.tex	1830	
+Problem 9.37	437	428	329	chapter9.tex	1844	
+Problem 9.38	438	429	329	chapter9.tex	1854	
+Problem 9.39	438	429	329	chapter9.tex	1858	
+Problem 9.40	438	429	329	chapter9.tex	1868	
+Problem 9.41	438	429	329	chapter9.tex	1872	
+Fig. 10.1	449	440	337	chapter10.tex	300	figures/fig10.1.tex
+Table (p. 442)	451	442	339	chapter10.tex	362	
+Fig. 10.2	462	453	346	chapter10.tex	657	figures/fig10.2.tex
+Fig. 10.3	463	454	347	chapter10.tex	676	figures/fig10.3.tex
+Fig. 10.4	472	463	354	chapter10.tex	912	figures/fig10.4.tex
+Fig. 10.5	478	469	358	chapter10.tex	1065	figures/fig10.5.tex
+Fig. 10.6	483	474	362	chapter10.tex	1189	figures/fig10.6.tex
+Fig. 10.7	486	477	364	chapter10.tex	1255	figures/fig10.7.tex
+Problem 10.1	487	478	364	chapter10.tex	1271	
+Problem 10.2	487	478	364	chapter10.tex	1275	
+Problem 10.3	487	478	364	chapter10.tex	1279	
+Problem 10.4	487	478	365	chapter10.tex	1286	
+Problem 10.5	487	478	365	chapter10.tex	1295	
+Problem 10.6	487	478	365	chapter10.tex	1307	
+Problem 10.7	488	479	365	chapter10.tex	1318	
+Problem 10.8	488	479	365	chapter10.tex	1328	
+Problem 10.9	488	479	365	chapter10.tex	1336	
+Problem 10.10	488	479	366	chapter10.tex	1347	
+Problem 10.11	488	479	366	chapter10.tex	1351	
+Problem 10.12	488	479	366	chapter10.tex	1359	
+Problem 10.13	489	480	366	chapter10.tex	1371	
+Problem 10.14	489	480	366	chapter10.tex	1375	
+Problem 10.15	489	480	366	chapter10.tex	1379	
+Problem 10.16	489	480	366	chapter10.tex	1387	
+Problem 10.17	489	480	366	chapter10.tex	1398	
+Problem 10.18	489	480	367	chapter10.tex	1402	
+Problem 10.19	489	480	367	chapter10.tex	1406	
+Problem 10.20	489	480	367	chapter10.tex	1410	
+Problem 10.21	490	481	367	chapter10.tex	1416	
+Problem 10.22	490	481	367	chapter10.tex	1420	
+Problem 10.23	490	481	367	chapter10.tex	1424	
+Problem 10.24	490	481	367	chapter10.tex	1428	
+Problem 10.25	490	481	367	chapter10.tex	1432	
+Problem 10.26	490	481	367	chapter10.tex	1436	
+Problem 10.27	490	481	367	chapter10.tex	1440	
+Problem 10.28	490	481	367	chapter10.tex	1444	
+Fig. 11.1	495	486	371	chapter11.tex	63	figures/fig11.1.tex
+Fig. 11.2	496	487	372	chapter11.tex	66	figures/fig11.2.tex
+Fig. 11.3	500	491	374	chapter11.tex	126	figures/fig11.3.tex
+Fig. 11.4	504	495	377	chapter11.tex	188	figures/fig11.4.tex
+Fig. 11.5	505	496	378	chapter11.tex	197	figures/fig11.5.tex
+Fig. 11.6	507	498	380	chapter11.tex	230	figures/fig11.6.tex
+Fig. 11.7	508	499	381	chapter11.tex	255	figures/fig11.7.tex
+Fig. 11.8a	509	500	381	chapter11.tex	260	figures/fig11.8a.tex
+Fig. 11.8bc	510	501	382	chapter11.tex	267	figures/fig11.8bc.tex
+Fig. 11.9	511	502	383	chapter11.tex	278	figures/fig11.9.tex
+Fig. 11.10a	512	503	384	chapter11.tex	291	figures/fig11.10a.tex
+Fig. 11.10b	513	504	385	chapter11.tex	303	figures/fig11.10b.tex
+Fig. 11.11	516	507	387	chapter11.tex	338	figures/fig11.11.tex
+Fig. 11.12	517	508	388	chapter11.tex	342	figures/fig11.12.tex
+Table 11.1	520	511	391	chapter11.tex	402	
+Fig. 11.13	521	512	392	chapter11.tex	446	figures/fig11.13.tex
+Fig. 11.14	522	513	393	chapter11.tex	450	figures/fig11.14.tex
+Fig. 11.15	524	515	395	chapter11.tex	477	figures/fig11.15.tex
+Fig. 11.16	526	517	397	chapter11.tex	496	figures/fig11.16.tex
+Fig. 11.17	529	520	399	chapter11.tex	550	figures/fig11.17.tex
+Problem 11.1	531	522	400	chapter11.tex	588	
+Problem 11.2	531	522	400	chapter11.tex	592	
+Problem 11.3	531	522	401	chapter11.tex	600	
+Problem 11.4	531	522	401	chapter11.tex	608	
+Problem 11.5	532	523	401	chapter11.tex	617	
+Problem 11.6	532	523	401	chapter11.tex	621	
+Problem 11.7	532	523	401	chapter11.tex	635	
+Problem 11.8	532	523	401	chapter11.tex	647	
+Problem 11.9	533	524	402	chapter11.tex	659	
+Problem 11.10	533	524	402	chapter11.tex	669	
+Problem 11.11	533	524	402	chapter11.tex	677	
+Problem 11.12	533	524	402	chapter11.tex	685	
+Problem 11.13	533	524	402	chapter11.tex	700	
+Problem 11.14	534	525	402	chapter11.tex	711	
+Problem 11.15	534	525	402	chapter11.tex	715	
+Problem 11.16	534	525	403	chapter11.tex	719	
+Problem 12.1	564	555	424	chapter12.tex	825	
+Problem 12.2	564	555	424	chapter12.tex	829	
+Problem 12.3	564	555	424	chapter12.tex	833	
+Problem 12.4	564	555	424	chapter12.tex	839	
+Problem 12.5	564	555	424	chapter12.tex	843	
+Diagram 12.5	565	556	425	chapter12.tex	848	figures/fig12.5.tex
+Problem 12.6	565	556	425	chapter12.tex	851	
+Problem 12.7	565	556	425	chapter12.tex	859	
+Problem 12.8	565	556	425	chapter12.tex	867	
+Problem 12.9	565	556	425	chapter12.tex	871	
+Problem 12.10	565	556	425	chapter12.tex	875	
+Problem 12.11	566	557	425	chapter12.tex	881	
+Diagram 12.11	566	557	425	chapter12.tex	883	figures/fig12.11.tex
+Fig. 13.1	567	558	426	chapter13.tex	16	figures/fig13.1.tex
+Fig. 13.2	577	568	434	chapter13.tex	259	figures/fig13.2.tex
+Fig. 13.3	579	570	435	chapter13.tex	303	figures/fig13.3.tex
+Table (p. 571)	580	571	435	chapter13.tex	309	
+Table 13.1	585	576	439	chapter13.tex	470	
+Fig. 13.4	589	580	442	chapter13.tex	593	figures/fig13.4.tex
+Fig. 13.5	590	581	443	chapter13.tex	612	figures/fig13.5.tex
+Fig. 13.6	601	592	450	chapter13.tex	872	figures/fig13.6.tex
+Fig. 13.7	602	593	452	chapter13.tex	920	figures/fig13.7.tex
+Problem 13.1	607	598	455	chapter13.tex	1061	
+Problem 13.2	607	598	455	chapter13.tex	1071	
+Problem 13.3	608	599	455	chapter13.tex	1079	
+Problem 13.4	608	599	455	chapter13.tex	1083	
+Problem 13.5	608	599	455	chapter13.tex	1095	
+Problem 13.6	608	599	456	chapter13.tex	1103	
+Problem 13.7	608	599	456	chapter13.tex	1121	
+Problem 13.8	609	600	456	chapter13.tex	1135	
+Problem 13.9	609	600	456	chapter13.tex	1143	
+Problem 13.10	609	600	456	chapter13.tex	1151	
+Problem 13.11	609	600	456	chapter13.tex	1162	
+Problem 13.12	609	600	457	chapter13.tex	1176	
+Problem 13.13	609	600	457	chapter13.tex	1184	
+Table B.1	615	606	461	appendixB.tex	21	
+Table B.2	616	607	463	appendixB.tex	93	
+Fig. B.1	618	609	464	appendixB.tex	136	figures/figB.1.tex
+Table B.3	619	610	464	appendixB.tex	139	
+Table B.4	620	611	465	appendixB.tex	177	
+Table (p. 611)	620	611	465	appendixB.tex	187	
+Fig. B.2	624	615	468	appendixB.tex	291	figures/figB.2.tex
+Fig. B.3	625	616	469	appendixB.tex	294	figures/figB.3.tex

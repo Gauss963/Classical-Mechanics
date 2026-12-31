@@ -1,0 +1,19 @@
+% Fig. 1.7: Atwood's machine. Coordinates: pixels of PDF p. 37.
+% Pulley: centre (726.5,210), radius 54; the ropes are the vertical tangents x=672.5 and x=780.5.
+\begin{tikzpicture}[scan]
+  \foreach \a/\b in {551/608,612/622,626/686,690/698,702/749,754/763,767/827,831/841,845/885}
+    \draw[line cap=butt] (\a,210) -- (\b,210);
+  \draw[curve] (726.5,210) circle[radius=54];
+  \node[dot] at (726.5,210) {};
+  \draw[curve] (672.5,210) -- (672.5,402.5) (780.5,210) -- (780.5,461.5);
+  \draw[curve] (654.5,402.5) rectangle (691.5,438.5);
+  \draw[curve] (760,461.5) rectangle (796.5,498.5);
+  \node[lab] at (673,421) {$M_1$};
+  \node[lab] at (778.5,480.5) {$M_2$};
+  \draw[pointer] (634.5,313) -- (634.5,210); \draw[pointer] (634.5,331) -- (634.5,438.5);
+  \draw (623,438.5) -- (645,438.5);
+  \node[lab] at (634.5,322) {$x$};
+  \draw[pointer] (817,341) -- (817,210); \draw[pointer] (817,363) -- (817,499);
+  \draw (804.5,499) -- (828.5,499);
+  \node[lab] at (818,352) {$l-x$};
+\end{tikzpicture}

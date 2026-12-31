@@ -1,0 +1,11 @@
+% Fig. 2.7: change in a position vector under translation. Coordinates: pixels of PDF p. 66.
+\begin{tikzpicture}[scan]
+  \draw (583,1115) -- (583,1383);
+  \draw (551,1352) -- (875,1352);
+  \draw[vector] (583,1352) -- (759,1140);
+  \draw[vector] (583,1352) -- (875,1140);
+  \draw[vector] (759,1140) -- (875,1140);
+  \node[lab] at (806,1123) {$\dd q_j\vect n$};
+  \node[lab] at (658,1214) {\fontsize{9}{9}\selectfont$\vect r_i(q_j)$};
+  \node[lab] at (787,1260) {\fontsize{9}{9}\selectfont$\vect r_i(q_j+\dd q_j)$};
+\end{tikzpicture}

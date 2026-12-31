@@ -1,0 +1,9 @@
+\begin{tikzpicture}[font=\small]
+\draw (-3,0)--(3,0) node[below]{$q_1$} (0,-2.5)--(0,2.5) node[left]{$p_1$};
+\draw[curve] (0,0) circle (2);
+\draw[curve,Field] (0,0) circle (1.2);
+\draw[curve,Spin] (0,0) circle (.4);
+\node[Orbit] at (1.21,2.08) {$E_1>E_2$};
+\draw[pointer,Field] (1.91,1.55) node[right]{$E_1\sim E_2$}--(39:1.22);
+\draw[pointer,Spin] (2.27,.98) node[right]{$E_1<E_2$}--(23:.42);
+\end{tikzpicture}

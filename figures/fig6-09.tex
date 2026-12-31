@@ -7,7 +7,7 @@
   \foreach \k in {1,...,5} \draw (468.5,{1101.6-71.1*\k}) -- +(13.5,0);
   \draw (468.5,675.5) -- +(13.5,0);
   \foreach \k in {1,...,8} \draw ({474.1+70.42*\k},1094.5) -- +(0,14);
-  \draw[curve] plot[smooth,samples=298,domain=474.6:1037.4,variable=\x] (\x,{817.2-71.1*sin(7.83801*(\x-475.8))});
+  \draw[curve,draw=Spin] plot[smooth,samples=298,domain=474.6:1037.4,variable=\x] (\x,{817.2-71.1*sin(7.83801*(\x-475.8))});
   \draw[curve] plot[smooth,samples=121,domain=474.6:1037.4,variable=\x] (\x,{1101.6-71.1*.44/(1.2-cos(1.354402*(\x-582.2)))});
   \draw[axis] (396.8,699.5) -- (396.8,667); \draw[axis] (968.5,1139) -- (1034,1139);
   \draw[line width=.6pt] (763.3,723.5) -- (763.3,742) (809,723.5) -- (809,742);
@@ -20,8 +20,8 @@
   \node[lab] at (415.5,887) {$\langle\omega\rangle-\alpha=3$};
   \node[lab] at (457.5,958) {2};
   \node[lab] at (457,1029.5) {1};
-  \node[lab] at (1046,834) {$B$};
-  \node[lab] at (1044.5,1013.5) {$A$};
+  \node[lab,Spin] at (1046,834) {$B$};
+  \node[lab,Orbit] at (1044.5,1013.5) {$A$};
   \node[lab] at (935,1140) {time $t$};
   \node[lab] at (544.52,1119.5) {50};
   \node[lab] at (614.94,1119.5) {100};

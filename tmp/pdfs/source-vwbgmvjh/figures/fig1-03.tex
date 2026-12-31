@@ -1,0 +1,11 @@
+% Fig. 1.3: shift of the reference point for the angular momentum. Coordinates: pixels of PDF p. 17.
+\begin{tikzpicture}[scan]
+  \draw (581.5,926) -- (581.5,1193); \draw (551,1161.5) -- (868,1161.5);
+  \node[lab] at (572,1174) {$O$};
+  \coordinate (O) at (581.5,1161.5); \coordinate (i) at (707.5,946); \coordinate (C) at (791,1040.5);
+  \draw[vector,shorten >=2pt] (O) -- (i); \draw[vector,shorten >=2pt] (O) -- (C); \draw[vector,shorten >=2pt] (C) -- (i);
+  \node[dot] at (i) {}; \node[dot] at (C) {};
+  \node[lab] at (706,929) {$i$};
+  \node[lab] at (630.5,1045) {$\vect{r}_i$}; \node[lab] at (711,1106) {$\vect{R}$}; \node[lab] at (766,988) {$\vect{r}'_i$};
+  \node[lab,anchor=west,align=left] at (809,1043) {\small Center\\[-1pt]\small of mass};
+\end{tikzpicture}

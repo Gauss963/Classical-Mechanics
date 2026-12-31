@@ -1,0 +1,23 @@
+% Fig. 6.5: degenerate modes of the symmetrical triatomic molecule. Coordinates: pixels of PDF p. 267.
+% Ellipses fitted to the scan: centres (583,1309.6), (714.9,1309.6), (844.8,1309.6), major axes at 105.13 degrees,
+% semiaxes 68.74 and 32.56 (end atoms), 39.56 and 19 (centre atom). They cross the axis at the right at the parameters
+% 262.67 and 262.58 degrees, where they are interrupted. End atoms move clockwise, the centre atom counterclockwise.
+\begin{tikzpicture}[scan]
+  \draw (535,1309.6) -- (544.5,1309.6) (552,1309.6) -- (691,1309.6) (700.5,1309.6) -- (804.5,1309.6) (815,1309.6) -- (891,1309.6);
+  \foreach \x in {583,714.9,844.8} \node[dot,minimum size=1.2mm] at (\x,1309.6) {};
+  \foreach \x in {583,844.8} {
+    \begin{scope}[shift={(\x,1309.6)},rotate=-105.13]
+      \draw[curve] ({68.74*cos(266.67)},{32.56*sin(266.67)})
+        arc[start angle=266.67,end angle=618.67,x radius=68.74,y radius=32.56];
+      \draw[curve,-{Latex[length=2mm,width=1.5mm]}] ({68.74*cos(201)},{32.56*sin(201)})
+        arc[start angle=201,end angle=215,x radius=68.74,y radius=32.56];
+      \node[dot,minimum size=1.2mm] at ({68.74*cos(145.8)},{32.56*sin(145.8)}) {};
+    \end{scope}}
+  \begin{scope}[shift={(714.9,1309.6)},rotate=-105.13]
+    \draw[curve] ({39.56*cos(269.6)},{19*sin(269.6)})
+      arc[start angle=269.6,end angle=615.6,x radius=39.56,y radius=19];
+    \draw[curve,-{Latex[length=2mm,width=1.5mm]}] ({39.56*cos(320)},{19*sin(320)})
+      arc[start angle=320,end angle=292,x radius=39.56,y radius=19];
+    \node[dot,minimum size=1.2mm] at ({39.56*cos(24.1)},{19*sin(24.1)}) {};
+  \end{scope}
+\end{tikzpicture}

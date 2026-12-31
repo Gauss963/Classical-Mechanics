@@ -1,0 +1,21 @@
+% Fig. 5.2: moment of inertia about an axis n through O. Coordinates: pixels of PDF p. 201.
+% The outline runs through points traced on the scan; the dashed line is exactly perpendicular to the axis.
+\begin{tikzpicture}[scan]
+  \coordinate (T) at (706,1078); \coordinate (U) at (617,1375); \coordinate (P) at (794.5,1179);
+  \coordinate (O) at ($(T)!.7037!(U)$); \coordinate (N) at ($(T)!.468!(U)$);
+  \draw[curve,line width=1.4pt] plot[smooth cycle,tension=.5] coordinates {
+    (660,1128.5) (680,1129.5) (719.9,1132.6) (760,1134.1) (800,1135.4) (819.8,1139.7) (836.1,1146.9) (845.1,1155.8)
+    (859.8,1165.3) (877.1,1172.9) (884.4,1184.2) (882.8,1195.9) (875.2,1209.1) (870.1,1232) (874.4,1256.2) (884,1278)
+    (888.9,1302) (885.2,1323.1) (874.9,1340.9) (865,1349.5) (857,1350.6) (849.1,1347.8) (839,1342) (827.9,1338.4)
+    (812,1337.1) (790,1338.2) (765,1337.6) (739.9,1334.6) (709.8,1327.8) (679.8,1320) (660,1316.1) (644.9,1318.8)
+    (620.3,1329.7) (610.2,1334.5) (600,1335.4) (587.9,1331.2) (580.1,1321) (578.2,1300) (574.4,1282.9) (565.1,1263.9)
+    (552.4,1245.8) (549.2,1231) (554.1,1219.9) (565,1211) (576.9,1199.9) (588.4,1182.2) (593.5,1168.2) (600.4,1155.3)
+    (612.5,1142.6) (630.5,1133.3) (645.1,1129.6)};
+  \draw (T) -- (U);
+  \draw[dashes,line width=1pt,dash pattern=on 6.5pt off 2.2pt,line cap=butt] ($(T)!(P)!(U)$) -- (P);
+  \begin{scope}[line width=1.8pt,line cap=butt,-{Latex[length=3.2mm,width=2mm]}]
+    \draw (O) -- (N); \draw (O) -- (P);
+  \end{scope}
+  \node[dot,minimum size=1.6mm] at (O) {};
+  \node[lab] at (639.5,1253) {$\vect{n}$}; \node[lab] at (735,1242) {$\vect{r}_i$}; \node[lab] at (651.5,1301) {$O$};
+\end{tikzpicture}

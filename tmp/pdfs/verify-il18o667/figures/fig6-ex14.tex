@@ -1,0 +1,19 @@
+% Chapter 6, Exercise 14: coupled circuit (no number in the book). Coordinates: pixels of PDF p. 283.
+% The coils are trochoids (half width of the loops 4.5, half height 7.2).
+\begin{tikzpicture}[scan,line width=.9pt]
+  \draw (622.8,756.8) -- (547.2,756.8) -- plot[smooth,samples=229,domain=-98.0:3338.0,variable=\u] ({546.20-7.20*cos(\u)},{827.75+0.02139*\u+4.50*sin(\u)})
+    -- (547.2,972.5) -- (872.6,972.5);
+  \draw (793.7,756.8) -- (872.6,756.8) -- plot[smooth,samples=229,domain=-106.1:3346.1,variable=\u] ({870.60-7.20*cos(\u)},{827.68+0.02177*\u+4.50*sin(\u)})
+    -- (872.6,972.5);
+  \draw (630.5,756.8) -- (784.8,756.8) (708.7,756.8) -- (708.7,804.8);
+  \draw (708.7,812.9) -- plot[smooth,samples=229,domain=-104.5:3344.5,variable=\u] ({706.90-7.20*cos(\u)},{868.88+0.02177*\u+4.50*sin(\u)})
+    -- (708.7,972.5);
+  \draw[line width=1.1pt] (622.8,737.5) -- +(0,35.5) (630.5,737.5) -- +(0,35.5) (784.8,737) -- +(0,35.5) (793.7,737) -- +(0,35.5)
+    (692,804.8) -- +(32.5,0) (692,812.9) -- +(32.5,0);
+  \node[lab] at (627.3,791.5) {$C_1$};
+  \node[lab] at (789.7,790.5) {$C_2$};
+  \node[lab] at (741.2,812.5) {$C_3$};
+  \node[lab] at (521.5,862.5) {$L_1$};
+  \node[lab] at (895,861.5) {$L_2$};
+  \node[lab] at (733.3,907) {$L_3$};
+\end{tikzpicture}

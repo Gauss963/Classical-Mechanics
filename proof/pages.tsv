@@ -140,7 +140,7 @@ scan	folio	title	part	pdf_anchor	pdf_first	pdf_last	source	line	equations	items
 139	130	The Central Force Problem	3　The Central Force Problem	107	107	108	chapter3.tex	1482		Problem 3.21, Problem 3.22, Problem 3.23, Problem 3.24, Problem 3.25
 140	131	The Central Force Problem	3　The Central Force Problem	108	108	109	chapter3.tex	1522		Problem 3.26, Problem 3.27, Problem 3.28, Problem 3.29, Problem 3.30, Problem 3.31, Problem 3.32
 141	132	The Central Force Problem	3　The Central Force Problem	109	109	109	chapter3.tex	1564		Problem 3.33, Problem 3.34, Problem 3.35, Problem 3.36
-142	133	The Central Force Problem	3　The Central Force Problem	109	109	109	chapter3.tex	1601		
+142	133	The Central Force Problem	3　The Central Force Problem	109	109	110	chapter3.tex	1601		
 143	134	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	111	111	111	chapter4.tex	5	4.1	
 144	135	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	111	111	112	chapter4.tex	21		Fig. 4.1
 145	136	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	112	112	113	chapter4.tex	37		Fig. 4.2, Fig. 4.3
@@ -248,39 +248,39 @@ scan	folio	title	part	pdf_anchor	pdf_first	pdf_last	source	line	equations	items
 247	238	Oscillations	6　Oscillations	188	188	188	chapter6.tex	5	6.1	
 248	239	Oscillations	6　Oscillations	188	188	189	chapter6.tex	18	6.2, 6.3	Fig. 6.1
 249	240	Oscillations	6　Oscillations	189	189	190	chapter6.tex	36	6.4, 6.5, 6.6, 6.7, 6.8	
-250	241	Oscillations	6　Oscillations	190	190	191	chapter6.tex	65	6.9, 6.10, 6.11, 6.12	
-251	242	Oscillations	6　Oscillations	191	191	191	chapter6.tex	94	6.13, 6.14, 6.15, 6.16, 6.17	
+250	241	Oscillations	6　Oscillations	190	190	190	chapter6.tex	65	6.9, 6.10, 6.11, 6.12	
+251	242	Oscillations	6　Oscillations	190	190	191	chapter6.tex	94	6.13, 6.14, 6.15, 6.16, 6.17	
 252	243	Oscillations	6　Oscillations	191	191	192	chapter6.tex	125	6.18, 6.19, 6.20, 6.21	
-253	244	Oscillations	6　Oscillations	192	192	193	chapter6.tex	150	6.17', 6.22a, 6.22b, 6.23	
-254	245	Oscillations	6　Oscillations	193	193	193	chapter6.tex	181	6.24, 6.25, 6.26, 6.26'	
+253	244	Oscillations	6　Oscillations	192	192	192	chapter6.tex	150	6.17', 6.22a, 6.22b, 6.23	
+254	245	Oscillations	6　Oscillations	192	192	193	chapter6.tex	181	6.24, 6.25, 6.26, 6.26'	
 255	246	Oscillations	6　Oscillations	193	193	194	chapter6.tex	223	6.27, 6.28, 6.29, 6.30	
 256	247	Oscillations	6　Oscillations	194	194	195	chapter6.tex	274		Fig. 6.2
-257	248	Oscillations	6　Oscillations	194	194	196	chapter6.tex	289	6.31, 6.32, 6.33, 6.34	
-258	249	Oscillations	6　Oscillations	196	196	196	chapter6.tex	327		
+257	248	Oscillations	6　Oscillations	195	195	195	chapter6.tex	289	6.31, 6.32, 6.33, 6.34	
+258	249	Oscillations	6　Oscillations	195	195	196	chapter6.tex	327		
 259	250	Oscillations	6　Oscillations	196	196	197	chapter6.tex	353	6.35, 6.35', 6.36, 6.37, 6.38	
 260	251	Oscillations	6　Oscillations	197	197	198	chapter6.tex	383	6.37', 6.39, 6.40, 6.41, 6.41', 6.42	
-261	252	Oscillations	6　Oscillations	198	198	199	chapter6.tex	421	6.43, 6.44, 6.45, 6.46, 6.47	
-262	253	Oscillations	6　Oscillations	199	199	199	chapter6.tex	458	6.48	Fig. 6.3
+261	252	Oscillations	6　Oscillations	198	198	198	chapter6.tex	421	6.43, 6.44, 6.45, 6.46, 6.47	
+262	253	Oscillations	6　Oscillations	198	198	199	chapter6.tex	458	6.48	Fig. 6.3
 263	254	Oscillations	6　Oscillations	199	199	200	chapter6.tex	484	6.49, 6.50, 6.51, 6.52, 6.53, 6.54, 6.55	
 264	255	Oscillations	6　Oscillations	200	200	201	chapter6.tex	525	6.56	
 265	256	Oscillations	6　Oscillations	201	201	202	chapter6.tex	543	6.57a, 6.57b, 6.58a, 6.58b, 6.58c	Fig. 6.4
-266	257	Oscillations	6　Oscillations	201	201	202	chapter6.tex	575	6.59	
+266	257	Oscillations	6　Oscillations	202	202	202	chapter6.tex	575	6.59	
 267	258	Oscillations	6　Oscillations	202	202	203	chapter6.tex	594		Fig. 6.5
 268	259	Oscillations	6　Oscillations	203	203	204	chapter6.tex	607	6.60, 6.61, 6.62, 6.63	
 269	260	Oscillations	6　Oscillations	204	204	204	chapter6.tex	633	6.64, 6.65, 6.66	
 270	261	Oscillations	6　Oscillations	204	204	205	chapter6.tex	652	6.67, 6.68, 6.69, 6.70, 6.71	
 271	262	Oscillations	6　Oscillations	205	205	206	chapter6.tex	684	6.72, 6.73, 6.74, 6.75, 6.76, 6.77	
-272	263	Oscillations	6　Oscillations	206	206	207	chapter6.tex	713	6.78, 6.79, 6.80, 6.81, 6.82	
-273	264	Oscillations	6　Oscillations	207	207	207	chapter6.tex	748	6.83, 6.84	
+272	263	Oscillations	6　Oscillations	206	206	206	chapter6.tex	713	6.78, 6.79, 6.80, 6.81, 6.82	
+273	264	Oscillations	6　Oscillations	206	206	207	chapter6.tex	748	6.83, 6.84	
 274	265	Oscillations	6　Oscillations	207	207	208	chapter6.tex	768		Fig. 6.6
 275	266	Oscillations	6　Oscillations	208	208	209	chapter6.tex	782	6.85, 6.86, 6.87, 6.88, 6.89, 6.90, 6.91	
-276	267	Oscillations	6　Oscillations	209	209	210	chapter6.tex	815	6.92, 6.93, 6.94, 6.95a, 6.95b, 6.95c, 6.95d, 6.96	
-277	268	Oscillations	6　Oscillations	210	210	210	chapter6.tex	854	6.97, 6.98a, 6.98b, 6.98c	Fig. 6.7
+276	267	Oscillations	6　Oscillations	209	209	209	chapter6.tex	815	6.92, 6.93, 6.94, 6.95a, 6.95b, 6.95c, 6.95d, 6.96	
+277	268	Oscillations	6　Oscillations	209	209	210	chapter6.tex	854	6.97, 6.98a, 6.98b, 6.98c	Fig. 6.7
 278	269	Oscillations	6　Oscillations	210	210	211	chapter6.tex	870		Fig. 6.8, Fig. 6.9
 279	270	Oscillations	6　Oscillations	210	210	212	chapter6.tex	870	6.99, 6.100a, 6.100b	Fig. 6.10
-280	271	Oscillations	6　Oscillations	212	212	213	chapter6.tex	901		Fig. 6.11
-281	272	Oscillations	6　Oscillations	213	213	214	chapter6.tex	913		Problem 6.1, Problem 6.2, Problem 6.3, Problem 6.4, Problem 6.5, Problem 6.6, Diagram 6.6
-282	273	Oscillations	6　Oscillations	214	214	214	chapter6.tex	957		Problem 6.7, Problem 6.8, Problem 6.9, Problem 6.10, Problem 6.11, Diagram 6.11
+280	271	Oscillations	6　Oscillations	211	211	212	chapter6.tex	901		Fig. 6.11
+281	272	Oscillations	6　Oscillations	212	212	213	chapter6.tex	913		Problem 6.1, Problem 6.2, Problem 6.3, Problem 6.4, Problem 6.5, Problem 6.6, Diagram 6.6
+282	273	Oscillations	6　Oscillations	213	213	214	chapter6.tex	957		Problem 6.7, Problem 6.8, Problem 6.9, Problem 6.10, Problem 6.11, Diagram 6.11
 283	274	Oscillations	6　Oscillations	214	214	215	chapter6.tex	997		Problem 6.12, Diagram 6.12, Problem 6.13, Diagram 6.13, Problem 6.14, Diagram 6.14, Problem 6.15
 284	275	Oscillations	6　Oscillations	215	215	216	chapter6.tex	1035		Problem 6.16, Problem 6.17, Problem 6.18, Problem 6.19, Problem 6.20, Problem 6.21, Problem 6.22, Problem 6.23
 285	276	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	217	217	217	chapter7.tex	3	7.1, 7.2	
@@ -628,10 +628,10 @@ scan	folio	title	part	pdf_anchor	pdf_first	pdf_last	source	line	equations	items
 627	618	Selected Bibliography	Selected Bibliography	470	470	471	bibliography.tex	32		
 628	619	Selected Bibliography	Selected Bibliography	471	471	472	bibliography.tex	57		
 629	620	Selected Bibliography	Selected Bibliography	472	472	472	bibliography.tex	75		
-630	621	Selected Bibliography	Selected Bibliography	472	472	474	bibliography.tex	98		
+630	621	Selected Bibliography	Selected Bibliography	472	472	473	bibliography.tex	98		
 631	622	Selected Bibliography	Selected Bibliography	474	474	474	bibliography.tex	114		
 632	623	Author Index	Author Index	475	475	475	authors.tex	8		
-633	624	Author Index	Author Index	475	475	475	authors.tex	100		
+633	624	Author Index	Author Index	475	475	476	authors.tex	100		
 634	625	Subject Index	Subject Index	477	477	477	bookindex.tex	10		
 635	626	Subject Index	Subject Index	477	477	478	bookindex.tex	122		
 636	627	Subject Index	Subject Index	478	478	479	bookindex.tex	257		
@@ -645,4 +645,4 @@ scan	folio	title	part	pdf_anchor	pdf_first	pdf_last	source	line	equations	items
 644	635	Subject Index	Subject Index	485	485	486	bookindex.tex	1343		
 645	636	Subject Index	Subject Index	486	486	486	bookindex.tex	1480		
 646	637	Subject Index	Subject Index	486	486	487	bookindex.tex	1621		
-647	638	Subject Index	Subject Index	487	487	487	bookindex.tex	1762		
+647	638	Subject Index	Subject Index	487	487	488	bookindex.tex	1762		

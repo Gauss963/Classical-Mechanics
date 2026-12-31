@@ -1365,16 +1365,15 @@ LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
 (Font)              scaled to size 7.5pt on input line 56.
 LaTeX Font Info:    Calculating math sizes for size <7.5> on input line 56.
 ) [7] [8] [9] [10] [11]
-(figures/fig6-03) [12] [13] (figures/fig6-04) [14] [15] (figures/fig6-05)
-[16] [17] [18] [19] [20] (figures/fig6-06) [21] (figures/fig6-07) [22]
-(figures/fig6-08) (figures/fig6-09) [23] (figures/fig6-10) [24]
-(figures/fig6-11) [25]
+(figures/fig6-03) [12] [13] (figures/fig6-04) [14] (figures/fig6-05) [15]
+[16] [17] [18] [19] (figures/fig6-06) [20] [21] (figures/fig6-07) [22]
+(figures/fig6-08) (figures/fig6-09) (figures/fig6-10) [23] (figures/fig6-11)
+[24]
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/b/n' will be
 (Font)              scaled to size 10.95pt on input line 916.
- (figures/fig6-ex06) [26] (figures/fig6-ex11)
-(figures/fig6-ex12) [27] (figures/fig6-ex13) (figures/fig6-ex14) [28]) [29]
-(part-6.aux)
+ [25] (figures/fig6-ex06) [26] (figures/fig6-ex11) (figures/fig6-ex12)
+(figures/fig6-ex13) (figures/fig6-ex14) [27] [28]) [29] (part-6.aux)
 Package rerunfilecheck Info: File `part-6.out' has not changed.
-(rerunfilecheck)             Checksum: 7B1670FC34A8533EEE563A95F54D7BBA;2350.
+(rerunfilecheck)             Checksum: 32CAE38436FF19CA811BDD74D7B4426A;2350.
  )
-Output written on part-6.xdv (29 pages, 1257548 bytes).
+Output written on part-6.xdv (29 pages, 1252596 bytes).

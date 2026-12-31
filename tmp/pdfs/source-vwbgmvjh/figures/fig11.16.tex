@@ -1,0 +1,27 @@
+% Middle thirds and four iterations of the carpet.
+\begin{tikzpicture}[font=\small,x=3pt,y=3pt]
+\node[left] at (-4,107){(a)};
+\draw[Field,very thick] (0,125)--(63,125);
+\foreach \i in {0,42}{
+ \draw[Field,very thick] (\i,113)--++(21,0);
+ \foreach \j in {0,14}{
+  \draw[Field,very thick] (\i+\j,101)--++(7,0);
+  \foreach \k in {0,4.666667}
+   \draw[Field,very thick] (\i+\j+\k,89)--++(2.333333,0);
+ }
+}
+\node[left] at (-4,40.5){(b)};
+\fill[Orbit] (0,0) rectangle (81,81);
+\def\carpet#1#2{
+  \fill[white] (#2,#2) rectangle (2*#2,2*#2);
+  \ifnum#1>1
+    \pgfmathtruncatemacro{\nextlevel}{#1-1}
+    \pgfmathtruncatemacro{\nextside}{#2/3}
+    \foreach \u/\v in {0/0,1/0,2/0,0/1,2/1,0/2,1/2,2/2}{
+     \begin{scope}[shift={(\u*#2,\v*#2)}]
+       \edef\rec{\noexpand\carpet{\nextlevel}{\nextside}}\rec
+     \end{scope}
+    }
+  \fi}
+\carpet{4}{27}
+\end{tikzpicture}

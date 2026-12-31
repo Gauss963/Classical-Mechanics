@@ -1,0 +1,21 @@
+% Fig. 2.5: hoop rolling down an inclined plane. Coordinates: pixels of PDF p. 58.
+% Incline from (540,1175) to (896,1377), slope 29.571 deg; hoop of radius 50 touching it at C,
+% centre M on the normal through C. Dimension line 22 px below the incline.
+\begin{tikzpicture}[scan]
+  \draw[curve] (896,1377) -- (540,1377) -- (540,1175) -- cycle;
+  \begin{scope}[shift={(540,1175)},rotate=-29.571] % along the incline: x downhill, y into the plane
+    \coordinate (C) at (164,0); \coordinate (M) at (164,-50);
+    \draw[curve] (M) circle[radius=50];
+    \draw (0,6) -- (0,35);
+    \draw (C) -- (164,29);
+    \draw[dashes] (M) -- (C);
+    \draw[pointer] (60,22) -- (0,22);
+    \draw[pointer] (94,22) -- (164,22);
+    \draw (M) -- ++(134.93:50);
+    \draw[pointer] (M) ++(134.93:29) arc[start angle=134.93,end angle=90,radius=29];
+  \end{scope}
+  \draw[pointer] (853,1377) arc[start angle=180,end angle=209.571,radius=43];
+  \node[lab] at (596,1233) {$x$};
+  \node[lab] at (675,1237) {$\theta$};
+  \node[lab] at (843,1363) {$\phi$};
+\end{tikzpicture}

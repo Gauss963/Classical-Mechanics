@@ -1,0 +1,648 @@
+scan	folio	title	part	pdf_anchor	pdf_first	pdf_last	source	line	equations	items
+1		封面	封面	1	1	1	cover.tex	1		
+2		書名頁	書名頁	3	3	3	publication.tex	1		
+3	v	目錄	目錄	5	5	6	main.tex	225		
+4	vi	目錄	目錄	6	5	7	main.tex	225		
+5	vii	目錄	目錄	7	6	7	main.tex	225		
+6	viii	目錄	目錄	8	7	8	main.tex	225		
+7	ix	Preface to the Third Edition	Preface to the Third Edition	9	9	9	preface.tex	2		
+8	x	Preface to the Third Edition	Preface to the Third Edition	9	9	10	preface.tex	12		
+9	xi	Preface to the Third Edition	Preface to the Third Edition	10	10	10	preface.tex	20		
+10	1	Survey of the Elementary Principles	1　Survey of the Elementary Principles	11	11	11	chapter1.tex	5	1.1, 1.2, 1.3	
+11	2	Survey of the Elementary Principles	1　Survey of the Elementary Principles	11	11	12	chapter1.tex	22	1.4, 1.5, 1.6, 1.7, 1.8, 1.9	
+12	3	Survey of the Elementary Principles	1　Survey of the Elementary Principles	12	12	13	chapter1.tex	57	1.10, 1.11, 1.12, 1.13, 1.14, 1.15	
+13	4	Survey of the Elementary Principles	1　Survey of the Elementary Principles	13	13	13	chapter1.tex	95	1.16, 1.17, 1.18	
+14	5	Survey of the Elementary Principles	1　Survey of the Elementary Principles	13	13	14	chapter1.tex	131	1.19, 1.20, 1.21, 1.22	
+15	6	Survey of the Elementary Principles	1　Survey of the Elementary Principles	14	14	15	chapter1.tex	155	1.23, 1.24, 1.25	Fig. 1.1
+16	7	Survey of the Elementary Principles	1　Survey of the Elementary Principles	15	15	16	chapter1.tex	182	1.26	Fig. 1.2
+17	8	Survey of the Elementary Principles	1　Survey of the Elementary Principles	16	16	17	chapter1.tex	206	1.27	Fig. 1.3
+18	9	Survey of the Elementary Principles	1　Survey of the Elementary Principles	16	16	17	chapter1.tex	226	1.28, 1.29, 1.30	
+19	10	Survey of the Elementary Principles	1　Survey of the Elementary Principles	17	17	18	chapter1.tex	264	1.31, 1.32, 1.33, 1.34	
+20	11	Survey of the Elementary Principles	1　Survey of the Elementary Principles	18	18	18	chapter1.tex	295	1.35, 1.36	
+21	12	Survey of the Elementary Principles	1　Survey of the Elementary Principles	18	18	19	chapter1.tex	326	1.37	
+22	13	Survey of the Elementary Principles	1　Survey of the Elementary Principles	19	19	20	chapter1.tex	351	1.38	
+23	14	Survey of the Elementary Principles	1　Survey of the Elementary Principles	20	20	21	chapter1.tex	369		Fig. 1.4
+24	15	Survey of the Elementary Principles	1　Survey of the Elementary Principles	21	21	21	chapter1.tex	381	1.39	Fig. 1.5
+25	16	Survey of the Elementary Principles	1　Survey of the Elementary Principles	21	21	22	chapter1.tex	400		
+26	17	Survey of the Elementary Principles	1　Survey of the Elementary Principles	22	22	23	chapter1.tex	421	1.40, 1.41, 1.42, 1.43	
+27	18	Survey of the Elementary Principles	1　Survey of the Elementary Principles	23	23	23	chapter1.tex	444	1.44, 1.45, 1.45', 1.46	
+28	19	Survey of the Elementary Principles	1　Survey of the Elementary Principles	23	23	24	chapter1.tex	476	1.47, 1.48, 1.49, 1.50	
+29	20	Survey of the Elementary Principles	1　Survey of the Elementary Principles	24	24	25	chapter1.tex	508	1.51, 1.52, 1.53	
+30	21	Survey of the Elementary Principles	1　Survey of the Elementary Principles	25	25	26	chapter1.tex	542	1.54, 1.55, 1.56, 1.57, 1.57'	
+31	22	Survey of the Elementary Principles	1　Survey of the Elementary Principles	26	26	26	chapter1.tex	576	1.58, 1.59, 1.60, 1.61a, 1.61b, 1.62, 1.63	
+32	23	Survey of the Elementary Principles	1　Survey of the Elementary Principles	26	26	27	chapter1.tex	610	1.64, 1.65, 1.66, 1.67	
+33	24	Survey of the Elementary Principles	1　Survey of the Elementary Principles	27	27	28	chapter1.tex	647	1.68, 1.69, 1.70	
+34	25	Survey of the Elementary Principles	1　Survey of the Elementary Principles	28	28	29	chapter1.tex	675	1.71, 1.72, 1.73	
+35	26	Survey of the Elementary Principles	1　Survey of the Elementary Principles	29	29	29	chapter1.tex	712	1.74, 1.75	
+36	27	Survey of the Elementary Principles	1　Survey of the Elementary Principles	29	29	30	chapter1.tex	749		Fig. 1.6
+37	28	Survey of the Elementary Principles	1　Survey of the Elementary Principles	30	30	31	chapter1.tex	785		Fig. 1.7
+38	29	Survey of the Elementary Principles	1　Survey of the Elementary Principles	31	31	32	chapter1.tex	811		Problem 1.1, Problem 1.2
+39	30	Survey of the Elementary Principles	1　Survey of the Elementary Principles	32	32	33	chapter1.tex	852		Problem 1.3, Problem 1.4, Problem 1.5, Problem 1.6, Problem 1.7, Problem 1.8
+40	31	Survey of the Elementary Principles	1　Survey of the Elementary Principles	33	33	33	chapter1.tex	897		Problem 1.9, Problem 1.10, Problem 1.11, Problem 1.12, Problem 1.13
+41	32	Survey of the Elementary Principles	1　Survey of the Elementary Principles	33	33	34	chapter1.tex	942		Problem 1.14, Problem 1.15, Problem 1.16, Problem 1.17, Problem 1.18
+42	33	Survey of the Elementary Principles	1　Survey of the Elementary Principles	34	34	35	chapter1.tex	986		Problem 1.19, Problem 1.20, Problem 1.21, Problem 1.22, Problem 1.23, Problem 1.24
+43	34	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	36	36	36	chapter2.tex	5		
+44	35	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	36	36	37	chapter2.tex	17	2.1, 2.2	Fig. 2.1
+45	36	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	37	37	38	chapter2.tex	38	2.3	Fig. 2.2
+46	37	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	37	37	39	chapter2.tex	57	2.4, 2.5, 2.6, 2.7, 2.8	
+47	38	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	39	39	39	chapter2.tex	92	2.9, 2.10, 2.11, 2.12, 2.13	
+48	39	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	39	39	40	chapter2.tex	121		
+49	40	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	40	40	41	chapter2.tex	162		Fig. 2.3a
+50	41	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	40	40	42	chapter2.tex	182		Fig. 2.3b
+51	42	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	42	42	42	chapter2.tex	220		Fig. 2.4a
+52	43	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	42	42	43	chapter2.tex	240		Fig. 2.4b
+53	44	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	43	43	44	chapter2.tex	276	2.14, 2.15, 2.16, 2.17	
+54	45	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	44	44	45	chapter2.tex	312	2.18, 2.19	
+55	46	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	45	45	45	chapter2.tex	340	2.20, 2.20', 2.21, 2.2	
+56	47	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	45	45	46	chapter2.tex	365	2.22, 2.23, 2.24, 2.25, 2.26, 2.27, 2.28, 2.29, 2.30	
+57	48	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	46	46	47	chapter2.tex	399	2.31, 2.32, 2.33, 2.34	
+58	49	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	47	47	48	chapter2.tex	425	2.35	Fig. 2.5
+59	50	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	48	48	48	chapter2.tex	452	2.36, 2.37, 2.38, 2.39	
+60	51	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	48	48	49	chapter2.tex	496	2.40	
+61	52	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	49	49	50	chapter2.tex	520	2.41	
+62	53	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	50	50	51	chapter2.tex	562	2.42	Fig. 2.6
+63	54	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	51	51	51	chapter2.tex	581	2.43	
+64	55	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	51	51	52	chapter2.tex	592	2.44, 2.45	
+65	56	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	52	52	53	chapter2.tex	623	2.46, 2.47	
+66	57	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	53	53	54	chapter2.tex	645	2.48, 2.49	Fig. 2.7
+67	58	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	53	53	54	chapter2.tex	665		
+68	59	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	54	54	55	chapter2.tex	699	2.50	Fig. 2.8
+69	60	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	55	55	56	chapter2.tex	724		
+70	61	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	56	56	56	chapter2.tex	735	2.51, 2.52, 2.53, 2.54	
+71	62	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	56	56	57	chapter2.tex	771	1.73, 2.55, 2.56, 2.57, 2.58	
+72	63	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	57	57	58	chapter2.tex	801	2.59, 2.60	Problem 2.1, Problem 2.2
+73	64	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	58	58	59	chapter2.tex	835		Problem 2.3, Problem 2.4, Problem 2.5, Problem 2.6, Problem 2.7, Problem 2.8, Problem 2.9
+74	65	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	59	59	60	chapter2.tex	874		Problem 2.10, Problem 2.11, Problem 2.12
+75	66	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	60	60	60	chapter2.tex	909		Problem 2.13, Problem 2.14, Diagram 2.14, Problem 2.15, Problem 2.16, Problem 2.17
+76	67	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	60	60	61	chapter2.tex	949		Problem 2.18, Problem 2.19, Problem 2.20, Diagram 2.20, Problem 2.21
+77	68	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	61	61	62	chapter2.tex	979		Diagram 2.21, Problem 2.22, Problem 2.23, Problem 2.24
+78	69	Variational Principles and Lagrange's Equations	2　Variational Principles and Lagrange's Equations	62	62	62	chapter2.tex	1009		Problem 2.25, Problem 2.26
+79	70	The Central Force Problem	3　The Central Force Problem	63	63	63	chapter3.tex	5	3.1	Fig. 3.1
+80	71	The Central Force Problem	3　The Central Force Problem	63	63	64	chapter3.tex	17	3.2, 3.3, 3.4, 3.5	
+81	72	The Central Force Problem	3　The Central Force Problem	64	64	65	chapter3.tex	53	3.6	
+82	73	The Central Force Problem	3　The Central Force Problem	65	65	66	chapter3.tex	76	3.7, 3.8, 3.9	Fig. 3.2
+83	74	The Central Force Problem	3　The Central Force Problem	66	66	66	chapter3.tex	103	3.10, 3.11, 3.12, 3.13, 3.14	
+84	75	The Central Force Problem	3　The Central Force Problem	66	66	67	chapter3.tex	142	3.15, 3.16, 3.17, 3.18, 3.19, 3.20	
+85	76	The Central Force Problem	3　The Central Force Problem	67	67	68	chapter3.tex	175	3.21	
+86	77	The Central Force Problem	3　The Central Force Problem	68	68	68	chapter3.tex	193	3.22, 3.22', 3.15'	
+87	78	The Central Force Problem	3　The Central Force Problem	68	68	69	chapter3.tex	230		Fig. 3.3
+88	79	The Central Force Problem	3　The Central Force Problem	69	69	70	chapter3.tex	242		Fig. 3.4, Fig. 3.5
+89	80	The Central Force Problem	3　The Central Force Problem	69	69	71	chapter3.tex	248		Fig. 3.6, Fig. 3.7
+90	81	The Central Force Problem	3　The Central Force Problem	70	70	71	chapter3.tex	255		Fig. 3.8
+91	82	The Central Force Problem	3　The Central Force Problem	71	71	72	chapter3.tex	270		Fig. 3.9, Fig. 3.10
+92	83	The Central Force Problem	3　The Central Force Problem	72	72	73	chapter3.tex	281	1.3	Fig. 3.11
+93	84	The Central Force Problem	3　The Central Force Problem	73	73	74	chapter3.tex	303	3.23, 3.24, 3.25, 3.26	
+94	85	The Central Force Problem	3　The Central Force Problem	74	74	74	chapter3.tex	338		
+95	86	The Central Force Problem	3　The Central Force Problem	74	74	75	chapter3.tex	365	3.27, 3.28, 3.29, 3.30	
+96	87	The Central Force Problem	3　The Central Force Problem	75	75	76	chapter3.tex	397	3.31, 3.32, 3.33, 3.34, 3.35	
+97	88	The Central Force Problem	3　The Central Force Problem	76	76	77	chapter3.tex	433	3.36, 3.37, 3.38, 3.39	Fig. 3.12
+98	89	The Central Force Problem	3　The Central Force Problem	77	77	77	chapter3.tex	456	3.40, 3.41	
+99	90	The Central Force Problem	3　The Central Force Problem	77	77	78	chapter3.tex	480	3.42, 3.43, 3.43', 3.44, 3.45	
+100	91	The Central Force Problem	3　The Central Force Problem	78	78	79	chapter3.tex	513	3.46, 3.47	Fig. 3.13
+101	92	The Central Force Problem	3　The Central Force Problem	79	79	80	chapter3.tex	532	3.48	
+102	93	The Central Force Problem	3　The Central Force Problem	80	80	80	chapter3.tex	551	3.49, 3.50, 3.51, 3.52, 3.53, 3.54, 3.55	
+103	94	The Central Force Problem	3　The Central Force Problem	80	80	81	chapter3.tex	586	3.56, 3.57, 3.58	
+104	95	The Central Force Problem	3　The Central Force Problem	81	81	82	chapter3.tex	624	3.59, 3.60, 3.61, 3.62, 3.63, 3.64	
+105	96	The Central Force Problem	3　The Central Force Problem	82	82	83	chapter3.tex	660		Fig. 3.14, Fig. 3.15
+106	97	The Central Force Problem	3　The Central Force Problem	82	82	83	chapter3.tex	681		Table 3.1, Fig. 3.16
+107	98	The Central Force Problem	3　The Central Force Problem	82	82	84	chapter3.tex	684	3.65, 3.66	Fig. 3.17
+108	99	The Central Force Problem	3　The Central Force Problem	84	84	85	chapter3.tex	732	3.67, 3.68	
+109	100	The Central Force Problem	3　The Central Force Problem	85	85	86	chapter3.tex	759	3.69, 3.70, 3.71, 3.72	
+110	101	The Central Force Problem	3　The Central Force Problem	86	86	86	chapter3.tex	794	3.73, 3.74	
+111	102	The Central Force Problem	3　The Central Force Problem	86	86	87	chapter3.tex	819	3.75, 3.76, 3.77, 3.78	
+112	103	The Central Force Problem	3　The Central Force Problem	87	87	88	chapter3.tex	847	3.79, 3.80, 3.81, 3.82, 3.83	
+113	104	The Central Force Problem	3　The Central Force Problem	88	88	89	chapter3.tex	887	3.84, 3.85, 3.86	Fig. 3.18
+114	105	The Central Force Problem	3　The Central Force Problem	89	89	89	chapter3.tex	911	3.87	
+115	106	The Central Force Problem	3　The Central Force Problem	89	89	90	chapter3.tex	922	3.88, 3.89	
+116	107	The Central Force Problem	3　The Central Force Problem	90	90	91	chapter3.tex	937	3.90, 3.91, 3.92	Fig. 3.19
+117	108	The Central Force Problem	3　The Central Force Problem	91	91	91	chapter3.tex	955	3.93, 3.94, 3.95, 3.96, 3.97	Fig. 3.20
+118	109	The Central Force Problem	3　The Central Force Problem	91	91	92	chapter3.tex	981	3.98, 3.99, 3.100	
+119	110	The Central Force Problem	3　The Central Force Problem	92	92	93	chapter3.tex	1012	3.101, 3.102	
+120	111	The Central Force Problem	3　The Central Force Problem	93	93	93	chapter3.tex	1034	3.103	Fig. 3.21
+121	112	The Central Force Problem	3　The Central Force Problem	93	93	94	chapter3.tex	1046		Fig. 3.22
+122	113	The Central Force Problem	3　The Central Force Problem	94	94	95	chapter3.tex	1055		
+123	114	The Central Force Problem	3　The Central Force Problem	95	95	96	chapter3.tex	1070		Fig. 3.23
+124	115	The Central Force Problem	3　The Central Force Problem	96	96	97	chapter3.tex	1085		Fig. 3.24
+125	116	The Central Force Problem	3　The Central Force Problem	97	97	98	chapter3.tex	1101	3.104	Fig. 3.25, Fig. 3.26
+126	117	The Central Force Problem	3　The Central Force Problem	97	97	98	chapter3.tex	1119	3.105, 3.106, 3.107, 3.108, 3.109, 3.110	
+127	118	The Central Force Problem	3　The Central Force Problem	98	98	99	chapter3.tex	1164	3.108', 3.111, 3.112, 3.113, 3.114	
+128	119	The Central Force Problem	3　The Central Force Problem	99	99	99	chapter3.tex	1191	3.115, 3.116	
+129	120	The Central Force Problem	3　The Central Force Problem	99	99	100	chapter3.tex	1220	3.117, 3.117'	
+130	121	The Central Force Problem	3　The Central Force Problem	100	100	101	chapter3.tex	1240	3.118, 3.119, 3.120	Fig. 3.27
+131	122	The Central Force Problem	3　The Central Force Problem	101	101	102	chapter3.tex	1264	3.121, 3.122, 3.123, 3.124	Fig. 3.28
+132	123	The Central Force Problem	3　The Central Force Problem	102	102	102	chapter3.tex	1292		Fig. 3.29
+133	124	The Central Force Problem	3　The Central Force Problem	102	102	103	chapter3.tex	1305		Fig. 3.30
+134	125	The Central Force Problem	3　The Central Force Problem	103	103	104	chapter3.tex	1308	3.125, 3.126, 3.127	
+135	126	The Central Force Problem	3　The Central Force Problem	104	104	105	chapter3.tex	1336		Problem 3.1, Problem 3.2, Problem 3.3, Problem 3.4
+136	127	The Central Force Problem	3　The Central Force Problem	105	105	106	chapter3.tex	1375		Problem 3.5, Problem 3.6, Problem 3.7, Problem 3.8, Problem 3.9, Problem 3.10
+137	128	The Central Force Problem	3　The Central Force Problem	106	106	106	chapter3.tex	1418		Problem 3.11, Problem 3.12, Problem 3.13, Problem 3.14, Problem 3.15
+138	129	The Central Force Problem	3　The Central Force Problem	106	106	107	chapter3.tex	1452		Problem 3.16, Problem 3.17, Problem 3.18, Problem 3.19, Problem 3.20
+139	130	The Central Force Problem	3　The Central Force Problem	107	107	108	chapter3.tex	1482		Problem 3.21, Problem 3.22, Problem 3.23, Problem 3.24, Problem 3.25
+140	131	The Central Force Problem	3　The Central Force Problem	108	108	109	chapter3.tex	1522		Problem 3.26, Problem 3.27, Problem 3.28, Problem 3.29, Problem 3.30, Problem 3.31, Problem 3.32
+141	132	The Central Force Problem	3　The Central Force Problem	109	109	109	chapter3.tex	1564		Problem 3.33, Problem 3.34, Problem 3.35, Problem 3.36
+142	133	The Central Force Problem	3　The Central Force Problem	109	109	110	chapter3.tex	1601		
+143	134	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	111	111	111	chapter4.tex	5	4.1	
+144	135	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	111	111	112	chapter4.tex	21		Fig. 4.1
+145	136	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	112	112	113	chapter4.tex	37		Fig. 4.2, Fig. 4.3
+146	137	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	113	113	114	chapter4.tex	47	4.2, 4.3, 4.4, 4.5, 4.6	
+147	138	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	114	114	114	chapter4.tex	86	4.7, 4.8, 4.9	
+148	139	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	114	114	115	chapter4.tex	116	4.10, 4.11, 4.12, 4.12'	
+149	140	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	115	115	116	chapter4.tex	153	4.13, 4.14, 4.15, 4.16	
+150	141	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	116	116	117	chapter4.tex	187	4.17	Fig. 4.4
+151	142	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	116	116	117	chapter4.tex	216	4.17', 4.18, 4.19	
+152	143	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	117	117	118	chapter4.tex	255		Fig. 4.5
+153	144	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	118	118	119	chapter4.tex	268	4.20, 4.21, 4.22, 4.23, 4.24	
+154	145	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	119	119	119	chapter4.tex	309	4.25, 4.26, 4.27, 4.28, 4.29	
+155	146	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	119	119	120	chapter4.tex	347	4.30, 4.31, 4.32, 4.33	
+156	147	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	120	120	121	chapter4.tex	393	4.34, 4.35, 4.36, 4.37	
+157	148	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	121	121	122	chapter4.tex	431	4.38, 4.39	
+158	149	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	122	122	122	chapter4.tex	464	4.40, 4.41, 4.41', 4.42	
+159	150	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	122	122	123	chapter4.tex	499		Fig. 4.6
+160	151	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	123	123	124	chapter4.tex	529		
+161	152	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	124	124	125	chapter4.tex	546		Fig. 4.7
+162	153	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	125	125	125	chapter4.tex	561	4.43, 4.44, 4.45, 4.46, 4.47	
+163	154	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	125	125	126	chapter4.tex	613		
+164	155	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	126	126	127	chapter4.tex	625	4.47'	
+165	156	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	127	127	127	chapter4.tex	660	4.48, 4.49	
+166	157	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	127	127	128	chapter4.tex	685	4.50, 4.51, 4.52	
+167	158	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	128	128	129	chapter4.tex	716	4.53, 4.54, 4.55, 4.56, 4.57	
+168	159	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	129	129	130	chapter4.tex	749	4.58, 4.59	
+169	160	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	130	130	130	chapter4.tex	777	4.60, 4.61	
+170	161	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	130	130	131	chapter4.tex	810		
+171	162	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	131	131	132	chapter4.tex	830	4.62	Fig. 4.8
+172	163	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	131	131	133	chapter4.tex	853	4.63	
+173	164	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	133	133	133	chapter4.tex	880	4.64, 4.65, 4.66	Fig. 4.9, Fig. 4.10
+174	165	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	133	133	134	chapter4.tex	898	4.67, 4.68	
+175	166	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	134	134	135	chapter4.tex	936	4.69, 4.70, 4.71, 4.72, 4.73	
+176	167	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	135	135	135	chapter4.tex	972	4.74, 4.75, 4.76	
+177	168	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	135	135	136	chapter4.tex	1008	4.77	Fig. 4.11
+178	169	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	136	136	137	chapter4.tex	1027	4.77'	
+179	170	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	137	137	138	chapter4.tex	1051	4.62', 4.75', 4.69', 4.78	Fig. 4.12
+180	171	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	138	138	138	chapter4.tex	1088	4.79, 4.80	
+181	172	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	138	138	139	chapter4.tex	1131	4.81, 4.82, 4.83, 4.84	
+182	173	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	139	139	140	chapter4.tex	1162	4.85, 4.86	
+183	174	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	140	140	140	chapter4.tex	1190	4.87	
+184	175	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	140	140	141	chapter4.tex	1217	4.88, 4.89, 4.90, 4.91	
+185	176	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	141	141	142	chapter4.tex	1245		
+186	177	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	142	142	143	chapter4.tex	1263	4.92	Fig. 4.13
+187	178	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	143	143	143	chapter4.tex	1278		Fig. 4.14, Fig. 4.15
+188	179	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	143	143	144	chapter4.tex	1295	4.93	
+189	180	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	144	144	145	chapter4.tex	1327		Problem 4.1, Problem 4.2, Problem 4.3, Problem 4.4, Problem 4.5, Problem 4.6, Problem 4.7
+190	181	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	145	145	146	chapter4.tex	1379		Problem 4.8, Problem 4.9, Problem 4.10, Problem 4.11, Problem 4.12, Problem 4.13, Problem 4.14, Problem 4.15
+191	182	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	146	146	147	chapter4.tex	1442		Problem 4.16, Problem 4.17, Problem 4.18, Problem 4.19, Problem 4.20, Problem 4.21, Problem 4.22
+192	183	The Kinematics of Rigid Body Motion	4　The Kinematics of Rigid Body Motion	147	147	147	chapter4.tex	1501		Problem 4.23, Problem 4.24, Problem 4.25
+193	184	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	148	148	148	chapter5.tex	5		
+194	185	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	148	148	149	chapter5.tex	14		Fig. 5.1
+195	186	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	149	149	150	chapter5.tex	26	5.1, 5.2, 5.3	
+196	187	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	150	150	150	chapter5.tex	66	5.4, 5.5, 5.6, 5.7, 5.6', 5.8	
+197	188	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	150	150	151	chapter5.tex	99	5.9	
+198	189	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	151	151	152	chapter5.tex	115	5.10, 5.11, 5.12	
+199	190	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	152	152	153	chapter5.tex	146	5.13, 5.14, 5.15	
+200	191	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	153	153	153	chapter5.tex	177	5.16	
+201	192	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	153	153	154	chapter5.tex	214	5.17, 5.18, 5.19	Fig. 5.2
+202	193	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	154	154	155	chapter5.tex	246	5.20	Fig. 5.3
+203	194	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	154	154	155	chapter5.tex	266	5.21, 5.22, 5.23	
+204	195	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	155	155	156	chapter5.tex	308	5.24, 5.25, 5.26, 5.27	
+205	196	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	156	156	157	chapter5.tex	334	5.28, 5.29, 5.30, 5.31	
+206	197	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	157	157	158	chapter5.tex	363	5.32, 5.33, 5.34, 5.35	
+207	198	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	158	158	158	chapter5.tex	394	5.36	
+208	199	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	158	158	159	chapter5.tex	413		
+209	200	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	159	159	160	chapter5.tex	438	5.37, 5.38, 5.39, 5.39'	
+210	201	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	160	160	160	chapter5.tex	468	5.40, 5.41, 5.42, 5.43	
+211	202	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	160	160	161	chapter5.tex	505	5.44	Fig. 5.4
+212	203	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	161	161	162	chapter5.tex	518	5.45, 5.45'	
+213	204	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	162	162	163	chapter5.tex	539	5.46	Fig. 5.5
+214	205	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	162	162	163	chapter5.tex	562		
+215	206	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	163	163	164	chapter5.tex	575	5.47, 5.48, 5.49	
+216	207	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	164	164	165	chapter5.tex	610		Fig. 5.6
+217	208	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	165	165	166	chapter5.tex	633		
+218	209	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	166	166	166	chapter5.tex	644		Fig. 5.7
+219	210	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	166	166	167	chapter5.tex	662	5.50, 5.51, 5.51', 5.52	
+220	211	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	167	167	168	chapter5.tex	702	5.53, 5.54, 5.55, 5.56, 5.57	
+221	212	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	168	168	168	chapter5.tex	732	5.58, 5.59, 5.60, 5.61, 5.62, 5.62'	
+222	213	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	168	168	169	chapter5.tex	764	5.63	
+223	214	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	169	169	170	chapter5.tex	783	5.64	Fig. 5.8
+224	215	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	170	170	171	chapter5.tex	805	5.65, 5.66	Fig. 5.9
+225	216	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	171	171	171	chapter5.tex	820	5.67, 5.68, 5.69, 5.70	
+226	217	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	171	171	172	chapter5.tex	859	5.71, 5.72, 5.73, 5.74	
+227	218	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	172	172	173	chapter5.tex	899	5.75	Fig. 5.10
+228	219	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	173	173	173	chapter5.tex	913	5.76, 5.76', 5.77, 5.77', 5.78, 5.79	
+229	220	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	173	173	174	chapter5.tex	946		
+230	221	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	174	174	175	chapter5.tex	979	5.80	Fig. 5.11a, Fig. 5.11b
+231	222	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	175	175	176	chapter5.tex	1002	5.81, 5.82	
+232	223	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	176	176	176	chapter5.tex	1019	5.83	
+233	224	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	176	176	177	chapter5.tex	1037	5.84, 5.85	Fig. 5.12
+234	225	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	177	177	178	chapter5.tex	1064	5.86, 5.87, 5.88	
+235	226	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	178	178	178	chapter5.tex	1097	5.89	Fig. 5.13
+236	227	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	178	178	179	chapter5.tex	1119	5.90, 5.91, 5.92, 5.93	
+237	228	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	179	179	180	chapter5.tex	1148	5.94, 5.95	
+238	229	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	180	180	181	chapter5.tex	1169	5.93', 5.94', 5.96, 5.97	
+239	230	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	181	181	181	chapter5.tex	1202	5.98, 5.99, 5.100, 5.101, 5.102	
+240	231	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	181	181	182	chapter5.tex	1234	5.103, 5.104, 5.105, 5.106, 5.107, 5.108	
+241	232	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	182	182	183	chapter5.tex	1270	5.109, 5.110	Problem 5.1
+242	233	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	183	183	184	chapter5.tex	1300		Problem 5.2, Problem 5.3, Problem 5.4, Problem 5.5, Problem 5.6
+243	234	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	184	184	184	chapter5.tex	1345		Problem 5.7, Problem 5.8, Problem 5.9, Problem 5.10, Problem 5.11, Problem 5.12
+244	235	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	184	184	185	chapter5.tex	1382		Problem 5.13, Diagram 5.13, Problem 5.14, Problem 5.15, Problem 5.16, Problem 5.17, Problem 5.18, Problem 5.19
+245	236	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	185	185	186	chapter5.tex	1424		Problem 5.20, Diagram 5.20, Problem 5.21, Problem 5.22, Problem 5.23, Problem 5.24, Problem 5.25, Problem 5.26
+246	237	The Rigid Body Equations of Motion	5　The Rigid Body Equations of Motion	186	186	187	chapter5.tex	1460		Problem 5.27, Problem 5.28, Problem 5.29, Problem 5.30
+247	238	Oscillations	6　Oscillations	188	188	188	chapter6.tex	5	6.1	
+248	239	Oscillations	6　Oscillations	188	188	189	chapter6.tex	18	6.2, 6.3	Fig. 6.1
+249	240	Oscillations	6　Oscillations	189	189	190	chapter6.tex	36	6.4, 6.5, 6.6, 6.7, 6.8	
+250	241	Oscillations	6　Oscillations	190	190	190	chapter6.tex	65	6.9, 6.10, 6.11, 6.12	
+251	242	Oscillations	6　Oscillations	190	190	191	chapter6.tex	94	6.13, 6.14, 6.15, 6.16, 6.17	
+252	243	Oscillations	6　Oscillations	191	191	192	chapter6.tex	125	6.18, 6.19, 6.20, 6.21	
+253	244	Oscillations	6　Oscillations	192	192	192	chapter6.tex	150	6.17', 6.22a, 6.22b, 6.23	
+254	245	Oscillations	6　Oscillations	192	192	193	chapter6.tex	181	6.24, 6.25, 6.26, 6.26'	
+255	246	Oscillations	6　Oscillations	193	193	194	chapter6.tex	223	6.27, 6.28, 6.29, 6.30	
+256	247	Oscillations	6　Oscillations	194	194	195	chapter6.tex	274		Fig. 6.2
+257	248	Oscillations	6　Oscillations	195	195	195	chapter6.tex	289	6.31, 6.32, 6.33, 6.34	
+258	249	Oscillations	6　Oscillations	195	195	196	chapter6.tex	327		
+259	250	Oscillations	6　Oscillations	196	196	197	chapter6.tex	353	6.35, 6.35', 6.36, 6.37, 6.38	
+260	251	Oscillations	6　Oscillations	197	197	198	chapter6.tex	383	6.37', 6.39, 6.40, 6.41, 6.41', 6.42	
+261	252	Oscillations	6　Oscillations	198	198	198	chapter6.tex	421	6.43, 6.44, 6.45, 6.46, 6.47	
+262	253	Oscillations	6　Oscillations	198	198	199	chapter6.tex	458	6.48	Fig. 6.3
+263	254	Oscillations	6　Oscillations	199	199	200	chapter6.tex	484	6.49, 6.50, 6.51, 6.52, 6.53, 6.54, 6.55	
+264	255	Oscillations	6　Oscillations	200	200	201	chapter6.tex	525	6.56	
+265	256	Oscillations	6　Oscillations	201	201	202	chapter6.tex	543	6.57a, 6.57b, 6.58a, 6.58b, 6.58c	Fig. 6.4
+266	257	Oscillations	6　Oscillations	202	202	202	chapter6.tex	575	6.59	
+267	258	Oscillations	6　Oscillations	202	202	203	chapter6.tex	594		Fig. 6.5
+268	259	Oscillations	6　Oscillations	203	203	204	chapter6.tex	607	6.60, 6.61, 6.62, 6.63	
+269	260	Oscillations	6　Oscillations	204	204	204	chapter6.tex	633	6.64, 6.65, 6.66	
+270	261	Oscillations	6　Oscillations	204	204	205	chapter6.tex	652	6.67, 6.68, 6.69, 6.70, 6.71	
+271	262	Oscillations	6　Oscillations	205	205	206	chapter6.tex	684	6.72, 6.73, 6.74, 6.75, 6.76, 6.77	
+272	263	Oscillations	6　Oscillations	206	206	206	chapter6.tex	713	6.78, 6.79, 6.80, 6.81, 6.82	
+273	264	Oscillations	6　Oscillations	206	206	207	chapter6.tex	748	6.83, 6.84	
+274	265	Oscillations	6　Oscillations	207	207	208	chapter6.tex	768		Fig. 6.6
+275	266	Oscillations	6　Oscillations	208	208	209	chapter6.tex	782	6.85, 6.86, 6.87, 6.88, 6.89, 6.90, 6.91	
+276	267	Oscillations	6　Oscillations	209	209	209	chapter6.tex	815	6.92, 6.93, 6.94, 6.95a, 6.95b, 6.95c, 6.95d, 6.96	
+277	268	Oscillations	6　Oscillations	209	209	210	chapter6.tex	854	6.97, 6.98a, 6.98b, 6.98c	Fig. 6.7
+278	269	Oscillations	6　Oscillations	210	210	211	chapter6.tex	870		Fig. 6.8, Fig. 6.9
+279	270	Oscillations	6　Oscillations	210	210	212	chapter6.tex	870	6.99, 6.100a, 6.100b	Fig. 6.10
+280	271	Oscillations	6　Oscillations	211	211	212	chapter6.tex	901		Fig. 6.11
+281	272	Oscillations	6　Oscillations	212	212	213	chapter6.tex	913		Problem 6.1, Problem 6.2, Problem 6.3, Problem 6.4, Problem 6.5, Problem 6.6, Diagram 6.6
+282	273	Oscillations	6　Oscillations	213	213	214	chapter6.tex	957		Problem 6.7, Problem 6.8, Problem 6.9, Problem 6.10, Problem 6.11, Diagram 6.11
+283	274	Oscillations	6　Oscillations	214	214	215	chapter6.tex	997		Problem 6.12, Diagram 6.12, Problem 6.13, Diagram 6.13, Problem 6.14, Diagram 6.14, Problem 6.15
+284	275	Oscillations	6　Oscillations	215	215	216	chapter6.tex	1035		Problem 6.16, Problem 6.17, Problem 6.18, Problem 6.19, Problem 6.20, Problem 6.21, Problem 6.22, Problem 6.23
+285	276	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	217	217	217	chapter7.tex	3	7.1, 7.2	
+286	277	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	217	217	218	chapter7.tex	21	7.3	Fig. 7.1
+287	278	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	218	218	219	chapter7.tex	41	7.4, 7.4', 7.5	
+288	279	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	219	219	219	chapter7.tex	65	7.6	
+289	280	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	219	219	220	chapter7.tex	82	7.7, 7.8a, 7.8b	Fig. 7.2
+290	281	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	220	220	221	chapter7.tex	101	7.8c, 7.8d, 7.8', 7.9, 7.10, 7.11, 7.12	
+291	282	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	221	221	222	chapter7.tex	133	7.13, 7.14	
+292	283	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	222	222	222	chapter7.tex	155	7.15, 7.16, 7.17	
+293	284	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	222	222	223	chapter7.tex	178	7.18, 7.19, 7.18', 7.20, 7.21	
+294	285	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	223	223	224	chapter7.tex	202	7.22, 7.23, 7.24, 7.25	
+295	286	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	224	224	225	chapter7.tex	224	7.26, 7.27, 7.28	
+296	287	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	225	225	225	chapter7.tex	244	7.29, 7.30, 7.31	Table 7.1
+297	288	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	225	225	226	chapter7.tex	279	7.32, 7.32', 7.33, 7.34, 7.35, 7.36, 7.37, 7.38	
+298	289	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	226	226	227	chapter7.tex	317	7.38', 7.39, 7.39', 7.40, 7.41	
+299	290	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	227	227	228	chapter7.tex	344	7.42, 7.43, 7.44	Fig. 7.3, Table 7.2
+300	291	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	227	227	228	chapter7.tex	391	7.45, 7.46, 7.47, 7.48, 7.48', 7.49, 7.34'	
+301	292	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	228	228	229	chapter7.tex	432		
+302	293	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	229	229	230	chapter7.tex	466	7.50, 7.51, 7.52, 7.53, 7.54, 7.55	
+303	294	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	230	230	231	chapter7.tex	496	7.56, 7.57, 7.58, 7.59	
+304	295	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	231	231	231	chapter7.tex	525	7.60, 7.60', 7.61	
+305	296	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	231	231	232	chapter7.tex	554	7.62, 7.62', 7.63, 7.63', 7.64	
+306	297	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	232	232	233	chapter7.tex	589	7.64', 7.65, 7.66, 7.67a	
+307	298	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	233	233	234	chapter7.tex	618	7.67b, 7.68, 7.68', 7.69, 7.70, 7.71, 7.71', 7.71''	
+308	299	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	234	234	234	chapter7.tex	652	7.72, 7.73, 7.74, 7.75	
+309	300	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	234	234	235	chapter7.tex	683	7.76	
+310	301	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	235	235	236	chapter7.tex	698	7.77, 7.78, 7.79, 7.79', 7.80, 7.81	
+311	302	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	236	236	236	chapter7.tex	730	7.81', 7.82, 7.83, 7.84	
+312	303	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	236	236	237	chapter7.tex	757	7.85, 7.86, 7.87, 7.88, 7.89, 7.90	
+313	304	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	237	237	238	chapter7.tex	786	7.91, 7.92, 7.93	
+314	305	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	238	238	238	chapter7.tex	817	7.94, 7.95, 7.96	
+315	306	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	238	238	239	chapter7.tex	848	7.97, 7.98	Fig. 7.4
+316	307	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	239	239	240	chapter7.tex	863	7.99, 7.100, 7.101, 7.102, 7.103, 7.104, 7.105	
+317	308	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	240	240	240	chapter7.tex	892	7.106, 7.107, 7.108, 7.109, 7.110, 7.111	
+318	309	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	240	240	241	chapter7.tex	921	7.112, 7.113, 7.114, 7.115, 7.116, 7.117, 7.118	
+319	310	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	241	241	242	chapter7.tex	954	7.119, 7.120, 7.121, 7.122, 7.123, 7.124, 7.125, 7.126, 7.127	
+320	311	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	242	242	243	chapter7.tex	996	7.128, 7.129, 7.130, 7.131, 7.132	
+321	312	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	243	243	243	chapter7.tex	1020	7.133, 7.134	
+322	313	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	243	243	244	chapter7.tex	1041	7.135, 7.136, 7.137	
+323	314	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	244	244	245	chapter7.tex	1064	7.138, 7.139, 7.140, 7.141	
+324	315	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	245	245	245	chapter7.tex	1093	7.142, 7.143	
+325	316	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	245	245	246	chapter7.tex	1124	7.144, 7.145, 7.146, 7.147	
+326	317	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	246	246	247	chapter7.tex	1153	7.148, 7.149, 7.150, 7.151, 7.152, 7.153	
+327	318	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	247	247	247	chapter7.tex	1187	7.154, 7.155	
+328	319	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	247	247	248	chapter7.tex	1206	7.35, 7.156, 7.157	
+329	320	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	248	248	249	chapter7.tex	1229	7.158, 7.159, 7.160, 7.161	
+330	321	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	249	249	250	chapter7.tex	1258	7.162, 7.163	
+331	322	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	250	250	250	chapter7.tex	1286	7.164, 7.165	
+332	323	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	250	250	251	chapter7.tex	1314	7.166, 7.167, 7.168	
+333	324	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	251	251	252	chapter7.tex	1338		
+334	325	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	252	252	252	chapter7.tex	1354		
+335	326	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	252	252	253	chapter7.tex	1367	7.169	Fig. 7.5
+336	327	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	253	253	254	chapter7.tex	1378	7.170, 7.171, 7.172, 7.173, 7.174, 7.175, 7.176, 7.177	
+337	328	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	254	254	255	chapter7.tex	1415	7.178	Problem 7.1, Problem 7.2, Problem 7.3, Problem 7.4
+338	329	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	255	255	256	chapter7.tex	1448		Problem 7.5, Problem 7.6, Problem 7.7, Problem 7.8, Problem 7.9, Problem 7.10, Problem 7.11, Problem 7.12
+339	330	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	256	256	256	chapter7.tex	1502		Problem 7.13, Problem 7.14, Problem 7.15, Problem 7.16, Problem 7.17, Problem 7.18
+340	331	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	256	256	257	chapter7.tex	1552		Problem 7.19, Problem 7.20, Problem 7.21, Problem 7.22, Problem 7.23
+341	332	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	257	257	258	chapter7.tex	1594		Problem 7.24, Problem 7.25, Problem 7.26, Problem 7.27, Problem 7.28, Problem 7.29, Problem 7.30
+342	333	The Classical Mechanics of the Special Theory of Relativity	7　The Classical Mechanics of the Special Theory of Relativity	258	258	258	chapter7.tex	1643		Problem 7.31, Problem 7.32
+343	334	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	259	259	259	chapter8.tex	3	8.1	
+344	335	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	259	259	260	chapter8.tex	14	8.2, 8.3, 8.4	
+345	336	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	260	260	261	chapter8.tex	35	8.5, 8.6, 8.7, 8.8, 8.9, 8.10, 8.11	
+346	337	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	261	261	261	chapter8.tex	79	8.12, 8.13, 8.14, 8.13', 8.15, 8.16, 8.17, 8.18, 8.19	
+347	338	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	261	261	262	chapter8.tex	118		
+348	339	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	262	262	263	chapter8.tex	142	8.20, 8.21, 8.22, 8.23, 8.24a, 8.24b	
+349	340	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	263	263	264	chapter8.tex	172	8.24c, 8.25, 8.26a, 8.26b, 8.27, 8.28	
+350	341	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	264	264	264	chapter8.tex	210	8.28', 8.29, 8.30, 8.31	
+351	342	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	264	264	265	chapter8.tex	239	8.32, 8.33, 8.34, 8.35, 8.36, 8.37, 8.38a	
+352	343	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	265	265	266	chapter8.tex	275	8.38b, 8.38c, 8.38d, 8.38e, 8.38f, 8.39, 8.40	
+353	344	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	266	266	266	chapter8.tex	310	8.41	
+354	345	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	266	266	267	chapter8.tex	327	8.42	Fig. 8.1
+355	346	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	267	267	268	chapter8.tex	346	8.43, 8.44, 8.45, 8.46, 8.47	
+356	347	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	268	268	269	chapter8.tex	373		Fig. 8.2
+357	348	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	269	269	269	chapter8.tex	391	8.48, 8.49, 8.50, 8.51	
+358	349	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	269	269	270	chapter8.tex	418	8.52, 8.53	
+359	350	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	270	270	271	chapter8.tex	447	8.54, 8.55	
+360	351	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	271	271	272	chapter8.tex	481	8.56, 8.57, 8.58	
+361	352	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	272	272	272	chapter8.tex	506	8.59, 7.147, 7.149, 8.60	
+362	353	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	272	272	273	chapter8.tex	532	8.61, 8.62, 8.63	
+363	354	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	273	273	274	chapter8.tex	558	8.64, 8.65, 8.66, 8.67, 8.68, 8.69, 8.70	
+364	355	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	274	274	274	chapter8.tex	589		
+365	356	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	274	274	275	chapter8.tex	599	8.71	
+366	357	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	275	275	276	chapter8.tex	615	8.72, 8.73, 8.74	Fig. 8.3
+367	358	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	276	276	277	chapter8.tex	634	8.75, 8.76, 8.77	
+368	359	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	277	277	277	chapter8.tex	665	8.78, 8.79, 8.80, 8.81, 8.82	
+369	360	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	277	277	278	chapter8.tex	692	8.83, 8.84, 8.85, 7.32'	
+370	361	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	278	278	279	chapter8.tex	719	8.86, 8.87, 8.88, 8.89	
+371	362	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	279	279	280	chapter8.tex	746		Problem 8.1, Problem 8.2, Problem 8.3, Problem 8.4, Problem 8.5, Problem 8.6, Problem 8.7, Problem 8.8, Problem 8.9
+372	363	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	280	280	280	chapter8.tex	797		Problem 8.10, Problem 8.11, Problem 8.12, Problem 8.13
+373	364	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	280	280	281	chapter8.tex	840		Problem 8.14, Problem 8.15, Problem 8.16, Problem 8.17, Problem 8.18, Problem 8.19, Diagram 8.19, Problem 8.20
+374	365	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	281	281	282	chapter8.tex	890		Problem 8.21, Diagram 8.21, Problem 8.22, Problem 8.23, Problem 8.24
+375	366	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	282	282	283	chapter8.tex	918		Diagram 8.24, Problem 8.25, Problem 8.26, Diagram 8.26, Problem 8.27, Problem 8.28
+376	367	The Hamilton Equations of Motion	8　The Hamilton Equations of Motion	283	283	284	chapter8.tex	959		Problem 8.29, Problem 8.30, Problem 8.31, Problem 8.32, Problem 8.33, Problem 8.34, Problem 8.35
+377	368	Canonical Transformations	9　Canonical Transformations	285	285	285	chapter9.tex	3	9.1	
+378	369	Canonical Transformations	9　Canonical Transformations	285	285	286	chapter9.tex	21	9.2, 9.3, 9.4	
+379	370	Canonical Transformations	9　Canonical Transformations	286	286	287	chapter9.tex	48	9.5, 9.6, 9.7, 9.8	
+380	371	Canonical Transformations	9　Canonical Transformations	287	287	287	chapter9.tex	72	9.9, 9.10, 9.11	
+381	372	Canonical Transformations	9　Canonical Transformations	287	287	288	chapter9.tex	93	9.12, 9.13, 9.14a, 9.14b, 9.14c	
+382	373	Canonical Transformations	9　Canonical Transformations	288	288	289	chapter9.tex	119	9.15, 9.16, 9.17a, 9.17b, 9.17c	Table 9.1
+383	374	Canonical Transformations	9　Canonical Transformations	289	289	289	chapter9.tex	161	9.18, 9.19, 9.20, 9.21, 9.22	
+384	375	Canonical Transformations	9　Canonical Transformations	289	289	290	chapter9.tex	185	9.23, 9.24, 9.25, 9.26, 9.27	
+385	376	Canonical Transformations	9　Canonical Transformations	290	290	291	chapter9.tex	214	9.28, 9.29, 9.29', 9.30, 9.31	
+386	377	Canonical Transformations	9　Canonical Transformations	291	291	292	chapter9.tex	241	9.32a, 9.32b, 9.33	
+387	378	Canonical Transformations	9　Canonical Transformations	292	292	292	chapter9.tex	276	9.34a, 9.34b, 9.35a, 9.35b, 9.36, 9.37, 9.38a, 9.38b, 9.39a	
+388	379	Canonical Transformations	9　Canonical Transformations	292	292	293	chapter9.tex	313	9.39b, 9.40, 9.41, 9.42, 9.43a, 9.43b	
+389	380	Canonical Transformations	9　Canonical Transformations	293	293	294	chapter9.tex	353		Fig. 9.1
+390	381	Canonical Transformations	9　Canonical Transformations	293	293	295	chapter9.tex	362	9.44, 9.45, 9.46, 9.47, 9.48a	
+391	382	Canonical Transformations	9　Canonical Transformations	295	295	296	chapter9.tex	392	9.48b, 9.49, 9.50, 9.51, 9.52	
+392	383	Canonical Transformations	9　Canonical Transformations	296	296	296	chapter9.tex	428	9.53, 9.54, 9.54', 9.55, 9.56, 9.57	
+393	384	Canonical Transformations	9　Canonical Transformations	296	296	297	chapter9.tex	459	9.58	
+394	385	Canonical Transformations	9　Canonical Transformations	297	297	298	chapter9.tex	482	9.59, 9.60a, 9.60b, 9.60c, 9.61a, 9.61b, 9.61c, 9.62	
+395	386	Canonical Transformations	9　Canonical Transformations	298	298	298	chapter9.tex	519	9.63a, 9.63b, 9.63c, 9.64	
+396	387	Canonical Transformations	9　Canonical Transformations	298	298	299	chapter9.tex	549	9.65, 9.66	
+397	388	Canonical Transformations	9　Canonical Transformations	299	299	300	chapter9.tex	583	9.67, 9.68, 9.69, 9.70	
+398	389	Canonical Transformations	9　Canonical Transformations	300	300	300	chapter9.tex	615	9.71, 9.72, 9.73, 9.74	
+399	390	Canonical Transformations	9　Canonical Transformations	300	300	301	chapter9.tex	649	9.75a, 9.75b, 9.75c, 9.75d, 9.75e	
+400	391	Canonical Transformations	9　Canonical Transformations	301	301	302	chapter9.tex	675	9.76	
+401	392	Canonical Transformations	9　Canonical Transformations	302	302	303	chapter9.tex	714	9.77, 9.78a, 9.78b	
+402	393	Canonical Transformations	9　Canonical Transformations	303	303	303	chapter9.tex	738	9.79, 9.80, 9.81, 9.82, 9.83	
+403	394	Canonical Transformations	9　Canonical Transformations	303	303	304	chapter9.tex	771	9.84, 9.85, 9.86	
+404	395	Canonical Transformations	9　Canonical Transformations	304	304	305	chapter9.tex	798	9.87, 9.88, 9.89, 9.90, 9.91, 9.92	
+405	396	Canonical Transformations	9　Canonical Transformations	305	305	305	chapter9.tex	839	9.93, 9.94	
+406	397	Canonical Transformations	9　Canonical Transformations	305	305	306	chapter9.tex	869	9.95a, 9.95b, 9.96, 9.97	
+407	398	Canonical Transformations	9　Canonical Transformations	306	306	307	chapter9.tex	900	9.98, 9.99	
+408	399	Canonical Transformations	9　Canonical Transformations	307	307	307	chapter9.tex	923	9.100, 9.101	
+409	400	Canonical Transformations	9　Canonical Transformations	307	307	308	chapter9.tex	938		Fig. 9.2, Fig. 9.3
+410	401	Canonical Transformations	9　Canonical Transformations	308	308	309	chapter9.tex	947	9.102, 9.103	
+411	402	Canonical Transformations	9　Canonical Transformations	309	309	310	chapter9.tex	973	9.104, 9.105, 9.106, 9.107	
+412	403	Canonical Transformations	9　Canonical Transformations	310	310	310	chapter9.tex	1002	9.108, 9.109, 9.110, 9.111	
+413	404	Canonical Transformations	9　Canonical Transformations	310	310	311	chapter9.tex	1026	9.112a, 9.112b, 9.113, 9.114	
+414	405	Canonical Transformations	9　Canonical Transformations	311	311	312	chapter9.tex	1052	9.115, 9.116	
+415	406	Canonical Transformations	9　Canonical Transformations	312	312	312	chapter9.tex	1072	9.117, 9.118	
+416	407	Canonical Transformations	9　Canonical Transformations	312	312	313	chapter9.tex	1100	9.119	
+417	408	Canonical Transformations	9　Canonical Transformations	313	313	314	chapter9.tex	1133	9.120, 9.121	
+418	409	Canonical Transformations	9　Canonical Transformations	314	314	315	chapter9.tex	1152	9.122, 9.123	
+419	410	Canonical Transformations	9　Canonical Transformations	315	315	315	chapter9.tex	1179	9.124, 9.125, 9.125', 9.126, 9.127, 9.128, 9.129	
+420	411	Canonical Transformations	9　Canonical Transformations	315	315	316	chapter9.tex	1215		
+421	412	Canonical Transformations	9　Canonical Transformations	316	316	317	chapter9.tex	1246	9.77, 9.130	
+422	413	Canonical Transformations	9　Canonical Transformations	317	317	317	chapter9.tex	1273	4.80, 3.82	
+423	414	Canonical Transformations	9　Canonical Transformations	317	317	318	chapter9.tex	1297	9.131, 9.132, 9.133, 9.128, 9.134, 9.135	
+424	415	Canonical Transformations	9　Canonical Transformations	318	318	319	chapter9.tex	1327	9.136, 9.137, 9.138	
+425	416	Canonical Transformations	9　Canonical Transformations	319	319	319	chapter9.tex	1360	9.139, 9.140, 9.141, 9.142	
+426	417	Canonical Transformations	9　Canonical Transformations	319	319	320	chapter9.tex	1387	9.143, 9.144, 9.145, 9.146, 9.147, 9.148	
+427	418	Canonical Transformations	9　Canonical Transformations	320	320	321	chapter9.tex	1414		
+428	419	Canonical Transformations	9　Canonical Transformations	321	321	322	chapter9.tex	1422	9.149	
+429	420	Canonical Transformations	9　Canonical Transformations	322	322	322	chapter9.tex	1435		Fig. 9.4
+430	421	Canonical Transformations	9　Canonical Transformations	322	322	323	chapter9.tex	1445	9.150	Problem 9.1
+431	422	Canonical Transformations	9　Canonical Transformations	323	323	324	chapter9.tex	1475		Problem 9.2, Problem 9.3, Problem 9.4, Problem 9.5, Problem 9.6, Problem 9.7, Problem 9.8
+432	423	Canonical Transformations	9　Canonical Transformations	324	324	325	chapter9.tex	1534		Problem 9.9, Problem 9.10, Problem 9.11, Problem 9.12, Problem 9.13, Problem 9.14
+433	424	Canonical Transformations	9　Canonical Transformations	325	325	326	chapter9.tex	1601		Problem 9.15, Problem 9.16, Problem 9.17, Problem 9.18, Problem 9.19, Problem 9.20, Problem 9.21
+434	425	Canonical Transformations	9　Canonical Transformations	326	326	326	chapter9.tex	1659		Problem 9.22, Problem 9.23
+435	426	Canonical Transformations	9　Canonical Transformations	326	326	327	chapter9.tex	1702		Problem 9.24, Problem 9.25, Problem 9.26, Problem 9.27
+436	427	Canonical Transformations	9　Canonical Transformations	327	327	328	chapter9.tex	1748		Problem 9.28, Problem 9.29, Problem 9.30, Problem 9.31
+437	428	Canonical Transformations	9　Canonical Transformations	328	328	329	chapter9.tex	1798		Problem 9.32, Problem 9.33, Problem 9.34, Problem 9.35, Problem 9.36, Problem 9.37
+438	429	Canonical Transformations	9　Canonical Transformations	329	329	329	chapter9.tex	1847		Problem 9.38, Problem 9.39, Problem 9.40, Problem 9.41
+439	430	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	330	330	330	chapter10.tex	3	10.1	
+440	431	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	330	330	331	chapter10.tex	24	10.2, 10.3, 10.4	
+441	432	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	331	331	332	chapter10.tex	48	10.5, 10.6, 10.7, 10.8, 10.9	
+442	433	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	332	332	333	chapter10.tex	72	10.10, 10.11, 10.12, 10.13	
+443	434	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	333	333	333	chapter10.tex	100	10.14, 10.15, 10.16, 10.17, 10.18, 10.19	
+444	435	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	333	333	334	chapter10.tex	136	10.20, 10.21, 10.22, 10.23, 10.24	
+445	436	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	334	334	335	chapter10.tex	170	10.25, 10.26, 10.27, 10.28, 10.29, 10.30	
+446	437	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	335	335	335	chapter10.tex	206	10.31, 10.32, 10.33, 10.34	
+447	438	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	335	335	336	chapter10.tex	239	10.35, 10.36, 10.37, 10.38	
+448	439	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	336	336	337	chapter10.tex	270	10.39, 10.35', 10.40, 10.41, 10.42	
+449	440	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	337	337	338	chapter10.tex	299	10.43, 10.44	Fig. 10.1
+450	441	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	338	338	338	chapter10.tex	319	10.45, 10.46	
+451	442	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	338	338	339	chapter10.tex	342	10.47	Table (p. 442)
+452	443	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	339	339	340	chapter10.tex	372		
+453	444	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	340	340	340	chapter10.tex	395	10.48, 10.49, 10.50, 10.51	
+454	445	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	340	340	341	chapter10.tex	422	10.52, 10.53, 10.54, 10.55	
+455	446	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	341	341	342	chapter10.tex	449	10.56, 10.56', 10.57, 10.58, 10.59	
+456	447	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	342	342	342	chapter10.tex	483	10.60, 8.27, 10.61	
+457	448	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	342	342	343	chapter10.tex	509	10.62, 10.63, 10.64, 10.65	
+458	449	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	343	343	344	chapter10.tex	544	10.66, 10.67, 10.68, 10.69a, 10.69b	
+459	450	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	344	344	344	chapter10.tex	575	10.70, 10.71, 10.72, 10.73, 10.74, 10.75, 10.76	
+460	451	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	344	344	345	chapter10.tex	607	10.74', 10.70', 10.77, 10.78	
+461	452	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	345	345	346	chapter10.tex	633	10.79	
+462	453	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	346	346	347	chapter10.tex	654	10.80, 10.81	Fig. 10.2
+463	454	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	347	347	347	chapter10.tex	673	10.82, 10.83, 10.84	Fig. 10.3
+464	455	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	347	347	348	chapter10.tex	691	10.85, 10.86, 10.87, 10.88, 10.89, 10.90	
+465	456	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	348	348	349	chapter10.tex	725	10.91, 10.92, 10.93, 10.94	
+466	457	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	349	349	350	chapter10.tex	755	10.95, 10.96, 10.97, 10.98, 10.99	
+467	458	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	350	350	350	chapter10.tex	782	10.100, 10.101, 10.102, 10.103	
+468	459	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	350	350	351	chapter10.tex	808	10.104, 10.105, 10.106, 10.107	
+469	460	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	351	351	352	chapter10.tex	833	10.108, 10.109, 10.109', 10.110, 10.110', 10.106'	
+470	461	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	352	352	352	chapter10.tex	859	10.111, 10.112, 10.113, 10.114, 10.115	
+471	462	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	352	352	353	chapter10.tex	886	10.116, 10.117, 10.118	
+472	463	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	353	353	354	chapter10.tex	909	10.119, 10.120	Fig. 10.4
+473	464	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	354	354	355	chapter10.tex	926	10.121	
+474	465	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	355	355	355	chapter10.tex	945	10.122, 10.123, 10.124, 10.125, 10.126	
+475	466	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	355	355	356	chapter10.tex	969	10.127, 10.128	
+476	467	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	356	356	357	chapter10.tex	991	10.129a, 10.129b, 10.129c, 10.130, 10.131, 10.132	
+477	468	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	357	357	358	chapter10.tex	1021	10.133, 10.134, 10.135, 10.136	
+478	469	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	358	358	358	chapter10.tex	1050	10.137	Fig. 10.5
+479	470	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	358	358	359	chapter10.tex	1067	10.138, 10.139, 10.140, 10.141, 10.142	
+480	471	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	359	359	360	chapter10.tex	1099	10.143, 10.144, 10.145, 10.146, 10.147	
+481	472	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	360	360	360	chapter10.tex	1131	10.148, 10.149, 10.150, 10.151, 10.152	
+482	473	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	360	360	361	chapter10.tex	1164	10.153, 10.154, 10.155	
+483	474	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	361	361	362	chapter10.tex	1182	10.156, 10.157	Fig. 10.6
+484	475	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	362	362	363	chapter10.tex	1202	10.158, 10.159, 10.160, 10.161, 10.162	
+485	476	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	363	363	363	chapter10.tex	1235	10.163, 10.164, 10.165	
+486	477	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	363	363	364	chapter10.tex	1259	10.166	Fig. 10.7
+487	478	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	364	364	365	chapter10.tex	1269		Problem 10.1, Problem 10.2, Problem 10.3, Problem 10.4, Problem 10.5, Problem 10.6
+488	479	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	365	365	366	chapter10.tex	1310		Problem 10.7, Problem 10.8, Problem 10.9, Problem 10.10, Problem 10.11, Problem 10.12
+489	480	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	366	366	367	chapter10.tex	1365		Problem 10.13, Problem 10.14, Problem 10.15, Problem 10.16, Problem 10.17, Problem 10.18, Problem 10.19, Problem 10.20
+490	481	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	367	367	368	chapter10.tex	1415		Problem 10.21, Problem 10.22, Problem 10.23, Problem 10.24, Problem 10.25, Problem 10.26, Problem 10.27, Problem 10.28
+491	482	Hamilton–Jacobi Theory and Action-Angle Variables	10　Hamilton–Jacobi Theory and Action-Angle Variables	368	368	368	chapter10.tex	1447		
+492	483	Classical Chaos	11　Classical Chaos	369	369	369	chapter11.tex	3		
+493	484	Classical Chaos	11　Classical Chaos	369	369	370	chapter11.tex	10	3.8, 3.64	
+494	485	Classical Chaos	11　Classical Chaos	370	370	371	chapter11.tex	26	11.1, 11.2, 11.3, 11.4	
+495	486	Classical Chaos	11　Classical Chaos	371	371	371	chapter11.tex	48	11.5, 11.6, 11.7	Fig. 11.1
+496	487	Classical Chaos	11　Classical Chaos	371	371	372	chapter11.tex	65		Fig. 11.2
+497	488	Classical Chaos	11　Classical Chaos	372	372	373	chapter11.tex	76	11.8, 11.9, 11.10	
+498	489	Classical Chaos	11　Classical Chaos	373	373	373	chapter11.tex	97		
+499	490	Classical Chaos	11　Classical Chaos	373	373	374	chapter11.tex	114	11.11	
+500	491	Classical Chaos	11　Classical Chaos	374	374	375	chapter11.tex	125		Fig. 11.3
+501	492	Classical Chaos	11　Classical Chaos	375	375	376	chapter11.tex	134	11.12	
+502	493	Classical Chaos	11　Classical Chaos	376	376	376	chapter11.tex	147	11.13, 11.14, 11.15	
+503	494	Classical Chaos	11　Classical Chaos	376	376	377	chapter11.tex	170		
+504	495	Classical Chaos	11　Classical Chaos	377	377	378	chapter11.tex	185	11.16	Fig. 11.4
+505	496	Classical Chaos	11　Classical Chaos	378	378	379	chapter11.tex	195		Fig. 11.5
+506	497	Classical Chaos	11　Classical Chaos	379	379	379	chapter11.tex	205	11.17, 11.18, 11.19, 11.20, 11.21	
+507	498	Classical Chaos	11　Classical Chaos	379	379	380	chapter11.tex	228	11.22	Fig. 11.6
+508	499	Classical Chaos	11　Classical Chaos	380	380	381	chapter11.tex	238	11.23, 11.24, 11.25	Fig. 11.7
+509	500	Classical Chaos	11　Classical Chaos	381	381	383	chapter11.tex	257		Fig. 11.8a
+510	501	Classical Chaos	11　Classical Chaos	383	382	383	chapter11.tex	273		Fig. 11.8bc
+511	502	Classical Chaos	11　Classical Chaos	383	383	383	chapter11.tex	276		Fig. 11.9
+512	503	Classical Chaos	11　Classical Chaos	383	383	384	chapter11.tex	284	11.26	Fig. 11.10a
+513	504	Classical Chaos	11　Classical Chaos	384	384	385	chapter11.tex	296		Fig. 11.10b
+514	505	Classical Chaos	11　Classical Chaos	384	384	386	chapter11.tex	299	11.27, 11.28	
+515	506	Classical Chaos	11　Classical Chaos	386	386	387	chapter11.tex	325	11.29	
+516	507	Classical Chaos	11　Classical Chaos	387	387	388	chapter11.tex	337		Fig. 11.11
+517	508	Classical Chaos	11　Classical Chaos	388	388	389	chapter11.tex	341	11.30	Fig. 11.12
+518	509	Classical Chaos	11　Classical Chaos	389	389	389	chapter11.tex	349	11.31, 11.32, 11.33	
+519	510	Classical Chaos	11　Classical Chaos	389	389	391	chapter11.tex	371	11.34a, 11.34b, 11.35, 11.36, 11.37	
+520	511	Classical Chaos	11　Classical Chaos	391	391	392	chapter11.tex	399	11.38	Table 11.1
+521	512	Classical Chaos	11　Classical Chaos	392	392	393	chapter11.tex	445		Fig. 11.13
+522	513	Classical Chaos	11　Classical Chaos	393	393	394	chapter11.tex	449		Fig. 11.14
+523	514	Classical Chaos	11　Classical Chaos	394	394	395	chapter11.tex	454	11.39, 11.40, 11.41a, 11.41b	
+524	515	Classical Chaos	11　Classical Chaos	395	395	396	chapter11.tex	476		Fig. 11.15
+525	516	Classical Chaos	11　Classical Chaos	396	396	396	chapter11.tex	481		
+526	517	Classical Chaos	11　Classical Chaos	396	396	397	chapter11.tex	495	11.42	Fig. 11.16
+527	518	Classical Chaos	11　Classical Chaos	396	396	398	chapter11.tex	504	11.43, 11.44, 11.45, 11.46, 11.47	
+528	519	Classical Chaos	11　Classical Chaos	398	398	398	chapter11.tex	527	11.48, 11.49, 11.50, 11.51	
+529	520	Classical Chaos	11　Classical Chaos	398	398	399	chapter11.tex	549		Fig. 11.17
+530	521	Classical Chaos	11　Classical Chaos	399	399	400	chapter11.tex	553	11.52, 11.53, 11.54, 11.55, 11.56	
+531	522	Classical Chaos	11　Classical Chaos	400	400	401	chapter11.tex	580		Problem 11.1, Problem 11.2, Problem 11.3, Problem 11.4
+532	523	Classical Chaos	11　Classical Chaos	401	401	401	chapter11.tex	613		Problem 11.5, Problem 11.6, Problem 11.7, Problem 11.8
+533	524	Classical Chaos	11　Classical Chaos	401	401	402	chapter11.tex	658		Problem 11.9, Problem 11.10, Problem 11.11, Problem 11.12, Problem 11.13
+534	525	Classical Chaos	11　Classical Chaos	402	402	403	chapter11.tex	705		Problem 11.14, Problem 11.15, Problem 11.16
+535	526	Canonical Perturbation Theory	12　Canonical Perturbation Theory	404	404	404	chapter12.tex	4		
+536	527	Canonical Perturbation Theory	12　Canonical Perturbation Theory	404	404	405	chapter12.tex	13	12.1, 12.2, 12.3	
+537	528	Canonical Perturbation Theory	12　Canonical Perturbation Theory	405	405	406	chapter12.tex	36	12.4, 12.5, 12.6, 12.7	
+538	529	Canonical Perturbation Theory	12　Canonical Perturbation Theory	406	406	406	chapter12.tex	61	12.8, 12.9, 12.10, 12.11, 12.12, 12.13a, 12.13b, 12.14, 12.15	
+539	530	Canonical Perturbation Theory	12　Canonical Perturbation Theory	406	406	407	chapter12.tex	103	12.16, 12.17, 12.18a, 12.18b, 12.19, 12.20	
+540	531	Canonical Perturbation Theory	12　Canonical Perturbation Theory	407	407	408	chapter12.tex	132	12.21	
+541	532	Canonical Perturbation Theory	12　Canonical Perturbation Theory	408	408	408	chapter12.tex	149	12.22, 12.23, 12.24	
+542	533	Canonical Perturbation Theory	12　Canonical Perturbation Theory	408	408	409	chapter12.tex	171	12.25, 12.25', 12.26, 12.27	
+543	534	Canonical Perturbation Theory	12　Canonical Perturbation Theory	409	409	410	chapter12.tex	200	12.28, 12.29, 12.30, 12.31	
+544	535	Canonical Perturbation Theory	12　Canonical Perturbation Theory	410	410	410	chapter12.tex	231	12.32, 12.33, 12.34, 12.35, 12.36, 12.37	
+545	536	Canonical Perturbation Theory	12　Canonical Perturbation Theory	410	410	411	chapter12.tex	266	12.38, 12.39, 12.40, 12.41, 12.42	
+546	537	Canonical Perturbation Theory	12　Canonical Perturbation Theory	411	411	412	chapter12.tex	298	12.43, 12.44, 12.45, 12.45'	
+547	538	Canonical Perturbation Theory	12　Canonical Perturbation Theory	412	412	412	chapter12.tex	326	12.46, 12.47, 12.48, 12.49, 12.50, 12.51, 12.52	
+548	539	Canonical Perturbation Theory	12　Canonical Perturbation Theory	412	412	413	chapter12.tex	365	12.53, 12.54	
+549	540	Canonical Perturbation Theory	12　Canonical Perturbation Theory	413	413	414	chapter12.tex	381	12.55, 12.56, 12.57, 12.58	
+550	541	Canonical Perturbation Theory	12　Canonical Perturbation Theory	414	414	415	chapter12.tex	409	12.59, 12.60, 12.61	
+551	542	Canonical Perturbation Theory	12　Canonical Perturbation Theory	415	415	415	chapter12.tex	435	12.62, 12.63, 12.64, 12.65, 12.66, 12.67, 12.68	
+552	543	Canonical Perturbation Theory	12　Canonical Perturbation Theory	415	415	416	chapter12.tex	466	12.69, 12.70, 12.71a, 12.71b, 12.71c, 12.72, 12.73, 12.74, 12.75a, 12.75b, 12.75c, 12.75'	
+553	544	Canonical Perturbation Theory	12　Canonical Perturbation Theory	416	416	417	chapter12.tex	510	12.76, 12.77, 12.78, 12.79, 12.71d	
+554	545	Canonical Perturbation Theory	12　Canonical Perturbation Theory	417	417	417	chapter12.tex	535	12.80, 12.81a	
+555	546	Canonical Perturbation Theory	12　Canonical Perturbation Theory	417	417	418	chapter12.tex	555	12.81b, 12.81c, 12.81d, 12.82a, 12.82b, 12.83, 12.84	
+556	547	Canonical Perturbation Theory	12　Canonical Perturbation Theory	418	418	419	chapter12.tex	600	12.85, 12.86, 12.87, 12.88	
+557	548	Canonical Perturbation Theory	12　Canonical Perturbation Theory	419	419	420	chapter12.tex	626		
+558	549	Canonical Perturbation Theory	12　Canonical Perturbation Theory	420	420	420	chapter12.tex	639	12.89	
+559	550	Canonical Perturbation Theory	12　Canonical Perturbation Theory	420	420	421	chapter12.tex	651	12.90, 12.91, 12.92, 12.93	
+560	551	Canonical Perturbation Theory	12　Canonical Perturbation Theory	421	421	422	chapter12.tex	677	12.94, 12.95, 12.96, 12.97, 12.98, 12.99	
+561	552	Canonical Perturbation Theory	12　Canonical Perturbation Theory	422	422	422	chapter12.tex	713	12.100, 12.101, 12.99', 12.102, 12.103	
+562	553	Canonical Perturbation Theory	12　Canonical Perturbation Theory	422	422	423	chapter12.tex	748	12.104, 12.105, 12.106, 12.107, 12.108, 12.109, 12.110	
+563	554	Canonical Perturbation Theory	12　Canonical Perturbation Theory	423	423	424	chapter12.tex	781	12.111, 12.112, 12.113, 12.114, 12.115, 12.116, 12.117	
+564	555	Canonical Perturbation Theory	12　Canonical Perturbation Theory	424	424	424	chapter12.tex	817		Problem 12.1, Problem 12.2, Problem 12.3, Problem 12.4, Problem 12.5
+565	556	Canonical Perturbation Theory	12　Canonical Perturbation Theory	424	424	425	chapter12.tex	846		Diagram 12.5, Problem 12.6, Problem 12.7, Problem 12.8, Problem 12.9, Problem 12.10
+566	557	Canonical Perturbation Theory	12　Canonical Perturbation Theory	425	425	425	chapter12.tex	880		Problem 12.11, Diagram 12.11
+567	558	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	426	426	426	chapter13.tex	9		Fig. 13.1
+568	559	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	426	426	427	chapter13.tex	18	13.1, 13.2, 13.3, 13.4, 13.5	
+569	560	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	427	427	428	chapter13.tex	48	13.6, 13.7, 13.8	
+570	561	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	428	428	428	chapter13.tex	77	13.9, 13.10, 13.11, 13.12	
+571	562	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	428	428	429	chapter13.tex	100	13.13, 13.14, 13.15, 13.16	
+572	563	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	429	429	430	chapter13.tex	127		
+573	564	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	430	430	431	chapter13.tex	140	13.17, 13.18, 13.19, 13.20, 13.21	
+574	565	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	431	431	431	chapter13.tex	169	13.22, 13.23, 13.24, 13.25	
+575	566	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	431	431	432	chapter13.tex	194	13.26, 13.27	
+576	567	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	432	432	433	chapter13.tex	210	13.28, 13.29, 13.30, 13.31, 13.32	
+577	568	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	433	433	434	chapter13.tex	240	13.33, 13.34, 13.35, 13.36	Fig. 13.2
+578	569	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	433	433	434	chapter13.tex	261	13.37, 13.38, 13.39	
+579	570	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	434	434	435	chapter13.tex	284	13.40, 13.41, 13.42, 13.43	Fig. 13.3
+580	571	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	435	435	436	chapter13.tex	305	13.44, 13.45, 13.46	Table (p. 571)
+581	572	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	436	436	437	chapter13.tex	335	13.47, 13.48, 13.49, 13.50, 13.51	
+582	573	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	437	437	437	chapter13.tex	367	13.52, 13.53, 13.54, 13.55, 13.56, 13.57	
+583	574	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	437	437	438	chapter13.tex	399	13.58, 13.59, 13.60, 13.61, 13.62, 13.63, 13.64, 13.65	
+584	575	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	438	438	439	chapter13.tex	433	13.66, 13.67, 13.68, 13.69	
+585	576	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	439	439	439	chapter13.tex	458	13.70, 13.71	Table 13.1
+586	577	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	439	439	440	chapter13.tex	489		
+587	578	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	440	440	441	chapter13.tex	506	13.72, 13.73, 13.74, 13.75, 13.76, 13.75'	
+588	579	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	441	441	442	chapter13.tex	546	13.77, 13.78, 13.79, 13.80, 13.81, 13.82, 13.83, 13.84, 13.85	
+589	580	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	442	442	442	chapter13.tex	588		Fig. 13.4
+590	581	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	442	442	443	chapter13.tex	595	13.86, 13.87, 13.88, 13.89	Fig. 13.5
+591	582	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	443	443	444	chapter13.tex	614	13.90, 13.91, 13.92, 13.93	
+592	583	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	444	444	444	chapter13.tex	639	13.94, 13.95, 13.96, 13.97, 13.98	
+593	584	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	444	444	445	chapter13.tex	667	13.97', 13.99, 13.100, 13.101, 13.102, 13.103, 13.104	
+594	585	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	445	445	446	chapter13.tex	699	13.105, 13.106, 13.107, 13.108, 13.109	
+595	586	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	446	446	447	chapter13.tex	729	13.110, 13.111, 13.112, 13.113, 13.114, 13.115, 13.116	
+596	587	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	447	447	447	chapter13.tex	761	13.117, 13.118	
+597	588	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	447	447	448	chapter13.tex	779	13.119, 13.120, 13.121, 13.122, 13.123, 13.124	
+598	589	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	448	448	449	chapter13.tex	809	13.125	
+599	590	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	449	449	449	chapter13.tex	822	13.126, 13.127, 13.128, 13.129, 13.130	
+600	591	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	449	449	450	chapter13.tex	850	13.131, 13.132, 13.133	
+601	592	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	450	450	451	chapter13.tex	871	13.134, 13.135, 13.136	Fig. 13.6
+602	593	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	451	451	452	chapter13.tex	900	13.137, 13.138, 13.139, 13.140	Fig. 13.7
+603	594	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	451	451	452	chapter13.tex	922	13.141, 13.142, 13.143, 13.144, 13.145, 13.146, 13.147, 13.148	
+604	595	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	452	452	453	chapter13.tex	958	13.149, 13.150, 13.151, 13.152, 13.153	
+605	596	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	453	453	454	chapter13.tex	990	13.154, 13.155	
+606	597	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	454	454	454	chapter13.tex	1010	13.156, 13.157, 13.158, 13.159	
+607	598	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	454	454	455	chapter13.tex	1037	13.160	Problem 13.1, Problem 13.2
+608	599	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	455	455	456	chapter13.tex	1078		Problem 13.3, Problem 13.4, Problem 13.5, Problem 13.6, Problem 13.7
+609	600	Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	13　Introduction to the Lagrangian and Hamiltonian Formulations for Continuous Systems and Fields	456	456	457	chapter13.tex	1131		Problem 13.8, Problem 13.9, Problem 13.10, Problem 13.11, Problem 13.12, Problem 13.13
+610	601	Euler Angles in Alternate Conventions and Cayley–Klein Parameters	A　Euler Angles in Alternate Conventions and Cayley–Klein Parameters	458	458	458	appendixA.tex	9	A.1y, A.2y	
+611	602	Euler Angles in Alternate Conventions and Cayley–Klein Parameters	A　Euler Angles in Alternate Conventions and Cayley–Klein Parameters	458	458	459	appendixA.tex	27	A.3y, A.4y, A.5y, A.6y, A.7y	
+612	603	Euler Angles in Alternate Conventions and Cayley–Klein Parameters	A　Euler Angles in Alternate Conventions and Cayley–Klein Parameters	459	459	460	appendixA.tex	53	A.8y, A.9y, A.10xyz, A.11xyz, A.12xyz	
+613	604	Euler Angles in Alternate Conventions and Cayley–Klein Parameters	A　Euler Angles in Alternate Conventions and Cayley–Klein Parameters	460	460	460	appendixA.tex	81	A.13xyz, A.14xyz, A.15xyz	
+614	605	Groups and Algebras	B　Groups and Algebras	461	461	461	appendixB.tex	3		
+615	606	Groups and Algebras	B　Groups and Algebras	461	461	462	appendixB.tex	20	B.1, B.2, B.3, B.4, B.5	Table B.1
+616	607	Groups and Algebras	B　Groups and Algebras	462	462	463	appendixB.tex	54	B.6, B.7, B.8, B.9	Table B.2
+617	608	Groups and Algebras	B　Groups and Algebras	462	462	463	appendixB.tex	104	B.10, B.11, B.12, B.13	
+618	609	Groups and Algebras	B　Groups and Algebras	463	463	464	appendixB.tex	127		Fig. B.1
+619	610	Groups and Algebras	B　Groups and Algebras	464	464	465	appendixB.tex	138	B.14, B.15	Table B.3
+620	611	Groups and Algebras	B　Groups and Algebras	465	465	466	appendixB.tex	176		Table B.4, Table (p. 611)
+621	612	Groups and Algebras	B　Groups and Algebras	466	466	466	appendixB.tex	201	B.16, B.17, B.18	
+622	613	Groups and Algebras	B　Groups and Algebras	466	466	467	appendixB.tex	222	B.19, B.20, B.21, B.22, B.23, B.24	
+623	614	Groups and Algebras	B　Groups and Algebras	467	467	468	appendixB.tex	253	B.25, B.26a, B.26b, B.26c, B.26d, B.26e	
+624	615	Groups and Algebras	B　Groups and Algebras	468	468	468	appendixB.tex	278	B.27, B.28	Fig. B.2
+625	616	Groups and Algebras	B　Groups and Algebras	468	468	469	appendixB.tex	293		Fig. B.3
+626	617	Selected Bibliography	Selected Bibliography	470	470	470	bibliography.tex	3		
+627	618	Selected Bibliography	Selected Bibliography	470	470	471	bibliography.tex	32		
+628	619	Selected Bibliography	Selected Bibliography	471	471	472	bibliography.tex	57		
+629	620	Selected Bibliography	Selected Bibliography	472	472	472	bibliography.tex	75		
+630	621	Selected Bibliography	Selected Bibliography	472	472	473	bibliography.tex	98		
+631	622	Selected Bibliography	Selected Bibliography	474	474	474	bibliography.tex	114		
+632	623	Author Index	Author Index	475	475	475	authors.tex	8		
+633	624	Author Index	Author Index	475	475	476	authors.tex	100		
+634	625	Subject Index	Subject Index	477	477	477	bookindex.tex	10		
+635	626	Subject Index	Subject Index	477	477	478	bookindex.tex	122		
+636	627	Subject Index	Subject Index	478	478	479	bookindex.tex	257		
+637	628	Subject Index	Subject Index	479	479	480	bookindex.tex	395		
+638	629	Subject Index	Subject Index	480	480	481	bookindex.tex	536		
+639	630	Subject Index	Subject Index	481	481	481	bookindex.tex	681		
+640	631	Subject Index	Subject Index	481	481	482	bookindex.tex	806		
+641	632	Subject Index	Subject Index	482	482	483	bookindex.tex	933		
+642	633	Subject Index	Subject Index	483	483	484	bookindex.tex	1065		
+643	634	Subject Index	Subject Index	484	484	485	bookindex.tex	1203		
+644	635	Subject Index	Subject Index	485	485	486	bookindex.tex	1343		
+645	636	Subject Index	Subject Index	486	486	486	bookindex.tex	1480		
+646	637	Subject Index	Subject Index	486	486	487	bookindex.tex	1621		
+647	638	Subject Index	Subject Index	487	487	488	bookindex.tex	1762		

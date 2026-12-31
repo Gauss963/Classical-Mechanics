@@ -1,0 +1,27 @@
+% p. 280. Projected double cone, tangent generators.
+\begin{tikzpicture}[font=\small,line width=.7pt]
+\def\H{2.05}\def\R{1.76}\def\B{.25}
+\pgfmathsetmacro{\a}{asin(\B/\H)}
+\pgfmathsetmacro{\X}{\R*cos(\a)}
+\pgfmathsetmacro{\Y}{\H-\B*sin(\a)}
+\fill[Orbit!9] (0,0)--(\X,\Y) arc[start angle=-\a,end angle=180+\a,x radius=\R,y radius=\B]--cycle;
+\fill[Field!10] (0,0)--(-\X,-\Y) arc[start angle=180-\a,end angle=360+\a,x radius=\R,y radius=\B]--cycle;
+\draw[axis] (-2.86,0)--(3.15,0) node[below] {$x$};
+\draw[axis] (0,0)--(1.28,.62) node[below] {$y$};
+\draw[axis] (0,2.25)--(0,3.19) node[left] {$ct$};
+\draw[Orbit,thick] (-\X,\Y)--(0,0)--(\X,\Y) (0,\H) ellipse[x radius=\R,y radius=\B];
+\draw[Field,thick] (-\X,-\Y)--(0,0)--(\X,-\Y);
+\draw[Field,thick] (-\X,-\Y) arc[start angle=180-\a,end angle=360+\a,x radius=\R,y radius=\B];
+\draw[dashed,Field] (\X,-\Y) arc[start angle=\a,end angle=180-\a,x radius=\R,y radius=\B];
+\node[dot] at (0,0) {};
+\node[above left=0pt] at (-.23,0) {$\mathcal A$};
+\node at (-.50,-1.46) {$\mathcal B$};
+\node at (-.50,2.04) {$\mathcal C$};
+\node at (-1.77,.66) {$\mathcal D$};
+\node[Orbit] at (0,1.19) {\itshape future};
+\node[Field] at (0,-1.17) {\itshape past};
+\node at (2.48,-.79) {\itshape elsewhen};
+\node[anchor=west] at (2.1,.7) {\itshape null or light cone};
+\draw[pointer] (2.1,.7)--({.56*\X},{.56*\Y});
+\draw[pointer] (2.1,.7)--({.44*\X},{-.44*\Y});
+\end{tikzpicture}

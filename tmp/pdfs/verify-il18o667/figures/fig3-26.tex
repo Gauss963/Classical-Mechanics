@@ -1,0 +1,14 @@
+% Fig. 3.26: velocity triangle v_1 = V + v'_1. Coordinates: pixels of PDF p. 125.
+% O = (585,1348.5), tip of v'_1 (680,1199), tip of V and v_1 (879,1199).
+\begin{tikzpicture}[scan]
+  \draw[line width=1pt] (562,1348.5) -- (879,1348.5);
+  \draw[vector,line width=1.3pt] (585,1348.5) -- (680,1199);
+  \draw[vector,line width=1.3pt] (585,1348.5) -- (879,1199);
+  \draw[vector,line width=1.3pt] (680,1199) -- (879,1199);
+  \draw[pointer] (633.5,1348.5) arc[start angle=0,end angle=-57.6,radius=48.5];
+  \draw[pointer] (665.5,1348.5) arc[start angle=0,end angle=-26.95,radius=80.5];
+  \draw[pointer] (820,1199) arc[start angle=180,end angle=153.05,radius=59];
+  \node[lab] at (630,1306) {$\Theta$}; \node[lab] at (675,1333) {$\vartheta$}; \node[lab] at (809,1215) {$\vartheta$};
+  \node[lab] at (620,1258) {$\vect{v}'_1$}; \node[lab] at (772,1274) {$\vect{v}_1$};
+  \node[lab] at (822,1171) {$\vect{V}\mkern2mu{=}\mkern2mu\dfrac{\mu}{m_2}\mkern2mu\vect{v}_0$};
+\end{tikzpicture}

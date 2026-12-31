@@ -1,0 +1,17 @@
+% Fig. 6.3: model of a linear symmetrical triatomic molecule. Coordinates: pixels of PDF p. 262.
+% Each spring is the curve x = x0 + p s - 6.5 sin(360 s), y = 1225.5 + 9.3 cos(360 s), s = -.5 ... 6.5 (loops at s = 0 ... 6),
+% with x0 = 598.6, p = 13.67 at the left and x0 = 735.6, p = 14.32 at the right.
+\begin{tikzpicture}[scan]
+  \draw[line width=1pt] (571,1224) -- (582,1224) .. controls (586,1224) and (585,1216.2) .. (591.765,1216.2)
+    -- plot[domain=-.5:6.5,samples=281,variable=\s] ({598.6+13.67*\s-6.5*sin(360*\s)},{1225.5+9.3*cos(360*\s)})
+    .. controls (693,1216.2) and (692.5,1224) .. (697.5,1224) -- (718.5,1224)
+    .. controls (723,1224) and (721.5,1216.2) .. (728.44,1216.2)
+    -- plot[domain=-.5:6.5,samples=281,variable=\s] ({735.6+14.32*\s-6.5*sin(360*\s)},{1225.5+9.3*cos(360*\s)})
+    .. controls (833.5,1216.2) and (833.5,1224) .. (838,1224) -- (848.5,1224);
+  \node[dot,minimum size=1.1mm] at (571,1224) {};
+  \node[dot,minimum size=1.6mm] at (707.5,1224) {};
+  \node[dot,minimum size=1.1mm] at (848.5,1224) {};
+  \node[lab] at (572.5,1210) {$m$}; \node[lab] at (707.5,1206.5) {$M$}; \node[lab] at (846,1210.5) {$m$};
+  \node[lab] at (573,1255) {$x_1$}; \node[lab] at (642.5,1250) {$b$}; \node[lab] at (708,1255) {$x_2$};
+  \node[lab] at (783,1250) {$b$}; \node[lab] at (847.5,1256) {$x_3$};
+\end{tikzpicture}

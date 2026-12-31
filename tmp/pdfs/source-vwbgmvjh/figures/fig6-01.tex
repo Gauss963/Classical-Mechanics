@@ -1,0 +1,36 @@
+% Fig. 6.1: potential energy curve at stable and unstable equilibrium. Coordinates: pixels of PDF p. 248.
+% (a) polynomial fitted to the scan with its minimum on the line E_0; (b) curve with its maximum on the line E_0.
+\begin{tikzpicture}[scan]
+  % (a)
+  \draw[line width=1pt] (413.5,1033) -- (413.5,1320) -- (711,1320);
+  \draw[dashes] (413.5,1246) -- (711,1246);
+  \draw[dashes] (413.5,1279) -- (711,1279);
+  \draw[curve] (445.8,1077.3)
+    .. controls (458.9,1129.2) and (472.1,1162.6) .. (485.2,1190.4)
+    .. controls (498.4,1218.3) and (511.6,1239.5) .. (524.7,1254.6)
+    .. controls (537.9,1269.8) and (551.0,1279) .. (566,1279)
+    .. controls (577.3,1279) and (590.5,1272.6) .. (603.6,1258.6)
+    .. controls (616.8,1244.6) and (629.9,1224.0) .. (643.0,1195.8)
+    .. controls (656.2,1167.6) and (669.4,1132.7) .. (682.5,1076.7);
+  \draw[pointer,line width=.8pt] (394,1079) -- (394,1033);
+  \node[lab] at (393.5,1091.5) {$E$};
+  \node[lab] at (377.5,1246) {$E_0+\dd E$};
+  \node[lab,anchor=east] at (409,1282) {$E_0$};
+  \draw[pointer,line width=.8pt] (656.5,1337) -- (711,1337);
+  \node[lab] at (643,1341) {$q_i$};
+  \node[lab] at (561,1361) {(a)\enspace Stable};
+  % (b)
+  \draw[line width=1pt] (795,1030) -- (795,1319.5) -- (1092,1319.5);
+  \draw[dashes] (795,1040.3) -- (1090,1040.3);
+  \draw[dashes] (795,1067.7) -- (1090,1067.7);
+  \draw[curve] (843,1273) .. controls (870,1266) and (891,1222) .. (904,1185)
+    .. controls (926,1124) and (944,1067.7) .. (1000,1067.7)
+    .. controls (1030,1067.7) and (1055,1088) .. (1074,1113);
+  \draw[pointer,line width=.8pt] (780.5,1240) -- (780.5,1173);
+  \node[lab] at (780,1252.5) {$E$};
+  \node[lab,anchor=east] at (790,1041.5) {$E_0+\dd E_0$};
+  \node[lab,anchor=east] at (790,1069) {$E_0$};
+  \draw[pointer,line width=.8pt] (1038,1336.5) -- (1092,1336.5);
+  \node[lab] at (1025,1341) {$q_i$};
+  \node[lab] at (944,1361) {(b)\enspace Unstable};
+\end{tikzpicture}

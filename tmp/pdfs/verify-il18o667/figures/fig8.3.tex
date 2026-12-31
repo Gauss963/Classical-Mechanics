@@ -1,0 +1,18 @@
+\begin{tikzpicture}[font=\small,x=1.17cm,y=1.17cm]
+\draw[line width=.8pt] (-.46,0)--(5.7,0) node[below]{$q_j$} (0,-.46)--(0,6.12) node[left]{$q_i$};
+\draw[curve] (.49,.31) .. controls (.72,.65) and (.56,1.07) .. (.92,1.21)
+ .. controls (1.4,2.47) and (2.35,3.88) .. (3.54,4.24)
+ .. controls (3.91,4.36) and (3.81,4.42) .. (3.85,4.56)
+ .. controls (3.89,5.11) and (3.93,5.62) .. (4.26,6.1);
+\draw[curve,draw=Field] (1.53,.84) .. controls (2.12,2.39) and (3.85,2.14) .. (4.18,4.01)
+ .. controls (4.24,4.38) and (4.47,5.02) .. (4.65,5.43);
+\draw[Spin,thick] (3.85,4.56)--(4.18,4.01) node[midway,below left=-1pt]{$\delta q$};
+\draw[Spin,thick,dashed] (3.85,4.56)--(4.431,4.81) node[midway,above=2pt]{$\Delta q$};
+\fill[Orbit] (.92,1.21) circle(2pt) node[above left]{$t_1$} (3.85,4.56) circle(2pt) node[left=5pt]{$t_2$};
+\fill[Field] (1.53,.84) circle(2pt) node[right=2pt]{$t_1$}
+ (1.754,1.274) circle(2pt) node[right=2pt]{$t_1+\Delta t_1$}
+ (4.18,4.01) circle(2pt) node[right=2pt]{$t_2$}
+ (4.431,4.81) circle(2pt) node[right=2pt]{$t_2+\Delta t_2$};
+\node[Orbit] at (1.52,3.56) {$(\alpha=0)$};
+\node[Field] at (3.65,2.25) {$(\alpha)$};
+\end{tikzpicture}

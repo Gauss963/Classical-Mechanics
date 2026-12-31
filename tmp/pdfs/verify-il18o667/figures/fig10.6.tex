@@ -1,0 +1,21 @@
+\begin{tikzpicture}[font=\small,x=.54pt,y=-.54pt,line width=.8pt]
+\coordinate (O) at (178,227);
+\coordinate (N) at (210,356);
+\coordinate (C) at (388,116);
+\draw (25,375) node[right]{$x$}--(O)--(178,39) node[left]{$z$} (O) node[left=6pt]{$O$}--(421,227) node[below]{$y$};
+\draw[vector,draw=Field] (O)--(54,76) node[midway,left=5pt]{$\vect n$};
+\draw[axis,draw=Field] (178,163) ..controls (163,163) and (149,169)..(137.5,177.7);
+\node[Field] at (151,149){$i$};
+\draw[dash dot] (O)--(N)--(218,389) node[pos=.45,right]{$N$};
+\draw[dashed] (O)--(C);
+\draw[curve,dashed] (128,388) node[left]{$A$} ..controls (157,382) and (183,371)..(N);
+\draw[curve,postaction={decorate},decoration={markings,mark=at position .24 with {\arrow{Latex}}}]
+ (N)..controls (267,327) and (325,277)..(362,227) node[above right]{$B$}
+ ..controls (394,185) and (408,138)..(C) node[above right]{$C$}
+ ..controls (368,93) and (318,98)..(269,117);
+\fill[Orbit] (C) circle[radius=2pt];
+\draw[axis,draw=Spin] (98,304.4) ..controls (128,309) and (168,297)..(192.2,284.25);
+\node[Spin] at (141,321){$\Omega$};
+\draw[axis,draw=Spin] (192.2,284.25) ..controls (217,263) and (232,234)..(236.7,196);
+\node[Spin] at (237,263){$\omega$};
+\end{tikzpicture}

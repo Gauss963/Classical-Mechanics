@@ -1,0 +1,27 @@
+% Fig. 5.4: the inertia ellipsoid rolling on the invariable plane. Coordinates: pixels of PDF p. 211.
+% Outline of the ellipsoid: closed cubic spline fitted to the edge of the halftone; polhode and herpolhode: cubic splines fitted to the scan (within 1 px).
+% The two curves and the vector rho meet at the point of contact (611,424.5).
+\begin{tikzpicture}[scan]
+  \pgfdeclareradialshading{bodyfivefour}{\pgfpoint{0bp}{8bp}}{%
+    color(0bp)=(Orbit!2); color(6bp)=(Orbit!7); color(14bp)=(Orbit!30); color(20bp)=(Orbit!54); color(26bp)=(Orbit!45); color(50bp)=(Orbit!45)}
+  \draw[line width=1.1pt] (438,303) -- (853,305) -- (997,450.5) -- (549,448) -- cycle;
+  \begin{scope}
+    \clip (566.5,365.0) .. controls (566.5,415.3) and (601.7,428.5) .. (618.0,428.5) .. controls (772.3,428.5) and (846.0,291.9) .. (846.0,228.0) .. controls (846.0,173.9) and (812.2,158.5) .. (780.0,158.5) .. controls (661.4,158.5) and (566.5,305.8) .. (566.5,365.0) -- cycle;
+    \begin{scope}[transform canvas={shift={(706.6,295.6)},rotate=44.85}]
+      \shade[shading=bodyfivefour] (0,0) ellipse [x radius=180,y radius=104];
+    \end{scope}
+  \end{scope}
+  % herpolhode, polhode (dashed on the far side)
+  \draw[Field,line width=1.6pt] (536,357) .. controls (527.5,367.2) and (528.5,367.7) .. (528.5,373) .. controls (528.5,392.7) and (562.9,413.4) .. (611,424.5);
+  \draw[Field,line width=1.6pt] (611,424.5) .. controls (628.9,428.6) and (648.7,435) .. (702,435) .. controls (750.4,435) and (819.5,427.3) .. (819.5,403) .. controls (819.5,391.5) and (799,384.5) .. (785,381.5);
+  \draw[Spin,line width=1pt] (592.5,307) .. controls (581.1,309) and (580,313.5) .. (580,321) .. controls (580,334.9) and (596.7,334.1) .. (603,334)
+    .. controls (612,333.8) and (629.4,330) .. (637,330) .. controls (667.9,330) and (686.5,353.1) .. (686.5,383) .. controls (686.5,421) and (646,431) .. (611,424.5);
+  \draw[Spin,line width=1pt,dash pattern=on 4pt off 2.2pt] (592.5,307) .. controls (596.8,310.1) and (598,327.6) .. (598,333) .. controls (598,358.8) and (587.3,358.3) .. (587.3,380) .. controls (587.3,399.6) and (599.1,414.8) .. (611,424.5);
+  % rho and L
+  \draw[line width=1.2pt,dash pattern=on 4.5pt off 2.2pt,-{Latex[length=2.9mm,width=2mm]}] (702.5,298) -- (611,424.5);
+  \draw[line width=1.2pt,dash pattern=on 4.5pt off 2.2pt] (702.5,298) -- (702.5,450);
+  \draw[line width=1.5pt,-{Latex[length=3.2mm,width=2.2mm]}] (702.5,450) -- (702.5,504);
+  \node[lab] at (669,320) {$\bvec{\rho}$}; \node[lab] at (717,496) {$\vect{L}$};
+  \node[lab] at (635,173) {Inertia ellipsoid}; \node[lab,Field] at (873,407) {Herpolhode};
+  \node[lab,anchor=west,align=left] at (896,323.5) {Invariable\\[-2.5pt]plane};
+\end{tikzpicture}

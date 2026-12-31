@@ -1,0 +1,15 @@
+% Chapter 2, Exercise 20: particle on a movable wedge (no number in the book). Coordinates: pixels
+% of PDF p. 76. Wedge angle atan(139/242)=29.87 degrees; the particle rests on the slope.
+% The spacing of the hatching grows slightly to the right, as in the book.
+\begin{tikzpicture}[scan]
+  \draw[curve] (505,1397.5) -- (911,1397.5);
+  \begin{scope}
+    \clip (504,1398) rectangle (911.5,1421);
+    \foreach \k in {-3,...,46} \draw ({496+8.5*\k+.0101*\k*\k},1421) -- +(23,-23);
+  \end{scope}
+  \draw[curve] (566,1397) -- (808,1258) -- (808,1397);
+  \draw[line width=1.9pt,line cap=butt] (566,1396.5) -- (809,1396.5);
+  \draw (627,1397) arc[start angle=0,end angle=-29.87,radius=61];
+  \fill (566,1397) ++(-29.87:151) ++(-119.87:4.8) circle[radius=4.8];
+  \node[lab] at (694,1304) {$m$}; \node[lab] at (731.5,1350) {$M$}; \node[lab] at (635.5,1380) {$\alpha$};
+\end{tikzpicture}

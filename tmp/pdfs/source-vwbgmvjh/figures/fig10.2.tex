@@ -1,0 +1,26 @@
+\begin{tikzpicture}[x=.43pt,y=-.43pt,font=\small,line width=.78pt]
+\foreach \x in {60,498}{
+ \draw (\x,37) node[left]{$p$}--(\x,424) (\x-32,394)--(\x+399,394) node[below]{$q$};}
+\draw[dashes] (88,210)--(454,210);
+\draw[curve] (116,210)
+ ..controls (116,144) and (156,125) .. (206,120)
+ ..controls (274,112) and (302,24) .. (357,76)
+ ..controls (386,110) and (433,88) .. (439,210)
+ ..controls (433,332) and (386,310) .. (357,344)
+ ..controls (302,396) and (274,308) .. (206,300)
+ ..controls (156,295) and (116,276) .. cycle;
+\draw[dashes] (564,35)--(564,394) (805,35)--(805,394);
+\begin{scope}
+ \clip (510,25) rectangle (877,353);
+ \foreach \x in {0,241}{
+  \draw[curve,draw=Field,shift={(\x,0)}] (510,119)
+  ..controls (537,17) and (550,34) ..(564,94)
+  ..controls (591,209) and (606,323) ..(615,323)
+  ..controls (628,323) and (645,133) ..(674,133)
+  ..controls (695,133) and (697,177) ..(721,177)
+  ..controls (735,177) and (743,147) ..(751,119);}
+\end{scope}
+\draw[Spin,Latex-Latex] (564,364)--(805,364) node[midway,fill=white]{$q_0$};
+\node at (272,449){(a) Libration};
+\node at (714,449){(b) Rotation};
+\end{tikzpicture}

@@ -1,0 +1,12 @@
+\begin{tikzpicture}[x=1.18cm,y=1.18cm,font=\small,line width=.75pt]
+\draw (0,-.78)--(0,2.68) (0,0)--(6.2,0);
+\foreach \x in {1.65,2.32,4.37,5.04}
+ \draw[fill=Shade,line width=1pt] (\x,.225) circle[radius=.225];
+\draw[curve,fill=Shade] (1.4,.62)--(3,.62)--(3,1.52)--(3.45,1.52)--(3.45,.62)--(5.3,.62)--(5.3,.45)--(4.03,.45)--(3.83,.14)--(2.74,.14)--(2.55,.45)--(1.4,.45)--cycle;
+\draw (1.13,1.08)--(1.55,1.08) decorate[decoration={coil,aspect=.52,amplitude=5pt,segment length=8pt}]{--(2.89,1.08)}--(3.22,1.08);
+\fill (1.13,1.08) circle(2pt) node[left=3pt]{$m$} (3.22,1.08) circle(1.5pt);
+\draw[vector] (5.48,.55)--(6.24,.55) node[midway,above]{$v_0 t$};
+\draw[thinline] (1.13,-.78)--(1.13,-.1) (1.13,1.22)--(1.13,2.65) (3.22,1.67)--(3.22,2.65);
+\draw[Latex-Latex,Field] (0,-.47)--(1.13,-.47) node[midway,fill=white,inner sep=1pt]{$x$};
+\draw[Latex-Latex,Field] (1.13,2.25)--(3.22,2.25) node[midway,fill=white,inner sep=1pt]{$x'$};
+\end{tikzpicture}

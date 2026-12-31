@@ -1,0 +1,8 @@
+\begin{tikzpicture}
+\draw[thick] (-2.6,0)--(5.5,0);
+\foreach \x/\l in {0/x,3/{x+\dd x}}{
+ \draw[dashes] (\x,2.45)--(\x,-1.8) node[below,black] {$\l$};
+ \draw[vector,Orbit] (\x,0)--++(1.58,0) node[above=2pt,midway,fill=white,inner sep=1pt] {$\eta(\l)$};}
+\draw[vector] (-.22,2.85)--(-1.6,2.85) node[above=3pt] {Tension, $-Y\od{\eta}{x}$};
+\draw[vector] (.22,2.85)--(1.6,2.85) node[above=3pt] {Force, $Y\od{\eta}{x}$};
+\end{tikzpicture}

@@ -1,0 +1,27 @@
+% Fig. 5.11(a): f(u) for an initially vertical top, omega_3 > omega'. Coordinates: pixels of PDF p. 230; the curve is
+% traced from the scan, touches the axis exactly at u = +1 and crosses it at u_3.
+\begin{tikzpicture}[scan]
+  \draw (344,263.5) -- (692,263.5); \draw (379.5,153) -- (379.5,388);
+  \foreach \x in {540.5,639} \draw (\x,256.5) -- (\x,270.5);
+  \draw[curve] (353.5,386.5)
+    .. controls (361.3,378.1) and (369.2,370.3) .. (377,363)
+    .. controls (385,355.6) and (393,348.8) .. (401,342.2)
+    .. controls (408.8,335.8) and (416.7,329.6) .. (424.5,323.5)
+    .. controls (432.5,317.4) and (440.5,311.5) .. (448.5,306.1)
+    .. controls (456.3,300.8) and (464.2,295.8) .. (472,291)
+    .. controls (480,286.1) and (488,281.5) .. (496,277.6)
+    .. controls (503.8,273.8) and (511.7,270.9) .. (519.5,268.3)
+    .. controls (526.5,266) and (533.5,263.5) .. (540.5,263.5)
+    .. controls (549.3,263.5) and (558.2,272.2) .. (567,280.4)
+    .. controls (575,287.9) and (583,292.9) .. (591,293.4)
+    .. controls (598.8,293.9) and (606.7,291) .. (614.5,285.9)
+    .. controls (622.7,280.7) and (630.8,272.8) .. (639,263.5)
+    .. controls (646.7,254.8) and (654.3,245) .. (662,233.7)
+    .. controls (670,222) and (678,208.5) .. (686,193.9);
+  \draw[line width=.6pt,-{Latex[length=1.7mm,width=1.1mm]}] (672,254.3) -- (690,254.3);
+  \node[lab] at (357.5,163) {$f\mkern-2mu(u)$};
+  \node[lab] at (537.5,245) {$u\mkern2mu=\mkern2mu+1$};
+  \node[lab] at (640.5,285) {$u_3$};
+  \node[lab] at (664.5,254.5) {$u$};
+  \node[lab] at (538,395) {(a) $\omega_3>\omega'$};
+\end{tikzpicture}

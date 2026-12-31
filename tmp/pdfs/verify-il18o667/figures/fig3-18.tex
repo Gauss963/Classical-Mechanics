@@ -1,0 +1,23 @@
+% Fig. 3.18: p, L and A at three positions of a Kepler orbit. Coordinates: pixels of PDF p. 113.
+% Ellipse: centre (735.5,257.5), semiaxes 174 and 104.5 as drawn in the book; centre of force (648,258);
+% third position (706,360.4) on the ellipse, where the slope of the tangent is .103.
+\begin{tikzpicture}[scan]
+  \draw[curve] (735.5,257.5) ellipse [x radius=174,y radius=104.5];
+  \draw[vector] (648,258) -- (561.5,258); \draw[vector] (648,258) -- (909.5,258);
+  \draw[vector] (561.5,258) -- (386,258); \draw[vector] (909.5,258) -- (1031,258);
+  \draw[vector] (563.7,241) -- (448,241); \draw[vector] (446,241) -- (386,241);
+  \draw[vector] (561.5,258) -- (561.5,323);
+  \draw[vector] (909.5,258) -- (909.5,230);
+  \draw[vector] (971,241) -- (1030,241); \draw[vector] (971,249) -- (911,249);
+  \draw[vector] (648,258) -- (706,360.4); \draw[vector] (706,360.4) -- (761.6,458.6);
+  \draw[vector] (706,360.4) -- (698,458.6); \draw[vector] (761.6,458.6) -- (698,458.6);
+  \draw[vector] (706,360.4) -- (748,364.7);
+  \draw[fill=white] (648,258) circle [radius=3.7];
+  \node[lab] at (421,223) {$\vect A$}; \node[lab] at (513,225) {$mk$};
+  \node[lab] at (484,275) {$\vect p\times\vect L$}; \node[lab] at (547,310) {$\vect p$};
+  \node[lab] at (614,241) {$r_1$}; \node[lab] at (779,241) {$r_2$}; \node[lab] at (697,305) {$r_3$};
+  \node[lab] at (909,216) {$\vect p$}; \node[lab] at (943,234) {$\vect A$};
+  \node[lab] at (993,217) {$\vect p\times\vect L$}; \node[lab] at (971,274) {$mk$};
+  \node[lab] at (739,379) {$\vect p$}; \node[lab] at (671,411) {$\vect p\times\vect L$};
+  \node[lab] at (757,406) {$mk$}; \node[lab] at (739,478) {$\vect A$};
+\end{tikzpicture}

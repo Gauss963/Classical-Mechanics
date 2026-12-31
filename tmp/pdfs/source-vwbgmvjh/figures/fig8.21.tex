@@ -1,0 +1,7 @@
+\begin{tikzpicture}[font=\small]
+\draw[fill=Shade,draw=Orbit,thick] (0,0) circle(1.4) node[above=12pt]{$M$};
+\draw (-2.1,0)--(4.42,0);
+\draw[pointer] (0,0)--(240:1.4) node[fill=Shade,midway,inner sep=1pt]{$a$};
+\fill (0,0) circle(2pt);
+\draw[thick] (12:1.4)--({2.8*cos(12)},0) node[midway,above]{$a$}--++(-1.16,-2.04) node[midway,right]{$l$} node[circle,fill=Spin,inner sep=2.4pt,label=right:$m$]{};
+\end{tikzpicture}

@@ -1,0 +1,24 @@
+% Fig. 1.5: vertical disk rolling on a horizontal plane. Coordinates: pixels of PDF p. 24.
+% The disk is an ellipse fitted to the scan (centre C, semiaxes 77.73 and 48.21, major axis at 75.463 degrees);
+% path, velocity and ellipse have the common tangent (1,.485) at the point of contact P. The arc of phi is the
+% ellipse reduced by .43; the ends of the radii have the parameters 27.8304 and 76.0434 degrees.
+\begin{tikzpicture}[scan]
+  \draw[line width=1pt] (532,152) -- (532,414.5) -- (909,414.5);
+  \draw (532,414.5) -- (736,208);
+  \node[lab] at (522,156) {$z$}; \node[lab] at (718,214) {$y$};
+  \node[lab] at (520,427) {$O$}; \node[lab] at (902,425) {$x$};
+  \coordinate (C) at (830.534,228.910); \coordinate (P) at (826,301.1);
+  \draw[line width=1.5pt,rotate around={-75.463:(C)}] (C) ellipse [x radius=77.732,y radius=48.214];
+  \begin{scope}[shift={(C)},rotate=-75.463]
+    \coordinate (Q) at ({77.732*cos(76.0434)},{48.214*sin(76.0434)});
+    \draw[pointer,line width=.7pt] ({.43*77.732*cos(27.8304)},{.43*48.214*sin(27.8304)})
+      arc[start angle=27.8304,end angle=76.0434,x radius=33.425,y radius=20.732];
+  \end{scope}
+  \draw (P) -- (C) -- (Q);
+  \node[lab] at (811,268) {$\phi$};
+  \draw[line width=2.2pt,line cap=butt] (711,294.5) .. controls (751,279) and (789,283.2) .. (P)
+    .. controls (846,310.8) and (878,316) .. (905.5,319);
+  \draw[vector] (P) -- (908.5,341.1); \node[lab] at (884,351) {$v$};
+  \draw (P) -- (716,414.5);
+  \draw[pointer,line width=.7pt] (755,414.5) arc[start angle=0,end angle=-45.88,radius=39]; \node[lab] at (764,394) {$\theta$};
+\end{tikzpicture}

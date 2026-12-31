@@ -1,0 +1,17 @@
+% Fig. 3.20: orbit parameters and scattering angle. Coordinates: pixels of PDF p. 117.
+% Centre of force (740,353.5); outgoing direction 45.96 degrees; periapsis (713,300.7), 62.9 degrees.
+\begin{tikzpicture}[scan]
+  \draw (459,353.5) -- (980,353.5);
+  \draw[thinline] (740,353.5) -- (931,156);
+  \draw[thinline] (740,353.5) -- (713,300.7);
+  \draw[curve] plot[smooth] coordinates {(482,342.8) (520,341.2) (560,337.8) (600,332) (640,323.3) (680,311.8) (713,300.7) (750,283.4) (790,260.8) (820,240.5) (850,215.8) (880,190) (921,154.5)};
+  \fill (806,250.3) -- (789.4,255.5) -- (795.2,263.3) -- cycle;
+  \draw[pointer,{Latex[length=1.6mm,width=1.2mm]}-] (740,353.5) ++(-117.1:45) arc [start angle=-117.1,end angle=-93,radius=45];
+  \draw[pointer,-{Latex[length=1.6mm,width=1.2mm]}] (740,353.5) ++(-70:45) arc [start angle=-70,end angle=-45.96,radius=45];
+  \node[lab] at (748,308) {$\Psi$};
+  \draw[pointer,{Latex[length=1.6mm,width=1.2mm]}-{Latex[length=1.6mm,width=1.2mm]}] (740,353.5) ++(180:29) arc [start angle=180,end angle=242.9,radius=29];
+  \node[lab] at (699,342) {$\Psi$}; \node[lab] at (703,325) {$r_m$};
+  \draw[pointer,{Latex[length=1.6mm,width=1.2mm]}-] (740,353.5) ++(-45.96:72.5) arc [start angle=-45.96,end angle=-29,radius=72.5];
+  \draw[pointer,-{Latex[length=1.6mm,width=1.2mm]}] (740,353.5) ++(-14:72.5) arc [start angle=-14,end angle=0,radius=72.5];
+  \node[lab] at (807,327) {$\Theta$};
+\end{tikzpicture}

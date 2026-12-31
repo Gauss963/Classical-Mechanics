@@ -1,0 +1,12 @@
+% Fig. 3.15: normalized apsidal distances. Coordinates: pixels of PDF p. 105.
+\begin{tikzpicture}[scan]
+  \draw[line width=1.9pt,line join=miter] (522,1035) rectangle (971.5,1320);
+  \draw[Orbit,line width=1.7pt] (963,1042) -- (522,1178.5);
+  \draw[Spin,line width=1.7pt] (522,1178.5) -- (971.5,1311.5);
+  \draw[line width=1pt] (510,1042.5) -- (522,1042.5) (510,1311.5) -- (522,1311.5) (522,1320) -- (522,1330) (971.5,1320) -- (971.5,1330);
+  \draw[line width=1.6pt] (510,1178.5) -- (522,1178.5);
+  \node[lab] at (500.5,1042) {$2$}; \node[lab] at (502,1178.5) {$1$}; \node[lab] at (500.5,1311) {$0$};
+  \node[lab] at (522,1340.5) {$0$}; \node[lab] at (972,1340.5) {$1$}; \node[lab] at (745,1348) {$\varepsilon$};
+  \node[lab] at (462.5,1168) {$r$}; \node[lab] at (468,1187) {$a$}; \draw[line width=.8pt] (451.5,1186.5) -- (484.5,1164);
+  \node[lab,text=Orbit] at (778.5,1141) {\fontsize{9.3}{11}\selectfont aphelion distance}; \node[lab,text=Spin] at (778.5,1207) {\fontsize{9.3}{11}\selectfont perihelion distance};
+\end{tikzpicture}

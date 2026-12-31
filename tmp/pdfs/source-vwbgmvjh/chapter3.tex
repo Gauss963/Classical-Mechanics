@@ -1,0 +1,1607 @@
+% Goldstein, Poole & Safko, Classical Mechanics, 3rd ed.
+% Chapter 3 (book pages 70--133, scan PDF pages 79--142)
+% Source PDF 79
+\chap{The Central Force Problem}{The Central Force Problem}
+\origpage{70}%
+In this chapter we shall discuss the problem of two bodies moving under the influence of a mutual central force as an application of the Lagrangian formulation. Not all the problems of central force motion are integrable in terms of well-known functions. However, we shall attempt to explore the problem as thoroughly as is possible with the tools already developed. In the last section of this chapter we consider some of the complications that follow by the presence of a third body.
+
+\sect{Reduction to the Equivalent One-Body Problem}{REDUCTION TO THE EQUIVALENT ONE-BODY PROBLEM}
+Consider a monogenic system of two mass points, $m_1$ and $m_2$ (cf.\ Fig.~\fr{3.1}), where the only forces are those due to an interaction potential $U$. We will assume at first that $U$ is any function of the vector between the two particles, $\vect r_2-\vect r_1$, or of their relative velocity, $\dot{\vect r}_2-\dot{\vect r}_1$, or of any higher derivatives of $\vect r_2-\vect r_1$. Such a system has six degrees of freedom and hence six independent generalized coordinates. We choose these to be the three components of the radius vector to the center of mass, $\vect R$, plus the three components of the difference vector $\vect r=\vect r_2-\vect r_1$. The Lagrangian will then have the form
+\begin{equation}
+  L=T(\dot{\vect R},\dot{\vect r})-U(\vect r,\dot{\vect r},\ldots). \eqn{3.1}
+\end{equation}
+
+\begin{figure}[htbp]\centering\input{figures/fig3-01}\figcaption{3.1}{Coordinates for the two-body problem.}\end{figure}
+
+% Source PDF 80
+\origpage{71}%
+The kinetic energy $T$ can be written as the sum of the kinetic energy of the motion of the center of mass, plus the kinetic energy of motion about the center of mass, $T'$:
+\begin{equation*}
+  T=\half\,(m_1+m_2)\,\dot{\vect R}^2+T'
+\end{equation*}
+with
+\begin{equation*}
+  T'=\half m_1\dot{\vect r}_1^{\prime 2}+\half m_2\dot{\vect r}_2^{\prime 2}.
+\end{equation*}
+Here $\vect r_1'$ and $\vect r_2'$ are the radii vectors of the two particles relative to the center of mass and are related to $\vect r$ by
+\begin{align}
+  \vect r_1'&=-\frac{m_2}{m_1+m_2}\vect r, \notag\\[1ex]
+  \vect r_2'&=\frac{m_1}{m_1+m_2}\vect r. \eqn{3.2}
+\end{align}
+Expressed in terms of $\vect r$ by means of Eq.~\er{3.2}, $T'$ takes on the form
+\begin{equation*}
+  T'=\frac12\,\frac{m_1m_2}{m_1+m_2}\dot{\vect r}^2
+\end{equation*}
+and the total Lagrangian \er{3.1} is
+\begin{equation}
+  L=\frac{m_1+m_2}{2}\dot{\vect R}^2+\frac12\,\frac{m_1m_2}{m_1+m_2}\dot{\vect r}^2-U(\vect r,\dot{\vect r},\ldots). \eqn{3.3}
+\end{equation}
+
+It is seen that the three coordinates $\vect R$ are cyclic, so that the center of mass is either at rest or moving uniformly. None of the equations of motion for $\vect r$ will contain terms involving $\vect R$ or $\dot{\vect R}$. Consequently, the process of integration is particularly simple here. We merely drop the first term from the Lagrangian in all subsequent discussion.
+
+The rest of the Lagrangian is exactly what would be expected if we had a fixed center of force with a single particle at a distance $\vect r$ from it, having a mass
+\begin{equation}
+  \mu=\frac{m_1m_2}{m_1+m_2}, \eqn{3.4}
+\end{equation}
+where $\mu$ is known as the \emph{reduced mass}. Frequently, Eq.~\er{3.4} is written in the form
+\begin{equation}
+  \frac1\mu=\frac1{m_1}+\frac1{m_2}. \eqn{3.5}
+\end{equation}
+Thus, the central force motion of two bodies about their center of mass can always be reduced to an equivalent one-body problem.
+
+% Source PDF 81
+\origpage{72}%
+\sect{The Equations of Motion and First Integrals}{THE EQUATIONS OF MOTION AND FIRST INTEGRALS}
+We now restrict ourselves to conservative central forces, where the potential is $V(r)$, a function of $r$ only, so that the force is always along $\vect r$. By the results of the preceding section, we need only consider the problem of a single particle of reduced mass $m$ moving about a fixed center of force, which will be taken as the origin of the coordinate system. Since potential energy involves only the radial distance, the problem has spherical symmetry; i.e., any rotation, about any fixed axis, can have no effect on the solution. Hence, an angle coordinate representing rotation about a fixed axis must be cyclic. These symmetry properties result in a considerable simplification in the problem.
+
+Since the problem is spherically symmetric, the total angular momentum vector,
+\begin{equation*}
+  \vect L=\vect r\times\vect p,
+\end{equation*}
+is conserved. It therefore follows that $\vect r$ is always perpendicular to the fixed direction of $\vect L$ in space. This can be true only if $\vect r$ always lies in a plane whose normal is parallel to $\vect L$. While this reasoning breaks down if $\vect L$ is zero, the motion in that case must be along a straight line going through the center of force, for $\vect L=0$ requires $\vect r$ to be parallel to $\dot{\vect r}$, which can be satisfied only in straight-line motion.\fn{Formally $\dot{\vect r}=\dot r\vect n_r+r\dot\theta\vect n_\theta$, hence $\vect r\times\dot{\vect r}=0$ requires $\dot\theta=0$.} Thus, central force motion is always motion in a plane.
+
+Now, the motion of a single particle in space is described by three coordinates; in spherical polar coordinates these are the azimuth angle $\theta$, the zenith angle (or colatitude) $\psi$, and the radial distance $r$. By choosing the polar axis to be in the direction of $\vect L$, the motion is always in the plane perpendicular to the polar axis. The coordinate $\psi$ then has only the constant value $\pi/2$ and can be dropped from the subsequent discussion. The conservation of the angular momentum vector furnishes three independent constants of motion (corresponding to the three Cartesian components). In effect, two of these, expressing the constant \emph{direction} of the angular momentum, have been used to reduce the problem from three to two degrees of freedom. The third of these constants, corresponding to the conservation of the magnitude of $\vect L$, remains still at our disposal in completing the solution.
+
+Expressed now in plane polar coordinates, the Lagrangian is
+\begin{align}
+  L&=T-V \notag\\
+   &=\half m\bigl(\dot r^2+r^2\dot\theta^2\bigr)-V(r). \eqn{3.6}
+\end{align}
+As was forseen, % sic: "forseen"
+$\theta$ is a cyclic coordinate, whose corresponding canonical momentum is the angular momentum of the system:
+\begin{equation*}
+  p_\theta=\pd{L}{\dot\theta}=mr^2\dot\theta.
+\end{equation*}
+% Source PDF 82
+\origpage{73}%
+One of the two equations of motion is then simply
+\begin{equation}
+  \dot p_\theta=\od{}{t}\left(mr^2\dot\theta\right)=0, \eqn{3.7}
+\end{equation}
+with the immediate integral
+\begin{equation}
+  mr^2\dot\theta=l, \eqn{3.8}
+\end{equation}
+where $l$ is the constant magnitude of the angular momentum. From \er{3.7} is also follows that % sic: "is also follows"
+\begin{equation}
+  \od{}{t}\left(\frac12 r^2\dot\theta\right)=0. \eqn{3.9}
+\end{equation}
+The factor $\half$ is inserted because $\half r^2\dot\theta$ is just the \emph{areal velocity}---the area swept out by the radius vector per unit time. This interpretation follows from Fig.~\fr{3.2}, the differential area swept out in time $\dd t$ being
+\begin{equation*}
+  \dd A=\half r(r\,\dd \theta),
+\end{equation*}
+and hence
+\begin{equation*}
+  \od{A}{t}=\frac12 r^2\od{\theta}{t}.
+\end{equation*}
+
+\begin{figure}[htbp]\centering\input{figures/fig3-02}\figcaption{3.2}{The area swept out by the radius vector in a time $\dd t$.}\end{figure}
+
+The conservation of angular momentum is thus equivalent to saying the areal velocity is constant. Here we have the proof of the well-known Kepler's second law of planetary motion: The radius vector sweeps out equal areas in equal times. It should be emphasized however that the conservation of the areal velocity is a general property of central force motion and is not restricted to an inverse-square law of force.
+
+% Source PDF 83
+\origpage{74}%
+The remaining Lagrange equation, for the coordinate $r$, is
+\begin{equation}
+  \od{}{t}(m\dot r)-mr\dot\theta^2+\pd{V}{r}=0. \eqn{3.10}
+\end{equation}
+Designating the value of the force along $\vect r$, $-\partial V/\partial r$, by $f(r)$ the equation can be rewritten as
+\begin{equation}
+  m\ddot r-mr\dot\theta^2=f(r). \eqn{3.11}
+\end{equation}
+By making use of the first integral, Eq.~\er{3.8}, $\dot\theta$ can be eliminated from the equation of motion, yielding a second-order differential equation involving $r$ only:
+\begin{equation}
+  m\ddot r-\frac{l^2}{mr^3}=f(r). \eqn{3.12}
+\end{equation}
+
+There is another first integral of motion available, namely the total energy, since the forces are conservative. On the basis of the general energy conservation theorem, we can immediately state that a constant of the motion is
+\begin{equation}
+  E=\half m\bigl(\dot r^2+r^2\dot\theta^2\bigr)+V(r), \eqn{3.13}
+\end{equation}
+where $E$ is the energy of the system. Alternatively, this first integral could be derived again directly from the equations of motion \er{3.7} and \er{3.12}. The latter can be written as
+\begin{equation}
+  m\ddot r=-\od{}{r}\left(V+\frac12\,\frac{l^2}{mr^2}\right). \eqn{3.14}
+\end{equation}
+If both sides of Eq.~\er{3.14} are multiplied by $\dot r$ the left side becomes
+\begin{equation*}
+  m\ddot r\dot r=\od{}{t}\left(\frac12 m\dot r^2\right).
+\end{equation*}
+The right side similarly can be written as a total time derivative, for if $g(r)$ is any function of $r$, then the total time derivative of $g$ has the form
+\begin{equation*}
+  \od{}{t}g(r)=\od{g}{r}\od{r}{t}.
+\end{equation*}
+Hence, Eq.~\er{3.14} is equivalent to
+\begin{equation*}
+  \od{}{t}\left(\frac12 m\dot r^2\right)=-\od{}{t}\left(V+\frac12\,\frac{l^2}{mr^2}\right)
+\end{equation*}
+or
+\begin{equation*}
+  \od{}{t}\left(\frac12 m\dot r^2+\frac12\,\frac{l^2}{mr^2}+V\right)=0,
+\end{equation*}
+% Source PDF 84
+\origpage{75}%
+and therefore
+\begin{equation}
+  \frac12 m\dot r^2+\frac12\,\frac{l^2}{mr^2}+V=\text{constant}. \eqn{3.15}
+\end{equation}
+Equation \er{3.15} is the statement of the conservation of total energy, for by using \er{3.8} for $l$, the middle term can be written
+\begin{equation*}
+  \frac12\,\frac{l^2}{mr^2}=\frac1{2mr^2}m^2r^4\dot\theta^2=\frac{mr^2\dot\theta^2}{2},
+\end{equation*}
+and \er{3.15} reduces to \er{3.13}.
+
+These first two integrals give us in effect two of the quadratures necessary to complete the problem. As there are two variables, $r$ and $\theta$, a total of four integrations are needed to solve the equations of motion. The first two integrations have left the Lagrange equations as two first-order equations \er{3.8} and \er{3.15}; the two remaining integrations can be accomplished (formally) in a variety of ways. Perhaps the simplest procedure starts from Eq.~\er{3.15}. Solving for $\dot r$, we have
+\begin{equation}
+  \dot r=\sqrt{\frac2m\left(E-V-\frac{l^2}{2mr^2}\right)}, \eqn{3.16}
+\end{equation}
+or
+\begin{equation}
+  \dd t=\frac{\dd r}{\sqrt{\tfrac2m\left(E-V-\tfrac{l^2}{2mr^2}\right)}}. \eqn{3.17}
+\end{equation}
+At time $t=0$, let $r$ have the initial value $r_0$. Then the integral of both sides of the equation from the initial state to the state at time $t$ takes the form
+\begin{equation}
+  t=\int_{r_0}^{r}\frac{\dd r}{\sqrt{\tfrac2m\left(E-V-\tfrac{l^2}{2mr^2}\right)}}. \eqn{3.18}
+\end{equation}
+As it stands, Eq.~\er{3.18} gives $t$ as a function of $r$ and the constants of integration $E$, $l$, and $r_0$. However, it may be inverted, at least formally, to give $r$ as a function of $t$ and the constants. Once the solution for $r$ is found, the solution $\theta$ follows immediately from Eq.~\er{3.8}, which can be written as
+\begin{equation}
+  \dd \theta=\frac{l\,\dd t}{mr^2}. \eqn{3.19}
+\end{equation}
+If the initial value of $\theta$ is $\theta_0$, then the integral of \er{3.19} is simply
+\begin{equation}
+  \theta=l\int_0^t\frac{\dd t}{mr^2(t)}+\theta_0. \eqn{3.20}
+\end{equation}
+
+% Source PDF 85
+\origpage{76}%
+Equations \er{3.18} and \er{3.20} are the two remaining integrations, and formally the problem has been reduced to quadratures, with four constants of integration $E$, $l$, $r_0$, $\theta_0$. These constants are not the only ones that can be considered. We might equally as well have taken $r_0$, $\theta_0$, $\dot r_0$, $\dot\theta_0$, but of course $E$ and $l$ can always be determined in terms of this set. For many applications, however, the set containing the energy and angular momentum is the natural one. In quantum mechanics, such constants as the initial values of $r$ and $\theta$, or of $\dot r$ and $\dot\theta$, become meaningless, but we can still talk in terms of the system energy or of the system angular momentum. Indeed, two salient differences between classical and quantum mechanics appear in the properties of $E$ and $l$ in the two theories. In order to discuss the transition to quantum theories, it is therefore important that the classical description of the system be in terms of its energy and angular momentum.
+
+\sect[The Equivalent One-Dimensional Problem]{The Equivalent One-Dimensional Problem, and Classification of Orbits}{THE EQUIVALENT ONE-DIMENSIONAL PROBLEM, AND CLASSIFICATION OF ORBITS}
+Although we have solved the one-dimensional problem formally, practically speaking the integrals \er{3.18} and \er{3.20} are usually quite unmanageable, and in any specific case it is often more convenient to perform the integration in some other fashion. But before obtaining the solution for any specific force laws, let us see what can be learned about the motion in the general case, using only the equations of motion and the conservation theorems, without requiring explicit solutions.
+
+For example, with a system of known energy and angular momentum, the magnitude and direction of the velocity of the particle can be immediately determined in terms of the distance $r$. The magnitude $v$ follows at once from the conservation of energy in the form
+\begin{equation*}
+  E=\half mv^2+V(r)
+\end{equation*}
+or
+\begin{equation}
+  v=\sqrt{\frac2m\,(E-V(r))}. \eqn{3.21}
+\end{equation}
+The radial velocity---the component of $\dot{\vect r}$ along the radius vector---has been given in Eq.~\er{3.16}. Combined with the magnitude $v$, this is sufficient information to furnish the direction of the velocity.\fn{Alternatively, the conservation of angular momentum furnishes $\dot\theta$, the angular velocity, and this together with $\dot r$ gives both the magnitude and direction of $\dot{\vect r}$.} These results, and much more, can also be obtained from consideration of an equivalent one-dimensional problem.
+
+The equation of motion in $r$, with $\dot\theta$ expressed in terms of $l$, Eq.~\er{3.12}, involves only $r$ and its derivatives. It is the same equation as would be obtained for a
+% Source PDF 86
+\origpage{77}%
+fictitious one-dimensional problem in which a particle of mass $m$ is subject to a force
+\begin{equation}
+  f'=f+\frac{l^2}{mr^3}. \eqn{3.22}
+\end{equation}
+The significance of the additional term is clear if it is written as $mr\dot\theta^2=mv_\theta^2/r$, which is the familiar centrifugal force. An equivalent statement can be obtained from the conservation theorem for energy. By Eq.~\er{3.15} the motion of the particle in $r$ is that of a one-dimensional problem with a fictitious potential energy:
+\begin{equation}
+  V'=V+\frac12\,\frac{l^2}{mr^2}. \eqn{3.22'}
+\end{equation}
+As a check, note that
+\begin{equation*}
+  f'=-\pd{V'}{r}=f(r)+\frac{l^2}{mr^3},
+\end{equation*}
+which agrees with Eq.~\er{3.22}. The energy conservation theorem \er{3.15} can thus also be written as
+\begin{equation}
+  E=V'+\half m\dot r^2. \eqn{3.15'}
+\end{equation}
+
+As an illustration of this method of examining the motion, consider a plot of $V'$ against $r$ for the specific case of an attractive inverse-square law of force:
+\begin{equation*}
+  f=-\frac{k}{r^2}.
+\end{equation*}
+(For positive $k$, the minus sign ensures that the force is \emph{toward} the center of force.) The potential energy for this force is
+\begin{equation*}
+  V=-\frac kr,
+\end{equation*}
+and the corresponding fictitious potential is
+\begin{equation*}
+  V'=-\frac kr+\frac{l^2}{2mr^2}.
+\end{equation*}
+Such a plot is shown in Fig.~\fr{3.3}; the two dashed lines represent the separate components
+\begin{equation*}
+  -\frac kr\qquad\text{and}\qquad\frac{l^2}{2mr^2},
+\end{equation*}
+and the solid line is the sum $V'$.
+
+% Source PDF 87
+\origpage{78}%
+Let us consider now the motion of a particle having the energy $E_1$, as shown in Figs.~\fr{3.3} and \fr{3.4}. Clearly this particle can never come closer than $r_1$ (cf.\ Fig.~\fr{3.4}). Otherwise with $r<r_1$, $V'$ exceeds $E_1$ and by Eq.~\er{3.15'} the kinetic energy would have to be negative, corresponding to an imaginary velocity! On the other hand, there is no upper limit to the possible value of $r$, so the orbit is not bounded. A particle will come in from infinity, strike the ``repulsive centrifugal barrier,'' be repelled, and travel back out to infinity (cf.\ Fig.~\fr{3.5}). The distance between $E$ and $V'$ is $\half m\dot r^2$, i.e., proportional to the square of the radial velocity, and becomes zero, naturally, at the \emph{turning point} $r_1$. At the same time, the distance between $E$ and $V$ on the plot is the kinetic energy $\half mv^2$ at the given value of $r$. Hence, the distance between the $V$ and $V'$ curves is $\half mr^2\dot\theta^2$. These curves therefore supply the magnitude of the particle velocity and its components for any distance $r$, at the given energy and angular momentum. This information is sufficient to produce an approximate picture of the form of the orbit.
+
+For the energy $E_2=0$ (cf.\ Fig.~\fr{3.3}), a roughly similar picture of the orbit behavior is obtained. But for any lower energy, such as $E_3$ indicated in Fig.~\fr{3.6}, we have a different story. In addition to a lower bound $r_1$, there is also a maximum value $r_2$ that cannot be exceeded by $r$ with positive kinetic energy. The motion is then ``bounded,'' and there are two turning points, $r_1$ and $r_2$, also known as \emph{apsidal distances}. This does not necessarily mean that the orbits are closed. All that can be said is that they are bounded, contained between two circles of radius $r_1$ and $r_2$ with turning points always lying on the circles (cf.\ Fig.~\fr{3.7}).
+
+\begin{figure}[htbp]\centering\input{figures/fig3-03}\figcaption{3.3}{The equivalent one-dimensional potential for attractive inverse-square law of force.}\end{figure}
+
+\begin{figure}[htbp]\centering\input{figures/fig3-04}\figcaption{3.4}{Unbounded motion at positive energies for inverse-square law of force.}\end{figure}
+
+\begin{figure}[htbp]\centering\input{figures/fig3-05}\figcaption{3.5}{The orbit for $E_1$ corresponding to unbounded motion.}\end{figure}
+
+% Source PDF 88
+\origpage{79}%
+\begin{figure}[htbp]\centering\input{figures/fig3-06}\figcaption{3.6}{The equivalent one-dimensional potential for inverse-square law of force, illustrating bounded motion at negative energies.}\end{figure}
+
+\begin{figure}[htbp]\centering\input{figures/fig3-07}\figcaption{3.7}{The nature of the orbits for bounded motion.}\end{figure}
+
+% Source PDF 89
+\origpage{80}%
+If the energy is $E_4$ at the minimum of the fictitious potential as shown in Fig.~\fr{3.8}, then the two bounds coincide. In such case, motion is possible at only one radius; $\dot r=0$, and the orbit is a circle. Remembering that the effective ``force'' is the negative of the slope of the $V'$ curve, the requirement for circular orbits is simply that $f'$ be zero, or
+\begin{equation*}
+  f(r)=-\frac{l^2}{mr^3}=-mr\dot\theta^2.
+\end{equation*}
+We have here the familiar elementary condition for a circular orbit, that the applied force be equal and opposite to the ``reversed effective force'' of centripetal
+% Source PDF 90
+\origpage{81}%
+acceleration.\fn{The case $E<E_4$ does not correspond to physically possible motion, for then $\dot r^2$ would have to be negative, or $\dot r$ imaginary.} The properties of circular orbits and the conditions for them will be studied in greater detail in Section~\sr{3.6}.
+
+\begin{figure}[htbp]\centering\input{figures/fig3-08}\figcaption{3.8}{The equivalent one-dimensional potential of inverse-square law of force, illustrating the condition for circular orbits.}\end{figure}
+
+Note that all of this discussion of the orbits for various energies has been at one value of the angular momentum. Changing $l$ changes the quantitative details of the $V'$ curve, but it does not affect the general classification of the types of orbits.
+
+For the attractive inverse-square law of force discussed above, we shall see that the orbit for $E_1$ is a hyperbola, for $E_2$ a parabola, and for $E_3$ an ellipse. With other forces the orbits may not have such simple forms. However, the same general qualitative division into open, bounded, and circular orbits will be true for any attractive potential that (1) falls off slower than $1/r^2$ as $r\to\infty$, and (2) becomes infinite slower than $1/r^2$ as $r\to0$. The first condition ensures that the potential predominates over the centrifugal term for large $r$, while the second condition is such that for small $r$ it is the centrifugal term that is important.
+
+The qualitative nature of the motion will be altered if the potential does not satisfy these requirements, but we may still use the method of the equivalent potential to examine features of the orbits. As an example, let us consider the attractive potential
+\begin{equation*}
+  V(r)=-\frac{a}{r^3},\qquad\text{with}\quad f=-\frac{3a}{r^4}.
+\end{equation*}
+The energy diagram is then as shown in Fig.~\fr{3.9}. For an energy $E$, there are two possible types of motion, depending upon the initial value of $r$. If $r_0$ is less than $r_1$ the motion will be bounded, $r$ will always remain less than $r_1$, and the particle will pass through the center of force. If $r$ is initially greater than $r_2$, then it will
+% Source PDF 91
+\origpage{82}%
+always remain so; the motion is unbounded, and the particle can never get inside the ``potential'' hole. The initial condition $r_1<r_0<r_2$ is again not physically possible.
+
+\begin{figure}[htbp]\centering\input{figures/fig3-09}\figcaption{3.9}{The equivalent one-dimensional potential for an attractive inverse-fourth law of force.}\end{figure}
+
+Another interesting example of the method occurs for a linear restoring force (isotropic harmonic oscillator):
+\begin{equation*}
+  f=-kr,\qquad V=\half kr^2.
+\end{equation*}
+For zero angular momentum, corresponding to motion along a straight line, $V'=V$ and the situation is as shown in Fig.~\fr{3.10}. For any positive energy the motion is bounded and, as we know, simple harmonic. If $l\neq0$, we have the state of affairs shown in Fig.~\fr{3.11}. The motion then is always bounded for all physically possible
+% Source PDF 92
+\origpage{83}%
+energies and does not pass through the center of force. In this particular case, it is easily seen that the orbit is elliptic, for if $\vect f=-k\vect r$, the $x$- and $y$-components of the force are
+\begin{equation*}
+  f_x=-kx,\qquad f_y=-ky.
+\end{equation*}
+The total motion is thus the resultant of two simple harmonic oscillations at right angles, and of the same frequency, which in general leads to an elliptic orbit.
+
+\begin{figure}[htbp]\centering\input{figures/fig3-10}\figcaption{3.10}{Effective potential for zero angular momentum.}\end{figure}
+
+\begin{figure}[htbp]\centering\input{figures/fig3-11}\figcaption{3.11}{The equivalent one-dimensional potential for a linear restoring force.}\end{figure}
+
+A well-known example is the spherical pendulum for small amplitudes. The familiar Lissajous figures are obtained as the composition of two sinusoidal oscillations at right angles where the ratio of the frequencies is a rational number. For two oscillations at the same frequency, the figure is a straight line when the oscillations are in phase, a circle when they are $90^\circ$ out of phase, and an elliptic shape otherwise. Thus, central force motion under a linear restoring force therefore provides the simplest of the Lissajous figures.
+
+\sect{The Virial Theorem}{THE VIRIAL THEOREM}
+Another property of central force motion can be derived as a special case of a general theorem valid for a large variety of systems---the \emph{virial theorem}. It differs in character from the theorems previously discussed in being \emph{statistical} in nature; i.e., it is concerned with the time averages of various mechanical quantities.
+
+Consider a general system of mass points with position vectors $\vect r_i$ and applied forces $\vect F_i$ (including any forces of constraint). The fundamental equations of motion are then
+\begin{equation}
+  \dot{\vect p}_i=\vect F_i. \tag{\numfmt{1.3}}\label{eq:1.3-repeat} % repeated from Chapter 1
+\end{equation}
+We are interested in the quantity
+% Source PDF 93
+\origpage{84}%
+\begin{equation*}
+  G=\sum_i\vect p_i\cdot\vect r_i,
+\end{equation*}
+where the summation is over all particles in the system. The total time derivative of this quantity is
+\begin{equation}
+  \od{G}{t}=\sum_i\dot{\vect r}_i\cdot\vect p_i+\sum_i\dot{\vect p}_i\cdot\vect r_i. \eqn{3.23}
+\end{equation}
+The first term can be transformed to
+\begin{equation*}
+  \sum_i\dot{\vect r}_i\cdot\vect p_i=\sum_i m_i\dot{\vect r}_i\cdot\dot{\vect r}_i=\sum_i m_iv_i^2=2T,
+\end{equation*}
+while the second term by \er{1.3} is
+\begin{equation*}
+  \sum_i\dot{\vect p}_i\cdot\vect r_i=\sum_i\vect F_i\cdot\vect r_i.
+\end{equation*}
+Equation \er{3.23} therefore reduces to
+\begin{equation}
+  \od{}{t}\sum_i\vect p_i\cdot\vect r_i=2T+\sum_i\vect F_i\cdot\vect r_i. \eqn{3.24}
+\end{equation}
+The time average of Eq.~\er{3.24} over a time interval $\tau$ is obtained by integrating both sides with respect to $t$ from $0$ to $\tau$, and dividing by $\tau$:
+\begin{equation*}
+  \frac1\tau\int_0^\tau\od{G}{t}\dd t\equiv\frac{\overline{\dd G}}{\dd t}=\overline{2T}+\overline{\sum_i\vect F_i\cdot\vect r_i}
+\end{equation*}
+or
+\begin{equation}
+  \overline{2T}+\overline{\sum_i\vect F_i\cdot\vect r_i}=\frac1\tau\,[G(\tau)-G(0)]. \eqn{3.25}
+\end{equation}
+If the motion is periodic, i.e., all coordinates repeat after a certain time, and if $\tau$ is chosen to be the period, then the right-hand side of \er{3.25} vanishes. A similar conclusion can be reached even if the motion is not periodic, provided that the coordinates and velocities for all particles remain finite so that there is an upper bound to $G$. By choosing $\tau$ sufficiently long, the right-hand side of Eq.~\er{3.25} can be made as small as desired. In both cases, it then follows that
+\begin{equation}
+  \overline T=-\frac12\overline{\sum_i\vect F_i\cdot\vect r_i}. \eqn{3.26}
+\end{equation}
+
+Equation \er{3.26} is known as the \emph{virial theorem}, and the right-hand side is called the \emph{virial of Clausius}. In this form the theorem is imporant in the kinetic theory % sic: "imporant"
+% Source PDF 94
+\origpage{85}%
+of gases since it can be used to derive ideal gas law for perfect gases by means of the following brief argument.
+
+We consider a gas consisting of $N$ atoms confined within a container of volume $V$. The gas is further assumed to be at a Kelvin temperature $T$ (not to be confused with the symbol for kinetic energy). Then by the equipartition theorem of kinetic theory, the average kinetic energy of each atom is given by $\tfrac32k_BT$, $k_B$ being the Boltzmann constant, a relation that in effect is the definition of temperature. The left-hand side of Eq.~\er{3.26} is therefore
+\begin{equation*}
+  \tfrac32Nk_BT.
+\end{equation*}
+
+On the right-hand side of Eq.~\er{3.26}, the forces $\vect F_i$ include both the forces of interaction between atoms and the forces of constraint on the system. A perfect gas is defined as one for which the forces of interaction contribute negligibly to the virial. This occurs, e.g., if the gas is so tenuous that collisions between atoms occur rarely, compared to collisions with the walls of the container. It is these walls that constitute the constraint on the system, and the forces of constraint, $\vect F_c$, are localized at the wall and come into existence whenever a gas atom collides with the wall. The sum on the right-hand side of Eq.~\er{3.26} can therefore be replaced in the average by an integral over the surface of the container. The force of constraint represents the reaction of the wall to the collision forces exerted by the atoms on the wall, i.e., to the pressure $P$. With the usual outward convention for the unit vector $\vect n$ in the direction of the normal to the surface, we can therefore write
+\begin{equation*}
+  \dd \vect F_i=-P\vect n\,\dd A,
+\end{equation*}
+or
+\begin{equation*}
+  \frac12\sum_i\vect F_i\cdot\vect r_i=-\frac P2\int\vect n\cdot\vect r\,\dd A.
+\end{equation*}
+But, by Gauss's theorem,
+\begin{equation*}
+  \int\vect n\cdot\vect r\,\dd A=\int\bvec\nabla\cdot\vect r\,\dd V=3V.
+\end{equation*}
+The virial theorem, Eq.~\er{3.26}, for the system representing a perfect gas can therefore be written
+\begin{equation*}
+  \tfrac32Nk_BT=\tfrac32PV,
+\end{equation*}
+which, cancelling the common factor of $\tfrac32$ on both sides, is the familiar ideal gas law. Where the interparticle forces contribute to the virial, the perfect gas law of course no longer holds. The virial theorem is then the principal tool, in classical kinetic theory, for calculating the equation of state corresponding to such imperfect gases.
+
+% Source PDF 95
+\origpage{86}%
+We can further show that if the forces $\vect F_i$ are the sum of nonfrictional forces $\vect F_i'$ and frictional forces $\vect f_i$ proportional to the velocity, then the virial depends only on the $\vect F_i'$; there is no contribution from the $\vect f_i$. Of course, the motion of the system must not be allowed to die down as a result of the frictional forces. Energy must constantly be pumped into the system to maintain the motion; otherwise \emph{all} time averages would vanish as $\tau$ increases indefinitely (cf.\ Derivation~\probr{3.1}.)
+
+If the forces are derivable from a potential, then the theorem becomes
+\begin{equation}
+  \overline T=\frac12\overline{\sum_i\nabla V\cdot\vect r_i}, \eqn{3.27}
+\end{equation}
+and for a single particle moving under a central force it reduces to
+\begin{equation}
+  \overline T=\frac12\,\overline{\pd Vr r}. \eqn{3.28}
+\end{equation}
+If $V$ is a power-law function of $r$,
+\begin{equation*}
+  V=ar^{n+1},
+\end{equation*}
+where the exponent is chosen so that the force law goes as $r^n$, then
+\begin{equation*}
+  \pd Vr r=(n+1)V,
+\end{equation*}
+and Eq.~\er{3.28} becomes
+\begin{equation}
+  \overline T=\frac{n+1}{2}\overline V. \eqn{3.29}
+\end{equation}
+By an application of Euler's theorem for homogeneous functions (cf.\ p.~\pgr{62}), it is clear that Eq.~\er{3.29} also holds whenever $V$ is a homogeneous function in $r$ of degree $n+1$. For the further special case of inverse-square law forces, $n$ is $-2$, and the virial theorem takes on a well-known form:
+\begin{equation}
+  \overline T=-\half\overline V. \eqn{3.30}
+\end{equation}
+
+\sect[The Differential Equation for the Orbit]{The Differential Equation for the Orbit, and Integrable Power-Law Potentials}{THE DIFFERENTIAL EQUATION FOR THE ORBIT, AND INTEGRABLE POWER-LAW POTENTIALS}
+
+In treating specific details of actual central force problems, a change in the orientation of our discussion is desirable. Hitherto solving a problem has meant finding $r$ and $\theta$ as functions of time with $E$, $l$, etc., as constants of integration. But most often what we really seek is the equation of the orbit, i.e., the dependence of $r$ upon $\theta$, eliminating the parameter $t$. For central force problems, the elimination is particularly simple, since $t$ occurs in the equations of motion only as a variable of differentiation. Indeed, one equation of motion, \er{3.8}, simply provides a definite
+% Source PDF 96
+\origpage{87}%
+relation between a differential change $\dd t$ and the corresponding change $\dd \theta$:
+\begin{equation}
+l\,\dd t = mr^2\,\dd \theta. \eqn{3.31}
+\end{equation}
+The corresponding relation between derivatives with respect to $t$ and $\theta$ is
+\begin{equation}
+\od{}{t} = \frac{l}{mr^2}\od{}{\theta}. \eqn{3.32}
+\end{equation}
+These relations may be used to convert the equation of motion \er{3.12} or \er{3.16} to a differential equation for the orbit. A substitution into Eq.~\er{3.12} gives a second-order differential equation, while a substitution into Eq.~\er{3.17} gives a simpler first-order differential equation.
+
+The substitution into Eq.~\er{3.12} yields
+\begin{equation}
+\frac{1}{r^2}\od{}{\theta}\left(\frac{1}{mr^2}\od{r}{\theta}\right) - \frac{l^2}{mr^3} = f(r), \eqn{3.33}
+\end{equation}
+which upon substituting $u = 1/r$ and expressing the results in terms of the potential gives\ednote{In the first term of Eq.~\er{3.33} both numerators 1 should be $l$: $\frac{l}{r^2}\frac{\dd}{\dd \theta}\bigl(\frac{l}{mr^2}\frac{\dd r}{\dd \theta}\bigr)$.}
+\begin{equation}
+\odd{u}{\theta} + u = -\frac{m}{l^2}\od{}{u}V\left(\frac{1}{u}\right). \eqn{3.34}
+\end{equation}
+
+The preceding equation is such that the resulting orbit is symmetric about two adjacent turning points. To prove this statement, note that if the orbit is symmetrical it should be possible to reflect it about the direction of the turning angle without producing any change. If the coordinates are chosen so that the turning point occurs for $\theta = 0$, then the reflection can be effected mathematically by substituting $-\theta$ for $\theta$. The differential equation for the orbit, \er{3.34}, is obviously invariant under such a substitution. Further the initial conditions, here
+\begin{equation*}
+u = u(0), \qquad \left(\od{u}{\theta}\right)_0 = 0, \qquad \text{for } \theta = 0,
+\end{equation*}
+will likewise be unaffected. Hence, the orbit equation must be the same whether expressed in terms of $\theta$ or $-\theta$, which is the desired conclusion. \emph{The orbit is therefore invariant under reflection about the apsidal vectors.} In effect, this means that the complete orbit can be traced if the portion of the orbit between any two turning points is known. Reflection of the given portion about one of the apsidal vectors produces a neighboring stretch of the orbit, and this process can be repeated indefinitely until the rest of the orbit is completed, as illustrated in Fig.~\fr{3.12}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig3-12}
+\figcaption{3.12}{Extension of the orbit by reflection of a portion about the apsidal vectors.}
+\end{figure}
+
+For any particular force law, the actual equation of the orbit can be obtained by eliminating $t$ from the solution \er{3.17} by means of \er{3.31}, resulting in
+\begin{equation}
+\dd \theta = \frac{l\,\dd r}{mr^2\sqrt{\frac{2}{m}\left(E - V(r) - \frac{l^2}{2mr^2}\right)}}. \eqn{3.35}
+\end{equation}
+% Source PDF 97
+\origpage{88}%
+With slight rearrangements, the integral of \er{3.35} is\ednote{The last denominator under the radical in Eq.~\er{3.36} appears as $l^2$ in the scan. Equation~\er{3.35} gives $r^2$.}
+\begin{equation}
+\theta = \int_{r_0}^{r} \frac{\dd r}{r^2\sqrt{\frac{2mE}{l^2} - \frac{2mV}{l^2} - \frac{1}{r^2}}} + \theta_0, \eqn{3.36}
+\end{equation}
+or, if the variable of integration is changed to $u = 1/r$,
+\begin{equation}
+\theta = \theta_0 - \int_{u_0}^{u} \frac{\dd u}{\sqrt{\frac{2mE}{l^2} - \frac{2mV}{l^2} - u^2}}. \eqn{3.37}
+\end{equation}
+
+As in the case of the equation of motion, Eq.~\er{3.37}, while solving the problem formally, is not always a practicable solution, because the integral often cannot be expressed in terms of well-known functions. In fact, only certain types of force laws have been investigated. The most important are the power-law functions of $r$,
+\begin{equation}
+V = ar^{n+1} \eqn{3.38}
+\end{equation}
+so that the force varies at the $n$th power of $r$.\fn{The case $n = -1$ is to be excluded from the discussion. In the potential \er{3.38}, it corresponds to a constant potential, i.e., no force at all. It is an equally anomalous case if the exponent is used in the force law directly, since a force varying as $r^{-1}$ corresponds to a logarithmic potential, which is not a power law at all. A logarithmic potential is unusual for motion about a point; it is more characteristic of a \emph{line} source. Further details of these cases are given in the second edition of this text.} With this potential, \er{3.37} becomes
+\begin{equation}
+\theta = \theta_0 - \int_{u_0}^{u} \frac{\dd u}{\sqrt{\frac{2mE}{l^2} - \frac{2ma}{l^2}u^{-n-1} - u^2}}. \eqn{3.39}
+\end{equation}
+This again is integrable in terms of simple functions only in certain cases. The particular power-law exponents for which the results can be expressed in terms of trigonometric functions are
+\begin{equation*}
+n = 1, -2, -3.
+\end{equation*}
+% Source PDF 98
+\origpage{89}%
+The results of the integral for
+\begin{equation*}
+n = 5, 3, 0, -4, -5, -7
+\end{equation*}
+can be expressed in terms of elliptic functions. These are all the possibilities for an integer exponent where the formal integrations are expressed in terms of simple well-known functions. Some fractional exponents can be shown to lead to elliptic functions, and many other exponents can be expressed in terms of the hypergeometric function. The trigonometric and elliptical functions are special cases of generalized hypergeometric function integrals. Equation~\er{3.39} can of course be numerically integrated for any nonpathological potential, but this is beyond the scope of the text.
+
+\sect{Conditions for Closed Orbits (Bertrand's Theorem)}{CONDITIONS FOR CLOSED ORBITS (BERTRAND'S THEOREM)}
+
+We have not yet extracted all the information that can be obtained from the equivalent one-dimensional problem or from the orbit equation without explicitly solving for the motion. In particular, it is possible to derive a powerful and thought-provoking theorem on the types of attractive central forces that lead to \emph{closed orbits}, i.e., orbits in which the particle eventually retraces its own footsteps.
+
+Conditions have already been described for one kind of closed orbit, namely a circle about the center of force. For any given $l$, this will occur if the equivalent potential $V'(r)$ has a minimum or maximum at some distance $r_0$ and if the energy $E$ is just equal to $V'(r_0)$. The requirement that $V'$ have an extremum is equivalent to the vanishing of $f'$ at $r_0$, leading to the condition derived previously (cf.\ Section~\sr{3.3}).
+\begin{equation}
+f(r_0) = -\frac{l^2}{mr_0^3}, \eqn{3.40}
+\end{equation}
+which says the force must be attractive for circular orbits to be possible. In addition, the energy of the particle must be given by
+\begin{equation}
+E = V(r_0) + \frac{l^2}{2mr_0^2}, \eqn{3.41}
+\end{equation}
+which, by Eq.~\er{3.15}, corresponds to the requirement that for a circular orbit $\dot{r}$ is zero. Equations~\er{3.40} and \er{3.41} are both elementary and familiar. Between them they imply that for any attractive central force it is possible to have a circular orbit at some arbitrary radius $r_0$, provided the angular momentum $l$ is given by Eq.~\er{3.40} and the particle energy by Eq.~\er{3.41}.
+
+The character of the circular orbit depends on whether the extremum of $V'$ is a minimum, as in Fig.~\fr{3.8}, or a maximum, as if % sic: "as if"
+Fig.~\fr{3.9}. If the energy is slightly above that required for a circular orbit at the given value of $l$, then for a minimum in $V'$ the motion, though no longer circular, will still be bounded. However, if
+% Source PDF 99
+\origpage{90}%
+$V'$ exhibits a maximum, then the slightest raising of $E$ above the circular value, Eq.~\er{3.34}, results in motion that is unbounded, with the particle moving both through the center of force and out to infinity for the potential shown in Fig.~\fr{3.9}.\ednote{The energy of the circular orbit is given by Eq.~\er{3.41}, not by Eq.~\er{3.34}.} Borrowing the terminology from the case of static equilibrium, the circular orbit arising in Fig.~\fr{3.8} is said to be \emph{stable}; that in Fig.~\fr{3.9} is \emph{unstable}. The stability of the circular orbit is thus determined by the sign of the second derivative of $V'$ at the radius of the circle, being stable for positive second derivative ($V'$ concave up) and unstable for $V'$ concave down. A stable orbit therefore occurs if
+\begin{equation}
+\left.\pdd{V'}{r}\right|_{r=r_0} = -\left.\pd{f}{r}\right|_{r=r_0} + \frac{3l^2}{mr_0^4} > 0. \eqn{3.42}
+\end{equation}
+Using Eq.~\er{3.40}, this condition can be written
+\begin{equation}
+\left.\pd{f}{r}\right|_{r=r_0} < -\frac{3f(r_0)}{r_0}, \eqn{3.43}
+\end{equation}
+or
+\begin{equation}
+\left.\frac{\dd \ln f}{\dd \ln r}\right|_{r=r_0} > -3 \eqn{3.43'}
+\end{equation}
+where $f(r_0)/r_0$ is assumed to be negative and given by dividing Eq.~\er{3.40} by $r_0$. If the force behaves like a power law of $r$ in the vicinity of the circular radius $r_0$,
+\begin{equation*}
+f = -kr^n,
+\end{equation*}
+then the stability condition, Eq.~\er{3.43}, becomes
+\begin{equation*}
+-knr^{n-1} < 3kr^{n-1}
+\end{equation*}
+or
+\begin{equation}
+n > -3, \eqn{3.44}
+\end{equation}
+where $k$ is assumed to be positive. A power-law attractive potential varying more slowly than $1/r^2$ is thus capable of stable circular orbits for all values of $r_0$.
+
+If the circular orbit is stable, then a small increase in the particle energy above the value for a circular orbit results in only a slight variation of $r$ about $r_0$. It can be easily shown that for such small deviations from the circularity conditions, the particle executes a simple harmonic motion in $u({\equiv}\, 1/r)$ about $u_0$:
+\begin{equation}
+u = u_0 + a\cos\beta\theta. \eqn{3.45}
+\end{equation}
+Here $a$ is an amplitude that depends upon the deviation of the energy from the value for circular orbits, and $\beta$ is a quantity arising from a Taylor series expansion
+% Source PDF 100
+\origpage{91}%
+of the force law $f(r)$ about the circular orbit radius $r_0$. Direct substitution into the force law gives
+\begin{equation}
+\beta^2 = 3 + \left.\frac{r}{f}\od{f}{r}\right|_{r=r_0}. \eqn{3.46}
+\end{equation}
+As the radius vector of the particle sweeps completely around the plane, $u$ goes through $\beta$ cycles of its oscillation (cf.\ Fig.~\fr{3.13}). If $\beta$ is a rational number, the ratio of two integers, $p/q$, then after $q$ revolutions of the radius vector the orbit would begin to retrace itself so that the orbit is \emph{closed}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig3-13}
+\figcaption{3.13}{Orbit for motion in a central force deviating slightly from a circular orbit for $\beta = 5$.}
+\end{figure}
+
+At each $r_0$ such that the inequality in Eq.~\er{3.43} is satisfied, it is possible to establish a stable circular orbit by giving the particle an initial energy and angular momentum prescribed by Eqs.~\er{3.40} and \er{3.41}. The question naturally arises as to what form the force law must take in order that the slightly perturbed orbit about any of these circular orbits should be closed. It is clear that under these conditions $\beta$ must not only be a rational number, it must also be the \emph{same} rational number at all distances that a circular orbit is possible. Otherwise, since $\beta$ can take on only discrete values, the number of oscillatory periods would change discontinuously with $r_0$, and indeed the orbits could not be closed at the discontinuity. With $\beta^2$ everywhere constant, the defining equation for $\beta^2$, Eq.~\er{3.46}, becomes in effect a differential equation for the force law $f$ in terms of the independent variable $r_0$.
+
+We can indeed consider Eq.~\er{3.46} to be written in terms of $r$ if we keep in mind that the equation is valid only over the ranges in $r$ for which stable circular orbits are possible. A slight rearrangement of Eq.~\er{3.46} leads to the equation
+\begin{equation}
+\frac{\dd \ln f}{\dd \ln r} = \beta^2 - 3, \eqn{3.47}
+\end{equation}
+% Source PDF 101
+\origpage{92}%
+which can be immediately integrated to give a force law:
+\begin{equation}
+f(r) = -\frac{k}{r^{3-\beta^2}}. \eqn{3.48}
+\end{equation}
+All force laws of this form, with $\beta$ a rational number, lead to closed stable orbits for initial conditions that differ only \emph{slightly} from conditions defining a circular orbit. Included within the possibilities allowed by Eq.~\er{3.48} are some familiar forces such as the inverse-square law ($\beta \equiv 1$), but of course many other behaviors, such as $f = -kr^{-2/9}(\beta = \tfrac{5}{3})$, are also permitted.
+
+Suppose the initial conditions deviate more than slightly from the requirements for circular orbits; will these same force laws still give circular orbits?\ednote{The question is whether the orbits are still \emph{closed}, not circular.} The question can be answered directly by keeping an additional term in the Taylor series expansion of the force law and solving the resultant orbit equation.
+
+J. Bertrand solved this problem in 1873 and found that for more than first-order deviations from circularity, the orbits are closed only for $\beta^2 = 1$ and $\beta^2 = 4$. The first of these values of $\beta^2$, by Eq.~\er{3.48}, leads to the familiar attractive inverse-square law; the second is an attractive force proportional to the radial distance---Hooke's law! These force laws, and only these, could possibly produce closed orbits for any arbitrary combination of $l$ and $E(E < 0)$, and in fact we know from direct solution of the orbit equation that they do. Hence, we have Bertrand's theorem: \emph{The only central forces that result in closed orbits for all bound particles are the inverse-square law and Hooke's law.}
+
+This is a remarkable result, well worth the tedious algebra required. It is a commonplace astronomical observation that bound celestial objects move in orbits that are in first approximation closed. For the most part, the small deviations from a closed orbit are traceable to perturbations such as the presence of other bodies. The prevalence of closed orbits holds true whether we consider only the solar system, or look to the many examples of true binary stars that have been observed. Now, Hooke's law is a most unrealistic force law to hold at all distances, for it implies a force increasing indefinitely to infinity. Thus, the existence of closed orbits for a wide range of initial conditions by itself leads to the conclusion that the gravitational force varies as the inverse-square of the distance.
+
+We can phrase this conclusion in a slightly different manner, one that is of somewhat more significance in modern physics. The orbital motion in a plane can be looked on as compounded of two oscillatory motions, one in $r$ and one in $\theta$ with the same period. The \emph{character of orbits in a gravitational field fixes the form of the force law.} Later on we shall encounter other formulations of the relation between degeneracy and the nature of the potential.
+
+\sect{The Kepler Problem: Inverse-Square Law of Force}{THE KEPLER PROBLEM: INVERSE-SQUARE LAW OF FORCE}
+
+The inverse-square law is the most important of all the central force laws, and it deserves detailed treatment. For this case, the force and potential can be written
+% Source PDF 102
+\origpage{93}%
+as
+\begin{equation}
+f = -\frac{k}{r^2} \qquad V = -\frac{k}{r}. \eqn{3.49}
+\end{equation}
+There are several ways to integrate the equation for the orbit, the simplest being to substitute \er{3.49} in the differential equation for the orbit \er{3.33}. Another approach is to start with Eq.~\er{3.39} with $n$ set equal to $-2$ for the gravitational force
+\begin{equation}
+\theta = \theta' - \int \frac{\dd u}{\sqrt{\frac{2mE}{l^2} + \frac{2mku}{l^2} - u^2}}, \eqn{3.50}
+\end{equation}
+where the integral is now taken as indefinite. The quantity $\theta'$ appearing in \er{3.50} is a constant of integration determined by the initial conditions and will not necessarily be the same as the initial angle $\theta_0$ at time $t = 0$. The indefinite integral is of the standard form,
+\begin{equation}
+\int \frac{\dd x}{\sqrt{\alpha + \beta x + \gamma x^2}} = \frac{1}{\sqrt{-\gamma}}\operatorname{arc\,cos} -\frac{\beta + 2\gamma x}{\sqrt{q}}, \eqn{3.51}
+\end{equation}
+where
+\begin{equation*}
+q = \beta^2 - 4\alpha\gamma.
+\end{equation*}
+To apply this to \er{3.50}, we must set
+\begin{equation}
+\alpha = \frac{2mE}{l^2}, \qquad \beta = \frac{2mk}{l^2} \qquad \gamma = -1, \eqn{3.52}
+\end{equation}
+and the discriminant $q$ is therefore
+\begin{equation}
+q = \left(\frac{2mk}{l^2}\right)^2\left(1 + \frac{2El^2}{mk^2}\right). \eqn{3.53}
+\end{equation}
+With these substitutes, Eq.~\er{3.50} becomes
+\begin{equation}
+\theta = \theta' - \operatorname{arc\,cos}\frac{\frac{l^2u}{mk} - 1}{\sqrt{1 + \frac{2El^2}{mk^2}}}. \eqn{3.54}
+\end{equation}
+Finally, by solving for $u$, $\equiv 1/r$, the equation of the orbit is found to be
+\begin{equation}
+\frac{1}{r} = \frac{mk}{l^2}\left(1 + \sqrt{1 + \frac{2El^2}{mk^2}}\cos(\theta - \theta')\right). \eqn{3.55}
+\end{equation}
+The constant of integration $\theta'$ can now be identified from Eq.~\er{3.55} as one of the turning angles of the orbit. Note that only three of the four constants of integration appear in the orbit equation; this is always a characteristic property of the orbit. In
+% Source PDF 103
+\origpage{94}%
+effect, the fourth constant locates the initial position of the particle on the orbit. If we are interested solely in the orbit equation, this information is clearly irrelevant and hence does not appear in the answer. Of course, the missing constant has to be supplied if we wish to complete the solution by finding $r$ and $\theta$ as functions of time. Thus, if we choose to integrate the conservation theorem for angular momentum,
+\begin{equation*}
+mr^2\,\dd \theta = l\,\dd t,
+\end{equation*}
+by means of \er{3.55}, we must additionally specify the initial angle $\theta_0$.
+
+Now, the general equation of a conic with one focus at the origin is
+\begin{equation}
+\frac{1}{r} = C[1 + e\cos(\theta - \theta')], \eqn{3.56}
+\end{equation}
+where $e$ is the eccentricity of the conic section. By comparison with Eq.~\er{3.55}, it follows that the orbit is always a conic section, with the eccentricity
+\begin{equation}
+e = \sqrt{1 + \frac{2El^2}{mk^2}}. \eqn{3.57}
+\end{equation}
+The nature of the orbit depends upon the magnitude of $e$ according to the following scheme:
+\begin{equation*}
+\begin{array}{l@{\qquad}l@{\qquad}l}
+e > 1, & E > 0\colon & \text{hyperbola,}\\[.4ex]
+e = 1, & E = 0\colon & \text{parabola,}\\[.4ex]
+e < 1, & E < 0\colon & \text{ellipse,}\\[.4ex]
+e = 0, & E = -\dfrac{mk^2}{2l^2}\colon & \text{circle.}
+\end{array}
+\end{equation*}
+
+This classification agrees with the qualitative discussion of the orbits on the energy diagram of the equivalent one-dimensional potential $V'$. The condition for circular motion appears here in a somewhat different form, but it can easily be derived as a consequence of the previous conditions for circularity. For a circular orbit, $T$ and $V$ are constant in time, and from the virial theorem
+\begin{equation*}
+E \equiv T + V = -\frac{V}{2} + V = \frac{V}{2}.
+\end{equation*}
+Hence
+\begin{equation}
+E = -\frac{k}{2r_0}. \eqn{3.58}
+\end{equation}
+But from Eq.~\er{3.41}, the statement of equilibrium between the central force and the ``effective force,'' we can write\ednote{This statement of equilibrium is Eq.~\er{3.40}, not Eq.~\er{3.41}.}
+\begin{equation*}
+\frac{k}{r_0^2} = \frac{l^2}{mr_0^3},
+\end{equation*}
+% Source PDF 104
+\origpage{95}%
+or
+\begin{equation}
+r_0 = \frac{l^2}{mk}. \eqn{3.59}
+\end{equation}
+With this formula for the orbital radius, Eq.~\er{3.58} becomes
+\begin{equation*}
+E = -\frac{mk^2}{2l^2},
+\end{equation*}
+the above condition for circular motion.
+
+In the case of elliptic orbits, it can be shown the major axis depends solely upon the energy, a theorem of considerable importance in the Bohr theory of the atom. The semimajor axis is one-half the sum of the two apsidal distances $r_1$ and $r_2$ (cf.\ Fig.~\fr{3.6}). By definition, the radial velocity is zero at these points, and the conservation of energy implies that the apsidal distances are therefore the roots of the equation (cf.\ Eq.~\er{3.15})
+\begin{equation*}
+E - \frac{l^2}{2mr^2} + \frac{k}{r} = 0,
+\end{equation*}
+or
+\begin{equation}
+r^2 + \frac{k}{E}r - \frac{l^2}{2mE} = 0. \eqn{3.60}
+\end{equation}
+Now, the coefficient of the linear term in a quadratic equation is the negative of the sum of the roots. Hence, the semimajor axis is given by
+\begin{equation}
+a = \frac{r_1 + r_2}{2} = -\frac{k}{2E}. \eqn{3.61}
+\end{equation}
+Note that in the circular limit, Eq.~\er{3.61} agrees with Eq.~\er{3.58}. In terms of the semimajor axis, the eccentricity of the ellipse can be written
+\begin{equation}
+e = \sqrt{1 - \frac{l^2}{mka}}, \eqn{3.62}
+\end{equation}
+(a relation we will have use for in a later chapter). Further, from Eq.~\er{3.62} we have the expression
+\begin{equation}
+\frac{l^2}{mk} = a(1 - e^2), \eqn{3.63}
+\end{equation}
+in terms of which the elliptical orbit equation \er{3.55} can be written
+\begin{equation}
+r = \frac{a(1 - e^2)}{1 + e\cos(\theta - \theta')}. \eqn{3.64}
+\end{equation}
+% Source PDF 105
+\origpage{96}%
+From Eq.~\er{3.64}, it follows that the two apsidal distances (which occur when $\theta - \theta'$ is 0 and $\pi$, respectively) are equal to $a(1 - e)$ and $a(1 + e)$, as is to be expected from the properties of an ellipse.
+
+Figure~\fr{3.14} shows sketches of four elliptical orbits with the same major axis $a$, and hence the same energy, but with eccentricities $\varepsilon = 0.0$, 0.5, 0.75, and 0.9. Figure~\fr{3.15} shows how $r_1$ and $r_2$ depend on the eccentricity $\varepsilon$.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig3-14}
+\figcaption{3.14}{Ellipses with the same major axes and eccentricities from 0.0 to 0.9.}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig3-15}
+\figcaption{3.15}{Dependence of normalized apsidal distances $r_1$ (lower line) and $r_2$ (upper line) on the eccentricity~$\varepsilon$.}
+\end{figure}
+
+The velocity vector $\vect{v}_\parallel$ of the particle along the elliptical path can be resolved into a radial component $v_{\vect{r}} = \dot{\vect{r}} = p_r/m$ plus an angular component $v_{\bvec{\theta}} = r\dot{\theta} = l/mr$
+\begin{equation*}
+\vect{v}_\parallel = v_{\vect{r}}\hat{\vect{r}} + v_{\bvec{\theta}}\hat{\bvec{\theta}}.
+\end{equation*}
+The radial component with the magnitude $v_{\vect{r}} = \varepsilon v_0\sin\theta/(1 - \varepsilon^2)$ vanishes at the two apsidal distances, while $v_{\bvec{\theta}}$ attains its maximum value at perihelion and its minimum at aphelion. Table~\tr{3.1} lists angular velocity values at the apsidal distances for several eccentricities. Figure~\fr{3.16} presents plots of the radial velocity component $v_{\vect{r}}$ versus the radius vector $\vect{r}$ for the half cycle when $v_{\vect{r}}$ points outward, i.e., it is positive. During the remaining half cycle $v_{\vect{r}}$ is nega\-%
+% Source PDF 106
+\origpage{97}%
+tive, and the plot of Fig.~\fr{3.16} repeats itself for the negative range below $v_{\vect{r}} = 0$ (not shown). Figure~\fr{3.17} shows analogous plots of the angular velocity component $\vect{v}_\theta$ versus the angle $\theta$.\ednote{By the formulas in the text the curves of Fig.~\fr{3.16} should end at $r/a = 1 \pm \varepsilon$, and those of Fig.~\fr{3.17} should have their minimum at $\theta = 180^\circ$ and end at $360^\circ$.} In these plots and in the table the velocities are normalized relative to the quantities $v_0$ and $\dot{\theta}_0$ obtained from the expressions $l = mr^2\dot{\theta} = mrv_{\bvec{\theta}} = ma^2\dot{\theta}_0 = mav_0$ for the conservation of angular momentum in the elliptic orbits of semimajor axis $a$, and in the circle of radius~$a$.%
+% Source PDF 107
+\origpage{98}
+
+\begin{table}[htbp]\centering
+\tabcaption{3.1}{Normalized angular speeds $\dot{\theta}$ and $v_{\bvec{\theta}} = r\dot{\theta}$ at perihelion ($r_1$) and aphelion ($r_2$), respectively, in Keplerian orbits of various eccentricities ($\varepsilon$). The normalized radial distances at perihelion and aphelion are listed in columns 2 and 3, respectively. The normalization is with respect to motion in a circle with the radius $a$ and the angular momentum $l = mav_0 = ma^2\dot{\theta}_0$.}
+\begin{tabular}{ccccccc}
+\toprule
+Eccentricity & Perihelion & Aphelion & \multicolumn{2}{c}{Angular speed} & \multicolumn{2}{c}{Linear angular speed}\\
+\midrule
+ & $r_1/a$ & $r_2/a$ & $\dot{\theta}_1/\dot{\theta}_0$ & $\dot{\theta}_2/\dot{\theta}_0$ & $v_{\bvec{\theta}1}/v_0$ & $v_{\bvec{\theta}2}/v_0$\\[1.2ex]
+$\varepsilon$ & $1 - \varepsilon$ & $1 + \varepsilon$ & $\dfrac{1}{(1 - \varepsilon)^2}$ & $\dfrac{1}{(1 + \varepsilon)^2}$ & $\dfrac{1}{1 - \varepsilon}$ & $\dfrac{1}{1 + \varepsilon}$\\[2.4ex]
+0\phantom{.0} & 1\phantom{.0} & 1\phantom{.0} & \phantom{00}1\phantom{.000} & 1\phantom{.000} & \phantom{0}1\phantom{.000} & 1\phantom{.000}\\
+0.1 & 0.9 & 1.1 & \phantom{00}1.234 & 0.826 & \phantom{0}1.111 & 0.909\\
+0.3 & 0.7 & 1.3 & \phantom{00}2.041 & 0.592 & \phantom{0}1.429 & 0.769\\
+0.5 & 0.5 & 1.5 & \phantom{00}4.000 & 0.444 & \phantom{0}2.000 & 0.667\\
+0.7 & 0.3 & 1.7 & \phantom{0}11.111 & 0.346 & \phantom{0}3.333 & 0.588\\
+0.9 & 0.1 & 1.9 & 100.000 & 0.277 & 10.000 & 0.526\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig3-16}
+\figcaption{3.16}{Normalized radial velocity, $v_r$, versus $r$ for three values of the eccentricity $\varepsilon$.}
+\end{figure}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig3-17}
+\figcaption{3.17}{Normalized orbital velocity, $v_\theta$, versus $\theta$ for three values of the eccentricity $\varepsilon$.}
+\end{figure}
+
+\sect{The Motion in Time in the Kepler Problem}{THE MOTION IN TIME IN THE KEPLER PROBLEM}
+The orbital equation for motion in a central inverse-square force law can thus be solved in a fairly straightforward manner with results that can be stated in simple closed expressions. Describing the motion of the particle in time as it traverses the orbit is however a much more involved matter. In principle, the relation between the radial distance of the particle $r$ and the time (relative to some starting point) is given by Eq.~\er{3.18}, which here takes on the form
+\begin{equation}
+t=\sqrt{\frac{m}{2}}\int_{r_0}^{r}\frac{\dd r}{\sqrt{\frac{k}{r}-\frac{l^2}{2mr^2}+E}}. \eqn{3.65}
+\end{equation}
+
+Similarly, the polar angle $\theta$ and the time are connected through the conservation of angular momentum,
+\begin{equation*}
+\dd t=\frac{mr^2}{l}\,\dd \theta,
+\end{equation*}
+which combined with the orbit equation \er{3.51} leads to
+\begin{equation}
+t=\frac{l^3}{mk^2}\int_{\theta_0}^{\theta}\frac{\dd \theta}{[1+e\cos(\theta-\theta')]^2}. \eqn{3.66}
+\end{equation}
+Either of these integrals can be carried out in terms of elementary functions. However, the relations are very complex, and their inversions to give $r$ or $\theta$ as functions of $t$ pose formidable problems, especially when one wants the high precision needed for astronomical observations.
+
+To illustrate some of these involvements, let us consider the situation for parabolic motion ($e=1$), where the integrations can be most simply carried out. It is customary to measure the plane polar angle from the radius vector at
+% Source PDF 108
+\origpage{99}%
+the point of closest approach---a point most usually designated as the \emph{perihelion}.\fn{Literally, the term should be restricted to orbits around the Sun, while the more general term should be \emph{periapsis}. However, it has become customary to use perihelion no matter where the center of force is. Even for space craft orbiting the Moon, official descriptions of the orbital parameters refer to perihelion where pericynthion would be the pedantic term.} This convention corresponds to setting $\theta'$ in the orbit equation \er{3.51} equal to zero. Correspondingly, time is measured from the moment, $T$, of perihelion passage. Using the trigonometric identity
+\begin{equation*}
+1+\cos\theta=2\cos^2\frac{\theta}{2},
+\end{equation*}
+Eq.~\er{3.66} then reduces for parabolic motion to the form
+\begin{equation*}
+t=\frac{l^3}{4mk^2}\int_0^{\theta}\sec^4\frac{\theta}{2}\,\dd \theta.
+\end{equation*}
+The integration is easily performed by a change of variable to $x=\tan(\theta/2)$, leading to the integral
+\begin{equation*}
+t=\frac{l^3}{2mk^2}\int_0^{\tan(\theta/2)}(1+x^2)\,\dd x,
+\end{equation*}
+or
+\begin{equation}
+t=\frac{l^3}{2mk^2}\left(\tan\frac{\theta}{2}+\frac{1}{3}\tan^3\frac{\theta}{2}\right). \eqn{3.67}
+\end{equation}
+
+In this equation, $-\pi<\theta<\pi$, where for $t\to-\infty$ the particle starts approaching from infinitely far away located at $\theta=-\pi$. The time $t=0$ corresponds to $\theta=0$, where the particle is at perihelion. Finally $t\to+\infty$ corresponds to $\theta\to\pi$ as the particle moves infinitely far away. This is a straightforward relation for $t$ as a function of $\theta$; inversion to obtain $\theta$ at a given time requires solving a cubic equation for $\tan(\theta/2)$, then finding the corresponding arctan. The radial distance at a given time is given through the orbital equation.
+
+For elliptical motion, Eq.~\er{3.65} is most conveniently integrated through an auxiliary variable $\psi$, denoted as the \emph{eccentric anomaly},\fn{Medieval astronomers expected the angular motion to be constant. The angle calculated by multiplying this average angular velocity ($2\pi$/period) by the time since the last perihelion passage was called the mean anomaly. From the mean anomaly the eccentric anomaly could be calculated and then used to calculate the true anomaly. The angle $\theta$ is called the true anomaly just as it was in medieval astronomy.} and defined by the relation
+\begin{equation}
+r=a(1-e\cos\psi). \eqn{3.68}
+\end{equation}
+By comparison with the orbit equation, \er{3.64}, it is clear that $\psi$ also covers the interval 0 to $2\pi$ as $\theta$ goes through a complete revolution, and that the perihelion occurs at $\psi=0$ (where $\theta=0$ by convention) and the aphelion at $\psi=\pi=\theta$.
+
+% Source PDF 109
+\origpage{100}%
+Expressing $E$ and $\ell$ in terms of $a$, $e$, and $k$, Eq.~\er{3.65} can be rewritten for elliptic motion as
+\begin{equation}
+t=-\sqrt{\frac{m}{2k}}\int_{r_0}^{r}\frac{r\,\dd r}{\sqrt{r-\frac{r^2}{2a}-\frac{a(1-e^2)}{2}}}, \eqn{3.69}
+\end{equation}
+where, by the convention on the starting time, $r_0$ is the perihelion distance.\ednote{The minus sign on the right-hand side of Eq.~\er{3.69} should be a plus sign, as Eqs.~\er{3.65} and \er{3.70} require.} Substitution of $r$ in terms of $\psi$ from Eq.~\er{3.68} reduces this integral, after some algebra, to the simple form
+\begin{equation}
+t=\sqrt{\frac{ma^3}{k}}\int_0^{\psi}(1-e\cos\psi)\,\dd \psi. \eqn{3.70}
+\end{equation}
+
+First, we may note that Eq.~\er{3.70} provides an expression for the period, $\tau$, of elliptical motion, if the integral is carried over the full range in $\psi$ of $2\pi$:
+\begin{equation}
+\tau=2\pi a^{3/2}\sqrt{\frac{m}{k}}. \eqn{3.71}
+\end{equation}
+This important result can also be obtained directly from the properties of an ellipse. From the conservation of angular momentum, the areal velocity is constant and is given by
+\begin{equation}
+\frac{\dd A}{\dd t}=\frac{1}{2}r^2\dot\theta=\frac{l}{2m}. \eqn{3.72}
+\end{equation}
+The area of the orbit, $A$, is to be found by integrating \er{3.72} over a complete period $\tau$:
+\begin{equation*}
+\int_0^{\tau}\frac{\dd A}{\dd t}\,\dd t=A=\frac{l\tau}{2m}.
+\end{equation*}
+Now, the area of an ellipse is
+\begin{equation*}
+A=\pi ab,
+\end{equation*}
+where, by the definition of eccentricity, the semiminor axis $b$ is related to $a$ according to the formula
+\begin{equation*}
+b=a\sqrt{1-e^2}.
+\end{equation*}
+By \er{3.62}, the semiminor axis can also be written as
+\begin{equation*}
+b=a^{1/2}\sqrt{\frac{l^2}{mk}},
+\end{equation*}
+% Source PDF 110
+\origpage{101}%
+and the period is therefore
+\begin{equation*}
+\tau=\frac{2m}{l}\pi a^{3/2}\sqrt{\frac{l^2}{mk}}=2\pi a^{3/2}\sqrt{\frac{m}{k}},
+\end{equation*}
+as was found previously. Equation \er{3.71} states that, other things being equal, the square of the period is proportional to the cube of the major axis, and this conclusion is often referred to as the third of Kepler's laws.\fn{Kepler's three laws of planetary motion, published around 1610, were the result of his pioneering analysis of planetary observations and laid the groundwork for Newton's great advances. The second law, the conservation of areal velocity, is a general theorem for central force motion, as has been noted previously. However, the first---that the planets move in elliptical orbits about the Sun at one focus---and the third are restricted specifically to the inverse-square law of force.} Actually, Kepler was concerned with the specific problem of planetary motion in the gravitational field of the Sun. A more precise statement of this third law would therefore be: \emph{The square of the periods of the various planets are proportional to the cube of their major axes.} In this form, the law is only approximately true. Recall that the motion of a planet about the Sun is a two-body problem and $m$ in \er{3.71} must be replaced by the reduced mass: (cf.\ Eq.~\er{3.4})
+\begin{equation*}
+\mu=\frac{m_1m_2}{m_1+m_2},
+\end{equation*}
+where $m_1$ may be taken as referring to the planet and $m_2$ to the Sun. Further, the gravitational law of attraction is
+\begin{equation*}
+f=-G\frac{m_1m_2}{r^2},
+\end{equation*}
+so that the constant $k$ is
+\begin{equation}
+k=Gm_1m_2. \eqn{3.73}
+\end{equation}
+Under these conditions, \er{3.71} becomes
+\begin{equation}
+\tau=\frac{2\pi a^{3/2}}{\sqrt{G(m_1+m_2)}}\approx\frac{2\pi a^{3/2}}{\sqrt{Gm_2}}, \eqn{3.74}
+\end{equation}
+if we neglect the mass of the planet compared to the Sun. It is the approximate version of Eq.~\er{3.74} that is Kepler's third law, for it states that $\tau$ is proportional to $a^{3/2}$, with the same constant of proportionality for all planets. However, the planetary mass $m_1$ is not always completely negligible compared to the Sun's; for example, Jupiter has a mass of about 0.1\% of the mass of the Sun. On the other hand, Kepler's third law is rigorously true for the electron orbits in the Bohr atom, since $\mu$ and $k$ are then the same for all orbits in a given atom.
+
+To return to the general problem of the position in time for an elliptic orbit, we may rewrite Eq.~\er{3.70} slightly by introducing the frequency of revolution $\omega$ as
+% Source PDF 111
+\origpage{102}%
+\begin{equation}
+\omega=\frac{2\pi}{\tau}=\sqrt{\frac{k}{ma^3}}. \eqn{3.75}
+\end{equation}
+The integration in Eq.~\er{3.70} is of course easily performed, resulting in the relation
+\begin{equation}
+\omega t=\psi-e\sin\psi, \eqn{3.76}
+\end{equation}
+known as \emph{Kepler's equation}. The quantity $\omega t$ goes through the range 0 to $2\pi$, along with $\psi$ and $\theta$, in the course of a complete orbital revolution and is therefore also denoted as an anomaly, specifically the \emph{mean anomaly}.
+
+To find the position in orbit at a given time $t$, Kepler's equation, \er{3.76}, would first be inverted to obtain the corresponding eccentric anomaly $\psi$. Equation \er{3.68} then yields the radial distance, while the polar angle $\theta$ can be expressed in terms of $\psi$ by comparing the defining equation \er{3.68} with the orbit equation \er{3.64}:
+\begin{equation*}
+1+e\cos\theta=\frac{1-e^2}{1-e\cos\psi}.
+\end{equation*}
+With a little algebraic manipulation, this can be simplified, to
+\begin{equation}
+\cos\theta=\frac{\cos\psi-e}{1-e\cos\psi}. \eqn{3.77}
+\end{equation}
+By successively adding and subtracting both sides of Eq.~\er{3.77} from unity and taking the ratio of the resulting two equations, we are led to the alternative form
+\begin{equation}
+\tan\frac{\theta}{2}=\sqrt{\frac{1+e}{1-e}}\tan\frac{\psi}{2}. \eqn{3.78}
+\end{equation}
+
+Either Eq.~\er{3.77} or \er{3.78} thus provides $\theta$, once $\psi$ is known. The solution of the transcendental Kepler's equation \er{3.76} to give the value of $\psi$ corresponding to a given time is a problem that has attracted the attention of many famous mathematicians ever since Kepler posed the question early in the seventeenth century. Newton, for example, contributed what today would be called an analog solution. Indeed, it can be claimed that the practical need to solve Kepler's equation to accuracies of a second of arc over the whole range of eccentricity fathered many of the developments in numerical mathematics in the eighteenth and nineteenth centuries. A few of the more than 100 methods of solution developed in the precomputer era are considered in the exercises to this chapter.
+
+\sect{The Laplace--Runge--Lenz Vector}{THE LAPLACE--RUNGE--LENZ VECTOR}
+The Kepler problem is also distinguished by the existence of an additional conserved vector besides the angular momentum. For a general central force, New\-%
+% Source PDF 112
+\origpage{103}%
+ton's second law of motion can be written vectorially as
+\begin{equation}
+\dot{\vect p}=f(r)\frac{\vect r}{r}. \eqn{3.79}
+\end{equation}
+The cross product of $\dot{\vect p}$ with the constant angular momentum vector $\vect L$ therefore can be expanded as
+\begin{align}
+\dot{\vect p}\times\vect L&=\frac{mf(r)}{r}\,[\vect r\times(\vect r\times\dot{\vect r})] \notag\\
+&=\frac{mf(r)}{r}\left[\vect r(\vect r\cdot\dot{\vect r})-r^2\dot{\vect r}\right]. \eqn{3.80}
+\end{align}
+Equation \er{3.80} can be further simplified by noting that
+\begin{equation*}
+\vect r\cdot\dot{\vect r}=\frac{1}{2}\frac{\dd}{\dd t}(\vect r\cdot\vect r)=r\dot r
+\end{equation*}
+(or, in less formal terms, the component of the velocity in the radial direction is $\dot r$). As $\vect L$ is constant, Eq.~\er{3.80} can then be rewritten, after a little manipulation, as
+\begin{equation*}
+\frac{\dd}{\dd t}(\vect p\times\vect L)=-mf(r)r^2\left(\frac{\dot{\vect r}}{r}-\frac{\vect r\dot r}{r^2}\right),
+\end{equation*}
+or
+\begin{equation}
+\frac{\dd}{\dd t}(\vect p\times\vect L)=-mf(r)r^2\frac{\dd}{\dd t}\left(\frac{\vect r}{r}\right). \eqn{3.81}
+\end{equation}
+Without specifying the form of $f(r)$, we can go no further. But Eq.~\er{3.81} can be immediately integrated if $f(r)$ is inversely proportional to $r^2$---the Kepler problem. Writing $f(r)$ in the form prescribed by Eq.~\er{3.49}, Eq.~\er{3.81} then becomes
+\begin{equation*}
+\frac{\dd}{\dd t}(\vect p\times\vect L)=\frac{\dd}{\dd t}\left(\frac{mk\vect r}{r}\right),
+\end{equation*}
+which says that for the Kepler problem there exists a \emph{conserved vector} $\vect A$ defined by
+\begin{equation}
+\vect A=\vect p\times\vect L-mk\frac{\vect r}{r}. \eqn{3.82}
+\end{equation}
+The relationships between the three vectors in Eq.~\er{3.82} and the conservation of $\vect A$ are illustrated in Fig.~\fr{3.18}, which shows the three vectors at different positions in the orbit. In recent times, the vector $\vect A$ has become known amongst physicists as the Runge--Lenz vector, but priority belongs to Laplace.
+
+\begin{figure}[htbp]\centering\input{figures/fig3-18}\figcaption{3.18}{The vectors $\vect p$, $\vect L$, and $\vect A$ at three positions in a Keplerian orbit. At perihelion (extreme left) $|\vect p\times\vect L|=mk(1+e)$ and at aphelion (extreme right) $|\vect p\times\vect L|=mk(1-e)$. The vector $\vect A$ always points in the same direction with a magnitude $mke$.}\end{figure}
+
+From the definition of $\vect A$, we can easily see that
+\begin{equation}
+\vect A\cdot\vect L=0, \eqn{3.83}
+\end{equation}
+since $\vect L$ is perpendicular to $\vect p\times\vect L$ and $\vect r$ is perpendicular to $\vect L=\vect r\times\vect p$. It follows from this orthogonality of $\vect A$ to $\vect L$ that $\vect A$ must be some fixed vector in the plane of
+% Source PDF 113
+\origpage{104}%
+the orbit. If $\theta$ is used to denote the angle between $\vect r$ and the fixed direction of $\vect A$, then the dot product of $\vect r$ and $\vect A$ is given by
+\begin{equation}
+\vect A\cdot\vect r=Ar\cos\theta=\vect r\cdot(\vect p\times\vect L)-mkr. \eqn{3.84}
+\end{equation}
+Now, by permutation of the terms in the triple dot product, we have
+\begin{equation*}
+\vect r\cdot(\vect p\times\vect L)=\vect L\cdot(\vect r\times\vect p)=l^2,
+\end{equation*}
+so that Eq.~\er{3.84} becomes
+\begin{equation*}
+Ar\cos\theta=l^2-mkr,
+\end{equation*}
+or
+\begin{equation}
+\frac{1}{r}=\frac{mk}{l^2}\left(1+\frac{A}{mk}\cos\theta\right). \eqn{3.85}
+\end{equation}
+The Laplace--Runge--Lenz vector thus provides still another way of deriving the orbit equation for the Kepler problem! Comparing Eq.~\er{3.85} with the orbit equation in the form of Eq.~\er{3.55} shows that $\vect A$ is in the direction of the radius vector to the perihelion point on the orbit, and has a magnitude
+\begin{equation}
+A=mke. \eqn{3.86}
+\end{equation}
+
+For the Kepler problem we have thus identified two vector constants of the motion $\vect L$ and $\vect A$, and a scalar $E$. Since a vector must have all three independent components, this corresponds to seven conserved quantities in all. Now, a system such as this with three degrees of freedom has six independent constants of the motion, corresponding, say to the three components of both the initial position
+% Source PDF 114
+\origpage{105}%
+and the initial velocity of the particle. Further, the constants of the motion we have found are all algebraic functions of $\vect r$ and $\vect p$ that describe the orbit as a whole (orientation in space, eccentricity, etc.); none of these seven conserved quantities relate to where the particle is located in the orbit at the initial time. Since one constant of the motion must relate to this information, say in the form of $T$, the time of the perihelion passage, there can be only five independent constants of the motion describing the size, shape, and orientation of the orbit. We can therefore conclude that not all of the quantities making up $\vect L$, $\vect A$, and $E$ can be independent; there must in fact be two relations connecting these quantities. One such relation has already been obtained as the orthogonality of $\vect A$ and $\vect L$, Eq.~\er{3.83}. The other follows from Eq.~\er{3.86} when the eccentricity is expressed in terms of $E$ and $l$ from Eq.~\er{3.57}, leading to
+\begin{equation}
+A^2=m^2k^2+2mEl^2, \eqn{3.87}
+\end{equation}
+thus confirming that there are only five \emph{independent} constants out of the seven.
+
+The angular momentum vector and the energy alone contain only four independent constants of the motion: The Laplace--Runge--Lenz vector thus adds one more. It is natural to ask why there should not exist for any general central force law some conserved quantity that together with $\vect L$ and $E$ serves to define the orbit in a manner similar to the Laplace--Runge--Lenz vector for the special case of the Kepler problem. The answer seems to be that such conserved quantities can in fact be constructed, but that they are in general rather peculiar functions of the motion. The constants of the motion relating to the orbit between them define the orbit, i.e., lead to the orbit equation giving $r$ as a function of $\theta$. We have seen that in general orbits for central force motion are not closed; the arguments of Section~\sr{3.6} show that closed orbits imply rather stringent conditions on the form of the force law. It is a property of nonclosed orbits that the curve will eventually pass through any arbitrary $(r,\theta)$ point that lies between the bounds of the turning points of $r$. Intuitively this can be seen from the nonclosed nature of the orbit; as $\theta$ goes around a full cycle, the particle must never retrace its footsteps on any previous orbit. Thus, the orbit equation is such that $r$ is a multivalued function of $\theta$ (modulo $2\pi$); in fact, it is an \emph{infinite-valued function} of $\theta$. The corresponding conserved quantity additional to $\vect L$ and $E$ defining the orbit must similarly involve an infinite-valued function of the particle motion. Suppose the $\vect r$ variable is periodic with angular frequency $\omega_r$ and the angular coordinate $\theta$ is periodic with angular frequency $\omega_\theta$. If these two frequencies have a ratio $(\omega_r/\omega_\theta)$ that is an integer or integer fraction, periods are said to be \emph{commensurate}. Commensurate orbits are closed with the orbiting mass continually retracing its path. When $\omega_\theta>\omega_r$ the orbit will spiral about the origin as the distance varies between the apsidal (maximum and minimum) values, closing only if the frequencies are commensurate. If, as in the Kepler problem, $\omega_r=\omega_e$, the periods are said to be degenerate.\ednote{For $\omega_e$ read $\omega_\theta$.} If the orbits are degenerate there exists an additional conserved quantity that is an algebraic function of $\vect r$ and $\vect p$, such as the Runge--Lenz vector.
+
+From these arguments we would expect a simple analog of such a vector to exist for the case of a Hooke's law force, where, as we have seen, the orbits are
+% Source PDF 115
+\origpage{106}%
+also degenerate. This is indeed the case, except that the natural way to formulate the constant of the motion leads not to a vector but to a tensor of the second rank (cf.\ Section~\sr{7.5}). Thus, the existence of an additional constant or integral of the motion, beyond $E$ and $\vect L$, that is a simple algebraic function of the motion is sufficient to indicate that the motion is degenerate and the bounded orbits are closed.
+
+\sect{Scattering in a Central Force Field}{SCATTERING IN A CENTRAL FORCE FIELD}
+Historically, the interest in central forces arose out of the astronomical problems of planetary motion. There is no reason, however, why central force motion must be thought of only in terms of such problems; mention has already been made of the orbits in the Bohr atom. Another field that can be investigated in terms of classical mechanics is the \emph{scattering} of particles by central force fields. Of course, if the particles are on the atomic scale, it must be expected that the specific results of a classical treatment will often be incorrect physically, for quantum effects are usually large in such regions. Nevertheless, many classical predictions remain valid to a good approximation. More important, the procedures for \emph{describing} scattering phenomena are the same whether the mechanics is classical or quantum; we can learn to speak the language equally as well on the basis of classical physics.
+
+In its one-body formulation, the scattering problem is concerned with the scattering of particles by a \emph{center of force}. We consider a uniform beam of particles---whether electrons, or $\alpha$-particles, or planets is irrelevant---all of the same mass and energy incident upon a center of force. It will be assumed that the force falls off to zero for very large distances. The incident beam is characterized by specifying its \emph{intensity} $I$ (also called flux density), which gives the number of particles crossing unit area normal to the beam in unit time. As a particle approaches the center of force, it will be either attracted or repelled, and its orbit will deviate from the incident straight-line trajectory. After passing the center of force, the force acting on the particle will eventually diminish so that the orbit once again approaches a straight line. In general, the final direction of motion is not the same as the incident direction, and the particle is said to be scattered. The \emph{cross section for scattering in a given direction}, $\sigma(\bvec{\Omega})$, is defined by
+\begin{equation}
+\sigma(\bvec{\Omega})\,\dd \Omega=\frac{\text{number of particles scattered into solid angle $\dd \Omega$ per unit time}}{\text{incident intensity}}, \eqn{3.88}
+\end{equation}
+where $\dd \Omega$ is an element of solid angle in the direction $\bvec{\Omega}$. Often $\sigma(\bvec{\Omega})$ is also designated as the \emph{differential scattering cross section}. With central forces there must be complete symmetry around the axis of the incident beam; hence the element of solid angle can be written
+\begin{equation}
+\dd \Omega=2\pi\sin\Theta\,\dd \Theta, \eqn{3.89}
+\end{equation}
+% Source PDF 116
+\origpage{107}%
+where $\Theta$ is the angle between the scattered and incident directions, known as the \emph{scattering angle} (cf.\ Fig.~\fr{3.19}, where repulsive scattering is illustrated). Note that the name ``cross section'' is deserved in that $\sigma(\bvec{\Omega})$ has the dimensions of an area.
+
+\begin{figure}[htbp]\centering\input{figures/fig3-19}\figcaption{3.19}{Scattering of an incident beam of particles by a center of force.}\end{figure}
+
+For any given particle the constants of the orbit, and hence the amount of scattering, are determined by its energy and angular momentum. It is convenient to express the angular momentum in terms of the energy and a quantity known as the \emph{impact parameter}, $s$, defined as the perpendicular distance between the center of force and the incident velocity. If $v_0$ is the incident speed of the particle, then
+\begin{equation}
+l=mv_0s=s\sqrt{2mE}. \eqn{3.90}
+\end{equation}
+Once $E$ and $s$ are fixed, the angle of scattering $\Theta$ is then determined uniquely.\fn{It is at this point in the formulation that classical and quantum mechanics part company. Indeed, it is fundamentally characteristic of quantum mechanics that we cannot unequivocally predict the trajectory of any particular particle. We can only give probabilities for scattering in various directions.} For the moment, it will be assumed that different values of $s$ cannot lead to the same scattering angle. Therefore, the number of particles scattered into a solid angle $\dd \Omega$ lying between $\Theta$ and $\Theta+\dd \Theta$ must be equal to the number of the incident particles with impact parameter lying between the corresponding $s$ and $s+\dd s$:
+\begin{equation}
+2\pi Is|\dd s|=2\pi\sigma(\Theta)I\sin\Theta\,|\dd \Theta|. \eqn{3.91}
+\end{equation}
+Absolute value signs are introduced in Eq.~\er{3.91} because numbers of particles must of course always be positive, while $s$ and $\Theta$ often vary in opposite directions. If $s$ is considered as a function of the energy and the corresponding scattering angle,
+\begin{equation}
+s=s(\Theta,E), \eqn{3.92}
+\end{equation}
+% Source PDF 117
+\origpage{108}%
+then the dependence of the differential cross section on $\Theta$ is given by
+\begin{equation}
+\sigma(\Theta)=\frac{s}{\sin\Theta}\left|\frac{\dd s}{\dd \Theta}\right|. \eqn{3.93}
+\end{equation}
+
+A formal expression for the scattering angle $\Theta$ as a function of $s$ can be directly obtained from the orbit equation, Eq.~\er{3.36}. Again, for simplicity, we will consider the case of purely repulsive scattering (cf.\ Fig.~\fr{3.20}). As the orbit must be symmetric about the direction of the periapsis, the scattering angle is given by
+\begin{equation}
+\Theta=\pi-2\Psi, \eqn{3.94}
+\end{equation}
+where $\Psi$ is the angle between the direction of the incoming asymptote and the periapsis (closest approach) direction. In turn, $\Psi$ can be obtained from Eq.~\er{3.36} by setting $r_0=\infty$ when $\theta_0=\pi$ (the incoming direction), whence $\theta=\pi-\Psi$ when $r=r_m$, the distance of closest approach. A trivial rearrangement then leads to
+\begin{equation}
+\Psi=\int_{r_m}^{\infty}\frac{\dd r}{r^2\sqrt{\frac{2mE}{l^2}-\frac{2mV}{l^2}-\frac{1}{r^2}}}. \eqn{3.95}
+\end{equation}
+Expressing $l$ in terms of the impact parameter $s$ (Eq.~\er{3.90}), the resultant expression for $\Theta(s)$ is
+\begin{equation}
+\Theta(s)=\pi-2\int_{r_m}^{\infty}\frac{s\,\dd r}{r\sqrt{r^2\left(1-\frac{V(r)}{E}\right)-s^2}}, \eqn{3.96}
+\end{equation}
+or, changing $r$ to $1/u$
+\begin{equation}
+\Theta(s)=\pi-2\int_0^{u_m}\frac{s\,\dd u}{\sqrt{1-\frac{V(u)}{E}-s^2u^2}}. \eqn{3.97}
+\end{equation}
+
+\begin{figure}[htbp]\centering\input{figures/fig3-20}\figcaption{3.20}{Relation of orbit parameters and scattering angle in an example of repulsive scattering.}\end{figure}
+
+% Source PDF 118
+\origpage{109}%
+Equations \er{3.96} and \er{3.97} are rarely used except for direct numerical computation of the scattering angle. However, when an analytic expression is available for the orbits, the relation between $\Theta$ and $s$ can often be obtained almost by inspection. An historically important illustration of such a procedure is the repulsive scattering of charged particles by a Coulomb field. The scattering force field is that produced by a fixed charge $-Ze$ acting on the incident particles having a charge $-Z'e$ so that the force can be written as
+\begin{equation*}
+f=\frac{ZZ'e^2}{r^2},
+\end{equation*}
+i.e., a repulsive inverse-square law. The results of Section~\sr{3.7} can be taken over here with no more change that writing the force constant as
+\begin{equation}
+k=-ZZ'e^2. \eqn{3.98}
+\end{equation}
+The energy $E$ is greater than zero, and the orbit is a hyperbola with the eccentricity given by\fn{To avoid confusion with the electron charge $e$, the eccentricity will temporarily be denoted by $\epsilon$.}
+\begin{equation}
+\epsilon=\sqrt{1+\frac{2El^2}{m(ZZ'e^2)^2}}=\sqrt{1+\left(\frac{2Es}{ZZ'e}\right)^2}, \eqn{3.99}
+\end{equation}
+where use has been made of Eq.~\er{3.90}.\ednote{In the last member of Eq.~\er{3.99}, in Eq.~\er{3.100}, and in the equation for $\cot(\Theta/2)$ before Eq.~\er{3.101}, $ZZ'e$ should read $ZZ'e^2$.} If $\theta'$ in Eq.~\er{3.55} is chosen to be $\pi$, periapsis corresponds to $\theta=0$ and the orbit equation becomes
+\begin{equation}
+\frac{1}{r}=\frac{mZZ'e}{l^2}(\epsilon\cos\theta-1). \eqn{3.100}
+\end{equation}
+This hyperbolic orbit equation has the same form as the elliptic orbit equation \er{3.56} except for a change in sign. The direction of the incoming asymptote, $\Psi$, is then determined by the condition $r\to\infty$:
+\begin{equation*}
+\cos\Psi=\frac{1}{\epsilon}
+\end{equation*}
+or, by Eq.~\er{3.94},
+\begin{equation*}
+\sin\frac{\Theta}{2}=\frac{1}{\epsilon}.
+\end{equation*}
+Hence,
+\begin{equation*}
+\cot^2\frac{\Theta}{2}=\epsilon^2-1,
+\end{equation*}
+and using Eq.~\er{3.99}
+% Source PDF 119
+\origpage{110}%
+\begin{equation*}
+\cot\frac{\Theta}{2}=\frac{2Es}{ZZ'e}.
+\end{equation*}
+The desired functional relationship between the impact parameter and the scattering angle is therefore
+\begin{equation}
+s=\frac{ZZ'e^2}{2E}\cot\frac{\Theta}{2}, \eqn{3.101}
+\end{equation}
+so that on carrying through the manipulation required by Eq.~\er{3.93}, we find that $\sigma(\Theta)$ is given by
+\begin{equation}
+\sigma(\Theta)=\frac{1}{4}\left(\frac{ZZ'e^2}{2E}\right)^2\csc^4\frac{\Theta}{2}. \eqn{3.102}
+\end{equation}
+
+Equation \er{3.102} gives the famous Rutherford scattering cross section, originally derived by Rutherford for the scattering of $\alpha$ particles by atomic nuclei. Quantum mechanics in the nonrelativistic limit yields a cross section identical with this classical result.
+
+In atomic physics, the concept of a \emph{total scattering cross section} $\sigma_T$, defined as
+\begin{equation*}
+\sigma_T=\int_{4\pi}\sigma(\bvec{\Omega})\,\dd \Omega=2\pi\int_0^{\pi}\sigma(\Theta)\sin\Theta\,\dd \Theta,
+\end{equation*}
+is of considerable importance. However, if we attempt to calculate the total cross section for Coulomb scattering by substituting Eq.~\er{3.102} in this definition, we obtain an infinite result! The physical reason behind this behavior is not difficult to discern. From its definition the total cross section is the number of particles scattered in all directions per unit time for unit incident intensity. Now, the Coulomb field is an example of a ``long-range'' force; its effects extend to infinity. The very small deflections occur only for particles with very large impact parameters. Hence, all particles in an incident beam of infinite lateral extent will be scattered to some extent and must be included in the total scattering cross section. It is therefore clear that the infinite value for $\sigma_T$ is not peculiar to the Coulomb field; it occurs in classical mechanics whenever the scattering field is different from zero at all distances, no matter how large.\fn{$\sigma_T$ is also infinite for the Coulomb field in quantum mechanics, since it has been stated that Eq.~\er{3.102} remains valid there. However, not all ``long-range'' forces give rise to infinite total cross sections in quantum mechanics. It turns out that all potentials that fall off faster at larger distances than $1/r^2$ produce a finite quantum-mechanical total scattering cross section.} Only if the force field ``cuts off,'' i.e., is zero beyond a certain distance, will the scattering cross section be finite. Physically, such a cut-off occurs for the Coulomb field of a nucleus as a result of the presence of the atomic electrons, which ``screen'' the nucleus and effectively cancel its charge outside the atom.
+
+% Source PDF 120
+\origpage{111}%
+In Rutherford scattering, the scattering angle $\Theta$ is a smooth monotonic function of the impact parameter $s$. From Eq.~\er{3.101} we see that as $s$ decreases from infinity, $\Theta$ increases monotonically from zero, reaching the value $\pi$ as $s$ goes to zero. However, other types of behavior are possible in classical systems, requiring some modification in the prescription, Eq.~\er{3.93}, for the classical cross section. For example, with a repulsive potential and particle energy qualitatively of the nature shown in Fig.~\fr{3.21}(a), it is easy to see physically that the curve of $\Theta$ versus $s$ may behave as indicated in Fig.~\fr{3.21}(b). Thus, with very large values of the impact parameter, as noted above, the particle always remains at large radial distances from the center of force and suffers only minor deflection. At the other extreme, for $s=0$, the particle travels in a straight line into the center of force, and if the energy is greater than the maximum of the potential, it will continue on through the center without being scattered at all. Hence, for both limits in $s$, the scattering angle goes to zero. For some intermediate value of $s$, the scattering angle must pass through a maximum $\Theta_m$. When $\Theta<\Theta_m$, there will be \emph{two} values of $s$ that can give rise to the same scattering angle. Each will contribute to the scattering cross section at that angle, and Eq.~\er{3.93} should accordingly be modified to the form
+\begin{equation}
+\sigma(\Theta)=\sum_i\frac{s_i}{\sin\Theta}\left|\frac{\dd s}{\dd \Theta}\right|_i, \eqn{3.103}
+\end{equation}
+where for $\Theta\neq\Theta_m$ the index $i$ takes on the values 1 and 2. Here the subscript $i$ distinguishes the various values of $s$ giving rise to the same value of $\Theta$.
+
+\begin{figure}[htbp]\centering\input{figures/fig3-21}\figcaption{3.21}{Repulsive nonsingular scattering potential and double-valued curve of scattering angle $\Theta$ versus impact parameter $s_0$ for sufficiently high energy.}\end{figure}
+
+Of particular interest is the cross section at the maximum angle of scattering $\Theta_m$. As the derivative of $\Theta$ with respect to $s$ vanishes at this angle, it follows from Eq.~\er{3.93} or \er{3.103} that the cross section must become infinite at $\Theta\to\Theta_m$. But for all larger angles the cross section is zero, since the scattering angle cannot exceed $\Theta_m$. The phenomenon of the infinite rise of the cross section followed by abrupt disappearance is very similar to what occurs in the geometrical optics of the scattering of sunlight by raindrops. On the basis of this similarity, the phenomenon is called \emph{rainbow scattering}.
+
+% Source PDF 121
+\origpage{112}%
+So far, the examples have been for purely repulsive scattering. If the scattering involves attractive forces, further complications may arise. The effect of attraction will be to pull the particle in toward the center instead of the repulsive deflection outward shown in Fig.~\fr{3.20}. In consequence, the angle $\Psi$ between the incoming direction and the periapsis direction may be greater than $\pi/2$, and the scattering angle as given by Eq.~\er{3.94} is then negative. This in itself is no great difficulty as clearly it is the magnitude of $\Theta$ that is involved in finding the cross section. But, under circumstances $\Theta$ as calculated by Eq.~\er{3.96} may be greater than $2\pi$. That is, the particle undergoing scattering may circle the center of force for one or more revolutions before going off finally in the scattered direction.
+
+To see how this may occur physically, consider a scattering potential shown as the $s=0$ curve in Fig.~\fr{3.22}. It is typical of the intermolecular potentials assumed in many kinetic theory problems---an attractive potential at large distances falling off more rapidly than $1/r^2$, with a rapidly rising repulsive potential at small distances. The other curves in Fig.~\fr{3.22} show the effective one-dimensional potential $V'(r)$, Eq.~\er{3.22'}, for various values of the impact parameter $s$ (equivalently: various values of $l$). Since the repulsive centrifugal barrier dominates at large $r$ for all values of $s>0$, the equivalent potential for small $s$ will exhibit a hump.
+
+\begin{figure}[htbp]\centering\input{figures/fig3-22}\figcaption{3.22}{A combined attractive and repulsive scattering potential, and the corresponding equivalent one-dimensional potential at several values of the impact parameter $s$.}\end{figure}
+
+Now let us consider an incoming particle with impact parameter $s_1$ and at the energy $E_1$ corresponding to the maximum of the hump. As noted in Section~\sr{3.3}, the difference between $E_1$ and $V'(r)$ is proportional to the square of the radial velocity at that distance. When the incoming particle reaches $r_1$, the location of the maximum in $V'$, the radial velocity is zero. Indeed, recall from the discussion
+% Source PDF 122
+\origpage{113}%
+in Section~\sr{3.6} that we have here the conditions for an unstable circular orbit at the distance $r_1$. In the absence of any perturbation, the incoming particle with parameters $E_1$ and $s_1$, once having reached $r$, would circle around the center of force indefinitely at that distance without ever emerging!\ednote{Here, and in ``being given at $r$'' below, $r$ should read $r_1$.} For the same impact parameter but at an energy $E$ slightly higher than $E_1$, no true circular orbit would be established. However, when the particle is in the immediate vicinity of $r_1$ the radial speed would be very small, and the particle would spend a disproportionately large time in the neighbourhood of the hump. The angular velocity, $\dot\theta$, meanwhile would not be affected by the existence of a maximum, being given at $r$, by \er{3.90}
+\begin{equation*}
+\dot\theta=\frac{l}{mr_1^2}=\frac{s_1}{r_1^2}\sqrt{\frac{2E}{m}}.
+\end{equation*}
+Thus, in the time it takes the particle to get through the region of the hump, the angular velocity may have carried the particle through angles larger than $2\pi$ or even multiples thereof. In such instances, the classical scattering is said to exhibit \emph{orbiting} or \emph{spiraling}.
+
+As the impact parameter is increased, the well and hump in the equivalent potential $V'$ tend to flatten out, until at some parameter $s_2$ there is only a point of inflection in $V'$ at an energy $E_2$ (cf.\ Fig.~\fr{3.22}). For particle energies above $E_2$, there will no longer be orbiting. But the combined effects of the attractive and repulsive components of the effective potential can lead even in such cases to zero deflection for some finite value of the impact parameter. At large energies and small impact parameters, the major scattering effects are caused by the strongly repulsive potentials at small distances, and the scattering qualitatively resembles the behavior of Rutherford scattering.
+
+We have seen that the scattered particle may be deflected by more than $\pi$ when orbiting takes place. On the other hand, the observed scattering angle in the laboratory lies between 0 and $\pi$. It is therefore helpful in such ambiguous cases to distinguish between a \emph{deflection angle} $\Phi$, as calculated by the right-hand sides of Eqs.~\er{3.96} or \er{3.97}, and the observed scattering angle $\Theta$. For given $\Phi$, the angle $\Theta$ is to be determined from the relation
+\begin{equation*}
+\Theta=\pm\Phi-2m\pi,\qquad m\text{ a positive integer.}
+\end{equation*}
+The sign and the value of $m$ are to be chosen so that $\Theta$ lies between 0 and $\pi$. The sum in Eq.~\er{3.103} then covers all values of $\Phi$ leading to the same $\Theta$. Figure~\fr{3.23} shows curves of $\Theta$ versus $s$ for the potential of Fig.~\fr{3.22} at two different energies.\ednote{The curves of Fig.~\fr{3.23} show $\Phi$, not $\Theta$.} The orbiting that takes place for $E=E_1$ shows up as a singularity in the curve at $s=s_1$. When $E>E_2$, orbiting no longer takes place, but there is a rainbow effect at $\Theta=-\Phi'$ (although there is a nonvanishing cross section at higher scattering angles). Note that $\Theta$ vanishes at $s=s_3$, which means from Eq.~\er{3.93} that the cross section becomes infinite in the forward direction through the vanishing of $\sin\Theta$. The cross section can similarly become infinite in the backward direction
+% Source PDF 123
+\origpage{114}%
+providing
+\begin{equation*}
+s\left|\frac{\dd s}{\dd \Theta}\right|
+\end{equation*}
+remains finite at $\Theta=\pi$. These infinities in the forward or backward scattering angles are referred to as \emph{glory scattering}, again in analogy to the corresponding phenomenon in meteorological optics.\fn{The backward glory is familiar to airplane travelers as the ring of light observed to encircle the shadow of the plane projected on clouds underneath.}
+
+\begin{figure}[htbp]\centering\input{figures/fig3-23}\figcaption{3.23}{Curves of deflection angle $\Phi$ versus $s$, for the potential of Fig.~\fr{3.22} at two different energies.}\end{figure}
+
+A more general treatment would involve quantum corrections, but in some instances quantum effects are small, as in the scattering of low-energy ions in crystal lattices, and the classical calculations are directly useful. Even when quantum-mechanical corrections are important, it often suffices to use an approximation method (the ``semiclassical'' approximation) for which a knowledge of the classical trajectory is required. For almost all potentials of practical interest, it is impossible to find an analytic form for the orbit, and Eq.~\er{3.96} (or variant forms) is either approximated for particular regions of $s$ or integrated numerically.
+
+\sect[Transformation of the Scattering Problem]{Transformation of the Scattering Problem to Laboratory Coordinates}{TRANSFORMATION OF THE SCATTERING PROBLEM TO LABORATORY COORDINATES}
+
+In the previous section we were concerned with the one-body problem of the scattering of a particle by a fixed center of force. In practice, the scattering always involved two bodies; e.g., in Rutherford scattering we have the $\alpha$ particle and the atomic nucleus. The second particle, $m_2$, is not fixed but recoils from its initial position as a result of the scattering. Since it has been shown that any two-body
+% Source PDF 124
+\origpage{115}%
+central force problem can be reduced to a one-body problem, it might be thought that the only change is to replace $m$ by the reduced mass $\mu$. However, the matter is not quite that simple. The scattering angle actually measured in the laboratory, which we shall denote by $\vartheta$, is the angle between the final and incident directions of the scattered particle in laboratory coordinates.\fn{The scattering angle $\vartheta$ must not be confused with the angle coordinate $\theta$ of the relative vector, $\vect{r}$, between the two particles.} On the other hand, the angle $\Theta$ calculated from the equivalent one-body problem is the angle between the final and initial directions of the relative vector between the two particles in the center of mass coordinates. These two angles, $\theta$ and $\Theta$, would be the same only if the second particle remains stationary through the scattering process.\ednote{For $\theta$ read $\vartheta$.} In general, however, the second particle, though initially at rest, is itself set in motion by the mutual force between the two particles, and, as is indicated in Fig.~\fr{3.24}, the two angles then have different values. The equivalent one-body problem thus does not directly furnish the scattering angle as measured in the laboratory coordinate system.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig3-24}
+\figcaption{3.24}{Scattering of two particles as viewed in the laboratory system.}
+\end{figure}
+
+The relationship between the scattering angles $\Theta$ and $\vartheta$ can be determined by examining how the scattering takes place in a coordinate system moving with the center of mass of both particles. In such a system the total linear momentum is zero, of course, and the two particles always move with equal and opposite momenta. Figure~\fr{3.25} illustrates the appearance of the scattering process to an observer in the center of mass system. Before the scattering, the particles are moving directly toward each other; after, they are moving directly away from each other. The angle between the initial and final directions of the relative vector, $\Theta$, must therefore be the same as the scattering angle of either particle in the center-of-mass system. The connection between the two scattering angles $\Theta$ and $\vartheta$ can thus be obtained by considering the transformation between the center-of-mass system and the laboratory system.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig3-25}
+\figcaption{3.25}{Scattering of two particles as viewed in the center of mass system.}
+\end{figure}
+
+% Source PDF 125
+\origpage{116}%
+It is convenient here to use the terminology of Section~\sr{3.1}, with slight modifications:
+\begin{list}{}{\setlength{\leftmargin}{6.2em}\setlength{\labelwidth}{5.6em}\setlength{\labelsep}{.6em}%
+  \setlength{\itemsep}{.6ex}\setlength{\parsep}{0pt}\renewcommand{\makelabel}[1]{#1\hfil}}
+\item[$\vect{r}_1$ and $\vect{v}_1$] are the position and velocity, after scattering, of the incident particle, $m_1$, in the laboratory system,
+\item[$\vect{r}'_1$ and $\vect{v}'_1$] are the position and velocity, after scattering, of particle $m_1$ in the center of mass system, and
+\item[$\vect{R}$ and $\vect{V}$] are the position and (constant) velocity in the center of mass in the laboratory system.
+\end{list}
+At any instant, by definition
+\begin{equation*}
+\vect{r}_1 = \vect{R} + \vect{r}'_1,
+\end{equation*}
+and consequently
+\begin{equation}
+\vect{v}_1 = \vect{V} + \vect{v}'_1. \eqn{3.104}
+\end{equation}
+Figure~\fr{3.26} graphically portrays this vector relation evaluated \emph{after} the scattering has taken place; at which time $\vect{v}_1$ and $\vect{v}'_1$ make the angles $\vartheta$ and $\Theta$, respectively,
+% Source PDF 126
+\origpage{117}%
+with the vector $\vect{V}$ lying along the initial direction. Since the target is initially stationary in the laboratory system, the incident velocity of particle 1 in that system, $\vect{v}_0$, is the same as the initial relative velocity of the particles. By conservation of total linear momentum, the constant velocity of the center of mass is therefore given by
+\begin{equation*}
+(m_1 + m_2)\vect{V} = m_1\vect{v}_0,
+\end{equation*}
+or
+\begin{equation}
+\vect{V} = \frac{\mu}{m_2}\vect{v}_0, \eqn{3.105}
+\end{equation}
+where $\mu = m_1m_2/(m_1 + m_2)$. From Fig.~\fr{3.26}, it is readily seen that
+\begin{equation*}
+v_1\sin\vartheta = v'_1\sin\Theta
+\end{equation*}
+and
+\begin{equation}
+v_1\cos\vartheta = v'_1\cos\Theta + V. \eqn{3.106}
+\end{equation}
+The ratio of these two equations gives a relation between $\vartheta$ and $\Theta$:
+\begin{equation}
+\tan\vartheta = \frac{\sin\Theta}{\cos\Theta + \rho}, \eqn{3.107}
+\end{equation}
+where $\rho$ is defined as
+\begin{equation}
+\rho \equiv \frac{\mu}{m_2}\frac{v_0}{v'_1}. \eqn{3.108}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig3-26}
+\figcaption{3.26}{The relations between the velocities in the center of mass and laboratory coordinates.}
+\end{figure}
+
+An alternative relation can be obtained by expressing $v_1$ in terms of the other speeds through the cosine law as applied to the triangle of Fig.~\fr{3.26}:
+\begin{equation}
+v_1^2 = v_1'^2 + V^2 + 2v'_1V\cos\Theta. \eqn{3.109}
+\end{equation}
+When this is used to eliminate $v_1$ from Eq.~\er{3.106} and $V$ is expressed in terms of $v_0$ by Eq.~\er{3.105}, we find
+\begin{equation}
+\cos\vartheta = \frac{\cos\Theta + \rho}{\sqrt{1 + 2\rho\cos\Theta + \rho^2}}. \eqn{3.110}
+\end{equation}
+
+Both these relations still involve a ratio of speeds through $\rho$. By the definition of center of mass, the speed of particle 1 in the center-of-mass system, $v'_1$, is connected with the relative speed $v$ after the collision, by the equation (cf.\ Eq.~\er{3.2}), where $v = |\dot{r}|$:
+\begin{equation*}
+v'_1 = \frac{\mu}{m_1}v.
+\end{equation*}
+% Source PDF 127
+\origpage{118}%
+Hence, $\rho$ can also be written as
+\begin{equation}
+\rho = \frac{m_1}{m_2}\frac{v_0}{v}, \eqn{3.108'}
+\end{equation}
+where $v$, it should be emphasized, is the relative speed \emph{after} the collision. When the collision is \emph{elastic}, the total kinetic energy of the two particles remains unaltered and $v$ must equal $v_0$ so that $\rho$ is simply
+\begin{equation}
+\rho = \frac{m_1}{m_2}, \qquad \text{(elastic collision)} \eqn{3.111}
+\end{equation}
+independent of energies or speeds. If the collision is \emph{inelastic}, the total kinetic energy of the two particles is altered (e.g., some of the kinetic energy goes into the form of internal excitation energy of the target). Since the total energy is conserved and momentum is conserved, the energy change resulting from the collision can be expressed as
+\begin{equation}
+\frac{\mu v^2}{2} = \frac{\mu v_0^2}{2} + Q. \eqn{3.112}
+\end{equation}
+The so-called $Q$ value of the inelastic collision is clearly negative in magnitude, but the sign convention is chosen to conform to that used in general for atomic and nuclear reactions. From Eq.~\er{3.112} the ratio of relative speeds before and after collision can be written
+\begin{equation}
+\frac{v}{v_0} = \sqrt{1 + \frac{m_1 + m_2}{m_2}\frac{Q}{E}}, \eqn{3.113}
+\end{equation}
+where $E = \half mv_0^2$ is the energy of the incoming particle (in the laboratory system).\ednote{For $m$ read $m_1$.} Thus, for inelastic scattering $\rho$ becomes
+\begin{equation}
+\rho = \frac{m_1}{m_2\sqrt{1 + \frac{m_1+m_2}{m_2}\frac{Q}{E}}}. \qquad \text{(inelastic scattering)} \eqn{3.114}
+\end{equation}
+
+Not only are the scattering angles $\vartheta$ and $\Theta$ in general different in magnitude, but the values of the differential scattering cross section depend upon which of the two angles is used as the argument of $\sigma$. The connection between the two functional forms is obtained from the observation that in a particular experiment the number of particles scattered into a given element of solid angle must be the same whether we measure the event in terms of $\vartheta$ or $\Theta$. As an equation, this statement can be written
+\begin{equation*}
+2\pi I\sigma(\Theta)\sin\Theta|\,\dd \Theta| = 2\pi I\sigma'(\vartheta)\sin\vartheta|\,\dd \vartheta|,
+\end{equation*}
+% Source PDF 128
+\origpage{119}%
+or
+\begin{equation}
+\sigma'(\vartheta) = \sigma(\Theta)\frac{\sin\Theta}{\sin\vartheta}\left|\frac{\dd \Theta}{\dd \vartheta}\right|
+ = \sigma(\Theta)\left|\frac{\dd (\cos\Theta)}{\dd (\cos\vartheta)}\right|, \eqn{3.115}
+\end{equation}
+where $\sigma'(\vartheta)$ is the differential scattering cross section expressed in terms of the scattering angle in the laboratory system. The derivative can easily be evaluated from Eq.~\er{3.110}, leading to the result
+\begin{equation}
+\sigma'(\vartheta) = \sigma(\Theta)\frac{(1 + 2\rho\cos\Theta + \rho^2)^{3/2}}{1 + \rho\cos\Theta}. \eqn{3.116}
+\end{equation}
+
+Note that $\sigma(\Theta)$ is \emph{not} the cross section an observer would measure in the center-of-mass system. Both $\sigma(\Theta)$ and $\sigma'(\vartheta)$ are cross sections measured in the laboratory system; they are merely expressed in terms of different coordinates. An observer fixed in the center-of-mass system would see a different flux density of incident particles from that measured in the laboratory system, and this transformation of flux density would have to be included if (for some reason) we wanted to relate the cross sections as measured in the two different systems.
+
+The two scattering angles have a particularly simple relation for elastic scattering when the two masses of particles are equal. It then follows that $\rho = 1$, and from Eq.~\er{3.110} we have
+\begin{equation*}
+\cos\vartheta = \sqrt{\frac{1 + \cos\Theta}{2}} = \cos\frac{\Theta}{2},
+\end{equation*}
+or
+\begin{equation*}
+\vartheta = \frac{\Theta}{2}, \qquad (\rho = 1).
+\end{equation*}
+Thus, with equal masses, scattering angles greater than $90^\circ$ cannot occur in the laboratory system; all the scattering is in the forward hemisphere. Correspondingly, the scattering cross section is given in terms of $\Theta$ from Eq.~\er{3.116} as
+\begin{equation*}
+\sigma'(\vartheta) = 4\cos\vartheta\cdot\sigma(\Theta), \qquad \vartheta \le \frac{\pi}{2}, \quad (\rho = 1).
+\end{equation*}
+Even when the scattering is isotropic in terms of $\Theta$, i.e., $\sigma(\Theta)$ is constant, independent of $\Theta$, then the cross section in terms of $\vartheta$ varies as the cosine of the angle! When, however, the scattering mass $m_2$ is very large compared to the incident particle mass $m_1$ and the scattering is elastic, then from Eq.~\er{3.111} $\rho \approx 0$, so $\sigma'(\vartheta) \approx \sigma(\Theta)$ from Eq.~\er{3.116}.
+
+We have seen that even in elastic collisions, where the total kinetic energy remains constant, a collision with an initially stationary target results in a transfer of kinetic energy to the target with a corresponding decrease in the kinetic energy of the incident particle. In other words, the collision \emph{slows down} the incident
+% Source PDF 129
+\origpage{120}%
+particle. The degree of slowing down can be obtained from Eq.~\er{3.109} if $v'_1$ and $V$ are expressed in terms of $v_0$ by Eqs.~\er{3.108} and \er{3.105}, respectively:
+\begin{equation}
+\frac{v_1^2}{v_0^2} = \left(\frac{\mu}{m_2\rho}\right)^2(1 + 2\rho\cos\Theta + \rho^2) \eqn{3.117}
+\end{equation}
+For elastic collisions $\rho = m_1/m_2$, and Eq.~\er{3.117} can be simplified to
+\begin{equation}
+\frac{E_1}{E_0} = \frac{1 + 2\rho\cos\Theta + \rho^2}{(1 + \rho)^2}, \qquad \text{(elastic collision)} \eqn{3.117'}
+\end{equation}
+where $E_0$ is the initial kinetic energy of the incident particle in the laboratory system and $E_1$ the corresponding energy after scattering. When the particles are of equal mass, this relation becomes
+\begin{equation*}
+\frac{E_1}{E_0} = \frac{1 + \cos\Theta}{2} = \cos\vartheta.
+\end{equation*}
+Thus, at the maximum scattering angle ($\Theta = \pi$, $\vartheta = \pi/2$), the incident particle loses all its energy and is completely stopped in the laboratory system.\ednote{In the preceding equation $\cos\vartheta$ should read $\cos^2\vartheta$, since $\vartheta = \Theta/2$.}
+
+This transfer of kinetic energy by scattering is, of course, the principle behind the ``moderator'' in a thermal neutron reactor. Fast neutrons produced by fission make successive elastic scatterings until their kinetic energy is reduced to thermal energies, where they are more liable to cause fission than to be captured. Clearly the best moderators will be the light elements, ideally hydrogen ($\rho = 1$). For a nuclear reactor, hydrogen is practical only when contained as part of a mixture or compound, such as water. Other light elements useful for their moderating properties include deuterium, of mass 2, and carbon, of mass 12. Hydrogen, as present in paraffin, water, or plastics, is frequently used in the laboratory to slow down neutrons.
+
+Despite their current useful applications, these calculations of the transformation from laboratory to center of mass coordinates, and of the transfer of kinetic energy, are not particularly ``modern'' or ``quantum'' in nature. Nor is the classical mechanics involved particularly advanced or difficult. All that has been used, essentially, is the conservation of momentum and energy. Indeed, similar calculations may be found in freshman textbooks, usually in terms of elastic collisions between, say, billiard balls. But it is their elementary nature that results in the widespread validity of these calculations. So long as momentum is conversed (and this will be true in quantum mechanics) and the $Q$ value is known, the details of the scattering process are irrelevant. In effect, the vicinity of the scattering particle is a ``black box,'' and we are concerned only with what goes in and what comes out. It matters not at all whether the phenomena occurring inside the box are ``classical'' or ``quantum.'' Consequently, the formulae of this section may be used in the experimental analysis of phenomena essentially quantum in nature, as for example, neutron-proton scattering, so long as the energies are low enough that relativistic effects may be neglected. (See Section~\sr{7.7} for a discussion of the relativistic treatment of the kinematics of collisions.)
+
+% Source PDF 130
+\origpage{121}%
+\sect{The Three-Body Problem}{THE THREE-BODY PROBLEM}
+
+Thus far, we have treated integrable problems in which the equations of motion can be integrated to give a closed-form solution. For the two-body case of the inverse-square law, we found solutions involving motion in elliptic, parabolic, and hyperbolic orbits, the former of which constitute closed orbits. Solutions can also be found for some additional power laws of the form $V(r) = ar^n$. Nevertheless, for almost all other possible central force potentials, the equations of motion cannot be integrated. When one more mass is added, the situation becomes much more complex. Even for inverse-square law forces, this three-body Kepler-type problem has no known general solution. In the present section we shall examine some simple examples of what happens when this third mass is added.
+
+The Newtonian three-body problem involves three masses $m_1$, $m_2$, and $m_3$ at the respective positions $\vect{r}_1$, $\vect{r}_2$, and $\vect{r}_3$, interacting with each other via gravitational forces. We assume that the position vectors $\vect{r}_1$, $\vect{r}_2$, and $\vect{r}_3$ are expressed in the center of mass system. It is easy to write the equation of motion of the first mass since by Newton's second law $m_1\ddot{\vect{r}}_1$ equals the gravitational forces that the other two masses exert on $m_1$:
+\begin{equation}
+\ddot{\vect{r}}_1 = -Gm_2\frac{\vect{r}_1 - \vect{r}_2}{|\vect{r}_1 - \vect{r}_2|^3} - Gm_3\frac{\vect{r}_1 - \vect{r}_3}{|\vect{r}_1 - \vect{r}_3|^3} \eqn{3.118}
+\end{equation}
+and analogously for the other two masses. If we make use of the relative-position vectors defined by
+\begin{equation}
+\vect{s}_i = \vect{r}_j - \vect{r}_k \eqn{3.119}
+\end{equation}
+in Fig.~\fr{3.27}, then clearly
+\begin{equation}
+\vect{s}_1 + \vect{s}_2 + \vect{s}_3 = 0. \eqn{3.120}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig3-27}
+\figcaption{3.27}{Position vectors $\vect{s}_i = \vect{r}_j - \vect{r}_k$ for the three-body problem. Adapted from Hestenes, \emph{New Foundations for Classical Mechanics}, 1999, Fig.~5.1.}
+\end{figure}
+
+% Source PDF 131
+\origpage{122}%
+\noindent After a little algebra, the equations of motion assume the symmetrical form
+\begin{equation}
+\ddot{\vect{s}}_i = -mG\frac{\vect{s}_i}{s_i^3} + m_i\vect{G} \eqn{3.121}
+\end{equation}
+where $i = 1, 2, 3$, the quantity $m$ is the sum of the three masses
+\begin{equation}
+m = m_1 + m_2 + m_3 \eqn{3.122}
+\end{equation}
+and the vector $\vect{G}$ is given by
+\begin{equation}
+\vect{G} = G\left(\frac{\vect{s}_1}{s_1^3} + \frac{\vect{s}_2}{s_2^3} + \frac{\vect{s}_3}{s_3^3}\right). \eqn{3.123}
+\end{equation}
+The three coupled equations in the symmetrical form, \er{3.121}, cannot be solved in general, but they do provide solutions to the three-body problem for some simple cases.
+
+There is a solution due to Euler in which mass $m_2$ always lies on the straight line between the other two masses so that $\vect{r}_1$, $\vect{r}_2$, $\vect{r}_3$, $\vect{s}_1$, $\vect{s}_2$, $\vect{s}_3$, and $\vect{G}$ are all collinear. Figure~\fr{3.28} shows Euler's negative-energy (i.e., bound-state) solution for the mass ratio $m_1 < m_2 < m_3$ in which the masses move along confocal ellipses with the same period $\tau$. During each period, the masses pass through both a perihelion configuration, in which they lie close together along the axis of the ellipses, and an aphelion configuration, in which they lie along this same axis but far apart. The aphelion positions in the orbits are indicated in Figure~\fr{3.28}.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig3-28}
+\figcaption{3.28}{Euler's collinear solution to the three-body problem for the mass ratio $m_1 < m_2 < m_3$. Three of the dots show aphelion positions. Adapted from Hestenes, \emph{New Foundations for Classical Mechanics}, 1999, Fig.~5.2.}
+\end{figure}
+
+If the vector $\vect{G} = 0$, the equations of motion decouple, and Eq.~\er{3.121} reduces to the two-body form of the Kepler problem,
+\begin{equation}
+\ddot{\vect{s}}_i = -mG\frac{\vect{s}_i}{s_i^3}, \eqn{3.124}
+\end{equation}
+with each mass moving along an elliptical orbit lying in the same plane with the same focal point and the same period. This decoupling occurs when the three
+% Source PDF 132
+\origpage{123}%
+masses are at the vertices of an equilateral triangle. As the motion proceeds, the equations remain uncoupled so the equilateral triangle condition continues to be satisfied, but the triangle changes in size and orientation. Figure~\fr{3.29} presents Lagrange's elliptic solution case with the same mass ratio as before, $m_1 < m_2 < m_3$. The figure shows the configuration when the masses are close together, each at its respective perihelion point, and also indicates the analogous aphelion arrangement.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig3-29}
+\figcaption{3.29}{Lagrange's equilateral triangle solution to the three-body problem for the mass ratio $m_1 < m_2 < m_3$. Adapted from Hestenes, \emph{New Foundations for Classical Mechanics}, 1999, Fig.~5.3.}
+\end{figure}
+
+Various asymptotic solutions have been worked out for the three-body problem. For example, if the total energy is positive, then all three masses can move away from each other, or one can escape, carrying away most of the energy, and leave the other two behind in elliptic orbits. If the energy is negative, one can escape and leave the other two in a bound state, or all three can move in bound orbits.
+
+The restricted three-body problem is one in which two of the masses are large and bound, and the third is small and merely perturbs the motion of the other two. Examples are a spacecraft in orbit between Earth and the Moon, or the perturbation of the Sun on the Moon's orbit. In the spacecraft case, the first approach is to assume that the Earth and Moon move in their unperturbed orbits, and the satellite interacts with them through their respective inverse-square gravitational forces. We should also note that satellites orbiting Earth at altitudes of 90 miles or 150 kilometers have their orbits perturbed by Earth's nonspherical mass distribution.
+
+% Source PDF 133
+\origpage{124}%
+A complicating factor in the restricted three-body problem is the distribution of gravitational potential energy in the vicinity of the Earth--Moon system. Close to Earth, we experience a gravitational force directed toward Earth, and close to the Moon, the force is directed toward the Moon. This means that the equipotentials, or curves of constant gravitational energy, are closed curves that encircle the Earth, ($m_1$) and Moon, ($m_2$), respectively, as shown in Fig.~\fr{3.30}. In contrast to this, far from the Earth and Moon, the equipotentials encircle the Earth--Moon pair, as shown in the figure. At some point, called Lagrange point $L_2$, along the horizontal line in the figure between the Earth and Moon, the attraction to the two bodies is equal in magnitude and opposite in direction so the force experienced by a small mass placed there is zero. In other words, $L_2$ is a local potential minimum along this line. More precisely, this point is a saddle point because the potential energy is a minimum only along the Earth--Moon axis, and decreases in directions perpendicular to this axis.\ednote{The reverse is true: at $L_2$ the potential energy is a maximum along the axis and increases in directions perpendicular to it.} Two other Lagrange points, $L_1$ and $L_3$, along this same axis between the Earth and Moon are located at the transition points between orbits that encircle the Earth and the Moon individually, and orbits that encircle the
+% Source PDF 134
+\origpage{125}%
+two together as a pair. These are also saddle points. The fourth and fifth Lagrange points, $L_4$ and $L_5$, which are not collinear with the other three, correspond to local minima in the gravitational potential energy.\ednote{$L_4$ and $L_5$ are maxima of the potential energy in the rotating system; the Coriolis term makes the motion about them stable.} Masses in the vicinity of these two points experience a force of attraction toward them, and can find themselves in stable elliptical-shaped orbits around them.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig3-30}
+\figcaption{3.30}{Contour map of equipotential curves of two masses $m_1 > m_2$ plotted in a reference system rotating with the two masses around each other. From Hestenes, \emph{New Foundations for Classical Mechanics}, 1986, Fig.~5.5.}
+\end{figure}
+
+We can verify the preceding statements by considering the solutions found in Sections~\sr{3.7} and \sr{3.8} for two massive bodies in the center-of-mass frame and asking if there are locations where a small test body will remain at rest relative to the two bodies. By a test body we mean one whose mass is sufficiently small that we can neglect its effect on the motions of the other two bodies. For simplicity, we will limit our attention to the restricted case where the bodies undergo circular motion about the center of mass. The Lagrangian for the motion of the test mass, $m$, can be written, in general, as
+\begin{equation}
+L = \half m(\dot{r}^2 + r^2\dot{\theta}^2) - V(r, \theta, t), \eqn{3.125}
+\end{equation}
+where $V(r, \theta, t)$ is the time-dependent potential due to the two massive bodies.
+
+As a consequence of the circular motion, the radius vector, $\vect{r}$, between the two bodies is of constant length and rotates with a constant frequency, $\omega$, in the inertial frame. If we go to a coordinate system rotating at the frequency, the two massive bodies appear to be at rest and we can write the Lagrangian in terms of the rotating system by using $\theta' = \theta + \omega t$ as the transformation to the rotating frame. Thus, the Lagrangian in the rotating coordinates can be written in terms of the cylindrical coordinates, $\rho$, $\theta = \theta' - \omega t$, and $z$, with $\rho$ being the distance from the center of mass and $\theta$ the counterclockwise angle from the line joining the two masses shown in Fig.~\fr{3.30}. So
+\begin{equation}
+L = \half m\left(\dot{\rho}^2 + \rho^2(\dot{\theta}' - \omega)^2 + \dot{z}^2\right) - V'(\rho, \theta, z), \eqn{3.126}
+\end{equation}
+or
+\begin{equation}
+L = \half m(\dot{\rho}^2 + \rho^2\dot{\theta}'^2 + \dot{z}^2) - \left(m\omega\rho^2\dot{\theta}' - \half m\rho^2\omega^2 + V'(\rho, \theta, z)\right). \eqn{3.127}
+\end{equation}
+The fifth and sixth terms are the potentials for the Coriolis effect (cf.\ Section~\sr{4.10}) and the centrifugal effect, respectively.
+
+The procedure then is to find the Lagrange equations and look for solutions with the conditions that $\dot{\rho} = \dot{z} = \dot{\theta} = 0$. The solutions are the five Lagrange points shown in Fig.~\fr{3.30}. Stability can be determined by investigating the effects of small displacements from these positions using the methods discussed in Chapters~\chr{6} and \chr{12}. Only $L_4$ and $L_5$ are stable.
+
+Even though the $L_2$ point is not stable against displacements along the line between the masses, it has been useful for studies of the Sun. The $L_2$ between the Earth and Sun is the approximate location in the 1990s for the solar and heliospheric observatory, SOHO, which orbits the $L_2$ point in a plane perpendicular to
+% Source PDF 135
+\origpage{126}%
+the Earth--Sun line. The satellite cannot be exactly at the $L_2$ point, or we could not receive its transmissions against the bright Sun. Small steering rockets correct for the slow drift toward, or away from, $L_2$.
+
+\derivations
+\begin{problem}{1}
+Consider a system in which the total forces acting on the particles consist of conservative forces $\vect F'_i$ and frictional forces $\vect f_i$ proportional to the velocity. Show that for such a system the virial theorem holds in the form
+\begin{equation*}
+\overline{T}=-\frac{1}{2}\overline{\sum_i\vect F'_i\cdot\vect r_i},
+\end{equation*}
+providing the motion reaches a steady state and is not allowed to die down as a result of the frictional forces.
+\end{problem}
+\begin{problem}{2}
+By expanding $e\sin\psi$ in a Fourier series in $\omega t$, show that Kepler's equation has the formal solution
+\begin{equation*}
+\psi=\omega t+\sum_{n=1}^{\infty}\frac{2}{n}J_n(ne)\sin\omega t,
+\end{equation*}
+where $J_n$ is the Bessel function of order $n$.\ednote{In the sum, $\sin\omega t$ should read $\sin n\omega t$.} For small argument, the Bessel function can be approximated in a power series of the argument. Accordingly, from this result derive the first few terms in the expansion of $\psi$ in powers of $e$.
+\end{problem}
+\begin{problem}{3}
+If the difference $\psi-\omega t$ is represented by $\rho$, Kepler's equation can be written
+\begin{equation*}
+\rho=e\sin(\omega t+\rho).
+\end{equation*}
+Successive approximations to $\rho$ can be obtained by expanding $\sin\rho$ in a Taylor series in $\rho$, and then replacing $\rho$ by its expression given by Kepler's equation. Show that the first approximation by $\rho$ is $\rho_1$, given by
+\begin{equation*}
+\tan\rho_1=\frac{e\sin\omega t}{1-e\cos\omega t},
+\end{equation*}
+and that the next approximation is found from\postdisplaypenalty=10000
+\begin{equation*}
+\sin(\rho_2-\rho_1)=-e^3\sin(\omega t+\rho_1)(1+e\cos\omega t),
+\end{equation*}
+an expression that is accurate through terms of order $e^4$.\ednote{The right-hand side should read $-\frac{1}{6}e^3\sin^3(\omega t+\rho_1)(1+e\cos\omega t)$.}
+\end{problem}
+\begin{problem}{4}
+Show that for repulsive scattering, Eq.~\er{3.96} for the angle of scattering as a function of the impact parameter, $s$, can be rewritten as
+\begin{equation*}
+\Theta=\pi-4s\int_0^1\frac{\rho\,\dd \rho}{\sqrt{r_m^2\left(1-\frac{V}{E}\right)-s^2(1-\rho^2)}},
+\end{equation*}
+% Source PDF 136
+\origpage{127}%
+or
+\begin{equation*}
+\Theta=\pi-4s\int_0^1\frac{\dd \rho}{\sqrt{\frac{r_m^2}{\rho^2E}\,(V(r_m)-V(r))+s^2(2-\rho^2)}},
+\end{equation*}
+by changing the variable of integration to some function $\rho(r)$.\ednote{In the first form the last term under the root should read $s^2(1-\rho^2)^2$, where $r_m/r=1-\rho^2$.} Show that for a repulsive potential the integrand is never singular in the limit $r\to r_m$. Because of the definite limits of integration, these formulations have advantages for numerical calculations of $\Theta(s)$ and allow naturally for the use of Gauss--Legendre quadrature schemes.
+\end{problem}
+\begin{problem}{5}
+Apply the formulation of the preceding exercise to compute numerically $\Theta(s)$ and the differential cross section of $\sigma(\Theta)$ for the repulsive potential
+\begin{equation*}
+V=\frac{V_0}{1+r}
+\end{equation*}
+and for a total energy $E=1.2V_0$. It is suggested that 16-point Gauss--Legendre quadrature will give adequate accuracy. Does the scattering exhibit a rainbow?
+\end{problem}
+\begin{problem}{6}
+If a repulsive potential drops of monotonically with $r$, then for energies high compared to $V(r_m)$ the angle of scattering will be small. Under these conditions show that Eq.~\er{3.97} can be manipulated so that the deflection angle is given approximately by
+\begin{equation*}
+\Theta=\frac{1}{E}\int_0^1\frac{(V(u_m)-V(u))\,\dd y}{(1-y^2)^{3/2}},
+\end{equation*}
+where $y$, obviously, is $u/u_m$.\par
+\noindent Show further, that if $V(u)$ is of the form $Cu^n$, where $n$ is a positive integer, then in the high-energy limit the cross section is proportional to $\Theta^{-2(1+1/n)}$.
+\end{problem}
+\begin{problem}{7}
+\begin{parts}
+\item Show that the angle of recoil of the target particle relative to the incident direction of the scattered particle is simply $\Phi=\half(\pi-\Theta)$.
+\item It is observed that in elastic scattering the scattering cross section is isotropic in terms of $\Theta$. What are the corresponding probability distributions for the scattered energy of the incident particle, $E_1$, and for the recoil energy of the target particle, $E_2$?
+\end{parts}
+\end{problem}
+\begin{problem}{8}
+Show that the angle of scattering in the laboratory system, $\vartheta$, is related to the energy before scattering, $E_0$, and the energy after scattering $E_1$, according to the equation\ednote{With $Q$ as defined in Eq.~\er{3.112}, the last term should have a minus sign.}
+\begin{equation*}
+\cos\vartheta=\frac{m_2+m_1}{2m_1}\sqrt{\frac{E_1}{E_0}}-\frac{m_2-m_1}{2m_1}\sqrt{\frac{E_0}{E_1}}+\frac{m_2Q}{2m_1\sqrt{E_0E_1}}.
+\end{equation*}
+\end{problem}
+\begin{problem}{9}
+Show that the central force problem is soluble in terms of elliptic functions when the force is a power-law function of the distance with the following fractional exponents:
+\begin{equation*}
+n=-\frac{3}{2},\,-\frac{5}{2},\,-\frac{1}{3},\,-\frac{5}{3},\,-\frac{7}{3}.
+\end{equation*}
+\end{problem}
+\exercises
+\begin{problem}{10}
+% Source PDF 137
+\origpage{128}%
+A planet of mass $M$ is in an orbit of eccentricity $e=1-\alpha$ where $\alpha\ll1$, about the Sun. Assume the motion of the Sun can be neglected and that only gravitational forces act. When the planet is at its greatest distance from the Sun, it is struck by a comet of mass $m$, where $m\ll M$ traveling in a tangential direction. Assuming the collision is completely inelastic, find the minimum kinetic energy the comet must have to change the new orbit to a parabola.
+\end{problem}
+\begin{problem}{11}
+Two particles move about each other in circular orbits under the influence of gravitational forces, with a period $\tau$. Their motion is suddenly stopped at a given instant of time, and they are then released and allowed to fall into each other. Prove that they collide after a time $\tau/4\sqrt{2}$.
+\end{problem}
+\begin{problem}{12}
+Suppose that there are long-range interactions between atoms in a gas in the form of central forces derivable from a potential
+\begin{equation*}
+U(r)=\frac{k}{r^m},
+\end{equation*}
+where $r$ is the distance between any pair of atoms and $m$ is a positive integer. Assume further that relative to any given atom the other atoms are distributed in space such that their volume density is given by the Boltzmann factor:
+\begin{equation*}
+\rho(r)=\frac{N}{V}e^{-U(r)/kT},
+\end{equation*}
+where $N$ is the total number of atoms in a volume $V$. Find the addition to the virial of Clausius resulting from these forces between pairs of atoms, and compute the resulting correction to Boyle's law. Take $N$ so large that sums may be replaced by integrals. While closed results can be found for any positive $m$, if desired, the mathematics can be simplified by taking $m=+1$.
+\end{problem}
+\begin{problem}{13}
+\begin{parts}
+\item Show that if a particle describes a circular orbit under the influence of an attractive central force directed toward a point on the circle, then the force varies as the inverse-fifth power of the distance.
+\item Show that for the orbit described the total energy of the particle is zero.
+\item Find the period of the motion.
+\item Find $\dot x$, $\dot y$, and $v$ as a function of angle around the circle and show that all three quantities are infinite as the particle goes through the center of force.
+\end{parts}
+\end{problem}
+\begin{problem}{14}
+\begin{parts}
+\item For circular and parabolic orbits in an attractive $1/r$ potential having the same angular momentum, show that the perihelion distance of the parabola is one-half the radius of the circle.
+\item Prove that in the same central force as in part (a) the speed of a particle at any point in a parabolic orbit is $\sqrt{2}$ times the speed in a circular orbit passing through the same point.
+\end{parts}
+\end{problem}
+\begin{problem}{15}
+A meteor is observed to strike Earth with a speed $v$, making an angle $\phi$ with the zenith. Suppose that far from Earth the meteor's speed was $v'$ and it was proceeding in a direction making a zenith angle $\phi'$, the effect of Earth's gravity being to pull it into
+% Source PDF 138
+\origpage{129}%
+a hyperbolic orbit intersecting Earth's surface. Show how $v'$ and $\phi'$ can be determined from $v$ and $\phi$ in terms of known constants.
+\end{problem}
+\begin{problem}{16}
+Prove that in a Kepler elliptic orbit with small eccentricity $e$ the angular motion of a particle as viewed from the \emph{empty} focus of the ellipse is uniform (the empty focus is the focus that is \emph{not} the center of attraction) to first order in $e$. It is this theorem that enables the Ptolemaic picture of planetary motion to be a reasonably accurate approximation. On this picture the Sun is assumed to move uniformly on a circle whose center is shifted from Earth by a distance called the \emph{equant}. If the equant is taken as the distance between the two foci of the correct elliptical orbit, then the angular motion is thus described by the Ptolemaic picture accurately to first order in $e$.
+\end{problem}
+\begin{problem}{17}
+One classic theme in science fiction is a twin planet (``Planet X'') to Earth that is identical in mass, energy, and momentum but is located on the orbit $90^\circ$ out of phase with Earth so that it is hidden from the Sun.\ednote{Read ``$180^\circ$ out of phase with Earth so that it is hidden by the Sun.''} However, because of the elliptical nature of the orbit, it is not always completely hidden. Assume this twin planet is in the same Keplerian orbit as Earth in such a manner than it is in aphelion when Earth is in perihelion. Calculate to first order in the eccentricity $e$ the maximum angular separation of the twin and the Sun as viewed from the Earth. Could such a twin be visible from Earth? Suppose the twin planet is in an elliptical orbit having the same size and shape as that of Earth, but rotated $180^\circ$ from Earth's orbit, so that Earth and the twin are in perihelion at the same time. Repeat your calculation and compare the visibility in the two situations.
+\end{problem}
+\begin{problem}{18}
+At perigee of an elliptic gravitational orbit a particle experiences an impulse $S$ (cf.\ Exercise~\probr{2.11}, Chapter~\chr{2}) in the radial direction, sending the particle into another elliptic orbit. Determine the new semimajor axis, eccentricity, and orientation in terms of the old.
+\end{problem}
+\begin{problem}{19}
+A particle moves in a force field described by
+\begin{equation*}
+F(r)=-\frac{k}{r^2}\exp\left(-\frac{r}{a}\right),
+\end{equation*}
+where $k$ and $a$ are positive.
+\begin{parts}
+\item Write the equations of motion and reduce them to the equivalent one-dimensional problem. Use the effective potential to discuss the qualitative nature of the orbits for different values of the energy and the angular momentum.
+\item Show that if the orbit is nearly circular, the apsides will advance approximately by $\pi\rho/a$ per revolution, where $\rho$ is the radius of the circular orbit.
+\end{parts}
+\end{problem}
+\begin{problem}{20}
+A uniform distribution of dust in the solar system adds to the gravitational attraction of the Sun on a planet an additional force
+\begin{equation*}
+\vect F=-mC\vect r,
+\end{equation*}
+where $m$ is the mass of the planet, $C$ is a constant proportional to the gravitational constant and the density of the dust, and $\vect r$ is the radius vector from the Sun to the planet (both considered as points). This additional force is very small compared to the direct Sun--planet gravitational force.
+% Source PDF 139
+\origpage{130}%
+\begin{parts}
+\item Calculate the period for a circular orbit of radius $r_0$ of the planet in this combined field.
+\item Calculate the period of radial oscillations for slight disturbances from this circular orbit.
+\item Show that nearly circular orbits can be approximated by a precessing ellipse and find the precession frequency. Is the precession in the same or opposite direction to the orbital angular velocity?
+\end{parts}
+\end{problem}
+\begin{problem}{21}
+Show that the motion of a particle in the potential field
+\begin{equation*}
+V(r)=-\frac{k}{r}+\frac{h}{r^2}
+\end{equation*}
+is the same as that of the motion under the Kepler potential alone when expressed in terms of a coordinate system rotating or precessing around the center of force.
+
+For negative total energy, show that if the additional potential term is very small compared to the Kepler potential, then the angular speed of precession of the elliptical orbit is
+\begin{equation*}
+\dot\Omega=\frac{2\pi mh}{l^2\tau}.
+\end{equation*}
+The perihelion of Mercury is observed to precess (after correction for known planetary perturbations) at the rate of about $40''$ of arc per century. Show that this precession could be accounted for classically if the dimensionless quantity
+\begin{equation*}
+\eta=\frac{h}{ka}
+\end{equation*}
+(which is a measure of the perturbing inverse-square potential relative to the gravitational potential) were as small as $7\times10^{-8}$. (The eccentricity of Mercury's orbit is 0.206, and its period is 0.24 year.)
+\end{problem}
+\begin{problem}{22}
+The additional term in the potential behaving as $r^{-2}$ in Exercise~\probr{3.21} looks very much like the centrifugal barrier term in the equivalent one-dimensional potential. Why is it then that the additional force term causes a precession of the orbit, while an addition to the barrier, through a change in $l$, does not?
+\end{problem}
+\begin{problem}{23}
+Evaluate approximately the ratio of mass of the Sun to that of Earth, using only the lengths of the year and of the lunar month (27.3 days), and the mean radii of Earth's orbit ($1.49\times10^8$ km) and of the Moon's orbit ($3.8\times10^5$ km).
+\end{problem}
+\begin{problem}{24}
+Show that for elliptical motion in a gravitational field the radial speed can be written as
+\begin{equation*}
+\dot r=\frac{\omega a}{r}\sqrt{a^2e^2-(r-a)^2}.
+\end{equation*}
+Introduce the eccentric anomaly variable $\psi$ in place of $r$ and show that the resulting differential equation in $\psi$ can be integrated immediately to give Kepler's equation.
+\end{problem}
+\begin{problem}{25}
+If the eccentricity $e$ is small, Kepler's equation for the eccentric anomaly $\psi$ as a function of $\omega t$, Eq.~\er{3.76}, is easily solved on a computer by an iterative technique that treats the $e\sin\psi$ term as of lower order than $\psi$. Denoting $\psi_n$ by the $n$th iterative
+% Source PDF 140
+\origpage{131}%
+solution, the obvious iteration relation is
+\begin{equation*}
+\psi_n=\omega t+e\sin\psi_{n-1}.
+\end{equation*}
+Using this iteration procedure, find the analytic form for an expansion of $\psi$ in powers of $e$ at least through terms in $e^3$.
+\end{problem}
+\begin{problem}{26}
+Earth's period between successive perihelion transits (the ``anomalistic year'') is 365.2596 mean solar days, and the eccentricity of its orbit is 0.0167504. Assuming motion in a Keplerian elliptical orbit, how far does the Earth move in angle in the orbit, starting from perihelion, in a time equal to one-quarter of the anomalistic year? Give your result in degrees to an accuracy of one second of arc or better. Any method may be used, including numerical computation with a calculator or computer.
+\end{problem}
+\begin{problem}{27}
+In hyperbolic motion in a $1/r$ potential, the analogue of the eccentric anomaly is $F$ defined by
+\begin{equation*}
+r=a(e\cosh F-1),
+\end{equation*}
+where $a(e-1)$ is the distance of closest approach. Find the analogue to Kepler's equation giving $t$ from the time of closest approach as a function of $F$.
+\end{problem}
+\begin{problem}{28}
+A \emph{magnetic monopole} is defined (if one exists) by a magnetic field singularity of the form $\vect B=b\vect r/r^3$, where $b$ is a constant (a measure of the magnetic charge, as it were). Suppose a particle of mass $m$ moves in the field of a magnetic monopole and a central force field derived from the potential $V(r)=-k/r$.
+\begin{parts}
+\item Find the form of Newton's equation of motion, using the Lorentz force given by Eq.~\er{1.60}. By looking at the product $\vect r\times\dot{\vect p}$ show that while the mechanical angular momentum is not conserved (the field of force is noncentral) there is a conserved vector
+\begin{equation*}
+\vect D=\vect L-\frac{qb}{c}\frac{\vect r}{r}.
+\end{equation*}
+\item By paralleling the steps leading from Eq.~\er{3.79} to Eq.~\er{3.82}, show that for some $f(r)$ there is a conserved vector analogous to the Laplace--Runge--Lenz vector in which $\vect D$ plays the same role as $\vect L$ in the pure Kepler force problem.
+\end{parts}
+\end{problem}
+\begin{problem}{29}
+If all the momentum vectors of a particle along its trajectory are translated so as to start from the center of force, then the heads of the vectors trace out the particle's \emph{hodograph}, a locus curve of considerable antiquity in the history of mechanics, with something of a revival in connection with space vehicle dynamics. By taking the cross product of $\vect L$ with the Laplace--Runge--Lenz vector $\vect A$, show that the hodograph for elliptical Kepler motion is a circle of radius $mk/l$ with origin on the $y$ axis displaced a distance $A/l$ from the center of force.
+\end{problem}
+\begin{problem}{30}
+What changes, if any, would there be in Rutherford scattering if the Coulomb force were attractive, instead of repulsive?
+\end{problem}
+\begin{problem}{31}
+Examine the scattering produced by a repulsive central force $f=kr^{-3}$. Show that the differential cross section is given by
+\begin{equation*}
+\sigma(\Theta)\,\dd \Theta=\frac{k}{2E}\frac{(1-x)\,\dd x}{x^2(2-x)^2\sin\pi x},
+\end{equation*}
+where $x$ is the ratio of $\Theta/\pi$ and $E$ is the energy.
+\end{problem}
+\begin{problem}{32}
+% Source PDF 141
+\origpage{132}%
+A central force potential frequently encountered in nuclear physics is the \emph{rectangular well}, defined by the potential
+\begin{equation*}\begin{aligned}
+V&=0 & \qquad &r>a\\
+&=-V_0 & \qquad &r\le a.
+\end{aligned}\end{equation*}
+Show that the scattering produced by such a potential in classical mechanics is identical with the refraction of light rays by a sphere of radius $a$ and relative index of refraction
+\begin{equation*}
+n=\sqrt{\frac{E+V_0}{E}}.
+\end{equation*}
+(This equivalence demonstrates why it was possible to explain refraction phenomena both by Huygen's waves and by Newton's mechanical corpuscles.) Show also that the differential cross section is
+\begin{equation*}
+\sigma(\Theta)=\frac{n^2a^2}{4\cos\frac{\Theta}{2}}\,\frac{\left(n\cos\frac{\Theta}{2}-1\right)\left(n-\cos\frac{\Theta}{2}\right)}{\left(1+n^2-2n\cos\frac{\Theta}{2}\right)^2}
+\end{equation*}
+What is the total cross section?
+\end{problem}
+\begin{problem}{33}
+A particle of mass $m$ is constrained to move under gravity without friction on the inside of a paraboloid of revolution whose axis is vertical. Find the one-dimensional problem equivalent to its motion. What is the condition on the particle's initial velocity to produce circular motion? Find the period of small oscillations about this circular motion.
+\end{problem}
+\begin{problem}{34}
+Consider a truncated repulsive Coulomb potential defined as
+\begin{equation*}\begin{aligned}
+V&=\frac{k}{r} & \qquad &r>a\\
+&=\frac{k}{a} & \qquad &r\le a.
+\end{aligned}\end{equation*}
+For a particle of total energy $E>k/a$, obtain expressions for the scattering angle $\Theta$ as a function of $s/s_0$, where $s_0$ is the impact parameter for which the periapsis occurs at the point $r=a$. (The formulas can be given in closed form but they are not simple!) Make a numerical plot of $\Theta$ versus $s/s_0$ for the special case $E=2k/a$. What can you deduce about the angular scattering cross section from the dependence of $\Theta$ on $s/s_0$ for this particular case?
+\end{problem}
+\begin{problem}{35}
+Another version of the truncated Coulomb potential has the form
+\begin{equation*}\begin{aligned}
+V&=\frac{k}{r}-\frac{k}{a} & \qquad &r>a\\
+&=0 & \qquad &r<a.
+\end{aligned}\end{equation*}
+Obtain closed-form expressions for the scattering angle and the differential scattering cross section. These are most conveniently expressed in terms of a parameter measuring the distance of closest approach in units of $a$. What is the total cross section?
+\end{problem}
+\begin{problem}{36}
+% Source PDF 142
+\origpage{133}%
+The restricted three-body problem consists of two masses in circular orbits about each other and a third body of much smaller mass whose effect on the two larger bodies can be neglected.
+\begin{parts}
+\item Define an effective potential $V(x,y)$ for this problem where the $x$ axis is the line of the two larger masses. Sketch the function $V(x,0)$ and show that there are two ``valleys'' (points of stable equilibrium) corresponding to the two masses. Also show that there are three ``hills'' (three points of unstable equilibrium).
+\item Using a computer program, calculate some orbits for the restricted three-body problem. Many orbits will end with ejection of the smaller mass. Start by assuming a position and a vector velocity for the small mass.
+\end{parts}
+\end{problem}

@@ -1,0 +1,25 @@
+% Confocal ellipses. The velocity vector is the sum of its polar components.
+\begin{tikzpicture}[font=\small,line width=.7pt,scale=.94]
+\draw (-7.55,0)--(3.15,0) node[below]{$x$} (0,-3.56)--(0,4.56) node[left]{$y$};
+\foreach \k/\labelname/\col in {0/A/Orbit,-17/B/Field,-32/C/Energy}{
+  \draw[curve,\col,rotate=\k] ({-4.05*.61},0) ellipse (4.05 and {4.05*sqrt(1-.61^2)});
+  \pgfmathsetmacro{\p}{4.05*(1-.61*.61)}
+  \coordinate (\labelname) at ({\p/(1+.61*cos(\k))},0);
+  \coordinate (n\labelname) at ({-\p/(1-.61*cos(\k))},0);
+  \fill[\col] (\labelname) circle (1.8pt) (n\labelname) circle (1.8pt);
+}
+\draw[pointer,Orbit] (1.22,.63) node[above]{$A$}--(A);
+\draw[pointer,Field] (2.32,-.90) node[below]{$B$}--(B);
+\draw[pointer,Energy] (2.53,.65) node[above]{$C$}--(C);
+\node[Orbit,above left] at (nA){$A'$};
+\node[Field,below right,fill=white,inner sep=1pt,yshift=-3pt] at (nB){$B'$};
+\node[Energy,above right] at (nC){$C'$};
+\def\ang{116.56505}
+\coordinate (P) at (\ang:{4.05*(1-.61*.61)/(1+.61*cos(\ang))});
+\draw[axis] (0,0)--(P) node[midway,above right]{$r$};
+\draw[axis] (.86,0) arc (0:\ang:.86) node[pos=.41,above right]{$\theta$};
+\filldraw[fill=white] (0,0) circle (2pt);
+\draw[vector] (P)--++(\ang:{1.9*.61*sin(\ang)}) node[above left]{$v_r=\dot r$};
+\draw[vector] (P)--++({\ang+90}:{1.9*(1+.61*cos(\ang))}) node[below left]{$v_\theta=r\dot\theta$};
+\draw[vector,draw=black] (P)--++({-1.9*sin(\ang)},{1.9*(.61+cos(\ang))}) node[above left]{$v$};
+\end{tikzpicture}

@@ -1,0 +1,16 @@
+% Fig. 5.12: extended body (mass points) and mass point M. Coordinates: pixels of PDF p. 233.
+% Origin O=(592,293.5), m_i=(633,215.3), M=(868.5,293.2); the direction of r'_i is at 62.33 degrees.
+\begin{tikzpicture}[scan]
+  \coordinate (O) at (592,293.5); \coordinate (m) at (633,215.3); \coordinate (M) at (868.5,293.2);
+  \foreach \x/\y in {584.5/157.5,647.5/172,554.5/188.5,582/191,612.5/187.5,526.5/207,660/205,607/214,554.5/226,
+    583.5/224.5,637.5/244,663.5/244,530/252.5,570.5/255,584.5/272,653/271,677.5/281,554/282.5,528/304.5,570.5/309,
+    620/315,650/313.5,590.5/329,554.5/336.5,583.5/361,625.5/354.5} \fill (\x,\y) circle[radius=4.6];
+  \foreach \p in {O,m,M} \fill (\p) circle[radius=4.6];
+  \begin{scope}[line width=1.9pt,line cap=butt,arrows={-Latex[length=4.6mm,width=2.9mm]}]
+    \draw[shorten >=1.2pt] (O) -- (m); \draw[shorten >=1.5pt] (O) -- (M); \draw[shorten >=1.5pt] (m) -- (M);
+  \end{scope}
+  \draw[pointer,line width=.9pt,-{Latex[length=1.8mm,width=1.2mm]}] (619,293.5) arc[start angle=0,end angle=-60,radius=27];
+  \node[lab] at (633.5,198) {$m_i$}; \node[lab] at (593.5,247) {$\vect{r}'_i$};
+  \node[lab] at (738,239) {$\vect{r}_i$}; \node[lab] at (630.5,275) {$\psi_i$};
+  \node[lab] at (721,305.5) {$\vect{r}$}; \node[lab] at (884,294.5) {$M$};
+\end{tikzpicture}

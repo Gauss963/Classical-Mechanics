@@ -1,0 +1,23 @@
+% Fig. 5.1: two sets of body axes in a rigid body and their position vectors. Coordinates: pixels of PDF p. 194.
+% The outline runs through points traced on the scan; the two sets of body axes are exactly parallel.
+\begin{tikzpicture}[scan]
+  \draw[line width=1.1pt] (518.5,952) -- (518.5,1259.5) -- (966,1259.5);
+  \draw (518.5,1259.5) -- (466,1310);
+  \draw[curve] plot[smooth cycle,tension=.5] coordinates {
+    (770,952.7) (799.8,956) (824.6,962.8) (838.9,974.1) (848.3,988.8) (858.4,1005.7) (871.1,1021) (882.3,1030.5)
+    (895.6,1039.5) (903.6,1049.2) (910.7,1066.2) (917.5,1079.4) (926.2,1089) (939.8,1096.3) (952.8,1109.2) (961.4,1124.2)
+    (965.5,1142) (962.3,1161.8) (954.8,1180.9) (939.6,1200.7) (920.1,1217.1) (900.3,1227.7) (880.1,1233.4) (855,1235.6)
+    (829.9,1233.4) (799.8,1226.6) (780.4,1218.3) (766.2,1207.8) (751.7,1193.4) (737,1181) (726.6,1170.2) (721.2,1155.3)
+    (716.7,1140.5) (707.9,1123.3) (698.8,1111.1) (687,1099.2) (679,1092.5) (668,1087) (659.4,1072.9) (656.5,1052)
+    (659,1031) (665.7,1012.8) (677.6,994.7) (700.1,974.2) (725.5,961.2) (748.2,955.2)};
+  \coordinate (O) at (518.5,1259.5); \coordinate (A) at (842.5,1142.5); \coordinate (B) at (728.5,1043);
+  \draw (A) -- +(0,69.5) (A) -- +(66.5,20.5) (A) -- +(38.6,-66.5);
+  \draw (B) -- +(0,81) (B) -- +(73.5,22.7) (B) -- +(40.6,-70);
+  \begin{scope}[line width=1.6pt,line cap=butt,-{Latex[length=3.4mm,width=2mm]}]
+    \draw (O) -- (A); \draw (O) -- (B); \draw (A) -- (B);
+  \end{scope}
+  \node[lab] at (508,956) {$z$}; \node[lab] at (961,1271) {$y$}; \node[lab] at (485,1307) {$x$};
+  \node[lab] at (577,1165) {$\vect{R}_2$}; \node[lab] at (653,1230) {$\vect{R}_1$}; \node[lab] at (814.5,1099) {$\vect{R}$};
+  \node[lab] at (742.5,1112) {$x_2'$}; \node[lab] at (795,1046) {$y_2'$}; \node[lab] at (774,989) {$z_2'$};
+  \node[lab] at (856.5,1203) {$x_1'$}; \node[lab] at (906,1146) {$y_1'$}; \node[lab] at (890.5,1090) {$z_1'$};
+\end{tikzpicture}

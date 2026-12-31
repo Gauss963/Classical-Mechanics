@@ -1,0 +1,11 @@
+% Fig. 1.2: the vector r_ij between the ith and jth particles. Coordinates: pixels of PDF p. 16.
+\begin{tikzpicture}[scan]
+  \draw (617.5,151) -- (617.5,443); \draw (588,414) -- (830,414);
+  \node[lab] at (607.5,424) {$O$};
+  \foreach \p in {(761,156),(787,163),(729.5,190),(776,194.5),(812.5,199.5),(787,219),(719.5,235),
+    (826,233.5),(753,254.5),(729,263),(814,260.5),(831,266.5),(798,270),(767.5,281)} \node[dot] at \p {};
+  \coordinate (O) at (617.5,414); \coordinate (i) at (753,200); \coordinate (j) at (793.5,286);
+  \draw[vector,shorten >=2pt] (O) -- (i); \draw[vector,shorten >=2pt] (O) -- (j); \draw[vector,shorten >=2pt] (j) -- (i);
+  \node[dot] at (i) {}; \node[dot] at (j) {};
+  \node[lab] at (673,291) {$\vect{r}_i$}; \node[lab] at (753,340) {$\vect{r}_j$}; \node[lab] at (794,245) {$\vect{r}_{ij}$};
+\end{tikzpicture}

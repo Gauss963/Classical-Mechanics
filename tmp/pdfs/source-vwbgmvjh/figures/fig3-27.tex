@@ -1,0 +1,11 @@
+% Fig. 3.27: position vectors of the three-body problem. Coordinates: pixels of PDF p. 130.
+\begin{tikzpicture}[scan]
+  \coordinate (A) at (503,1320); \coordinate (B) at (919.5,1320.5); \coordinate (C) at (818,1075); \coordinate (M) at (686,1259);
+  \draw[vector,shorten >=1.5pt] (C) -- (A); \draw[vector,shorten >=1.5pt] (B) -- (C); \draw[vector,shorten >=1.5pt] (A) -- (B);
+  \draw[vector,shorten >=1.5pt] (M) -- (A); \draw[vector,shorten >=1.5pt] (M) -- (B); \draw[vector,shorten >=1.5pt] (M) -- (C);
+  \foreach \p in {A,B,C,M} \fill (\p) circle[radius=3.6];
+  \node[lab] at (485,1323) {$m_1$}; \node[lab] at (936,1324) {$m_2$}; \node[lab] at (824,1062) {$m_3$};
+  \node[lab] at (714,1251) {$CM$};
+  \node[lab] at (638,1189) {$s_2$}; \node[lab] at (887,1203) {$s_1$}; \node[lab] at (700,1335) {$s_3$};
+  \node[lab] at (619,1295) {$x_1$}; \node[lab] at (800,1276) {$x_2$}; \node[lab] at (761,1180) {$x_3$};
+\end{tikzpicture}

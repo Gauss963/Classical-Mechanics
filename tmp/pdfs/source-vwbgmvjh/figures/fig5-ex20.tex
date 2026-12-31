@@ -1,0 +1,15 @@
+% Chapter 5, Exercise 20: rod with a disk at its end (no number in the book). Coordinates: pixels of
+% PDF p. 245. The rod is an exact rectangle of width 8; its lower right corner touches the disk at the top.
+\begin{tikzpicture}[scan]
+  \draw[curve] (639.8,361.2) circle[radius=33.3];
+  \draw[curve,line join=miter] (639.8,327.9) -- (634.05,322.34) -- (792.05,158.84) -- (797.8,164.4) -- cycle;
+  \fill (795,156) circle[radius=4.4];
+  \draw[pointer,line width=.6pt] (834,165) .. controls (829,164.5) and (826,168) .. (822.7,164)
+    .. controls (821.5,161.5) and (826,159.5) .. (821,159.2) .. controls (815,159) and (810,161) .. (801,160.8);
+  \draw[pointer,line width=.6pt] (583,313.5) -- (602,321.5) .. controls (606,323.5) and (610.5,323.5) .. (609,320.5)
+    .. controls (606,316.5) and (609,316.5) .. (613,318.3) -- (629,324.5);
+  \begin{scope}[every node/.style={inner sep=0pt,font=\fontspec{texgyreheros-regular.otf}\fontsize{9.5}{11}\selectfont}]
+    \node[anchor=base west] at (838,169) {suspension}; \node[anchor=base west] at (838,190) {point};
+    \node[anchor=base east] at (575,318) {attachment}; \node[anchor=base east] at (575,340.5) {point};
+  \end{scope}
+\end{tikzpicture}

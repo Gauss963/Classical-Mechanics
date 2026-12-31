@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=.95]
+\draw[draw=Orbit,fill=Shade,thick] (-1.26,-1.48) rectangle (3.18,1.8);
+\draw[thick] (0,-2.6)--(0,3.1) (-2.35,0)--(4.2,0);
+\draw[axis] (.24,2.24)--(.24,3.1) node[right,midway] {$x^0$};
+\draw[axis] (3.32,-.26)--(4.2,-.26) node[below,midway] {$x^3$};
+\begin{scope}[rotate=20]
+ \draw[dashes] (-2.5,0)--(4.45,0) (0,-2.76)--(0,3.3);
+\end{scope}
+\draw[vector] (1.5,0) arc(0:20:1.5);
+\node[below] at (-1.2,-1.48) {$z_1$};
+\node[below] at (3,-1.48) {$z_2$};
+\node[right] at (3.18,-1.37) {$t_1$};
+\node[right] at (3.18,1.72) {$t_2$};
+\end{tikzpicture}

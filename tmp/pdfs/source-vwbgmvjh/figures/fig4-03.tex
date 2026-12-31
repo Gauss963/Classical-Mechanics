@@ -1,0 +1,23 @@
+% Fig. 4.3: direction cosines. Coordinates: pixels of PDF p. 145, origin (675.5,1230.5).
+% Directions (y down): i 129.83, i' 37.82, j' -26.66, k -90, k' -125.41 degrees.
+\begin{tikzpicture}[scan,
+  both/.style={line width=.5pt,{Latex[length=1.6mm,width=1.1mm]}-{Latex[length=1.6mm,width=1.1mm]}}]
+  \coordinate (O) at (675.5,1230.5);
+  \draw (O) -- (675.5,1051.5);
+  \draw (O) -- (854,1230.5);
+  \draw (O) -- (565,1363);
+  \draw[vector] (O) -- (675.5,1118); \draw[vector] (O) -- (788,1230.5); \draw[vector] (O) -- ++(129.83:112);
+  \draw[vector] (O) -- (776,1308.5); \draw[vector] (O) -- (800,1168); \draw[vector] (O) -- (600.5,1125);
+  \draw[both] ($(O)+(-125.41:64.5)$) arc[start angle=-125.41,end angle=-90,radius=64.5];
+  \draw[both] ($(O)+(-90:37)$) arc[start angle=-90,end angle=-26.66,radius=37];
+  \draw[both] ($(O)+(-26.66:51.5)$) arc[start angle=-26.66,end angle=0,radius=51.5];
+  \draw[both] ($(O)+(0:44.5)$) arc[start angle=0,end angle=37.82,radius=44.5];
+  \draw[both,dash pattern=on 4.5pt off 2pt] ($(O)+(129.83:37)$) arc[start angle=129.83,end angle=37.82,radius=37];
+  \node[lab] at (675,1042.5) {$z=x_3$}; \node[lab] at (606,1116) {$z'=x_3'$};
+  \node[lab] at (800,1152) {$y'=x_2'$}; \node[lab] at (851,1246) {$y=x_2$};
+  \node[lab] at (804,1322) {$x'=x_1'$}; \node[lab] at (603,1360) {$x=x_1$};
+  \node[lab] at (690,1127) {$\vect{k}$}; \node[lab] at (617,1182) {$\vect{k}'$}; \node[lab] at (743,1180) {$\vect{j}'$};
+  \node[lab] at (777,1248) {$\vect{j}$}; \node[lab] at (732,1293) {$\vect{i}'$}; \node[lab] at (598,1303) {$\vect{i}$};
+  \node[lab] at (652,1152) {$\theta_{33}$}; \node[lab] at (705,1184) {$\theta_{23}$}; \node[lab] at (748,1215) {$\theta_{22}$};
+  \node[lab] at (735.5,1253) {$\theta_{12}$}; \node[lab] at (680,1281) {$\theta_{11}$};
+\end{tikzpicture}

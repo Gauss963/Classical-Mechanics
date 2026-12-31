@@ -1,0 +1,1073 @@
+% Goldstein, Poole & Safko, Classical Mechanics, 3rd ed.
+% Chapter 6 (book pages 238--275, scan PDF pages 247--284)
+\chap{Oscillations}{Oscillations}
+% Source PDF 247
+\origpage{238}%
+A class of mechanical motions that can best be treated in the Lagrangian formulation is that of the oscillations of a system about positions of equilibrium. The theory of small oscillations finds widespread physical applications in acoustics, molecular spectra, vibrations of mechanisms, and coupled electrical circuits. If the deviations of the system from stable equilibrium conditions are small enough, the motion can generally be described as that of a system of coupled linear harmonic oscillators. It will be assumed the reader is familiar with the properties of a simple harmonic oscillator of one degree of freedom, both in free and forced oscillation, with and without damping. Here the emphasis will be on methods appropriate to discrete systems with more than one degree of freedom. As will be seen, the mathematical techniques required turn out to be very similar to those employed in studying rigid body motion, although the mechanical systems considered need not involve rigid bodies at all. Analogous treatments of oscillations about stable motions can also be developed, but these are most easily done in the Hamiltonian formulation presented in Chapter~\chr{8}.
+
+\sect{Formulation of the Problem}{FORMULATION OF THE PROBLEM}
+
+We consider conservative systems in which the potential energy is a function of position only. It will be assumed that the transformation equations defining the generalized coordinates of the system, $q_1,\ldots,q_n$, do not involve the time explicitly. Thus, time-dependent constraints are to be excluded. The system is said to be in \emph{equilibrium} when the generalized forces acting on the system vanish:
+\begin{equation}
+  Q_i = -\left(\pd{V}{q_i}\right)_0 = 0. \eqn{6.1}
+\end{equation}
+The potential energy therefore has an extremum at the equilibrium configuration of the system, $q_{01}$, $q_{02},\ldots,q_{0n}$. If the configuration is initially at the equilibrium position, with zero initial velocities $\dot{q}_n$, then the system will continue in equilibrium indefinitely. Examples of the equilibrium of mechanical systems are legion---a pendulum at rest, a suspension galvanometer at its zero position, an egg standing on end.
+
+An equilibrium position is classified as \emph{stable} if a small disturbance of the system from equilibrium results only in small bounded motion about the rest
+% Source PDF 248
+\origpage{239}%
+position. The equilibrium is \emph{unstable} if an infinitesimal disturbance eventually produces unbounded motion. A pendulum at rest is in stable equilibrium, but the egg standing on end is an obvious illustration of unstable equilibrium. It can be readily seen that when the extremum of $V$ is a minimum the equilibrium must be stable. Suppose the system is disturbed from the equilibrium by an increase in energy $\dd E$ above the equilibrium energy. If $V$ is a minimum at equilibrium, any deviation from this position will produce an increase in $V$. By the conservation of energy, the velocities must then decrease and eventually come to zero, indicating bound motion. On the other hand, if $V$ decreases as the result of some departure from equilibrium, the kinetic energy and the velocities increase indefinitely, corresponding to unstable motion. The same conclusion may be arrived at graphically by examining the shape of the potential energy curve, as shown symbolically in Fig.~\fr{6.1}. A more rigorous mathematical proof that stable equilibrium requires a minimum in $V$ will be given in the course of the discussion.
+
+\begin{figure}[htbp]
+  \centering
+  \input{figures/fig6-01}
+  \figcaption{6.1}{Shape of the potential energy curve at equilibrium.}
+\end{figure}
+
+We shall be interested in the motion of the system within the immediate neighborhood of a configuration of stable equilibrium. Since the departures from equilibrium are too small, all functions may be expanded in a Taylor series about the equilibrium, retaining only the lowest-order terms. The deviations of the generalized coordinates from equilibrium will be denoted by $\eta_i$:
+\begin{equation}
+  q_i = q_{0i} + \eta_i, \eqn{6.2}
+\end{equation}
+and these may be taken as the new generalized coordinates of the motion. Expanding the potential energy about $q_{0i}$, we obtain
+\begin{equation}
+  V(q_1,\ldots,q_n) = V(q_{01},\ldots,q_{0n}) + \left(\pd{V}{q_i}\right)_0\eta_i + \frac{1}{2}\left(\pdm{V}{q_i}{q_j}\right)_0\eta_i\eta_j + \cdots, \eqn{6.3}
+\end{equation}
+% Source PDF 249
+\origpage{240}%
+where the summation convention has been invoked, as usual. The terms linear in $\eta_i$ vanish automatically in consequence of the equilibrium conditions \er{6.1}. The first term in the series is the potential energy of the equilibrium position, and by shifting the arbitrary zero of potential to coincide with the equilibrium potential, this term may also be made to vanish. We are therefore left with the quadratic terms as the first approximation to $V$:
+\begin{equation}
+  V = \frac{1}{2}\left(\pdm{V}{q_i}{q_j}\right)_0\eta_i\eta_j = \frac{1}{2}V_{ij}\eta_i\eta_j, \eqn{6.4}
+\end{equation}
+where the second derivatives of $V$ have been designated by the constants $V_{ij}$ depending only upon the equilibrium values of the $q_i$'s. It is obvious from their definition that the $V_{ij}$'s are symmetrical, that is, that $V_{ij} = V_{ji}$. The $V_{ij}$ coefficients can vanish under a variety of circumstances. Thus, the potential can simply be independent of a particular coordinate, so that equilibrium occurs at any arbitrary value of that coordinate. We speak of such cases as \emph{neutral} or \emph{indifferent} equilibrium. It may also happen, for example, that the potential behaves like a quadratic at that point, again causing one or more of the $V_{ij}$'s to vanish.\ednote{``Quadratic'' should read ``quartic'': the second derivatives of a quadratic potential do not vanish.} Either situation calls for special treatment in the mathematical discussion that follows.
+
+A similar series expansion can be obtained for the kinetic energy. Since the generalized coordinates do not involve the time explicitly, the kinetic energy is a homogeneous quadratic function of the velocities (cf.\ Eq.~\er{1.71}):
+\begin{equation}
+  T = \half m_{ij}\dot{q}_i\dot{q}_j = \half m_{ij}\dot{\eta}_i\dot{\eta}_j. \eqn{6.5}
+\end{equation}
+The coefficients $m_{ij}$ are in general functions of the coordinates $q_k$, but they may be expanded in a Taylor series about the equilibrium configuration:
+\begin{equation*}
+  m_{ij}(q_1,\ldots,q_n) = m_{ij}(q_{01},\ldots,q_{0n}) + \left(\pd{m_{ij}}{q_k}\right)_0\eta_k + \cdots.
+\end{equation*}
+As Eq.~\er{6.5} is already quadratic in the $\dot{\eta}_i$'s, the lowest nonvanishing approximation to $T$ is obtained by dropping all but the first term in the expansions of $m_{ij}$. Denoting the constant values of the $m_{ij}$ functions at equilibrium by $T_{ij}$, we can therefore write the kinetic energy as
+\begin{equation}
+  T = \half T_{ij}\dot{\eta}_i\dot{\eta}_j. \eqn{6.6}
+\end{equation}
+
+It is again obvious that the constants $T_{ij}$ must be symmetric, since the individual terms in Eq.~\er{6.6} are unaffected by an interchange of indices. From Eqs.~\er{6.4} and \er{6.6}, the Lagrangian is given by
+\begin{equation}
+  L = \half(T_{ij}\dot{\eta}_i\dot{\eta}_j - V_{ij}\eta_i\eta_j). \eqn{6.7}
+\end{equation}
+Taking the $\eta$'s as the general coordinates, the Lagrangian of Eq.~\er{6.7} leads to the following $n$ equations of motion:
+\begin{equation}
+  T_{ij}\ddot{\eta}_{ij} + V_{ij}\eta_j = 0. \eqn{6.8}
+\end{equation}
+% Source PDF 250
+\origpage{241}%
+where explicit use has been made of the symmetry property of the $V_{ij}$ and $T_{ij}$ coefficients.\ednote{In Eq.~\er{6.8} $\ddot{\eta}_{ij}$ should be $\ddot{\eta}_j$.} Each of Eqs.~\er{6.8} will involve, in general, all of the coordinates $\eta_i$, and it is this set of simultaneous differential equations that must be solved to obtain the motion near the equilibrium.
+
+In almost all cases of interest, the kinetic energy term can be easily written so as to have no cross terms.\fn{Mathematically, we could go even further when the coordinates are Cartesian and making the $T_{ij} = \delta_{ij}$ by rescaling the coordinates. Such coordinates are called \emph{mass-weighted coordinates} since they are generated by dividing the coordinates by the square root of the mass. This transforms the kinetic energy to the form
+\begin{equation*}
+  T = \frac{\dot{\eta}_i\dot{\eta}_i}{2}.
+\end{equation*}
+This reduces the problem to the eigenvalue problem of Chapters~\chr{4} and \chr{5}, only in $n$ dimensions instead of three, however, the mathematical simplification can obscure the physics, since each coordinate can have a different characteristic scale.} This corresponds to the Lagrangian\ednote{In the footnote on mass-weighted coordinates, ``dividing'' should read ``multiplying'': $\eta_i = \sqrt{m_i}\,x_i$.}
+\begin{equation}
+  L = \half(T_i\dot{\eta}_i^2 - V_{ij}\eta_i\eta_j), \eqn{6.9}
+\end{equation}
+which generates the following equations of motion
+\begin{equation}
+  T_i\ddot{\eta}_i + V_{ij}\eta_j = 0. \qquad\quad \text{(no sum over $i$)} \eqn{6.10}
+\end{equation}
+
+\sect{The Eigenvalue Equation and the Principal Axis Transformation}{THE EIGENVALUE EQUATION AND THE PRINCIPAL AXIS TRANSFORMATION}
+
+The equations of motion \er{6.8} are linear differential equations with constant coefficients, of a form familiar from electrical circuit theory. We are therefore led to try an oscillatory solution of the form
+\begin{equation}
+  \eta_i = Ca_ie^{-i\omega t}. \eqn{6.11}
+\end{equation}
+Here $Ca_i$ gives the complex amplitude of the oscillation for each coordinate $\eta_i$, the factor $C$ being introduced for convenience as a scale factor, the same for all coordinates. It is understood of course that it is the real part of Eq.~\er{6.9} that is to correspond to the actual motion. Substitution of the trial solution \er{6.9} into the equations of motion leads to the following equations for the amplitude factors:\ednote{Both references to \er{6.9} in this paragraph should be to Eq.~\er{6.11}.}
+\begin{equation}
+  (V_{ij}a_j - \omega^2T_{ij}a_j) = 0. \eqn{6.12}
+\end{equation}
+
+Equations \er{6.12} constitute $n$ linear homogeneous equations for the $a_i$'s, and consequently can have a nontrivial solution only if the determinant of the coefficients vanishes:
+% Source PDF 251
+\origpage{242}%
+\begin{equation}
+  \begin{vmatrix}
+    V_{11}-\omega^2T_{11} & V_{12}-\omega^2T_{12} & \ldots\\
+    V_{21}-\omega^2T_{21} & V_{22}-\omega^2T_{22} & \\
+    V_{31}-\omega^2T_{31} & & \\
+    \vdots & &
+  \end{vmatrix} = 0. \eqn{6.13}
+\end{equation}
+This determinantal condition is in effect an algebraic equation of the $n$th degree for $\omega^2$, and the roots of the determinant provide the frequencies for which Eq.~\er{6.11} represents a correct solution to the equations of motion. For each of these values of $\omega^2$, Eqs.~\er{6.12} may be solved for the amplitudes of $a_i$, or more precisely, for $n-1$ of the amplitudes in terms of the remaining $a_i$.
+
+Equations \er{6.12} represent a type of eigenvalue equation, for writing $T_{ij}$ as an element of the matrix $\mat{T}$, the equations may be written
+\begin{equation}
+  \mat{V}\vect{a} = \lambda\mat{T}\vect{a}. \eqn{6.14}
+\end{equation}
+Here the effect of $\mat{V}$ on the eigenvector $\vect{a}$ is not merely to reproduce the vector times the factor $\lambda$, as in the ordinary eigenvalue problem. Instead, the eigenvector is such that $\mat{V}$ acting on $\vect{a}$ produces a multiple of the result of $\mat{T}$ acting on $\vect{a}$. We shall show that the eigenvalues $\lambda$ for which Eq.~\er{6.14} can be satisfied are all real in consequence of the symmetric and reality properties of $\mat{T}$ and $\mat{V}$, and, in fact, must be positive. It will also be shown that the eigenvectors $\vect{a}$ are orthogonal---in a sense. In addition, the matrix of the eigenvectors, $\mat{A}$, diagonalizes \emph{both} $\mat{T}$ and $\mat{V}$, the former to the unit matrix $\vect{1}$ and the latter to a matrix whose diagonal elements are the eigenvalues $\lambda$. Most importantly it is necessary to show that $\vect{a}$ and $\lambda$ are real.
+
+Proceeding as in Section~\sr{5.4}, let $\vect{a}_k$ be a column matrix representing the $k$th eigenvector, satisfying the eigenvalue equation\fn{It hardly need be added that there is \emph{no} summation over $k$ in Eq.~\er{6.15}. Indeed, in this chapter the summation convention will apply only to the components of matrices or tensors (of any rank) and \emph{not} to the matrices and tensors themselves.}
+\begin{equation}
+  \mat{V}\vect{a}_k = \lambda_k\mat{T}\vect{a}_k. \eqn{6.15}
+\end{equation}
+Assume now that the only solution to Eq.~\er{6.15} involves complex $\lambda$ and $\vect{a}_k$. The adjoint equation, i.e., the transposed complex conjugate equation, for $\lambda_l$ has the form
+\begin{equation}
+  \vect{a}_l^\dagger\mat{V} = \lambda_l^*\vect{a}_l^\dagger\mat{T}. \eqn{6.16}
+\end{equation}
+Here $\vect{a}_l^\dagger$ stands for the adjoint vector---the complex conjugate row matrix---and explicit use has been made of the fact that the $\mat{V}$ and $\mat{T}$ matrices are real and symmetric. Multiply Eq.~\er{6.16} from the right by $\vect{a}_k$ and subtract the result of the similar product of Eq.~\er{6.15} from the left with $\vect{a}_l^\dagger$. The left-hand side of the difference equation vanishes, leaving only
+\begin{equation}
+  0 = (\lambda_k - \lambda_l^*)\vect{a}_l^\dagger\mat{T}\vect{a}_k. \eqn{6.17}
+\end{equation}
+
+% Source PDF 252
+\origpage{243}%
+When $l = k$, Eq.~\er{6.17} becomes
+\begin{equation}
+  (\lambda_k - \lambda_k^*)\vect{a}_k^\dagger\mat{T}\vect{a}_k = 0. \eqn{6.18}
+\end{equation}
+That the matrix product in Eq.~\er{6.18} is real can be shown immediately by taking its complex conjugate and using the symmetry property of $\mat{T}$. However, we want to prove that the matrix product is not only real but is positive definite. For this purpose, separate $\vect{a}_k$ into its real and imaginary components.
+\begin{equation*}
+  \vect{a}_k = \bvec{\alpha}_k + i\bvec{\beta}_k.
+\end{equation*}
+The matrix product can then be written as
+\begin{equation}
+  \vect{a}_k^\dagger\mat{T}\vect{a}_k = \tilde{\bvec{\alpha}}_k\mat{T}\bvec{\alpha}_k + \tilde{\bvec{\beta}}_k\mat{T}\bvec{\beta}_k + i(\tilde{\bvec{\alpha}}_k\mat{T}\bvec{\beta}_k - \tilde{\bvec{\beta}}_k\mat{T}\bvec{\alpha}_k). \eqn{6.19}
+\end{equation}
+The imaginary term vanishes by virtue of the symmetry of $\mat{T}$ and therefore, as noted earlier, the matrix product is real. Further, the kinetic energy in Eq.~\er{6.6} can be rewritten in terms of a column matrix $\dot{\bvec{\eta}}$ as
+\begin{equation}
+  T = \half\tilde{\dot{\bvec{\eta}}}\mat{T}\dot{\bvec{\eta}}. \eqn{6.20}
+\end{equation}
+Hence, the first two terms in Eq.~\er{6.18} are twice the kinetic energies when the velocity matrix $\dot{\bvec{\eta}}_k$ has the values $\bvec{\alpha}_k$ and $\bvec{\beta}_k$, respectively.\ednote{The two terms meant are those of Eq.~\er{6.19}, not \er{6.18}.} Now, a kinetic energy by its physical nature must be positive definite for real velocities, and therefore the matrix product in Eq.~\er{6.18} cannot be zero. It follows that the eigenvalues $\lambda_k$ must be real.
+
+Since the eigenvalues are real, the ratios of the eigenvector components $a_{jk}$ determined by Eqs.~\er{6.15} must all be real. There is still some indeterminateness of course since the value of a particular one of the $a_{jk}$'s can still be chosen at will without violating Eqs.~\er{6.15}. We can require however that this component shall be real, and the reality of $\lambda_k$ then ensures the reality of all the other components. (Any complex phase factor in the amplitude of the oscillation will be thrown into the factor $C$, Eq.~\er{6.11}.) Multiply now Eq.~\er{6.15} by $\tilde{\vect{a}}_k$ from the left and solve for $\lambda_k$:
+\begin{equation}
+  \lambda_k = \frac{\tilde{\vect{a}}_k\mat{V}\vect{a}_k}{\tilde{\vect{a}}_k\mat{T}\vect{a}_k}. \eqn{6.21}
+\end{equation}
+The denominator of this expression is equal to twice the kinetic energy for velocities $a_{ik}$ and since the eigenvectors are all real, the sum must be positive definite. Similarly, the numerator is the potential energy for coordinates $a_{ik}$, and the condition that $V$ be a minimum at equilibrium requires that the sum must be positive or zero. Neither numerator nor denominator can be negative, and the denominator cannot be zero, hence $\lambda$ is always finite and positive. (It may however be zero.) Recall that $\lambda$ stands for $\omega^2$, so that positive $\lambda$ corresponds to real frequencies of oscillation. Were the potential not a local minimum, the numerator in Eq.~\er{6.21}
+% Source PDF 253
+\origpage{244}%
+might be negative, giving rise to imaginary frequencies that would produce an unbounded exponential increase of the $\eta_i$ with time. Such motion would obviously be unstable, and we have here the promised mathematical proof that a minimum of the potential is required for stable motion.
+
+Let us return for the moment to Eq.~\er{6.17} which, in view of the reality of the eigenvalues and eigenvectors, can be written
+\begin{equation}
+  (\lambda_k - \lambda_l)\tilde{\vect{a}}_l\mat{T}\vect{a}_k = 0. \eqn{6.17'}
+\end{equation}
+If all the roots of the secular equation are distinct, then Eq.~\er{6.17'} can hold only if the matrix product vanishes for $l$ not equal to $k$:
+\begin{equation}
+  \tilde{\vect{a}}_l\mat{T}\vect{a}_k = 0, \quad l \neq k. \eqn{6.22a}
+\end{equation}
+It has been remarked several times that the values of the $a_{jk}$'s are not completely fixed by the eigenvalue equations \er{6.12}. We can remove this indeterminacy by requiring further that
+\begin{equation}
+  \tilde{\vect{a}}_k\mat{T}\vect{a}_k = 1. \eqn{6.22b}
+\end{equation}
+There are $n$ such equations (\reflink{eq:6.22a}{6.22}), and they uniquely fix the one arbitrary component of each of the $n$ eigenvectors $\vect{a}_k$.\fn{Equation \er{6.22b} may be put in a form that explicitly shows that it suffices to remove the indeterminacy in the $a_{jk}$'s. Suppose it is the magnitude of $a_{1k}$ that is to be evaluated; the ratio of all the other $a_{jk}$'s to $a_{1k}$ is obtained from Eqs.~\er{6.12}. Then Eq.~\er{6.22b} can be written as
+\begin{equation*}
+  \sum_{i,j}T_{ij}\frac{a_{ik}}{a_{1k}}\frac{a_{jk}}{a_{1k}} = \frac{1}{a_{1k}^2}.
+\end{equation*}
+The left-hand side is completely determined from the eigenvalue equations and may be evaluated directly to provide $a_{1k}$.} If we form all the eigenvectors $\vect{a}_k$ into a square matrix $\mat{A}$ with components $a_{jk}$ (cf.\ Section~\sr{4.6}), then the two equations (\reflink{eq:6.22a}{6.22a} and \reflink{eq:6.22b}{b}) can be combined into one matrix equation:
+\begin{equation}
+  \tilde{\mat{A}}\mat{T}\mat{A} = \vect{1}. \eqn{6.23}
+\end{equation}
+
+When two or more of the roots are repeated, the argument leading to Eq.~\er{6.22a} falls through for $\lambda_l = \lambda_k$. We shall reserve a discussion of this exceptional case of \emph{degeneracy} for a later time. For the present, suffice it to state that a set of $a_{jk}$ coefficients can always be found that satisfies both the eigenvalue conditions Eqs.~\er{6.10}, and Eq.~\er{6.22a}, so that Eq.~\er{6.23} always holds.\ednote{The eigenvalue conditions are Eqs.~\er{6.12}, not the equations of motion \er{6.10}.}
+
+In Chapter~\chr{4}, the \emph{similarity} transformation of a matrix $\mat{C}$ by a matrix $\mat{B}$ was defined by the equation (cf.\ Eq.~\er{4.41}:
+\begin{equation*}
+  \mat{C}' = \mat{B}\mat{C}\mat{B}^{-1}.
+\end{equation*}
+% Source PDF 254
+\origpage{245}%
+We now introduce the related concept of the \emph{congruence} transformation of $\mat{C}$ by $\mat{A}$ according to the relation
+\begin{equation}
+  \mat{C}' = \tilde{\mat{A}}\mat{C}\mat{A}. \eqn{6.24}
+\end{equation}
+If $\mat{A}$ is orthogonal, so that $\tilde{\mat{A}} = \mat{A}^{-1}$, there is no essential difference between the two types of transformation (as may be seen by denoting $\mat{A}^{-1}$ by the matrix $\mat{B}$). Equation \er{6.23} can therefore be read as the statement that $\mat{A}$ transforms $\mat{T}$ by a congruence transformation into a diagonal matrix, in particular into the unit matrix.
+
+If a diagonal matrix $\bvec{\lambda}$ with elements $\lambda_{ik} = \lambda_k\delta_{ik}$ is introduced, the eigenvalue equations \er{6.15} may be written
+\begin{equation*}
+  V_{ij}a_{jk} = T_{ij}a_{jl}\lambda_{lk},
+\end{equation*}
+which becomes in matrix notation
+\begin{equation}
+  \mat{V}\mat{A} = \mat{T}\mat{A}\bvec{\lambda}. \eqn{6.25}
+\end{equation}
+Multiplying by $\tilde{\mat{A}}$ from the left, Eq.~\er{6.25} takes the form
+\begin{equation*}
+  \tilde{\mat{A}}\mat{V}\mat{A} = \tilde{\mat{A}}\mat{T}\mat{A}\bvec{\lambda},
+\end{equation*}
+which by Eq.~\er{6.23} reduces to
+\begin{equation}
+  \tilde{\mat{A}}\mat{V}\mat{A} = \bvec{\lambda}. \eqn{6.26}
+\end{equation}
+Our final equation \er{6.26} states that a congruence transformation of $\mat{V}$ by $\mat{A}$ changes it into a diagonal matrix whose elements are the eigenvalues $\lambda_k$. Eq.~\er{6.26} has solutions\ednote{In Eq.~\er{6.26'} $\bvec{\lambda}$ should be the number $\lambda$, and the equation holds only for $\mat{T} = \vect{1}$.}
+\begin{equation}
+  |\mat{V} - \bvec{\lambda}\vect{1}| = 0. \eqn{6.26'}
+\end{equation}
+In summary we can use normalized Cartesian coordinates so that $T_{ij} = \delta_{ij}$ which reduces the physics to solving
+\begin{equation*}
+  \tilde{\mat{A}}\mat{A} = \vect{1}\quad\er{4.36} \qquad\text{and}\qquad \tilde{\mat{A}}\mat{V}\mat{A} = \mat{V}_{\mathrm{diagonal}}\quad\er{6.26},
+\end{equation*}
+or we may choose more general goordinates where $T_{ij} \neq \delta_{ij}$, even allowing $T_{ij} = T_{ji} \neq 0$ for $i \neq j$, and use
+\begin{equation*}
+  \tilde{\mat{A}}\mat{T}\mat{A} = \vect{1}\quad\er{6.23} \qquad\text{and}\qquad \tilde{\mat{A}}\mat{V}\mat{A} = \mat{V}_{\mathrm{diagonal}}\quad\er{6.26},
+\end{equation*}
+to solve the general problem.
+
+As an example, we consider a particle of mass $m$ with two degrees of freedom $(x_1,x_2)$ that obeys the Lagrangian (cf.\ Eq.~\er{6.9})
+\begin{equation*}
+  L = \half m(\dot{x}_1^2 + \dot{x}_2^2) - \half V_{ij}x_ix_j
+\end{equation*}
+% Source PDF 255
+\origpage{246}%
+where the $V_{ij}$ are constants. The congruence transformation \er{6.26} has solutions only when Eq.~\er{6.26'} is satisfied, so
+\begin{equation*}
+  \begin{vmatrix}
+    V_{11}-\lambda & V_{12}\\
+    V_{21} & V_{22}-\lambda
+  \end{vmatrix} = 0
+\end{equation*}
+This equation has two solutions:
+\begin{align*}
+  \lambda_1 &= \half\Bigl(V_{11} + V_{22} + \sqrt{(V_{11}-V_{22})^2 + 4V_{12}V_{21}}\,\Bigr)\\
+  \lambda_2 &= \half\Bigl(V_{11} + V_{22} - \sqrt{(V_{11}-V_{22})^2 + 4V_{12}V_{21}}\,\Bigr).
+\end{align*}
+Associated with the eigenvalues $\lambda_i$ are the eigenvectors $a_{ij}$ that satisfy
+\begin{equation*}
+  a_{ij}(V_{ij} - \lambda_i\delta_{ij}) = 0 \quad\text{and}\quad a_{i1}^2 + a_{i2}^2 = 1 \quad\text{(no sum on $i$)}
+\end{equation*}
+
+We consider two limiting cases. The first case assumes $V_{11} > V_{22} > 0$ and $0 \neq V_{21} = V_{12} \ll (V_{11}-V_{22})$. We write the small quantity $\delta = [V_{12}/(V_{11}-V_{22})]$ then, to first order in $\delta$, the eigenvalues are
+\begin{equation}
+  \begin{aligned}
+    \lambda_1 &= V_{11} + V_{12}\delta\\
+    \lambda_2 &= V_{22} - V_{12}\delta
+  \end{aligned} \eqn{6.27}
+\end{equation}
+whose eigenvectors are, to lowest order in $\delta$,\ednote{The terms $\delta^3/2$ in Eq.~\er{6.28} should be $3\delta^3/2$.}
+\begin{equation}
+  \vect{a} = \begin{bmatrix} a_{11} & a_{21}\\ a_{12} & a_{22} \end{bmatrix}
+  = \begin{bmatrix} 1 - \frac{\delta^2}{2} & -\delta + \frac{\delta^3}{2}\\[1ex]
+    \delta - \frac{\delta^3}{2} & 1 - \frac{\delta^2}{2} \end{bmatrix}. \eqn{6.28}
+\end{equation}
+
+These correspond to the relations
+\begin{equation*}
+  a_{11} = a_{22} \quad\text{and}\quad a_{12} = -a_{21}.
+\end{equation*}
+
+The other limiting case assumes $V_{12} > V_{22} > 0$ and $(V_{11}-V_{22}) \ll V_{12} = V_{21}$. We now write $\varepsilon = (V_{11}-V_{22})/8V_{12}$, which is a small quantity. To first order in $\varepsilon$ the eigenvalues are
+\begin{equation}
+  \begin{aligned}
+    \lambda_1 &= \half(V_{11}+V_{22}) + V_{12} + (V_{11}-V_{22})\varepsilon\\
+    \lambda_2 &= \half(V_{11}+V_{22}) - V_{12} - (V_{11}-V_{22})\varepsilon
+  \end{aligned} \eqn{6.29}
+\end{equation}
+whose eigenvectors are, to lowest order in $\varepsilon$,
+\begin{equation}
+  \vect{a} = \begin{bmatrix} a_{11} & a_{21}\\ a_{12} & a_{22} \end{bmatrix}
+  = \begin{bmatrix} \frac{1}{\sqrt{2}}(1+2\varepsilon) & -\frac{1}{\sqrt{2}}(1-2\varepsilon)\\[1ex]
+    \frac{1}{\sqrt{2}}(1-2\varepsilon) & \frac{1}{\sqrt{2}}(1+2\varepsilon) \end{bmatrix}. \eqn{6.30}
+\end{equation}
+% Source PDF 256
+\origpage{247}%
+The relations among the components of the eigenvectors are different than in the previous example. Here $a_{12} = -a_{21}$ is slightly less than $1/\sqrt{2}$ while $a_{11} = a_{22}$ is slightly greater than $1/\sqrt{2}$.
+
+The preceding approximations looked at the behavior of the eigenvalues and eigenvectors in limiting cases. The qualitative changes in these quantities as a function of $V_{12}/(V_{11}-V_{22})$ from zero to three are shown in Fig.~\fr{6.2}. We shall return to this example after considering the general problem of multiple roots of the eigenvalue equation \er{6.26'}.
+
+\begin{figure}[htbp]
+  \centering
+  \input{figures/fig6-02}
+  \figcaption{6.2}{Behavior of the (a) eigenvalues and (b) eigenvector components as the energy ratio $\frac{V_{12}}{V_{11}-V_{22}}$ changes from 0 to 3.}
+\end{figure}
+
+It remains only to consider the case of multiple roots to the secular equation, a situation that is more annoying in the mathematical theory than it is in practice. If one or more of the roots is repeated, it is found that the number of independent equations among the eigenvalues is insufficient to determine even the ratio of the eigenvector components. Thus, if the eigenvalue $\lambda$ is a double root, any two of the components $a_i$ may be chosen arbitrarily, the rest being fixed by the eigenvalue equations.
+
+In general, any pair of eigenvectors randomly chosen out of the infinite set of allowed vectors will not be orthogonal. Nevertheless, it is always possible to construct a pair of allowed vectors that are orthogonal, and these can be used to form the orthogonal matrix $\mat{A}$. Consider for simplicity the procedure to be followed for a double root. Let $\vect{a}_k'$ and $\vect{a}_l'$ be any two allowable eignenvectors for a given
+% Source PDF 257
+\origpage{248}%
+double root $\lambda$, which have been normalized so as to satisfy Eq.~\er{6.22b}. Any linear combination of $\vect{a}_k'$ and $\vect{a}_l'$ will also be an eigenvector for the root $\lambda$. We therefore seek to construct a vector $\vect{a}_l$,
+\begin{equation}
+  \vect{a}_l = c_1\vect{a}_k' + c_2\vect{a}_l', \eqn{6.31}
+\end{equation}
+where $c_1$ and $c_2$ are constants such that $\vect{a}_l$ is orthogonal to $\vect{a}_k'$. The orthogonality condition, Eq.~\er{6.22a}, then requires that
+\begin{equation*}
+  \tilde{\vect{a}}_l\mat{T}\vect{a}_k' = c_1 + c_2\tilde{\vect{a}}_l'\mat{T}\vect{a}_k' = 0,
+\end{equation*}
+where use has been made of the normalization of $\vect{a}_k'$. It therefore follows that the ratio of $c_1$ to $c_2$ must be given by
+\begin{equation}
+  \frac{c_1}{c_2} = -\tilde{\vect{a}}_l'\mat{T}\vect{a}_k' \equiv -\tau_l. \eqn{6.32}
+\end{equation}
+
+We can illustrate these ideas by again considering our two-dimensional example given by Eqs.~\er{6.27} through \er{6.30}. The two limiting cases of the off-diagonal potential term $V_{12}$, being much less than and much greater than the difference factor $(V_{11}-V_{22})$, provide an excellent example of the problems introduced by degeneracy. When
+\begin{equation*}
+  V_{11} = V_{22} = V_0, \quad V_{12} = 0,
+\end{equation*}
+the two eigenvalues become the same, $\lambda_1 = \lambda_2 = V_0$.
+
+If the limit is taken by letting $V_{12} \to 0$ first and then taking the limit $(V_{11} \to V_{22})$, the eigenvectors in Eqs.~\er{6.28} become
+\begin{equation}
+  \vect{a}_1 = \begin{pmatrix} 1\\ 0 \end{pmatrix} \qquad\text{and}\qquad \vect{a}_2 = \begin{pmatrix} 0\\ 1 \end{pmatrix}. \eqn{6.33}
+\end{equation}
+If the limit is taken in the reverse order, Eqs.~\er{6.30} give
+\begin{equation}
+  \vect{b}_1 = \begin{pmatrix} \frac{1}{\sqrt{2}}\\[1ex] \frac{1}{\sqrt{2}} \end{pmatrix} \qquad\text{and}\qquad
+  \vect{b}_2 = \begin{pmatrix} -\frac{1}{\sqrt{2}}\\[1ex] \frac{1}{\sqrt{2}} \end{pmatrix}, \eqn{6.34}
+\end{equation}
+where $\vect{b}$ is used for the eigenvectors in Eqs.~\er{6.34} to avoid confusion with the eigenvectors in Eqs.~\er{6.33}. Each of the eigenvectors in \er{6.33} and \er{6.34} are linear combinations of the other set of eigenvectors. For example,
+\begin{equation*}
+  \vect{b}_1 = \frac{1}{\sqrt{2}}(\vect{a}_1 + \vect{a}_2), \enspace\text{and}\quad \vect{b}_2 = \frac{1}{\sqrt{2}}(\vect{a}_2 - \vect{a}_1),
+\end{equation*}
+so either set of eigenvectors is a linear combination of the other, as was discussed in this section. These results obviously generalize to the infinite set
+\begin{equation*}
+  \vect{a}_1 = \begin{pmatrix} a\\ b \end{pmatrix} \quad\text{and}\quad \vect{a}_2 = \begin{pmatrix} -b\\ a \end{pmatrix},
+\end{equation*}
+% Source PDF 258
+\origpage{249}%
+where $a$ and $b$ are any pairs of numbers that satisfy
+\begin{equation*}
+  a^2 + b^2 = 1.
+\end{equation*}
+This shows that there is an infinite set of possible eigenvectors in the case of degeneracy.
+
+There is another way to consider the significance of these results. The approximate eigenvectors in Eqs.~\er{6.28} are for the case where the main potential energy terms are $V_{11}$ and $V_{22}$, which are at diagonal positions, and the $V_{12}$ are in the off-diagonal positions. If we take the eigenvectors of Eq.~\er{6.30} in the limit $\varepsilon \to 0$ and let the eigenvectors of Eqs.~\er{6.30} transform $V$ as $\vect{V}' = \tilde{\vect{A}}\vect{V}\vect{A}$, we obtain the transformed potential energy tensor
+\begin{equation*}
+  \vect{V}' = \begin{pmatrix*}[l]
+    \half(V_{11}+V_{22}) + V_{12} & \half(V_{11}-V_{22})\\[.6ex]
+    \half(V_{11}-V_{22}) & \half(V_{11}+V_{22}) - V_{12}
+  \end{pmatrix*}
+\end{equation*}
+in which the difference term $(V_{11}-V_{22})$ is off-diagonal.\ednote{With the eigenvectors of Eq.~\er{6.30} both off-diagonal elements should be $-\half(V_{11}-V_{22})$.} Thus, the set of eigenvectors given by Eqs.~\er{6.30} are for the physical situation in which the small energy term $(V_{11}-V_{22})$ is off-diagonal.
+
+Returning to the main discussion, the requirement that $\vect{a}_l$ of Eq.~\er{6.32} be normalized provides another condition on the two coefficients, which in terms of $\tau_l$ defined by Eq.~\er{6.32} takes the form\ednote{The vector $\vect{a}_l$ is defined by Eq.~\er{6.31}, not \er{6.32}.}
+\begin{equation*}
+  \tilde{\vect{a}}_l\mat{T}\vect{a}_l = 1 = c_1^2 + c_2^2 + 2c_1c_2\tau_l.
+\end{equation*}
+Together the two equations fix the coefficients $c_1$ and $c_2$, and therefore the vector $\vect{a}_l$. Both $\vect{a}_l$ and $\vect{a}_k \equiv \vect{a}_k'$ are automatically orthogonal to the eigenvectors of the other distinct eigenvalues, for then the argument based on Eq.~\er{6.17'} remains valid. Hence, we have a set of $n$ eigenvectors $\vect{a}_j$ whose components form the matrix $\mat{A}$ satisfying Eq.~\er{6.23}.
+
+A similar procedure is followed for a root of higher multiplicity. If $\lambda$ is an $m$-fold root, then orthogonal normalized eigenvectors are formed out of linear combinations of any of the $m$ corresponding eigenvectors $\vect{a}_1',\ldots,\vect{a}_m'$. The first of the ``orthonormal'' eigenvectors $\vect{a}_1$ is then chosen as a multiple of $\vect{a}_1'$; $\vect{a}_2$ is taken as a linear combination of $\vect{a}_1'$ and $\vect{a}_2'$; and so on. In this manner, the number of constants to be determined is equal to the sum of the first $m$ integers, or $\half m(m-1)$.\ednote{The sum of the first $m$ integers is $\half m(m+1)$.} The normalization requirements provide $m$ conditions, while there are $\half m(m-1)$ orthogonality conditions, and together these are just enough to fix the constants uniquely.
+
+This processes of constructing orthogonalized eigenvectors in the case of multiple roots is completely analogous to the Gram-Schmidt method of constructing a sequence of orthogonal functions out of any arbitrary set of functions. Phrased in geometrical language, it is also seen to be identical with the procedure followed in Chapter~\chr{5} for multiple eigenvalues of the inertia tensor. For example, the added indeterminacy in the eigenvector components for a double root means that all of the vectors in a \emph{plane} are eigenvectors. We merely choose any two perpendicular
+% Source PDF 259
+\origpage{250}%
+directions in the plane as being the new principal axes, with the eigenvectors in $\mat{A}$ as unit vectors along these axes.
+
+\sect{Frequencies of Free Vibration, and Normal Coordinates}{FREQUENCIES OF FREE VIBRATION, AND NORMAL COORDINATES}
+
+The somewhat lengthy arguments of the preceding section demonstrate that the equations of motion will be satisfied by an oscillatory solution of the form \er{6.11}, not merely for one frequency but in general for a set of $n$ frequencies $\omega_k$. A complete solution of the equations of motion therefore involves a superposition of oscillations with all the allowed frequencies. Thus, if the system is displaced slightly from equilibrium and then released, the system performs small oscillations about the equilibrium with the frequencies $\omega_1, \ldots, \omega_n$. The solutions of the secular equation are therefore often designated as the frequencies of \emph{free vibration} or as the \emph{resonant frequencies} of the system.
+
+The general solution of the equations of motion may now be written as a summation over an index $k$:
+\begin{equation}
+\eta_i = C_k a_{ik} e^{-i\omega_k t}, \eqn{6.35}
+\end{equation}
+there being a complex scale factor $C_k$ for each resonant frequency. It might be objected that for each solution $\lambda_k$ of the secular equation there are two resonant frequencies $+\omega_k$ and $-\omega_k$. The eigenvector $\vect{a}_k$ would be the same for the two frequencies, but the scale factors $C_k^+$ and $C_K^-$ could conceivably be different.\ednote{The subscript of $C_K^-$ should be $k$, as in Eq.~\er{6.35'}.} On this basis, the general solution should appear as
+\begin{equation}
+\eta_i = a_{ik}(C_k^+ e^{+i\omega_k t} + C_k^- e^{-i\omega_k t}). \eqn{6.35'}
+\end{equation}
+Recall however that the actual motion is the real part of the complex solution, and the real part of either \er{6.35} or \er{6.35'} can be written in the form
+\begin{equation}
+\eta_i = f_k a_{ik} \cos(\omega_k t + \delta_k), \eqn{6.36}
+\end{equation}
+where the amplitude $f_k$ and the phase $\delta_k$ are determined form the initial conditions. Either of the solutions (\er{6.35} and \er{6.36}) will therefore represent the actual motion, and the former of course is the more convenient.
+
+The orthogonality properties of $\mat{A}$ greatly facilitate the determination of the scale factors $C_k$ in terms of the initial conditions. At $t = 0$, the real part of Eq.~\er{6.35} reduces to
+\begin{equation}
+\eta_i(0) = \operatorname{Re} C_k a_{ik}, \eqn{6.37}
+\end{equation}
+where Re stands for ``real part of.'' Similarly, the initial value of the velocities is obtained as
+\begin{equation}
+\dot{\eta}_i(0) = \operatorname{Im} C_k a_{ik} \omega_k, \eqn{6.38}
+\end{equation}
+% Source PDF 260
+\origpage{251}%
+where $\operatorname{Im} C_k$ denotes the imaginary part of $C_k$. From these $2n$ equations, the real and imaginary parts of the $n$ constants $C_k$ may be evaluated. To solve Eq.~\er{6.37}, for example, let us first write it in terms of column matrices $\bvec{\eta}(0)$ and $\mat{C}$:
+\begin{equation}
+\bvec{\eta}(0) = \mat{A} \operatorname{Re} \mat{C}. \eqn{6.37'}
+\end{equation}
+If we multiply by $\tilde{\mat{A}}\mat{T}$ from the left and use Eq.~\er{6.23}, we immediately obtain a solution for $\operatorname{Re} \mat{C}$:
+\begin{equation*}
+\operatorname{Re} \mat{C} = \tilde{\mat{A}}\mat{T}\bvec{\eta}(0),
+\end{equation*}
+or, taking the $l$th component,
+\begin{equation}
+\operatorname{Re} C_l = a_{jl} T_{jk} \eta_k(0). \eqn{6.39}
+\end{equation}
+A similar procedure leads to the imaginary part of the scale factors as\fn{The summation over $j$ and $k$ is shown explicitly because there is no summation over the repeated subscript $l$.}
+\begin{equation}
+\operatorname{Im} C_l = \frac{1}{\omega_l} \sum_{j,k} a_{jl} T_{jk} \dot{\eta}_k(0). \eqn{6.40}
+\end{equation}
+Equations \er{6.39} and \er{6.40} thus permit the direct computation of the complex factors $C_l$ (and therefore the amplitudes and phases) in terms of the initial conditions and the matrices $\mat{T}$ and $\mat{A}$.
+
+The solution for each coordinate, Eq.~\er{6.35}, is in general a sum of simple harmonic oscillations in all of the frequencies $\omega_k$ satisfying the secular equation. Unless it happens that all of the frequencies are commensurable, that is, rational fractions of each other, $\eta_i$ never repeats its initial value and is therefore not itself a periodic function of time. However, it is possible to transform from the $\eta_i$ to a new set of generalized coordinates that are all simple periodic functions of time---a set of variables known as the \emph{normal coordinates}.
+
+We define a new set of coordinates $\zeta_j$
+\begin{equation}
+\eta_i = a_{ij} \zeta_j, \eqn{6.41}
+\end{equation}
+or, in terms of single column matrices $\bvec{\eta}$ and $\bvec{\zeta}$,
+\begin{equation}
+\bvec{\eta} = \mat{A}\bvec{\zeta}. \eqn{6.41'}
+\end{equation}
+The potential energy, Eq.~\er{6.4}, is written in matrix notation as
+\begin{equation}
+V = \half \tilde{\bvec{\eta}}\mat{V}\bvec{\eta}. \eqn{6.42}
+\end{equation}
+Now, the single-row transpose matrix $\tilde{\bvec{\eta}}$ is related to $\tilde{\bvec{\zeta}}$ by the equation
+\begin{equation*}
+\tilde{\bvec{\eta}} = \widetilde{\mat{A}\bvec{\zeta}} = \tilde{\bvec{\zeta}}\tilde{\mat{A}},
+\end{equation*}
+% Source PDF 261
+\origpage{252}%
+so that the potential energy can be written also as
+\begin{equation*}
+V = \half \tilde{\bvec{\zeta}}\tilde{\mat{A}}\mat{V}\mat{A}\bvec{\zeta}.
+\end{equation*}
+But $\mat{A}$ diagonalizes $\mat{V}$ by a congruence transformation (cf.\ Eq.~\er{6.26}), and the potential energy therefore reduces simply to
+\begin{equation}
+V = \half \tilde{\bvec{\zeta}}\bvec{\lambda}\bvec{\zeta} = \half \omega_k^2 \zeta_k^2. \eqn{6.43}
+\end{equation}
+
+The kinetic energy has an even simpler form in the new coordinates. Since the velocities transform as the coordinates, $T$ as given in Eq.~\er{6.20} transforms to
+\begin{equation*}
+T = \half \tilde{\dot{\bvec{\zeta}}}\tilde{\mat{A}}\mat{T}\mat{A}\dot{\bvec{\zeta}}
+\end{equation*}
+which by virtue of Eq.~\er{6.23} reduces to
+\begin{equation}
+T = \half \tilde{\dot{\bvec{\zeta}}}\dot{\bvec{\zeta}} = \half \dot{\zeta}_i \dot{\zeta}_i. \eqn{6.44}
+\end{equation}
+
+Equations \er{6.43} and \er{6.44} state that in the new coordinates both the potential and kinetic energies are sums of squares only, without any cross terms. Of course, this result is simply another way of saying that $\mat{A}$ produces a principal axis transformation. Recall that the principal axis transformation of the inertia tensor was specifically designed to reduce the moment of inertia to a sum of squares; the new axes being the principal axes of the inertia ellipsoid. Here the kinetic and potential energies are also quadratic forms (as was the moment of inertia) and both are diagonalized by $\mat{A}$. For this reason, the principal axis transformation employed here is a particular example of the well-known algebraic process of the \emph{simultaneous diagonalization of two quadratic forms}.
+
+The equations of motion share in the simplification resulting from their use. The new Lagrangian is
+\begin{equation}
+L = \half(\dot{\zeta}_k \dot{\zeta}_k - \omega_k^2 \zeta_k^2) \eqn{6.45}
+\end{equation}
+so that the Lagrange equations for $\zeta_k$ are
+\begin{equation}
+\ddot{\zeta}_k + \omega_k^2 \zeta_k = 0. \eqn{6.46}
+\end{equation}
+Equations \er{6.47} have the immediate solutions\ednote{The reference should be to Eqs.~\er{6.46}.}
+\begin{equation}
+\zeta_k = C_k e^{-i\omega_k t}, \eqn{6.47}
+\end{equation}
+which could have been seen of course directly from Eqs.~\er{6.35} and \er{6.41}. Each of the new coordinates is thus a simply periodic function involving only \emph{one} of the resonant frequencies. As mentioned earlier, it is therefore customary to call the $\zeta$'s the \emph{normal coordinates} of the system.
+
+Each normal coordinate corresponds to a vibration of the system with only one frequency, and these component oscillations are spoken of as the \emph{normal modes of vibration}. All of the particles in each mode vibrate with the same frequency and with the same phase;\fn{Particles may be exactly out of phase if the $a$'s have opposite sign.} the relative amplitudes being determined by the matrix
+% Source PDF 262
+\origpage{253}%
+elements $a_{jk}$. The complete motion is then built up out of the sum of the normal modes weighted with appropriate amplitude and phase factors contained in the $C_k$'s.
+
+Harmonics of the fundamental frequencies are absent in the complete motion essentially because of the stipulation that the amplitude of oscillation be small. We are then allowed to represent the potential as a quadratic form, which is characteristic of simple harmonic motion. The normal coordinate transformation emphasizes this point, for the Lagrangian in the normal coordinates \er{6.45} is seen to be the sum of the Lagrangians for harmonic oscillators of frequencies $\omega_k$. We can thus consider the complete motion for small oscillations as being obtained by exciting the various harmonic oscillators with different intensities and phases.\fn{Note for future reference that the same sort of picture appears in the quantization of the electromagnetic field. The frequencies of the harmonic oscillators are identified with the photon frequencies, and the amplitudes of excitation become the discrete quantized ``occupation numbers''---the number of photons of each frequency.}
+
+\sect{Free Vibrations of a Linear Triatomic Molecule}{FREE VIBRATIONS OF A LINEAR TRIATOMIC MOLECULE}
+
+To illustrate the technique for obtaining the resonant frequencies and normal modes, we shall consider in detail a model based on a linear symmetrical triatomic molecule. In the equilibrium configuration of the molecule, two atoms of mass $m$ are symmetrically located on each side of an atom of mass $M$ (cf. Fig.~\fr{6.3}). All three atoms are on one straight line, the equilibrium distances apart being denoted by $b$. For simplicity, we shall first consider only vibrations along the line of the molecule, and the actual complicated interatomic potential will be approximated by two springs of force constant $k$ joining the three atoms. There are three obvious coordinates marking the position of the three atoms on the line. In these coordinates, the potential energy is
+\begin{equation}
+V = \frac{k}{2}(x_2 - x_1 - b)^2 + \frac{k}{2}(x_3 - x_2 - b)^2. \eqn{6.48}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-03}
+\figcaption{6.3}{Model of a linear symmetrical triatomic molecule.}
+\end{figure}
+
+We now introduce coordinates relative to the equilibrium positions:
+\begin{equation*}
+\eta_i = x_i - x_{0i},
+\end{equation*}
+where
+\begin{equation*}
+x_{02} - x_{01} = b = x_{03} - x_{02}.
+\end{equation*}
+% Source PDF 263
+\origpage{254}%
+The potential energy then reduces to
+\begin{equation*}
+V = \frac{k}{2}(\eta_2 - \eta_1)^2 + \frac{k}{2}(\eta_3 - \eta_2)^2,
+\end{equation*}
+or
+\begin{equation}
+V = \frac{k}{2}(\eta_1^2 + 2\eta_2^2 + \eta_3^2 - 2\eta_1\eta_2 - 2\eta_2\eta_3). \eqn{6.49}
+\end{equation}
+Hence, the $\mat{V}$ tensor has the form
+\begin{equation}
+\mat{V} = \begin{pmatrix*}[r] k & -k & 0 \\ -k & 2k & -k \\ 0 & -k & k \end{pmatrix*}. \eqn{6.50}
+\end{equation}
+The kinetic energy has an even simpler form:
+\begin{equation}
+T = \frac{m}{2}(\dot{\eta}_1^2 + \dot{\eta}_3^2) + \frac{M}{2}\dot{\eta}_2^2, \eqn{6.51}
+\end{equation}
+so that the $\mat{T}$ tensor is diagonal:
+\begin{equation}
+\mat{T} = \begin{pmatrix} m & 0 & 0 \\ 0 & M & 0 \\ 0 & 0 & m \end{pmatrix}. \eqn{6.52}
+\end{equation}
+
+Combining these two tensors, the secular equation appears as
+\begin{equation}
+|\mat{V} - \omega^2\mat{T}| = \begin{vmatrix} k - \omega^2 m & -k & 0 \\ -k & 2k - \omega^2 M & -k \\ 0 & -k & k - \omega^2 m \end{vmatrix} = 0. \eqn{6.53}
+\end{equation}
+Direct evaluation of the determinant leads to the cubic equation in $\omega^2$:
+\begin{equation}
+\omega^2(k - \omega^2 m)(k(M + 2m) - \omega^2 Mm) = 0, \eqn{6.54}
+\end{equation}
+with the obvious solutions
+\begin{equation}
+\omega_1 = 0, \quad \omega_2 = \sqrt{\frac{k}{m}}, \quad \omega^3 = \sqrt{\frac{k}{m}\left(1 + \frac{2m}{M}\right)}. \eqn{6.55}
+\end{equation}
+
+The first eigenvalue, $\omega_1 = 0$, may appear somewhat surprising and even alarming at first sight.\ednote{In Eq.~\er{6.55} the superscript of $\omega^3$ is a misprint for the subscript: $\omega_3$.} Such a solution does not correspond to an oscillatory motion at all, for the equation of motion for the corresponding normal coordinate is
+\begin{equation*}
+\ddot{\zeta}_1 = 0,
+\end{equation*}
+which produces a uniform translational motion. But this is precisely the key to the difficulty. The vanishing frequency arises from the fact that the molecule
+% Source PDF 264
+\origpage{255}%
+may be translated rigidly along its axis without any change in the potential energy, an example of neutral equilibrium mentioned previously. Since the restoring force against such motion is zero, the effective ``frequency'' must also vanish. We have made the assumption that the molecule has three degrees of freedom for vibrational motion, whereas in reality one of them is a rigid body degree of freedom.
+
+A number of interesting points can be discussed in connection with a vanishing resonant frequency. It is seen from Eq.~\er{6.21} that a zero value of $\omega$ can occur only when the potential energy is positive but is not positive definite; that is, it can vanish even when not all the $\eta_i$'s are zero. An examination of $V$, Eq.~\er{6.49}, shows that it is not positive definite and that $V$ does in fact vanish when all the $\eta$'s are equal (uniform translation).
+
+Since the zero frequency found here is of no consequence for the vibration frequencies of interest, it is often desirable to phrase the problem so that the root is eliminated from the outset. We can do this here most simply by imposing the condition or constraint that the center of mass remain stationary at the origin:
+\begin{equation}
+m(x_1 + x_3) + Mx_2 = 0. \eqn{6.56}
+\end{equation}
+Equation \er{6.56} can then be used to eliminate one of the coordinates from $V$ and $T$, reducing the problem to one of two degrees of freedom (cf. Derivation~\probr{6.1}, this chapter).
+
+The restriction of the motion to be along the molecular axis allows only one possible type of uniform rigid body motion. However, if the more general problem of vibrations in all three directions is considered, the number of rigid body degrees of freedom will be increased to six. The molecule may then translate uniformly along the three axes or perform uniform rotations about the axes. Hence, in any general system of $n$ degrees of freedom, there will be six vanishing frequencies and only $n - 6$ true vibration frequencies. Again, the reduction in the number of degrees of freedom can be performed beforehand by imposing the conservation of linear and angular momentum upon the coordinates.
+
+In addition to rigid body motion, it has been pointed out that zero resonant frequencies may also arise when the potential is such that both the first \emph{and} second derivatives of $V$ vanish at equilibrium. Small oscillations may still be possible in this case if the fourth derivatives do not also vanish (the third derivatives must vanish for a stable equilibrium), but the vibrations will not be simple harmonic. Such a situation therefore constitutes a breakdown of the customary method of small oscillations, but fortunately it is not of frequent occurrence.
+
+Returning now to the examination of the resonant frequencies, $\omega_2$ will be recognized as the well-known frequency of oscillation for a mass $m$ suspended by a spring of force constant $k$. We are therefore led to expect that only the end atoms partake in this vibration; the center molecule remains stationary. It is only in the third mode of vibration, $\omega_3$, that the mass $M$ can participate in the oscillatory motion. These predictions are verified by examining the eigenvectors for the three normal modes.
+
+% Source PDF 265
+\origpage{256}%
+The components $a_{ij}$ are determined for each frequency by the equations
+\begin{equation}
+\begin{array}{@{}r@{}r@{}r@{}l@{}}
+(k - \omega_j^2 m)a_{1j} & -ka_{2j} & & {} = 0 \\[1ex]
+-ka_{1j} & {} + (2k - \omega_j^2 M)a_{2j} & -ka_{3j} & {} = 0 \\[1ex]
+& -ka_{2j} & {} + (k - \omega_j^2 m)a_{3j} & {} = 0,
+\end{array} \eqn{6.57a}
+\end{equation}
+along with the normalization condition:
+\begin{equation}
+m(a_{1j}^2 + a_{3j}^2) + Ma_{2j}^2 = 1. \eqn{6.57b}
+\end{equation}
+For $\omega_1 = 0$, it follows immediately from the first and third of Eqs.~\er{6.57a} that all three coefficients are equal: $a_{11} = a_{21} = a_{31}$. This of course is exactly what was expected form the translational nature of the motion (cf. Fig.~\fr{6.4}a). The normalization condition then fixes the value of $a_{1j}$ so that
+\begin{equation}
+a_{11} = \frac{1}{\sqrt{2m + M}}, \quad a_{12} = \frac{1}{\sqrt{2m + M}}, \quad a_{13} = \frac{1}{\sqrt{2m + M}}. \eqn{6.58a}
+\end{equation}
+The factors $(k - \omega_2^2 m)$ vanish for the second mode, and Eqs.~\er{6.57a} show immediately that $a_{22} = 0$ (as predicted) and $a_{12} = -a_{32}$.\ednote{In Eq.~\er{6.58a} the second and third coefficients should be $a_{21}$ and $a_{31}$.} The numerical value of these quantities is then determined by Eq.~\er{6.57b}:
+\begin{equation}
+a_{12} = \frac{1}{\sqrt{2m}}, \quad a_{22} = 0, \quad a_{32} = -\frac{1}{\sqrt{2m}}. \eqn{6.58b}
+\end{equation}
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-04}
+\figcaption{6.4}{Longitudinal normal modes of the linear symmetric triatomic molecule.}
+\end{figure}
+
+In this mode the center atom is at rest, while the two outer ones vibrate exactly out of phase (as they must in order to conserve linear momentum) (cf. Fig.~\fr{6.4}b). Finally, when $\omega = \omega_3$, it can be seen from the first and third of Eqs.~\er{6.57a} that $a_{13}$ and $a_{33}$ must be equal. The rest of the calculation for this mode is not quite as simple as for the others, and it will be sufficient to state the final result:
+\begin{equation}
+a_{13} = \frac{1}{\sqrt{2m\left(1 + \frac{2m}{M}\right)}}, \quad a_{23} = \frac{-2}{\sqrt{2M\left(2 + \frac{M}{m}\right)}}, \quad a_{33} = \frac{1}{\sqrt{2m\left(1 + \frac{2m}{M}\right)}}. \eqn{6.58c}
+\end{equation}
+% Source PDF 266
+\origpage{257}%
+Here the two outer atoms vibrate with the same amplitude, while the inner one oscillates out of phase with them and has a different amplitude, (cf. Fig.~\fr{6.4}c.)
+
+The normal coordinates may be found by inverting Eq.~\er{6.41} as
+\begin{equation}
+\begin{aligned}
+\zeta_1 &= \frac{1}{\sqrt{2m + M}}(\sqrt{m}\eta_1 + \sqrt{M}\eta_2 + \sqrt{m}\eta_3) \\
+\zeta_2 &= \sqrt{\frac{1}{2}}(\eta_1 - \eta_3) \\
+\zeta_3 &= \frac{1}{\sqrt{2m + M}}\left[\sqrt{\frac{M}{2}}(\eta_1 + \eta_3) - \sqrt{2m}\eta_2\right].
+\end{aligned} \eqn{6.59}
+\end{equation}
+These normal modes describe each of the behaviors shown on Fig.~\fr{6.4}.\ednote{Equations \er{6.59} hold if $\eta_1$, $\eta_2$, $\eta_3$ stand for the mass-weighted coordinates $\sqrt{m}\,\eta_1$, $\sqrt{M}\,\eta_2$, $\sqrt{m}\,\eta_3$. With the $\eta_i$ of Eq.~\er{6.41} the result is $\zeta_1 = (m\eta_1 + M\eta_2 + m\eta_3)/\sqrt{2m + M}$, $\zeta_2 = \sqrt{m/2}\,(\eta_1 - \eta_3)$, $\zeta_3 = \sqrt{mM/[2(2m + M)]}\,(\eta_1 + \eta_3 - 2\eta_2)$.} Any general longitudinal vibration of the molecule that does not involve a rigid translation will be some linear combination of the normal modes $\omega_2$ and $\omega_3$. The amplitudes of the normal modes, and their phases relative to each other, will of course be determined by the initial conditions (cf. Exercise~\probr{6.5}).
+
+We have spoken so far only of vibrations along the axis; in the actual molecule there will also be normal modes of vibration perpendicular to the axis. The complete set of normal modes is naturally more difficult to determine than merely the longitudinal modes, for the general motion in all directions corresponds to nine degrees of freedom. While the procedure is straightforward, the algebra rapidly becomes quite complicated, and it is not feasible to present the detailed calculation here. However, it is possible to give a qualitative discussion on the basis of general principles, and most of the conclusions of the complete solution can be predicted beforehand.
+
+The general problem will have a number of zero resonant frequencies corresponding to the possibility of rigid body motion. For a molecule with $n$ atoms there are $3n$ degrees of freedom. Subtracting the three translational and three rigid rotational degrees of freedom, there will be in general $3n - 6$ vibrational modes. For the linear molecule, there will be three degrees of freedom for rigid translation, but rigid rotation can account for only \emph{two} degrees of freedom. Rotation about the axis of the molecule is obviously meaningless and will not appear as a mode of rigid body motion. We are therefore left with four true modes of vibration. Two of these are the longitudinal modes, which have already been examined so that there can only be two modes of vibration perpendicular to the axis. However, the symmetry of the molecule about its axis shows that these two modes of perpendicular vibration must be degenerate. There is nothing to distinguish a vibration in the $y$ direction from a vibration in the $z$ direction, and the two frequencies must be equal.
+
+The additional indeterminacy of the eigenvectors of a degenerate mode appears here, in that all directions perpendicular to the molecular axis are alike. Any two orthogonal axes in the plane normal to the molecule may be chosen as the directions of the degenerate modes of vibration. The complete motion of the atoms
+% Source PDF 267
+\origpage{258}%
+normal to the molecular axis will depend upon the amplitudes and relative phases of the two degenerate modes. If both are excited, and they are exactly in phase, then the atoms will move on a straight line passing through the equilibrium configuration. But if they are out of phase, the composite motion is an elliptical Lissajous figure, exactly as in a two-dimensional isotropic oscillator. The two modes then represent a rotation, rather than a vibration.
+
+It is obvious from the symmetry of the molecules that the amplitudes of the end atoms must be identical in magnitude. The complete calculation shows that the end atoms also travel in the same direction along the Lissajous figure. Hence, the center atom must revolve in the opposite direction, in order to conserve angular momentum. Figure~\fr{6.5} illustrates the motion for the two degenerate modes when they are $90^\circ$ out of phase.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig6-05}
+\figcaption{6.5}{Degenerate modes of the symmetrical triatomic molecule.}
+\end{figure}
+
+As the complexity of the molecule increases, the size of the secular determinant becomes very large, and finding the normal frequencies and amplitudes becomes a problem of considerable magnitude. We have seen however that even in a situation as simple as the linear triatomic molecule, a study of the symmetries to be expected in the vibrations greatly simplifies the calculations. Considerable mathematical ingenuity has been devoted to exploiting the symmetries inherent in complex molecules to reduce the labor involved in finding their vibration frequencies. The theory of symmetry groups has been applied with great success in factoring the large secular determinant into smaller blocks that may be diagonalized separately. It has been pointed out however that such elaborate mathematical manipulation was more appropriate in a time when numerical computations were difficult and tedious. Considering the speed and memory capacity of present-day computers, a straightforward approach may be easier and more accurate in the long run. Fast and accurate routines for solving the eigenvalue problems of large matrices are the stock-in-trade today of scientific computers of even moderate size. There has therefore been a trend toward a more brute-force approach in which mass-weighted Cartesian coordinates (see p.~\pgr{241}) are used to formulate the problem. The kinetic energy ellipsoid for the molecular vibrations is then already a sphere, and finding the normal modes reduces to diagonalizing the potential energy. These approaches are extensively applied in infrared and Raman spectroscopy.
+
+% Source PDF 268
+\origpage{259}%
+\sect{Forced Vibrations and the Effect of Dissipative Forces}{FORCED VIBRATIONS AND THE EFFECT OF DISSIPATIVE FORCES}
+
+Free vibrations occur when the system is displaced initially from its equilibrium configuration and is then allowed to oscillate by itself. Very often, however, the system is set into oscillation by an external driving force that continues to act on the system after $t = 0$. The frequency of such a \emph{forced oscillation} is then determined by the frequency of the driving force and not by the resonant frequencies. Nevertheless, the normal modes are of great importance in obtaining the \emph{amplitudes} of the forced vibration, and the problem is greatly simplified by use of the normal coordinates obtained from the free modes.
+
+If $F_j$ is the generalized force corresponding to the coordinate $\eta_j$, then by Eq.~\er{1.49} the generalized force $Q_i$ for the normal coordinate $\zeta_i$ is
+\begin{equation}
+Q_i = a_{ji} F_j. \eqn{6.60}
+\end{equation}
+The equations of motion when expressed in normal coordinates now become
+\begin{equation}
+\ddot{\zeta}_i + \omega_i^2 \zeta_i = Q_i. \eqn{6.61}
+\end{equation}
+Equations \er{6.61} are a set of $n$ inhomogeneous differential equations that can be solved only when we know the dependence of $Q_i$ on time. While the solution will not be as simple as in the free case, note that the normal coordinates preserve their advantage of separating the variables, and each equation involves only a single coordinate.
+
+Frequently, the driving force varies sinusoidally with time. In an acoustic problem, for example, the driving force might arise from the pressure of a sound wave impinging on the system, and $Q_i$ then has the same frequency as the sound wave. Or, if the system is a polyatomic molecule, a sinusoidal driving force is present if the molecule is illuminated by a monochromatic light beam. Each atom in the molecule is then subject to an electromagnetic force whose frequency is that of the incident light. Even where the driving force is not sinusoidal with a single frequency, it can often be considered as built up as a superposition of such sinusoidal terms. Thus, if the driving force is periodic, it can be represented by a Fourier series; other times, a Fourier integral representation is suitable. Since Eqs.~\er{6.61} are linear equations, its solutions for particular frequencies can be superposed to find the complete solution for given $Q_i$.
+
+It is therefore of general interest to study the nature of the oscillations when the force $Q_i$ can be written as
+\begin{equation}
+Q_i = Q_{0i} \cos(\omega t + \delta_i), \eqn{6.62}
+\end{equation}
+where $\omega$ is the angular frequency of an external force. The equations of motion now appear as
+\begin{equation}
+\ddot{\zeta}_i + \omega_i^2 \zeta_i = Q_{0i} \cos(\omega t + \delta_i). \eqn{6.63}
+\end{equation}
+% Source PDF 269
+\origpage{260}%
+A complete solution of Eq.~\er{6.63} consists of the general solution to the homogeneous equation (that is, the free modes of vibration) plus a particular solution to the inhomogeneous equation. By a proper choice of initial conditions, the superimposed free vibrations can be made to vanish,\fn{The free vibrations are essentially the transients generated by the application of the driving forces. If we consider the system to be initially in an equilibrium configuration, and then slowly build up the driving forces from zero, these transients will not appear. Alternatively, dissipative forces can be assumed present (see pages following) that will damp out the free vibrations.} centering our interest on the particular solution of Eqs.~\er{6.63} that will obviously have the form
+\begin{equation}
+\zeta_i = B_i \cos(\omega t + \delta_i). \eqn{6.64}
+\end{equation}
+Here the amplitudes $B_i$ are determined by substituting the solution in Eqs.~\er{6.63}:
+\begin{equation}
+B_i = \frac{Q_{0i}}{\omega_i^2 - \omega^2}. \eqn{6.65}
+\end{equation}
+The complete motion is then
+\begin{equation}
+\eta_j = a_{ji}\zeta_i = \frac{a_{ji} Q_{0i} \cos(\omega t + \delta_i)}{\omega_i^2 - \omega^2}. \eqn{6.66}
+\end{equation}
+Thus, the vibration of each particle is again composed of linear combinations of the normal modes, but now each normal oscillation occurs at the frequency of the driving force.
+
+Two factors determine the extent to which each normal mode is excited. One is the amplitude of the generalized driving force, $Q_{0i}$. If the force on each particle has no component in the direction of vibration of some particular normal mode, then obviously the generalized force corresponding to the mode will vanish and $Q_{0i}$ will be zero. \emph{An external force can excite a normal mode only if it tends to move the particles in the same direction as in the given mode.} The second factor is the closeness of the driving frequency to the free frequency of the mode. As a consequence of the denominators in Eq.~\er{6.66}, the closer $\omega$ approaches to any $\omega_i$, the stronger will that mode be excited relative to the other modes. Indeed, Eq.~\er{6.66} apparently predicts infinite amplitude when the driving frequency agrees exactly with one of the $\omega_i$'s---the familiar phenomenon of resonance. Actually, of course, the theory behind Eq.~\er{6.66} presumes only small oscillations about equilibrium positions; when the amplitude predicted by the formula becomes large, this assumption breaks down and Eq.~\er{6.66} is then no longer valid. Note that the oscillations are in phase with the driving force when the frequency is less than the resonant frequency, but that there is a phase change of $\pi$ in going through the resonance.
+
+Our discussion has been unrealistic in that the absence of dissipative or frictional forces has been assumed. In many physical systems, these forces, when present, are proportional to the particle velocities and can therefore be derived
+% Source PDF 270
+\origpage{261}%
+from a dissipation function $\mathcal{F}$ (cf. Section~\sr{1.5}). Let us first consider the effects of frictional forces on the free modes of vibration.
+
+From its definition, $\mathcal{F}$ must be a homogeneous quadratic function of the velocities:
+\begin{equation}
+\mathcal{F} = \half \mathcal{F}_{ij} \dot{\eta}_i \dot{\eta}_j. \eqn{6.67}
+\end{equation}
+The coefficients $\mathcal{F}_{ij}$ are clearly symmetric, $\mathcal{F}_{ij} = \mathcal{F}_{ji}$, and in general will be functions of the coordinates. Since we are concerned with only small vibrations about equilibrium, it is sufficient to expand the coefficients about equilibrium and retain only the first, constant term, exactly as was done for the kinetic energy. In future applications of Eq.~\er{6.67}, we shall take $\mathcal{F}_{ij}$ as denoting these constant factors. Recall that $2\mathcal{F}$ is the rate of energy dissipation due to the frictional forces (cf. Eq.~\er{2.60}). The dissipation function $\mathcal{F}$ therefore can never be negative. The complete set of Lagrange equations of motion now become (cf. Section~\sr{1.5})
+\begin{equation}
+T_{ij} \ddot{\eta}_j + \mathcal{F}_{ij} \dot{\eta}_j + V_{ij} \eta_j = 0. \eqn{6.68}
+\end{equation}
+
+Clearly in order to find normal coordinates for which the equations of motion would be decoupled, it is necessary to find a principal axis transformation that simultaneously diagonalizes the three quadratic forms $T$, $V$, and $\mathcal{F}$. As was shown above, this is not in general possible; normal modes cannot usually be found for any arbitrary dissipation function.
+
+There are however some exceptional cases when simultaneous diagonalization is possible. For example, if the frictional force is proportional both to the particle's velocity \emph{and} its mass, then $\mathcal{F}$ will be diagonal whenever $T$ is. When such simultaneous diagonalization is feasible, then the equations of motion are decoupled in the normal coordinates with the form
+\begin{equation}
+\ddot{\zeta}_i + \mathcal{F}_i \dot{\zeta}_i + \omega_i^2 \zeta_i = 0. \quad \text{(no summation)} \eqn{6.69}
+\end{equation}
+Here the $\mathcal{F}_i$'s are the nonnegative coefficients in the diagonalized form of $\mathcal{F}$ when expressed in terms of $\zeta_i$. Being a set of linear differential equations with constant coefficients, Eqs.~\er{6.69} may be solved by functions of the form
+\begin{equation*}
+\zeta_i = C_i e^{-i\omega_i' t},
+\end{equation*}
+where $\omega_i'$ satisfies the quadratic equation
+\begin{equation}
+{\omega_i'}^2 + i\omega_i' \mathcal{F}_i - \omega_i^2 = 0. \quad \text{(no summation)} \eqn{6.70}
+\end{equation}
+
+Equation \er{6.70} has the two solutions
+\begin{equation}
+\omega_i' = \pm\sqrt{\omega_i^2 - \frac{\mathcal{F}_i^2}{4}} - i\frac{\mathcal{F}_i}{2}. \eqn{6.71}
+\end{equation}
+% Source PDF 271
+\origpage{262}%
+The motion is therefore not a pure oscillation, for $\omega'$ is complex. It is seen from Eq.~\er{6.71} that the imaginary part of $\omega_i'$ results in a factor $\exp(-\mathcal{F}_i t/2)$, and by reason of the nonnegative nature of of the $\mathcal{F}_i$'s, this is always an exponentially decreasing function of time.\fn{Some (but not all) $\mathcal{F}_i$'s may be zero, which simply means there are no frictional effects in the corresponding normal modes. The important point is that the $\mathcal{F}_i$'s cannot be negative.} The presence of a damping factor due to the friction is hardly unexpected. As the particles vibrate, they do work against the frictional forces, and the energy of the system (and hence the vibration amplitudes) must decrease with time. The real part of Eq.~\er{6.71} corresponds to the oscillatory factor in the motion; note that the presence of friction also affects the frequency of the vibration. However, if the dissipation is small, the squared term in $\mathcal{F}_i$ may be neglected, and the frequency of oscillation reduces to the friction-free value. The complete motion is then simply an exponential damping of the free modes of vibration:
+\begin{equation}
+\zeta_i = C_i e^{-\mathcal{F}_i t/2} e^{-i\omega_i t}. \eqn{6.72}
+\end{equation}
+
+If the dissipation function cannot be diagonalized along with $T$ and $V$, the solution is much more difficult to obtain. The general nature of the solution remains pretty much the same, however: an exponential damping factor times an oscillatory exponential function. Suppose we seek a solution to Eqs.~\er{6.68} of the form
+\begin{equation}
+\eta_j = Ca_j e^{-i\omega t} = Ca_j e^{-\kappa t} e^{-2\pi i\nu t}. \eqn{6.73}
+\end{equation}
+With this solution, Eqs.~\er{6.68} become a set of simultaneous linear equations
+\begin{equation}
+V_{ij} a_j - i\omega \mathcal{F}_{ij} a_j - \omega^2 T_{ij} a_j = 0. \eqn{6.74}
+\end{equation}
+It is convenient to write $\omega$ as $i\gamma$, so that
+\begin{equation}
+\gamma = -i\omega = -\kappa - 2\pi i\nu, \eqn{6.75}
+\end{equation}
+and thus $-\kappa$ is the real part of $\gamma$. In terms of the square tensors of $V$, $T$, and $\mathcal{F}$, the set of equations \er{6.74} become a column matrix equation involving $\gamma$:
+\begin{equation}
+\mat{V}\mat{a} + \gamma\mat{F}\mat{a} + \gamma^2\mat{T}\mat{a} = 0. \eqn{6.76}
+\end{equation}
+The set of homogeneous equations \er{6.74} or \er{6.76} can be solved for the $a_j$ only for certain values of $\omega$ or $\gamma$.
+
+Without actually evaluating the corresponding secular equation, we can show that $\kappa$ must always be nonnegative. Convert the matrix equation \er{6.76} into a scalar equation for $\gamma$ by multiplying from the left with $\vect{a}^\dagger$:
+\begin{equation}
+\mat{a}^\dagger\mat{V}\mat{a} + \gamma\mat{a}^\dagger\mat{F}\mat{a} + \gamma^2\mat{a}^\dagger\mat{T}\mat{a} = 0. \eqn{6.77}
+\end{equation}
+% Source PDF 272
+\origpage{263}%
+Equation \er{6.77} is a quadratic equation for $\gamma$ with coefficients that are matrix products of the same general type as those encountered in Eq.~\er{6.19}. By virtue of the symmetry of $\mat{V}$, $\mat{F}$, and $\mat{T}$, the matrix products are all real, as can be seen by expanding $\vect{a}$ as $\bvec{\alpha} + i\bvec{\beta}$ (cf. Eq.~\er{6.19}). Hence, if $\gamma$ is a solution of the quadratic equation, its complex conjugate $\gamma^*$ must also be a solution. Now, the sum of the two roots of a quadratic equation is the negative of the coefficient of the linear term divided by the coefficient of the square term
+\begin{equation}
+\gamma + \gamma^* = -2\kappa = -\frac{\mat{a}^\dagger\mat{F}\mat{a}}{\mat{a}^\dagger\mat{T}\mat{a}}. \eqn{6.78}
+\end{equation}
+
+Hence, $\kappa$ can be expressed in terms of the real and imaginary parts of $a_j$ as
+\begin{equation}
+\kappa = \frac{1}{2}\frac{\mathcal{F}_{ij}(\alpha_i\alpha_j + \beta_i\beta_j)}{T_{kl}(\alpha_k\alpha_l + \beta_k\beta_l)}. \eqn{6.79}
+\end{equation}
+
+The dissipation function $\mathcal{F}$ must always be positive, and $T$ is positive definite; hence $\kappa$ cannot be negative. The oscillations of the system may decrease exponentially with time, but they can never increase with time. Note that if $\mathcal{F}$ is positive definite, $\kappa$ \emph{must} be different from zero (and positive), and all modes will have an exponential damping factor. The frequencies of oscillation, given by the real part of $\omega$, will of course be affected by the dissipative forces, but the change will be small if the damping is not very large during a period of oscillation.
+
+Finally, we may consider forced sinusoidal oscillations in the presence of dissipative forces. Representing the variation of the driving force with time by
+\begin{equation*}
+F_j = F_{0j} e^{-i\omega t},
+\end{equation*}
+where $F_{0j}$ may be complex, the equations of motion are
+\begin{equation}
+V_{ij} \eta_j + \mathcal{F}_{ij} \dot{\eta}_j + T_{ij} \ddot{\eta}_j = F_{0i} e^{-i\omega t}. \eqn{6.80}
+\end{equation}
+If we seek a particular solution to these equations of the form
+\begin{equation*}
+\eta_j = A_j e^{-i\omega t},
+\end{equation*}
+we obtain the following set of inhomogeneous linear equations for the amplitudes $A_j$:
+\begin{equation}
+(V_{ij} - i\omega\mathcal{F}_{ij} - \omega^2 T_{ij})A_j - F_{0i} = 0. \eqn{6.81}
+\end{equation}
+
+The solution to these equations\fn{They are of course merely the inhomogeneous version of Eqs.~\er{6.74}.} may easily be obtained from Cramer's rule:
+\begin{equation}
+A_j = \frac{D_j(\omega)}{D(\omega)}, \eqn{6.82}
+\end{equation}
+% Source PDF 273
+\origpage{264}%
+where $D(\omega)$ is the determinant of the coefficients of $A_j$ in Eq.~\er{6.81} and $D_j(\omega)$ is the modification in $D(\omega)$ resulting when the $j$th column is replaced by $F_{01} \ldots F_{0n}$. It is the denominator $D(\omega)$ that is of principal interest to us here, for the resonances arise essentially out of the algebraic form of the denominator. Now, $D$ is the determinant appearing in the secular equation corresponding to the homogeneous equations \er{6.74}; its roots are the complex frequencies of the free modes of vibration. The requirement that both $\gamma$ and $\gamma^*$ are roots of Eq.~\er{6.77} means, on the basis of Eq.~\er{6.75}, that if $\omega_i$ is a root of $D(\omega)$, then $-\omega_i^*$ is a root. For a system of $n$ degrees of freedom, it is therefore possible to represent $D(\omega)$ as
+\begin{equation*}
+D(\omega) = G(\omega - \omega_1)(\omega - \omega_2)\ldots(\omega - \omega_n)(\omega + \omega_1^*)(\omega + \omega_2^*)\ldots(\omega + \omega_n^*),
+\end{equation*}
+where $G$ is some constant. Using product notation, and denoting $\omega$ by $2\pi\nu$, this representation can be written as
+\begin{equation}
+D(\omega) = G\prod_{i=1}^{n}\,(2\pi(\nu - \nu_i) + i\kappa_i)\,(2\pi(\nu + \nu_i) + i\kappa_i). \eqn{6.83}
+\end{equation}
+When we rationalize Eq.~\er{6.83} to separate $A_i$ into its real and imaginary parts, the denominator will be
+\begin{equation}
+D^*(\omega)D(\omega) = GG^*\prod_{i=1}^{n}(4\pi^2(\nu - \nu_i)^2 + \kappa_i^2)(4\pi^2(\nu + \nu_i)^2 + \kappa_i^2). \eqn{6.84}
+\end{equation}
+
+The amplitudes of the forced oscillation thus exhibit typical resonance behavior in the neighborhood of the frequencies of free oscillations $\pm\nu_i$. As a result of the presence of the damping constants $\kappa_i$, the resonance denominators no longer vanish at the free mode frequencies, and the amplitudes remain finite. The driving frequency at which the amplitude peaks is no longer exactly at the free frequencies because of frequency dependence of terms in $A_j$ other than the particular resonance denominator. However, so long as the damping is small enough to preserve a recognizable resonant peak, the shift in the resonance frequencies is usually small.
+
+We have discussed the properties of small oscillations solely in terms of mechanical systems. The reader however has undoubtedly noticed the similarity with the theory of the oscillations of electrical networks. The equations of motion \er{6.68} become the circuit equations for $n$ coupled circuits if we read the $V_{ij}$ coefficients as reciprocal capacitances, the $\mathcal{F}_{ij}$'s as resistances, and the $T_{ij}$'s as inductances. Driving forces are replaced by generators of frequency $\omega$ applied to one or more of the circuits, and the equations of forced vibration \er{6.80} reduce to the electrical circuit equations \er{2.42} mentioned in Chapter~\chr{2}.
+
+We have presented here only a fraction of the techniques that have been devised for handling small oscillations, and of the general theorems about the motion. For example, space does not permit a discussion of the powerful Laplace transform techniques to study the response of a linearly oscillating system to driving forces
+% Source PDF 274
+\origpage{265}%
+with arbitrary time dependencies. Nor is it appropriate here to fully consider the extensive subject of nonlinear oscillations, where the potential energy contains terms beyond the quadratic, and the motion is no longer simple harmonic. (Some relevant portions of this field will be introduced later when we treat chaos and perturbation theory). As mentioned earlier, a formal development of the theory of small oscillations about steady motion will be given later in connection with the Hamiltonian version of mechanics. Another generalization that will deserve our attention relates to the oscillation of systems with continuously infinite numbers of degrees of freedom. The question is how we can construct a way of handling continuous systems that is analogous to the classical mechanics of discrete systems. We shall postpone such considerations of continuous systems to Chapter~\chr{13}---after we have developed the canonical formulation of discrete mechanics, and after we have seen how the structure of Newtonian mechanics must be modified in the special theory of relativity.
+
+\sect[The Damped Driven Pendulum and the Josephson Junction]{Beyond Small Oscillations: The Damped Driven Pendulum and the Josephson Junction}{BEYOND SMALL OSCILLATIONS: THE DAMPED DRIVEN PENDULUM AND THE JOSEPHSON JUNCTION}
+
+As an example of forced vibrations with dissipative forces, we consider the motion of the pendulum sketched in Fig.~\fr{6.6}, which is subjected to an applied torque $N$, and is permitted to rotate through its full range of motion $-\pi \leq \phi \leq \pi$. In addition, the pendulum is subject to damping by the \emph{viscosity} $\eta$ of the medium in which it rotates. For simplicity, we will assume that the rod is massless, and that all of the pendulum mass is concentrated at the end of the rod.
+
+\begin{figure}[htbp]
+\centering\input{figures/fig6-06}
+\figcaption{6.6}{Pendulum (a) with no applied torque, $N = 0$, (b) with the torque $N = \half mgR$, and (c) with the critical torque applied, $N_c = mgR$. Figures 6.6, 6.8, 6.10, and 6.11 are adapted from C.~P. Poole, Jr., H.~A. Farach and R.~J. Creswick, ``Superconductivity,'' Wiley, NY, 1995.}
+\end{figure}
+
+Let us begin by recalling the dynamics of a simple pendulum of length $R$ and mass $m$. The angular acceleration of the pendulum is produced by the restoring
+% Source PDF 275
+\origpage{266}%
+gravitational torque $mgR\sin\phi$ corresponding to the equation of motion
+\begin{equation}
+mR^2\odd{\phi}{t} + mgR\sin\phi = 0, \eqn{6.85}
+\end{equation}
+where $I = mR^2$ is the moment of inertia. For small angular displacements, the approximation $\sin\phi \approx \phi$ linearizes the problem by making the torque proportional to the displacement, and the motion is simple harmonic, $\phi = \phi_0 \sin\omega t$ with the \emph{characteristic frequency} $\omega_0$
+\begin{equation}
+\omega_0 = \left(\frac{g}{R}\right)^{1/2} \eqn{6.86}
+\end{equation}
+
+If a torque $N$ is applied to a stationary pendulum, it will swing out through an angle $\phi$. The force of gravity acting on the mass $m$ provides the restoring torque $mgR\sin\phi$, as we noted above, and the pendulum assumes an equilibrium position at the angle $\phi$ given by
+\begin{equation}
+N = mgR\sin\phi \qquad \left(\od{\phi}{t} = 0\right), \eqn{6.87}
+\end{equation}
+as indicated in Fig.~\fr{6.6}b. The greater the torque, the larger the angle $\phi$. There is a critical torque $N_c$ indicated on Fig.~\fr{6.6}(c)\ednote{In Fig.~\fr{6.6}(c) the torque is marked $\tau_c$; read $N_c$.} for which the angle $\phi$ assumes the values $\pi/2$:
+\begin{equation}
+N_c = mgR. \eqn{6.88}
+\end{equation}
+If $N$ exceeds this critical value, then the applied torque becomes larger than the restoring torque, $N > mgR\sin\phi$, for all angles $\phi$. As a result, the pendulum will begin to rotate beyond $\phi = \pi/2$, and it will continue to rotate as long as the torque $N > N_c$ is applied. The motion will take place at a variable angular speed $\omega$
+\begin{equation}
+\omega = \od{\phi}{t}, \eqn{6.89}
+\end{equation}
+and it can persist if the torque is later removed.
+
+With these facts in mind, let us proceed to examine the case of the damped pendulum assuming that the damping force $F_{\text{damp}} = \eta\omega$ is proportional to the angular velocity $\omega$. To write the differential equation of its motion, we add the restoring and damping torques $mgR\sin\phi$ and $\eta\,\dd \phi/\dd t$, respectively, to Eq.~\er{6.85}:
+\begin{equation}
+N = mR^2\odd{\phi}{t} + \eta\od{\phi}{t} + mgR\sin\phi. \eqn{6.90}
+\end{equation}
+If we define a \emph{critical frequency} $\omega_c$ corresponding to the angular speed at which the damping torque $\eta\omega$ equals the \emph{critical torque} $mgR$,
+\begin{equation}
+\omega_c = \frac{mgR}{\eta} = \frac{N_c}{\eta}, \eqn{6.91}
+\end{equation}
+% Source PDF 276
+\origpage{267}%
+then we can write the pendulum equation \er{6.90} in the normalized form
+\begin{equation}
+\frac{N}{N_c} = \frac{1}{\omega_0^2}\odd{\phi}{t} + \frac{1}{\omega_c}\od{\phi}{t} + \sin\phi. \eqn{6.92}
+\end{equation}
+The solutions of this equation exhibit complex time variations of the angular position $\phi(t)$.
+
+When a constant torque is applied to the pendulum at rest, there will be a initial transient behavior that eventually settles down to a \emph{dynamic steady state} after the transients die out. We shall examine several cases of this dynamic steady state.
+
+\begin{enumerate}[listparindent=1.5em]
+\item For low applied torques, $N \leq N_c$, there is a \emph{static steady state}
+\begin{equation}
+N = N_c \sin\phi, \eqn{6.93}
+\end{equation}
+in which all time derivatives vanish after the initial oscillations have died out. This is illustrated in Fig.~\fr{6.6}b with the pendulum stationary at the angle $\phi$.
+\item For undamped motion ($\eta = 0$) with a constant applied torque, $N$, Eq.~\er{6.90} assumes the form
+\begin{equation}
+\text{torque} = N - mgR\sin\phi = mR^2\odd{\phi}{t}, \eqn{6.94}
+\end{equation}
+so we see that the acting torque is angularly dependent. This torque has special values at four particular angles:
+\begin{alignat}{2}
+\text{torque} &= N & \qquad \phi &= 0 \eqn{6.95a}\\
+\text{torque} &= N - N_c & \qquad \phi &= \pi/2 \eqn{6.95b}\\
+\text{torque} &= N & \qquad \phi &= \pi \eqn{6.95c}\\
+\text{torque} &= N + N_c & \qquad \phi &= 3\pi/2 \eqn{6.95d}
+\end{alignat}
+If the applied torque $N$ exceeds the critical torque $N_c$, the motion will be continuously accelerated rotation, and the pendulum increases its energy as time goes on. The angular speed also increases with time, but with fluctuations that repeat every cycle, as indicated in Fig.~\fr{6.7}. Note that Fig.~\fr{6.7} is drawn for the case where damping is present.\ednote{In the caption of Fig.~\fr{6.7} read $\omega_c$ for $\omega_e$.} The average over these oscillations provides the average angular speed
+\begin{equation}
+\langle\omega\rangle = \left\langle\od{\phi}{t}\right\rangle, \eqn{6.96}
+\end{equation}
+which continually increases linearly with the time.
+
+\begin{figure}[htbp]
+\centering\input{figures/fig6-07}
+\figcaption{6.7}{Dependence of the angular velocity $\omega = \dd \phi/\dd t$ on the time for an applied torque $N > N_c$. The average value $\langle\omega\rangle$ increases linearly with time in the absence of damping (linear region), and the overall curve applies to the case $\omega_e \ll \omega_0$ with damping.}
+\end{figure}
+
+\item When damping is present with $\omega_c \ll \omega_0$ and $N > N_c$, the angular speed $\omega$ continues to increase until the damping term $\eta\,\dd \phi/\dd t$ approaches the
+% Source PDF 277
+\origpage{268}%
+value of the applied torque. When this occurs, the average angular speed $\langle\omega\rangle$ approaches a limiting value $\langle\omega\rangle_L$, as shown in Fig.~\fr{6.7}, and the acceleration fluctuates around an average that is zero: $\langle \dd \phi^2/\dd t^2 \rangle = 0$.\ednote{Read $\langle \dd ^2\phi/\dd t^2\rangle = 0$.} The pendulum undergoes what is called \emph{quasi-static motion}, rotating with an angular speed $\omega$ that undergoes periodic variations but always remains close to the average $\langle\omega\rangle_L$.
+
+To obtain more insight into this quasi-static behavior, we neglect the acceleration term in the equation of motion \er{6.92}, and write
+\begin{equation}
+\frac{N}{N_c} = \frac{1}{\omega_c}\od{\phi}{t} + \sin\phi, \eqn{6.97}
+\end{equation}
+which is an equation that can be solved analytically with the solutions
+\begin{alignat}{2}
+\langle\omega\rangle &= 0 & \qquad &\text{for } N < N_c \eqn{6.98a}\\
+\langle\omega\rangle &= \omega_c\bigl[(N/N_c)^2 - 1\bigr]^{1/2} & \qquad &\text{for } N > N_c \eqn{6.98b}\\
+\langle\omega\rangle &= (N/N_c)\omega_c & \qquad &\text{for } N \gg N_c, \eqn{6.98c}
+\end{alignat}
+which are plotted in Fig.~\fr{6.8}. The actual cyclic variations in $\omega$ for points $A$ and $B$ on this plot are presented in Fig.~\fr{6.9}. At point $A$, the applied torque has the value $N = 1.2N_c$, so from Eqs.~(\reflink{eq:6.95a}{6.95}) the net torque varies between $0.2N_c$ and $2.2N_c$ around the cycle, and the angular speed is fast at the bottom and slow at the top, with the variations shown at the lower part of Fig.~\fr{6.9}. For point $B$, we have $N = 2N_c$ so the net torque varies between $N_c$ and $3N_c$, producing the more regular variations in angular speed presented
+% Source PDF 278
+% Source PDF 279
+\origpage{269}\origpage{270}%
+at the top of Fig.~\fr{6.9}.\ednote{According to Eq.~\er{6.97} $\omega$ varies between $\omega_c$ and $3\omega_c$ for $N = 2N_c$. Curve $B$ of Fig.~\fr{6.9}, which runs from 3 to 5, belongs to $N = 4N_c$.} In the limit $N \gg N_c$, meaning $\langle\omega\rangle \gg \omega_c$, the angular speed begins to approximate a sinusoidal variation with time
+\begin{equation}
+\omega(t) \approx \langle\omega\rangle + \alpha\sin\Omega t, \eqn{6.99}
+\end{equation}
+which approximates point $B$ in Fig.~\fr{6.8}.
+
+\begin{figure}[htbp]
+\centering\input{figures/fig6-08}
+\figcaption{6.8}{Relationship between the applied torque $N$ and the average angular velocity $\langle\omega\rangle$ for $\omega_c \ll \omega_0$. We see that $\langle\omega\rangle = 0$ for $N < N_c$ and $\langle\omega\rangle$ increases with increasing $N > N_c$.}
+\end{figure}
+
+\begin{figure}[htbp]
+\centering\input{figures/fig6-09}
+\figcaption{6.9}{Oscillations at points A ($N = 1.2N_c$) and B ($2N_c$) for $\omega_c \ll \omega_0$ indicated on Fig.~\fr{6.8} for the damped harmonic oscillator. Adapted from A.~Barone and G.~Paterno, ``Physics and Applications of the Josephson Effect,'' Wiley, NY, 1982.}
+\end{figure}
+
+\item For the negligible damping case ($\eta \to 0$ and $\omega_c \gg \omega_0$), the steady-state solution \er{6.98a} can still occur for $N < N_c$ with the pendulum held fixed at the angle $\phi$ defined by Eq.~\er{6.93}, which means that $\omega = \langle\omega\rangle = 0$. In addition, the solution, \er{6.98c}, in which the torque balances the time averaged damping force, now applies for all values of $N$, both less than and greater than $N_c$, and so we have
+\begin{alignat}{2}
+\omega &= 0 & \qquad &\text{for } N \leq N_c \eqn{6.100a}\\
+\langle\omega\rangle &= (N/N_c)\omega_c & \qquad &\text{for } 0 \leq N \eqn{6.100b}
+\end{alignat}
+These solutions are plotted in Fig.~\fr{6.10}. Note from the figure that the system exhibits hysteresis, meaning that the behavior differs for increasing and decreasing torques. When the torque is increased for $N < N_c$, the pendulum is stabilized at the angle $\phi$ satisfying the relation $N = N_c\sin\phi$ of Eq.~\er{6.87}, so $\omega = 0$ via Eq.~\er{6.100a}. When $N$ reaches the critical torque $N_c$, the angular speed jumps to the value $\omega_c$, and then rises linearly with further increases in $N$, as shown in the figure. For decreasing torques, Eq.~\er{6.100b} applies, and $\langle\omega\rangle$ remains proportional to $N$ all the way to the origin, as shown.
+
+\begin{figure}[htbp]
+\centering\input{figures/fig6-10}
+\figcaption{6.10}{Relationship between the applied torque $N$ and the average angular velocity $\langle\omega\rangle$ for $\omega_c \gg \omega_0$. There is hysteresis for the behavior when $\langle\omega\rangle < \omega_c$.}
+\end{figure}
+
+\item Figure~\fr{6.8} shows the response for $\omega_c \ll \omega_0$, Fig.~\fr{6.10} presents it for $\omega_c \gg \omega_0$, and the question arises as to what is the behavior for an intermediate condition such as $\omega_c \approx \omega_0$? This requires solving the general
+% Source PDF 280
+\origpage{271}%
+equation \er{6.92} since no approximations can be made. The $N$ versus $\langle\omega\rangle$ characteristic for the particular case $\omega_c = 2\omega_0$ is plotted in Fig.~\fr{6.11}. We see from the figure that for increasing torques there is the usual initial rise in $N$ at zero frequency until the critical value $N_c$ is reached, at which point the average angular speed jumps to $\omega_c$, as in the $\omega_c \gg \omega_0$ case of Fig.~\fr{6.10}. For decreasing torques, there is hysteresis with zero average frequency reached at a torque $N_c'$, which is less than $N_c$.
+\end{enumerate}
+
+\begin{figure}[htbp]
+\centering\input{figures/fig6-11}
+\figcaption{6.11}{Relationship between the average angular velocity of the pendulum $\langle\omega\rangle$ and the applied torque $N$. For low applied torques, the pendulum oscillates and the average velocity is zero, whereas at high torques, $N > N_c$, motion is continuous with $\langle\omega\rangle$ proportional to $N$. Note the hysteresis for increasing and decreasing torques.}
+\end{figure}
+
+The damped-driven pendulum equation \er{6.92} has a particularly important application in solid-state physics. When two superconductors are in close proximity with a thin layer of insulating material between them, the arrangement constitutes a \emph{Josephson junction}, which has the property that electric current $I$ can flow across the junction with zero applied voltage, up to a certain critical value $I_c$. Current exceeding this value is accompanied by the presence of a voltage, and plots of current $I$ versus voltage $V$ for the junction exhibit \emph{hysteresis}. The Josephson junction satisfies the same differential equation \er{6.93} as the damped oscillator\ednote{The differential equation meant is Eq.~\er{6.92}.} with the current playing the role of the torque, the voltage playing the role of the average angular speed, the capacitance acting like a moment of inertia, and the electrical conductance serving as the viscosity. The variable, which is the angle $\phi$ for the oscillator, becomes the phase difference $\psi$ across the Josephson junction. Many physicists find it helpful to obtain an intuitive understanding of the operation of the Josephson junction by studying properties of the damped driven pendulum that mimics its behavior.
+
+% Source PDF 281
+\origpage{272}%
+\derivations
+
+\begin{problem}{1}
+The problem of the linear triatomic molecule can be reduced to one of two degrees of freedom by introducing coordinates $y_1 = x_2 - x_1$, $y_2 = x_3 - x_2$, and eliminating $x_2$ by requiring that the center of mass remain at rest. Obtain the frequencies of the normal modes in these coordinates and show that they agree with the results of Section~\sr{6.4}. The distances between the atoms, $y_1$ and $y_2$, are known as \emph{internal coordinates}.
+\end{problem}
+
+\begin{problem}{2}
+Obtain the frequencies of longitudinal vibration of the molecule discussed in Section~\sr{6.4}, except that now the center atom is to be considered bound to the origin by a spring of force constant $k$. Show that the translational mode disappears.
+\end{problem}
+
+\exercises
+
+\begin{problem}{3}
+A bead of mass $m$ is constrained to move on a hoop of radius $R$. The hoop rotates with constant angular velocity $\omega$ around a diameter of the hoop, which is a vertical axis (line along which gravity acts).
+\begin{parts}
+\item set up the Lagrangian and obtain the equations of motion of the bead.
+\item Find the critical angular velocity $\Omega$ below which the bottom of the hoop provides a stable equilibrium for the bead.
+\item Find the stable equilibrium position for $\omega > \Omega$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{4}
+Obtain the normal modes of vibration for the double pendulum shown in Fig.~\fr{1.4}, assuming equal lengths, but not equal masses. Show that when the lower mass is small compared to the upper one, the two resonant frequencies are almost equal. If the pendula are set in motion by pulling the upper mass slightly away from the vertical and then releasing it, show that subsequent motion is such that at regular intervals one pendulum is at rest while the other has its maximum amplitude. This is the familiar phenomenon of ``beats.''
+\end{problem}
+
+\begin{problem}{5}
+\begin{parts}
+\item In the linear triatomic molecule, suppose the initial condition is that the center atom is at rest but displaced by an amount $a_0$ from equilibrium, the other two being at their equilibrium points. Find the amplitudes of the longitudinal small oscillations about the center of mass. Give the amplitudes of the normal modes.
+\item Repeat part (a) but with the center atom initially at its equilibrium position but with an initial speed $v_0$.
+\end{parts}
+\end{problem}
+
+\begin{problem}{6}
+\begin{parts}
+\item A five-atom linear molecule is simulated by a configuration of masses and ideal springs that looks like the following diagram:
+\begin{center}
+\hypertarget{exercise.6-ex06}{}\input{figures/fig6-ex06}
+\end{center}
+All force constants are equal. Find the eigenfrequencies and normal modes for longitudinal vibrations. [\emph{Hint}: Transform the coordinates $\eta_i$ to $\zeta_i$ defined by
+\begin{equation*}
+\eta_3 = \zeta_3, \quad \eta_1 = \frac{\zeta_1 + \zeta_5}{\sqrt{2}}, \quad \eta_5 = \frac{\zeta_1 - \zeta_5}{\sqrt{2}}
+\end{equation*}
+% Source PDF 282
+\origpage{273}%
+with symmetrical expressions for $\eta_2$ and $\eta_4$. The secular determinant will then factor into determinants of lower rank.]
+\item Solve this problem using computer techniques.
+\end{parts}
+\end{problem}
+
+\begin{problem}{7}
+In the linear triatomic molecule, suppose that motion in the $y$ and $z$ directions is governed by the potentials
+\begin{align*}
+V_y &= \frac{k}{2}(y_2 - y_1)^2 + \frac{k}{2}(y_3 - y_2)^2,\\
+V_z &= \frac{k}{2}(z_2 - z_1)^2 + \frac{k}{2}(z_3 - z_2)^2.
+\end{align*}
+Find the eigenfrequencies for small vibrations in three dimensions and describe the normal modes. What symmetries do the zero frequencies represent? You may want to use the kind of intermediate coordinates suggested in Exercise~\probr{6.6}.
+\end{problem}
+
+\begin{problem}{8}
+The equilibrium configuration of a molecule is represented by three atoms of equal mass at the vertices of a $45^\circ$ right triangle connected by springs of equal force constant. Obtain the secular determinant for the modes of vibration in the plane and show by rearrangement of the columns that the secular equation has a triple root $\omega = 0$. Reduce the determinant to one of third rank and obtain the nonvanishing frequencies of free vibration.
+\end{problem}
+
+\begin{problem}{9}
+Show directly that the equations of motion of the preceding problem are satisfied by (a) a uniform translation of all atoms along the $x$ axis, (b) a uniform translation along the $y$ axis, and (c) a uniform rotation about the $z$ axis.
+\end{problem}
+
+\begin{problem}{10}
+\begin{parts}
+\item Three equal mass points have equilibrium positions at the vertices of an equilateral triangle. They are connected by equal springs that lie along the arcs of the circle circumscribing the triangle. Mass points and springs are constrained to move only on the circle, so that, for example, the potential energy of a spring is determined by the arc length covered. Determine the eigenfrequencies and normal modes of small oscillations in the plane. Identify physically any zero frequencies.
+\item Suppose one of the springs has a change in force constant $\delta k$, the others remaining unchanged. To first order in $\delta k$, what are the changes in the eigenfrequencies and normal modes?
+\item Suppose what is changed is the mass of one of the particles by an amount $\delta m$. Now how do the normal eigenfrequencies and normal modes change?
+\end{parts}
+\end{problem}
+
+\begin{problem}{11}
+A uniform bar of length $l$ and mass $m$ is suspended by two equal springs of equilibrium length $b$ and force constant $k$, as shown in the diagram.
+\begin{center}
+\hypertarget{exercise.6-ex11}{}\input{figures/fig6-ex11}
+\end{center}
+Find the normal modes of small oscillation in the plane.
+\end{problem}
+
+% Source PDF 283
+\origpage{274}%
+\begin{problem}{12}
+Two particles move in one dimension at the junction of three springs, as shown in the figure. The springs all have unstretched lengths equal to $a$, and the force constants and masses are shown.
+\begin{center}
+\hypertarget{exercise.6-ex12}{}\input{figures/fig6-ex12}
+\end{center}
+Find the eigenfrequencies and normal modes of the system.
+\end{problem}
+
+\begin{problem}{13}
+Two mass points of equal mass $m$ are connected to each other and to fixed points by three equal springs of force constant $k$, as shown in the diagram.
+\begin{center}
+\hypertarget{exercise.6-ex13}{}\input{figures/fig6-ex13}
+\end{center}
+The equilibrium length of each spring is $a$. Each mass point has a positive charge $+q$, and they repel each other according to the Coulomb law. Set up the secular equation for the eigenfrequencies.
+\end{problem}
+
+\begin{problem}{14}
+Find expressions for the eigenfrequencies of the following electrical coupled circuit.
+\begin{center}
+\hypertarget{exercise.6-ex14}{}\input{figures/fig6-ex14}
+\end{center}
+\end{problem}
+
+\begin{problem}{15}
+If the generalized driving forces $Q_i$ are not sinusoidal, show that the forced vibrations of the normal coordinates in the absence of damping are given by
+\begin{equation*}
+\zeta_i = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{+\infty} \frac{G_i(\omega)}{\omega_i^2 - \omega^2} e^{-i\omega t}\,\dd \omega,
+\end{equation*}
+where $G_i(\omega)$ is the Fourier transform of $Q_i$ defined by
+\begin{equation*}
+Q_i(t) = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{+\infty} G_i(\omega)e^{-i\omega t}\,\dd \omega.
+\end{equation*}
+If the dissipation function is simultaneously diagonalized along with $T$ and $V$, show that the forced vibrations are given by
+\begin{equation*}
+\zeta_i = \frac{1}{\sqrt{2\pi}}\int_{-\infty}^{+\infty} \frac{G_i(\omega)(\omega_i^2 - \omega^2 + i\omega\mathcal{F}_i)}{(\omega_i^2 - \omega^2)^2 + \omega^2\mathcal{F}_i^2} e^{-i\omega t}\,\dd t,
+\end{equation*}
+% Source PDF 284
+\origpage{275}%
+which has the typical resonance denominator form.\ednote{In the last integral read $\dd \omega$ for $\dd t$.} These results are simple illustrations of the powerful technique of the \emph{operational calculus} for handling transient vibrations.
+\end{problem}
+
+\begin{problem}{16}
+A mass particle moves in a constant vertical gravitational field along the curve defined by $y = ax^4$, where $y$ is the vertical direction. Find the equation of motion for small oscillations about the position of equilibrium.
+\end{problem}
+
+\begin{problem}{17}
+A plane triatomic molecule consists of equal masses $m$ at vertices of an equilateral triangle of sides $a$. Assume the molecule is held together by forces that are harmonic for small oscillations and that the force constants are identical and equal to $k$. Allow motion only in the plane of the molecule.
+\begin{parts}
+\item Without writing the equations of motion, justify your reasoning on the number of normal modes of the system and how many of these modes have zero frequency.
+\item One of the normal modes corresponds to a symmetrical stretching of all three vertices of the molecule. Find the frequency of this mode.
+\end{parts}
+\end{problem}
+
+\begin{problem}{18}
+A particle in an isotropic three-dimensional harmonic oscillator potential has a natural frequency of $\omega_0$. Assume the particle is charged and that crossed static electric and magnetic fields are applied. Find the vibration frequencies with these electromagnetic fields present. Discuss the results for the limits of strong and weak fields.
+\end{problem}
+
+\begin{problem}{19}
+Show for the case $V_{11} > V_{22} > 0$ and $V_{12} = V_{21} = 0$ in Eq.~\er{6.27} that there are two normal modes with frequencies $\omega_1 = (V_{11})^{1/2}$ and $\omega_2 = (V_{22})^{1/2}$. Reintroduce the mass factor $m$ and describe a physical system that would show this behavior for small oscillations.
+\end{problem}
+
+\begin{problem}{20}
+Write the Lagrangian for the case $V_{11} = V_{22} = 0$ and $V_{12} = V_{21} > 0$ for the example discussed in Eqs.~\er{6.27} to \er{6.30}. Show there is one normal mode of simple harmonic motion with the frequency $\omega_1 = (V_{12})^{1/2}$, and a second mode in which the particle is unbound, receding exponentially to infinity for long time $t > \tau$ in accordance with the expression $e^{-t/\tau}$, where the parameter $\tau$ is given by $\tau = (V_{12})^{-1/2}$.\ednote{The receding motion is $e^{+t/\tau}$.} For this unbounded mode, how does the distance depend upon time when $t < \tau$? What is the nature of the point $x_1 = x_2 = 0$? Restate your results with the mass parameter $m$ included explicitly.
+\end{problem}
+
+\begin{problem}{21}
+Write the Lagrangian discussed in Eqs.~\er{6.27} to \er{6.30} in polar coordinates for the case $V_{11} = V_{22} > 0$ and $V_{12} = V_{21} = 0$. Show that there is a radial normal mode $r = r_0\cos(\omega t)$ with frequency $\omega = (V_{11})^{1/2}$ when the angular momentum is zero. Show that in the case of nonzero angular momentum, the angular momentum is conserved and the particle can no longer reach $r = 0$. Write the fictitious potential energy $V'(r)$ (Chapter~\chr{3}) for nonzero angular momentum. When finished, reintroduce the mass parameter, $m$, into all equations.
+\end{problem}
+
+\begin{problem}{22}
+Repeat Exercise~\probr{6.21} with the conditions $V_{11} > V_{22} < 0$ and $V_{12} = V_{21} = 0$ and discuss your results in terms of the effective potential energy of Chapter~\chr{3}.
+\end{problem}
+
+\begin{problem}{23}
+Make a full analysis of the example discussed in Eqs.~\er{6.27} to \er{6.30}.
+\end{problem}

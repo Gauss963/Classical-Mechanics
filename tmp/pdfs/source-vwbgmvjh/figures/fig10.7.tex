@@ -1,0 +1,27 @@
+% Angles in the inclined orbital plane and its projection.
+\begin{tikzpicture}[font=\small,x=.53pt,y=-.53pt,line width=.8pt]
+\coordinate (O) at (187,176);
+\coordinate (A) at (261,440);
+\coordinate (B) at (465,110);
+\coordinate (C) at (465,327);
+\draw (33,338) node[right]{$x$}--(O) node[above left]{$O$}--(187,25) node[left]{$z$}
+ (O)--(601,176) node[below]{$y$};
+\draw[Field,dash dot] (O)--(A)--(270.25,473) node[below]{$N$};
+\draw[dashed] (O)--(C);
+\draw (C)--(601,400.87) node[right]{$P$};
+\draw[Orbit,very thick] (O)--(588,80.8) node[right]{$R$};
+\draw[thick,Orbit] (A) node[left]{$A$}--(B) node[above]{$B$}--(C) node[below]{$C$}--cycle;
+\draw (252.6,410)--++(30,-16.62)--++(8.4,30);
+\draw (437,342.51)--++(0,-35)--++(28,-15.51);
+\draw (437,311.8)--++(0,30.7);
+\draw[Spin,Latex-Latex] (413,122.35) ..controls (421,148) and (445,160)..(465,165);
+\node[Spin] at (410,159){$\theta$};
+\draw[Spin] (318.4,347.1) ..controls (338,354) and (340,379)..(342,395.13);
+\node[Spin] at (352,359){$i$};
+\draw[Spin,Latex-Latex] (129,237) ..controls (153,252) and (206,235)..(232,200.44)
+ node[pos=.46,fill=white,inner sep=1pt]{$\phi$};
+\draw[Spin,Latex-Latex] (94,273.83) ..controls (125,298) and (180,297)..(215.3,277)
+ node[pos=.49,fill=white,inner sep=1pt]{$\Omega$};
+\draw[Spin,Latex-Latex] (215.3,277) ..controls (240,269) and (268,248)..(285,229.23)
+ node[pos=.48,fill=white,inner sep=1pt]{$u$};
+\end{tikzpicture}

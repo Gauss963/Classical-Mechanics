@@ -1,0 +1,18 @@
+\begin{tikzpicture}[font=\small,line width=.8pt]
+\foreach \x/\part in {0/a,6.4/b}{
+ \begin{scope}[xshift=\x cm]
+ \foreach \y/\leftx/\rightx/\pos in {1.4/-1.15/1.32/above,0/-1.56/1.69/below}{
+   \pgfmathsetmacro{\endx}{\x==0?\rightx:1.32}
+   \draw[fill=Shade,draw=Orbit] (\leftx,\y) circle(.365) node[text=black]{$m_1$} (\endx,\y) circle(.54) node[text=black]{$m_2$};
+   \draw (\leftx+.365,\y)--++(.12,0) decorate[decoration={coil,aspect=.46,amplitude=5pt,segment length=6pt}]{--(\endx-.66,\y)}--++(.12,0);
+   \node[\pos=6pt] at (\leftx+.58,\y) {$k$};
+ }
+ \ifdim\x pt=0pt
+ \draw[Field] (0,2.06)--(0,-.68) node[below]{cm};
+ \else
+ \draw[Field] (0,.74)--(0,2.06) node[above]{cm} (-.35,.63)--(-.35,-.68) node[below]{cm};
+ \fi
+ \draw[vector] (1.58,.72)--(2.93,.72) node[midway,above]{$v_0$};
+ \node at (0,-1.68) {(\part)};
+ \end{scope}}
+\end{tikzpicture}

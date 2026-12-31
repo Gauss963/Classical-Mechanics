@@ -1,0 +1,14 @@
+\begin{tikzpicture}[scale=1.3]
+\draw[thick] (0,3.46) node[left] {$t$} --(0,0)--(5.7,0) node[below] {$y$}
+ (0,0)--(-.91,-.85) node[right] {$x$};
+\begin{scope}[shift={(3.12,.84)}]
+ \fill[Shade] (-2,0) arc (180:360:2 and .54)--(2,1.98)--(-2,1.26)--cycle;
+ \draw[Orbit,dashed] (2,0) arc (0:180:2 and .54);
+ \draw[thick,Orbit] (-2,1.26)--(-2,0) arc (180:360:2 and .54)--(2,1.98);
+ \draw[Field,thick,fill=Field!13] plot[domain=0:360,samples=101,smooth cycle,variable=\a] ({2*cos(\a)},{1.62+.36*cos(\a)+.67*sin(\a)});
+ \node at (0,1.62) {$S_1$};
+ \node at (0,0) {$S_2$};
+ \node at (2.24,1.1) {$S_3$};
+ \node at (1,.76) {$V_4$};
+\end{scope}
+\end{tikzpicture}

@@ -1,0 +1,64 @@
+% Colours distinguish slices of constant charm. Close doublets are offset horizontally.
+\begin{tikzpicture}[x=.404pt,y=-.46pt,font=\fontsize{8.7}{10}\selectfont,
+ point/.style={circle,inner sep=0pt,minimum size=2.6pt,fill=black},
+ quark/.style={inner sep=1pt,font=\fontsize{8}{9}\selectfont},
+ every node/.append style={inner sep=1.5pt},line width=.7pt]
+% x, y, placement of baryon name, name, quark label position and composition
+\newcommand{\statept}[6]{\node[point] at (#1,#2) {};
+ \node[#3] at (#1,#2) {$#4$};\node[quark] at (#5) {$#6$};}
+\begin{scope}[shift={(-38,0)}]
+\draw[Orbit,fill=Shade] (85,462)--(175,414)--(346,414)--(425,462)--(327,516)--(155,516)--cycle;
+\draw[RefLine] (85,462)--(91,298)--(164,183) (425,462)--(430,298)--(329,183)
+ (175,414)--(91,298) (346,414)--(430,298)
+ (155,516)--(225,380)--(327,516);
+\draw[Field,fill=Field!12] (91,298)--(430,298)--(225,380)--cycle;
+\draw[RefLine] (225,380)--(229,230);
+\draw[Spin,fill=Spin!12] (164,183)--(329,183)--(229,230)--cycle;
+\statept{164}{183}{left}{\Xi^+_{cc}}{187,167}{dcc}
+\statept{329}{183}{right}{\Xi^{++}_{cc}}{299,167}{ucc}
+\statept{229}{230}{below left}{\Omega^+_{cc}}{229,199}{scc}
+\statept{91}{298}{left}{\Sigma^0_c}{119,282}{ddc}
+\statept{430}{298}{right}{\Sigma^{++}_c}{397,282}{uuc}
+\node[point] at (260,298) {};\statept{272}{298}{above}{\Lambda^+_c,\Sigma^+_c}{259,313}{udc}
+\node[point] at (154,336) {};\statept{165}{343}{below left}{\Xi_c^0}{191,323}{dsc}
+\node[point] at (330,335) {};\statept{319}{341}{below right}{\Xi_c^+}{306,327}{usc}
+\statept{225}{380}{right=9pt}{\Omega_c^0}{249,346}{ssc}
+\statept{175}{414}{above right}{n}{166,439}{udd}
+\statept{346}{414}{above left}{p}{318,431}{uud}
+\statept{85}{462}{left}{\Sigma^-}{117,466}{dds}
+\statept{425}{462}{right}{\Sigma^+}{390,465}{uus}
+\statept{155}{516}{below}{\Xi^-}{191,501}{dss}
+\statept{327}{516}{below}{\Xi^0}{346,482}{uss}
+\node[point] at (223,466) {};\statept{235}{466}{right=2pt,fill=Shade,inner sep=1pt}{\Lambda^0,\Sigma^0}{199,466}{uds}
+\node at (252,579) {(a)};
+\end{scope}
+\begin{scope}[shift={(-34,0)}]
+\draw[Orbit,fill=Shade] (580,369)--(1070,369)--(786,516)--cycle;
+\draw[RefLine] (580,369)--(804,49)--(1070,369) (786,460)--(792,350);
+\draw[Field,fill=Field!12] (658,258)--(976,258)--(792,350)--cycle;
+\draw[RefLine] (792,350)--(799,202);
+\draw[Spin,fill=Spin!12] (729,156)--(893,156)--(799,202)--cycle;
+\draw[RefLine] (799,162)--(804,49);
+\node[point] at (804,49) {};\node[right,Energy] at (804,49) {$\Omega^{++}_{ccc}$};
+\statept{729}{156}{left}{\Xi^+_{cc}}{762,139}{dcc}
+\statept{893}{156}{right}{\Xi^{++}_{cc}}{859,139}{ucc}
+\statept{799}{202}{below left}{\Omega^+_{cc}}{799,177}{scc}
+\statept{658}{258}{left}{\Sigma^0_c}{693,243}{ddc}
+\statept{976}{258}{right=2pt}{\Sigma^{++}_c}{943,243}{uuc}
+\statept{834}{258}{above}{\Sigma^+_c}{839,273}{udc}
+\statept{725}{304}{below left}{\Xi^0_c}{749,291}{dsc}
+\statept{888}{302}{below right}{\Xi^+_c}{867,292}{usc}
+\statept{792}{350}{right=10pt}{\Omega_c^0}{814,320}{ssc}
+\statept{580}{369}{left}{\Delta^-}{616,353}{ddd}
+\statept{744}{369}{above}{\Delta^0}{744,386}{udd}
+\statept{907}{369}{above}{\Delta^+}{907,386}{uud}
+\statept{1070}{369}{right}{\Delta^{++}}{1034,353}{uuu}
+\statept{649}{418}{below left}{\Sigma^-}{679,402}{dds}
+\statept{975}{418}{below right}{\Sigma^+}{944,403}{uus}
+\statept{717}{467}{below left}{\Xi^-}{741,449}{dss}
+\statept{881}{467}{below right}{\Xi^0}{858,449}{uss}
+\statept{840}{418}{right}{\Sigma^0}{814,418}{uds}
+\statept{786}{516}{below}{\Omega^-}{786,484}{sss}
+\node at (812,579) {(b)};
+\end{scope}
+\end{tikzpicture}

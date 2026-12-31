@@ -1,0 +1,22 @@
+% Fig. 5.13: figure axis of Earth relative to the orbit of a mass point. Coordinates: pixels of PDF p. 235.
+% Orbit: ellipse, centre (681,1188.5), semiaxes 121 and 41.8, broken behind the figure axis and the z axis.
+% The mass point lies on it at x=690.5; the bar of eta runs at y=1217 from the x axis to the radius vector.
+\begin{tikzpicture}[scan]
+  \coordinate (O) at (680,1188.5); \coordinate (F) at (638.2,1144); \coordinate (P) at (690.5,1230.17);
+  \begin{scope}[curve,line width=1.35pt,line cap=butt]
+    % parameter t (clockwise on the page), cos t = (x-681)/121
+    \draw (681,1188.5) ++({121*cos(-88.8)},{41.8*sin(-88.8)}) arc[start angle=-88.8,end angle=247,x radius=121,y radius=41.8];
+    \draw (681,1188.5) ++({121*cos(-106.3)},{41.8*sin(-106.3)}) arc[start angle=-106.3,end angle=-92,x radius=121,y radius=41.8];
+  \end{scope}
+  \draw (680,1074.5) -- (O) -- (855,1188.5);
+  \draw (597,1100.1) -- (O) -- (P);
+  \draw (O) -- ($(O)!.137!(627.5,1276)$) ($(O)!.2!(627.5,1276)$) -- (627.5,1276);
+  \fill (P) circle[radius=3.6];
+  \draw[line width=.9pt] (680,1126) .. controls (663,1126) and (649,1132) .. (F);
+  \draw[line width=.9pt] (F) .. controls (632.5,1165) and (661,1193) .. ($(O)!.684!(P)$);
+  \draw[line width=.9pt] ($(O)!.3257!(627.5,1276)$) -- ($(O)!.684!(P)$);
+  \draw[pointer,line width=.8pt] (674,1237) -- (674,1218);
+  \node[lab] at (669.5,1077.5) {$z$}; \node[lab] at (651.5,1119.5) {$\theta$};
+  \node[lab] at (621.5,1188) {$\cos^{-1}\!\gamma$}; \node[lab] at (848.5,1202) {$y$};
+  \node[lab] at (639.5,1271) {$x$}; \node[lab] at (673.5,1249) {$\eta$};
+\end{tikzpicture}

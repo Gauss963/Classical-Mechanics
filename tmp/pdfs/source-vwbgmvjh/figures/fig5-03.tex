@@ -1,0 +1,21 @@
+% Fig. 5.3: parallel axes a through O and b through the center of mass. Coordinates: pixels of PDF p. 202.
+% The outline runs through points traced on the scan; the axes are exactly parallel, with direction (.317,-1).
+\begin{tikzpicture}[scan]
+  \coordinate (O) at (614.5,367.5); \coordinate (C) at (773.5,338); \coordinate (P) at (848.5,253.5);
+  \draw[curve] plot[smooth cycle,tension=.5] coordinates {
+    (655.3,209.6) (675,203.7) (684.9,204.5) (702.9,210.5) (720,210.6) (745.2,202.6) (762.3,195.1) (774.9,193)
+    (790.1,198.8) (803.1,209.8) (820,217.6) (834.9,221.2) (854.7,223.8) (863,229) (872.8,237.3) (884.7,243.4)
+    (893,251.5) (896.8,270) (894.3,288.1) (883.9,304.9) (871.1,318.1) (863,335) (858.1,359.9) (857.4,384.9)
+    (852,396) (840.2,402.6) (828,403.6) (809.9,401.4) (795.1,393.9) (774.9,382.4) (750,378.7) (735,380)
+    (705.2,388.5) (680.2,399.4) (654.9,412.8) (645.1,418.4) (632,419.4) (618.1,415.8) (609,410) (587.7,391.3)
+    (572.3,375.8) (560.7,356.2) (552.3,347.7) (540.2,336.9) (536.6,326) (540.8,312.3) (551,289.5) (557.2,277.7)
+    (563.6,269.9) (572.1,266.2) (585.2,263.6) (602.1,257.1) (620,243) (640.2,222.2)};
+  \draw ($(O)+(68,-214.5)$) -- ($(O)+(-34.7,109.5)$) ($(C)+(56.4,-178)$) -- ($(C)+(-45.3,143)$);
+  \begin{scope}[line width=1.8pt,line cap=butt,-{Latex[length=3.2mm,width=2mm]},shorten >=1.6pt]
+    \draw (O) -- (P); \draw (O) -- (C); \draw (C) -- (P);
+  \end{scope}
+  \foreach \Q in {O,C,P} \node[dot,minimum size=1.7mm] at (\Q) {};
+  \node[lab] at (710.5,301) {$\vect{r}_i$}; \node[lab] at (823.5,314) {$\vect{r}_i'$}; \node[lab] at (686.5,374) {$\vect{R}$};
+  \node[lab] at (595.5,370) {$O$}; \node[lab] at (593,470) {$a$}; \node[lab] at (744.5,471) {$b$};
+  \node[lab,align=left,font=\fontsize{9.7}{10.2}\selectfont] at (814.5,360.5) {Center\\ of mass};
+\end{tikzpicture}

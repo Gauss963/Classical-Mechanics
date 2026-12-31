@@ -1,0 +1,47 @@
+% Fig. 4.8: vector diagrams for the rotation formula. Coordinates: pixels of PDF p. 171.
+% (a) Circle seen as an ellipse fitted to the scan: centre N, semiaxes 122.2 and 41.6, major axis at 15.9 degrees
+% (clockwise on the page). P and Q have the parameters 0.95 and 51.85 degrees, so that Phi = 50.9 degrees and
+% NV = NP cos(Phi) also in the projection. (b) True view: circle about N, radius 122.3, Phi = 45 degrees.
+\begin{tikzpicture}[scan]
+  % (a)
+  \coordinate (O) at (465,1328); \coordinate (N) at (544.4,1051.1);
+  \begin{scope}[shift={(N)},rotate=-15.9]
+    \coordinate (P) at ({122.2*cos(.95)},{41.6*sin(.95)});
+    \coordinate (Q) at ({122.2*cos(51.85)},{41.6*sin(51.85)});
+    \draw[line width=.9pt] ({122.2*cos(272.2)},{41.6*sin(272.2)})
+      arc[start angle=272.2,end angle=628.2,x radius=122.2,y radius=41.6];
+  \end{scope}
+  \coordinate (V) at ($(N)!{cos(50.9)}!(P)$);
+  \draw[line width=.9pt] (N) -- ($(O)!1.242!(N)$);
+  \draw[draw=Spin,line width=1.7pt] (O) -- ($(O)!.844!(N)$);
+  \draw[vector,line width=1.7pt] ($(O)!.872!(N)$) -- (N);
+  \draw[vector,line width=1.7pt] (O) -- ($(O)!.42!(N)$);
+  \draw[vector,line width=1.7pt] (O) -- (Q);
+  \draw[vector,line width=1.7pt] (O) -- (P);
+  \draw[vector,line width=1.3pt] (N) -- (P);
+  \draw[vector,line width=1.2pt] (N) -- (Q);
+  \draw[vector,line width=1.2pt,-{Latex[length=2mm,width=1.6mm]}] (V) -- (Q);
+  \draw[pointer,line width=.8pt] ($(N)!.41!(P)$) .. controls +(-4,5) and +(8,-2) .. ($(N)!.46!(Q)$);
+  \node[lab] at (531.5,1048) {$N$}; \node[lab] at (620,1060) {$V$}; \node[lab] at (674,1087) {$P$};
+  \node[lab] at (615,1115.5) {$Q$}; \node[lab] at (447,1328.5) {$O$}; \node[lab] at (595,1079.5) {$\Phi$};
+  \node[lab] at (480,1150) {$\vect n(\vect n\cdot\vect r)$}; \node[lab] at (476,1225) {$\vect n$};
+  \node[lab] at (590.5,1150) {$\vect r'$}; \node[lab] at (622.5,1151.5) {$\vect r$};
+  \node[lab] at (507,1361) {\fontsize{9.5}{9.5}\selectfont(a) Overall view};
+  % (b)
+  \coordinate (M) at (872,1169.2);
+  \coordinate (B) at ($(M)+({122.3*cos(45)},{122.3*sin(45)})$); \coordinate (W) at (M -| B);
+  \draw[line width=.9pt] (M) circle[radius=122.3];
+  \draw[vector,line width=1.7pt] (M) -- (872,1291.5);
+  \draw[vector,line width=1.5pt] (M) -- (W);
+  \draw[vector,line width=1.3pt] (W) -- (994.3,1169.2);
+  \draw[vector,line width=1.2pt] (M) -- (B);
+  \draw[vector,line width=1.3pt] (W) -- (B);
+  \draw[line width=.9pt] (M) ++(28.7,0) arc[start angle=0,end angle=45,radius=28.7];
+  \draw[line width=.9pt] ($(W)+(-20,0)$) -- ++(0,19) -- ++(20,0);
+  \node[lab] at (861,1156) {$N$}; \node[lab] at (958,1152) {$V$}; \node[lab] at (1007,1171.5) {$P$};
+  \node[lab] at (962.5,1271.5) {$Q$}; \node[lab] at (910.5,1185) {$\Phi$};
+  \node[lab] at (841,1223) {$\vect r\times\vect n$};
+  \node[lab] at (776,1343) {\fontsize{9.5}{9.5}\selectfont(b)};
+  \node[lab] at (884,1343) {\fontsize{9.5}{9.5}\selectfont The plane normal to};
+  \node[lab] at (881,1363.5) {\fontsize{9.5}{9.5}\selectfont the axis of rotation};
+\end{tikzpicture}

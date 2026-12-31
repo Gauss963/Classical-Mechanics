@@ -1,0 +1,12 @@
+% Fig. 3.25: scattering of two particles, center of mass system. Coordinates: pixels of PDF p. 125.
+% Dashed line through (735,296.5) with slope angle 75.8 deg.
+\begin{tikzpicture}[scan]
+  \draw (556,296.5) -- (890,296.5);
+  \draw[dashes] (771.8,150.5) -- (699,439);
+  \draw[curve] (556,276.5) -- (590,276.2) .. controls (660,275.4) and (712,266) .. (734,206) .. controls (740,189) and (745.5,168) .. (750,151);
+  \draw[curve] (890,308.7) .. controls (840,309.8) and (815,311) .. (801,315) .. controls (757,328) and (732,355) .. (724,391) .. controls (719,408) and (715,424) .. (712,438);
+  \draw[pointer,line width=1.2pt,-{Latex[length=2.3mm,width=1.7mm]}] (575,276.4) -- (596,276.1);
+  \draw[pointer,line width=1.2pt,-{Latex[length=2.3mm,width=1.7mm]}] (721.5,401) -- (719.8,408.5);
+  \draw[thinline] (767,296.5) arc[start angle=0,end angle=-75.8,radius=32];
+  \node[lab] at (772,269) {$\Theta$};
+\end{tikzpicture}
