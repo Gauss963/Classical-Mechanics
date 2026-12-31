@@ -1,0 +1,21 @@
+\begin{tikzpicture}[x=.018cm,y=-.018cm]
+\draw[thick] (124,45) node[left] {$x^2$} --(124,368) (94,337)--(528,337) node[below] {$x^1$};
+\draw[Orbit,thick,fill=Shade] (218,193) .. controls (238,166) and (210,136) .. (245,100)
+ .. controls (282,57) and (348,84) .. (378,114)
+ .. controls (393,131) and (407,154) .. (428,158)
+ .. controls (466,169) and (449,184) .. (481,233)
+ .. controls (502,273) and (474,305) .. (430,300)
+ .. controls (355,287) and (355,320) .. (296,296)
+ .. controls (246,276) and (190,288) .. (183,254)
+ .. controls (176,224) and (200,207) .. (218,193)--cycle;
+\draw[Field,dashed,thick,fill=Field,fill opacity=.07] (261,217)
+ .. controls (268,180) and (294,112) .. (315,79)
+ .. controls (350,26) and (395,111) .. (459,117)
+ .. controls (493,118) and (530,185) .. (515,218)
+ .. controls (499,270) and (529,345) .. (309,314)
+ .. controls (257,319) and (251,260) .. (261,217)--cycle;
+\draw[vector] (218,193)--(261,217) node[below left=3pt,midway] {$\delta\vect{x}$};
+\draw[vector] (428,158)--(459,117) node[below right=1pt,midway] {$\delta\vect{x}$};
+\node[Orbit] at (210,126) {$S$}; \node[Orbit] at (246,141) {$\Omega$};
+\node[Field] at (406,73) {$S'$}; \node[Field] at (544,198) {$\Omega'$};
+\end{tikzpicture}

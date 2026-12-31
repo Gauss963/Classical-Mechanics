@@ -532,7 +532,7 @@ Thus far, no restriction has been made on the nature of the constraints other th
 \begin{equation}
 \od{}{t}\left(\pd{T}{\dot{q}_j}\right) - \pd{T}{q_j} = Q_j. \eqn{1.53}
 \end{equation}
-There are $n$ such equations in all.
+There are $n$ such equations in all.\ednote{The scan of Eq.~\er{1.53} has a single dash before $Q_j$. The equality follows from Eq.~\er{1.52}.}
 
 When the forces are derivable from a scalar potential function $V$,
 \begin{equation*}
@@ -548,7 +548,7 @@ which is exactly the same expression for the partial derivative of a function $-
 \begin{equation}
 Q_j = -\pd{V}{q_j}. \eqn{1.54}
 \end{equation}
-Equations \er{1.53} can then be rewritten as
+Equations \er{1.53} can then be rewritten as\ednote{In Eqs.~\er{1.54} and \er{1.55} the scan has $q_i$ in the last denominator. The free index here is $j$.}
 \begin{equation}
 \od{}{t}\left(\pd{T}{\dot{q}_j}\right) - \pd{(T - V)}{q_j} = 0. \eqn{1.55}
 \end{equation}
@@ -660,7 +660,7 @@ Q_j = \sum_i \vect{F}_{f_i}\cdot\pd{\vect{r}_i}{q_j} &= -\sum\nabla_v\mathcal{F}
 &= -\pd{\mathcal{F}}{\dot{q}_j}. \eqn{1.69}
 \end{align}
 
-An example is Stokes' law, whereby a sphere of radius $a$ moving at a speed $v$, in a medium of viscosity $\eta$ experiences the frictional drag force $\vect{F}_f = 6\pi\eta\vect{a}v$.\ednote{This should read $\vect{F}_f = -6\pi\eta a\vect{v}$.} The Lagrange equations with dissipation become
+\ednote{In the first line of Eq.~\er{1.69}, the denominator after the second summation is printed as $q_i$ instead of $q_j$.}An example is Stokes' law, whereby a sphere of radius $a$ moving at a speed $v$, in a medium of viscosity $\eta$ experiences the frictional drag force $\vect{F}_f = 6\pi\eta\vect{a}v$.\ednote{This should read $\vect{F}_f = -6\pi\eta a\vect{v}$.} The Lagrange equations with dissipation become
 \begin{equation}
 \od{}{t}\left(\pd{L}{\dot{q}_j}\right) - \pd{L}{q_j} + \pd{\mathcal{F}}{\dot{q}_j} = 0, \eqn{1.70}
 \end{equation}

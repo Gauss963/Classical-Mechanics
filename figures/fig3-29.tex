@@ -2,9 +2,9 @@
 % The major axis of each ellipse joins the aphelion (m_i) to the perihelion position; the intermediate
 % positions are points of the ellipses.
 \begin{tikzpicture}[scan]
-  \draw[curve,rotate around={-23.76:(789.75,518.50)}] (789.75,518.50) ellipse[x radius=184.92,y radius=95];
-  \draw[curve,rotate around={-140.63:(569.50,520.75)}] (569.50,520.75) ellipse[x radius=117.06,y radius=56];
-  \draw[curve,rotate around={74.93:(682.00,330.25)}] (682.00,330.25) ellipse[x radius=157.67,y radius=76];
+  \draw[curve,Orbit,rotate around={-23.76:(789.75,518.50)}] (789.75,518.50) ellipse[x radius=184.92,y radius=95];
+  \draw[curve,Spin,rotate around={-140.63:(569.50,520.75)}] (569.50,520.75) ellipse[x radius=117.06,y radius=56];
+  \draw[curve,Field,rotate around={74.93:(682.00,330.25)}] (682.00,330.25) ellipse[x radius=157.67,y radius=76];
   \draw[line width=1pt] (959.0,593.0) -- (479.0,595.0) -- (723.0,178.0) -- cycle;
   \foreach \p in {{959.0,593.0},{479.0,595.0},{723.0,178.0}} \fill (\p) circle[radius=3.6];
   \draw[line width=1pt] (828.0,431.6) -- (604.7,564.3) -- (608.7,310.0) -- cycle;
@@ -12,5 +12,5 @@
   \draw[line width=1pt] (620.5,444.0) -- (660.0,446.5) -- (641.0,482.5) -- cycle;
   \foreach \p in {{620.5,444.0},{660.0,446.5},{641.0,482.5}} \fill (\p) circle[radius=3.6];
   \fill (648,456.5) circle[radius=3.6];
-  \node[lab] at (978,595) {$m_1$}; \node[lab] at (458,598) {$m_2$}; \node[lab] at (728,164) {$m_3$};
+  \node[lab,text=Orbit] at (978,595) {$m_1$}; \node[lab,text=Spin] at (458,598) {$m_2$}; \node[lab,text=Field] at (728,155) {$m_3$};
 \end{tikzpicture}

@@ -16,11 +16,11 @@ This chapter is only an introduction to the subject of chaos; it presents the ge
 
 In Chapter~\chr{3}, we discussed bounded motion with an emphasis on motion in which the orbits are closed; that is, the trajectory repeats itself every period. The simple harmonic oscillator and the Kepler problem are examples of closed periodic motion. In the latter case there are two periodicities, the radial coordinate $r$ varies from its minimum value $r_1$ at perihelion to its maximum $r_2$ at aphelion and then back to perihelion during the time that the angular motion goes from $\theta = 0$ to $\theta = 2\pi$. Hence, the periods for the radial and the angular motions are the same. These periods exemplify two types of motion that are degenerate. We know from Section~\sr{3.2} that the rate of change, $\dot{\theta}$, depends upon the radial distance $r$
 \begin{equation}
-\dot{\theta}(t) = \frac{\ell}{mr^2}, \eqn{3.8}
+\dot{\theta}(t) = \frac{\ell}{mr^2}, \tag{3.8}\label{eq:3.8-repeat}
 \end{equation}
 and the rate of change of $r$ is a complicated analytical closed-form expression. The angular speed $v_\theta = r\dot{\theta}$ depends upon the angle $\theta$ in the manner sketched in Fig.~\fr{3.17}. In Chapter~\chr{3}, we showed how to integrate the equations of motion to obtain the polar coordinate equation for the orbit
 \begin{equation}
-r = \frac{a(1 - e^2)}{1 + e \cos \theta}, \eqn{3.64}
+r = \frac{a(1 - e^2)}{1 + e \cos \theta}, \tag{3.64}\label{eq:3.64-repeat}
 \end{equation}
 % Source PDF 494
 \origpage{485}%
@@ -86,7 +86,7 @@ It is convenient to use the generating function $S(q, P, t) = F_2(q, P, t)$ intr
 \end{equation}
 After differentiation, $Q$ and $P$ are replaced in $\Delta K_0$ by their unperturbed forms, that is, by $q = Q_0$ and $p = P_0$. These expressions \er{11.9} can be integrated over time to give the first-order determination of $Q = Q_1$ and $P = P_1$. The procedure provides us with a new generating function $S(Q_1, P_1, t)$, and hence a new perturbed Hamiltonian $\Delta K_1$, which can be iterated to give the next higher-order terms $Q_2$ and $P_2$, and so on. Further cycles of perturbation are obtained by iteration with the aid of the following relations (cf.~Eq.~\er{12.6}) with no summation intended:
 \begin{equation}
-\frac{\partial}{\partial P_1} \Delta K_1(P_1, Q_1) = \dot{Q}_{1+1}, \quad \frac{\partial}{\partial Q_i} \Delta K_i(P_i, Q_i) = -\dot{P}_{i+1}. \eqn{11.10}
+\frac{\partial}{\partial P_1} \Delta K_i(P_i, Q_i) = \dot{Q}_{i+1}, \quad \frac{\partial}{\partial Q_i} \Delta K_i(P_i, Q_i) = -\dot{P}_{i+1}. \eqn{11.10}
 \end{equation}
 Thus, we have a systematic canonical iteration technique for obtaining better and better approximations to the solution when the perturbation $\Delta\mathcal{H}$ is present. This method can be continued to higher order, as discussed in Chapter~\chr{12}.
 
@@ -96,7 +96,8 @@ We have seen that perturbation theory provides us with a solution when $\Delta\m
 % Source PDF 498
 \origpage{489}%
 (a) \emph{the perturbation $\Delta\mathcal{H}$ is small, and} 
-  (b) \emph{the frequencies $\omega_i$ of $\mathcal{H}_0$ are incommensurate,}
+
+(b) \emph{the frequencies $\omega_i$ of $\mathcal{H}_0$ are incommensurate,}
 
 \emph{then the motion remains confined to an $N$-torus, except for a negligible set of initial conditions that result in a meandering trajectory on the energy surface.}
 
@@ -126,12 +127,12 @@ which has been employed to describe oscillations in mechanical and electrical sy
 
 \sect{Chaotic Trajectories and Liapunov Exponents}{CHAOTIC TRAJECTORIES AND LIAPUNOV EXPONENTS}
 
-The orbits that we have discussed thus far have been well behaved, and confined to a relatively small region of phase space. Examples are the ellipses of the Kepler problem, the circles of the simple harmonic oscillator, and the limit cycle of the van der Pol equation \er{11.11}. Under certain conditions, trajectories, called chaotic trajectories, will be encountered in which the motion wanders around an extensive and perhaps irregularly shaped region of phase space in a manner that appears to be random, but that in fact is tempered by constraints. This path or region where the meandering takes place is an example of a strange attractor. It is called strange because of its (fractal) geometry and chaotic because of its dynamics.\fn{See A. B. Çambel, \emph{Applied Chaos Theory}, New York: Academic Press. 1993, p. 70.} The chaotic trajectory roams here and there, back and forth through this strange attractor region seeming to fill the space, but without ever actually passing through the same point twice. In short, \emph{chaotic motion} has affinities with ergotic motion (cf.~Section~\sr{9.8}), with characteristics between regular deterministic trajectories and totally random roaming.
+The orbits that we have discussed thus far have been well behaved, and confined to a relatively small region of phase space. Examples are the ellipses of the Kepler problem, the circles of the simple harmonic oscillator, and the limit cycle of the van der Pol equation \er{11.11}. Under certain conditions, trajectories, called chaotic trajectories, will be encountered in which the motion wanders around an extensive and perhaps irregularly shaped region of phase space in a manner that appears to be random, but that in fact is tempered by constraints. This path or region where the meandering takes place is an example of a strange attractor. It is called strange because of its (fractal) geometry and chaotic because of its dynamics.\fn{See A. B. Çambel, \emph{Applied Chaos Theory}, New York: Academic Press. 1993, p. 70.} The chaotic trajectory roams here and there, back and forth through this strange attractor region seeming to fill the space, but without ever actually passing through the same point twice. In short, \emph{chaotic motion} has affinities with ergodic motion (cf.~Section~\sr{9.8}), with characteristics between regular deterministic trajectories and totally random roaming.
 
 The motion involved in chaos has the properties of mixing, dense quasi-periodic orbits, and sensitivity to initial conditions. The properties are as follows. Mixing means that if we choose two arbitrarily small but nonzero regions, $I_1$ and $I_2$, of the domain of the motion and we follow an orbit that passes through region $I_1$, then it will eventually pass through region $I_2$. The orbits are quasi-periodic
 % Source PDF 501
 \origpage{492}%
-in the sense that they repeatedly and irregularly pass through the whole range of the domain without ever closing on themselves, and without any particular time period associated with successive transits. They are dense because they pass through or arbitrarily close to every point of the domain, a property that conforms with the ergotic hypothesis (cf.~Section~\sr{9.8}). A chaotic orbit that visits and revisits (that is, mixes with) all regions of the available phase space is identified with what is called a \emph{strange attractor}. Its association is not with a localized attractor such as a fixed point or a limit cycle, but rather with a very extended region of phase space, hence the designation strange. The property of ergodicity, which involves covering all accessible regions of a domain, is shared by incommensurate non-chaotic orbits with respect to an ordinary attractor (for example, a torus), and by chaotic orbits with respect to a strange attractor.
+in the sense that they repeatedly and irregularly pass through the whole range of the domain without ever closing on themselves, and without any particular time period associated with successive transits. They are dense because they pass through or arbitrarily close to every point of the domain, a property that conforms with the ergodic hypothesis (cf.~Section~\sr{9.8}). A chaotic orbit that visits and revisits (that is, mixes with) all regions of the available phase space is identified with what is called a \emph{strange attractor}. Its association is not with a localized attractor such as a fixed point or a limit cycle, but rather with a very extended region of phase space, hence the designation strange. The property of ergodicity, which involves covering all accessible regions of a domain, is shared by incommensurate non-chaotic orbits with respect to an ordinary attractor (for example, a torus), and by chaotic orbits with respect to a strange attractor.
 
 Sensitivity to initial conditions means that a small change in the initial conditions can result in a large change in position and velocity many transits or iterations later. For example, a small change can convert a parabolic orbit of the Kepler problem to either a weakly bound elliptic orbit or to a hyperbolic orbit that extends to infinity. In the Hénon--Heiles Hamiltonian, (cf.~Section~\sr{11.6}), a small increase in the energy can induce the onset of chaos with the Liapunov exponent (defined below) giving the time scale for this breakdown of order.
 
@@ -208,7 +209,7 @@ momentum $\ell$ and the scalar energy $E$. The observed motions of stars near th
 \end{equation}
 where the coefficient $\lambda$ is small so the last term serves as a perturbation. These cubic terms prevent the equations of motion from being integrated in closed form. When this Hamiltonian is expressed in polar coordinates $x = r \cos \theta$, $y = r \sin \theta$ the perturbation potential exhibits threefold symmetry,
 \begin{equation}
-\mathcal{H} = \frac{p_x^2}{2m} + \frac{p_\theta^2}{2mr^2} + \frac{1}{2}kr^2 + \frac{1}{3}\lambda r^3 \sin 3\theta. \eqn{11.18}
+\mathcal{H} = \frac{p_r^2}{2m} + \frac{p_\theta^2}{2mr^2} + \frac{1}{2}kr^2 + \frac{1}{3}\lambda r^3 \sin 3\theta. \eqn{11.18}
 \end{equation}
 To simplify their computer calculations, Hénon and Heiles set $p_x = m\dot{x}$ and $p_y = m\dot{y}$, expressed the Hamiltonian in normalized form using dimensionless units, and set it equal to a dimensionless energy $E$, with $\lambda = 1$,
 \begin{equation}
@@ -264,7 +265,7 @@ as indicated in Fig.~\fr{11.8}(a). The third root of the cubic equation $+\frac{
 \begin{figure}[htbp]
 \centering
 \input{figures/fig11.8bc}
-\renewcommand{\thefigure}{11.8(b\&c)}\caption{(b) $E = \frac{1}{8}$ with regions of regular motion and regions of chaos, and (c) $E = \frac{1}{6}$ with chaos dominant. The orbit on the right side of (a) is plotted in Fig.~\fr{11.7} on an enlarged scale. From M. Hénon (1983), Figs. 21, 22, and 23.}
+\renewcommand{\thefigure}{11.8(b\&c)}\caption{(b) $E = \frac{1}{8}$ with regions of regular motion and regions of chaos, and (c) $E = \frac{1}{6}$ with chaos dominant. The orbit on the right side of (a) is plotted in Fig.~\fr{11.7} on an enlarged scale. From M. Hénon (1983), Figs. 21, 22, and 23.}\label{fig:11.8bc}
 \end{figure}
 
 If the energy is increased to $E = \frac{1}{8}$ and the calculations are repeated, an unexpected result is obtained. The regions where the oval orbits were found for the lower energy $E = \frac{1}{12}$ still produce closed trajectories with fixed points at their centers; however, in the regions between these closed trajectories, there is no continuous curve and the points there appear to have no regularity, as shown in Fig.~\fr{11.8}(b). If we follow the order in which these scattered points appear, we find that, instead of following a regular curve, they jump around in a more or less random fashion from one part of the Poincaré section to another. All of the scattered points on Fig.~\fr{11.8}(b) arose from the same single chaotic trajectory, and the chaotic region where they appear on the figures constitutes a cross section of a strange attractor. In other words, they all originate from a single orbit meandering through the strange attractor region of phase space and repeatedly penetrating the Poincaré section randomly throughout the chaotic region of this section. Raising the energy still further to the critical value $E = \frac{1}{6}$ causes the strange attractor
@@ -331,13 +332,15 @@ where $\phi$ is the phase of the driving term. There are now three dependent var
 To obtain quantitative results, we choose $q = 2$ and let the amplitude $g$ of the forcing function play the role of what is called a \emph{control parameter}. Such a parameter is an index that delineates regions of normal and chaotic behavior. In Fig.~\fr{11.11}(a), we show the $\omega = \dot{\theta}$ versus $\theta$ Poincaré section for the control parameter $g = 0.9$. We see from this figure that the motion is regular, while Fig.~\fr{11.11}(b) constructed for $g = 1.15$ displays chaotic motion, that is, randomness in the distribution of points. The periodic nature of the differential equations \er{11.29} produces regions of stability, and then regions of chaos as the control parameter $g$ is increased.
 
 If we examine how the frequency of oscillation, $\omega$, depends upon this forcing function amplitude $g$ for a fixed choice of phase, $\phi$, we find that the system undergoes a number of \emph{bifurcations} in the measured frequency of the oscillator. At each bifurcation, the number of allowed frequencies doubles. A plot of this is shown in Fig.~\fr{11.12}. The bifurcations are associated with normal or non-chaotic behavior. The figure also shows shaded regions where the oscillator exhibits chaos. Fig.~\fr{11.12}(b), which is a factor of ten enlargement of a region of (a), shows that bifurcations and chaos have a complex dependence upon the control parameter. Figures of this type are called \emph{bifurcation diagrams} or \emph{Feigenbaum plots}. A comparison of the two Feigenbaum plots of Fig.~\fr{11.12} makes it clear that this system exhibits the property of self-similarity whereby the behavior of $\omega(t)$ in the neighborhood of one bifurcation resembles that in the neighborhood of other bifurcations, even though the scale or linear dimensions are so much different. It is also evident that the quantity $g$ seems to ``control'' the extent to which the system bifurcates and displays chaos. In the Hénon--Heiles system discussed in the previous section, the control parameter is the magnitude of the perturbation $\Delta\mathcal{H} = x^2y - \frac{1}{3}y^3$. In the dimensionless units being used there, the effective magnitude of $\Delta\mathcal{H}$ was set by the choice of energy.
+\clearpage
 % Source PDF 516
 \origpage{507}%
 \bookfig{11.11}{Phase space diagram of an orbit of the driven, damped harmonic oscillator (a) in the normal behavior region for $q = 2$ and control parameter $g = 0.9$, and (b) in the chaotic region for $q = 2$ and $g = 1.15$. Reprinted with the permission of Cambridge University Press. From G. L. Baker and J. P. Gollub, \emph{Chaotic Dynamics, An Introduction}, Cambridge, England: Cambridge University Press. 1990, Figs. 3--4a and 3--4c.}
+\clearpage
 % Source PDF 517
 \origpage{508}%
 \bookfig{11.12}{Feigenbaum plot of the driven, damped harmonic oscillator showing regions of regular and of chaotic behavior. Part (b) is an enlargement of the region on the right side of (a). Reprinted with the permission of Cambridge University Press. From G. L. Baker and J. P. Gollub, \emph{Chaotic Dynamics, An Introduction}, Cambridge, England: Cambridge University Press, 1990, Fig.~4-22.}
-
+\clearpage
 An example of a parametric harmonic oscillator type system that can become chaotic is the \emph{parametric oscillator}, which satisfies the equation
 \begin{equation}
 m \frac{\dd ^2 x}{\dd t^2} + G(t, \tau)x = m \frac{\dd ^2 x}{\dd t^2} + \left(m\omega_0^2 + k(t)\right)x = 0 \eqn{11.30}
@@ -390,7 +393,8 @@ as shown in the center columns of Table~\tr{11.1}, and for the control parameter
 \begin{equation}
 \begin{aligned} x_n &= 0.501 \\ x_{n+1} &= 0.875 \\ x_{n+2} &= 0.383 \\ x_{n+3} &= 0.827. \end{aligned} \eqn{11.37}
 \end{equation}
-There is an eightfold cycle for $a = 3.55$, a sixteenfold cycle for $a = 3.566, \dots$. Figures 11.13(a) and Fig.~\fr{11.14} illustrate the bifurcations. These Feigenbaum diagrams, which plot $x_\infty$ against $a$, show how the number of values of $x_\infty$ successively
+There is an eightfold cycle for $a = 3.55$, a sixteenfold cycle for $a = 3.566, \dots$. Figures 11.13(a) and Fig.~\fr{11.14} illustrate the bifurcations.
+\clearpage
 % Source PDF 520
 \origpage{511}%
 \begin{table}[htbp]
@@ -429,20 +433,23 @@ $n$ & $x_n$ & $|x_n - x_{\infty}| \times 10^4$ & $x_n$ & $|x_n - x_{\infty}| \ti
 \bottomrule
 \end{tabular*}
 \end{table}
-doubles: 1, 2, 4, 8, ..., for increasing control parameter $a$ until the value
+
+These Feigenbaum diagrams, which plot $x_\infty$ against $a$, show how the number of values of $x_\infty$ successively doubles: 1, 2, 4, 8, ..., for increasing control parameter $a$ until the value
 \begin{equation}
 a_{\infty} = 3.5699456 \dots \eqn{11.38}
 \end{equation}
 called the Feigenbaum point is reached, beyond which the behavior becomes chaotic. For the choice of control parameter $a = 4.0$ in the chaotic region beyond $a_{\infty}$, successive $x_n$-terms generate a sequence of what seems like random numbers. If we start with two very close initial values, such as $x_0 = 0.3000$ and $x'_0 = 0.3001$, we see from the right-hand column of Table~\tr{11.1} that after 10 or 11 iterations $x_n$ and $x'_n$ become widely separated from each other, and their difference $\Delta x_n = |x_n - x'_n|$ becomes comparable to their values. Additional iterations produce seemly random values of $x_n$ and $x'_n$.
 
-A Feigenbaum diagram has some other interesting properties. When the region near each bifurcation is enlarged, we find successive bifurcations that are
+\clearpage
 % Source PDF 521
 \origpage{512}%
 \bookfig{11.13}{Correlation between Feigenbaum plot (a) and the Liapunov exponent $\lambda$ (b) of the logistic equation in the control parameter range from $a = 3.4$ to $a = 4.0$. The figures are aligned with corresponding values of $a$ to show how sharp minima in $\lambda$ correlate with bands of normal behavior embedded in the chaos. The Liapunov exponent is negative in the range $a < a_\infty$ of normal behavior, and positive in the chaotic region $a > a_\infty$, except where regions of normal behavior appear in the chaos beyond $a = a_\infty$. From Peitgen et al. (1992), Fig.~11-1 (upper figure) and R. Shaw, Z. Naturforsch, 36a, 80 (1981) (lower figure).}
+\clearpage
 % Source PDF 522
 \origpage{513}%
-\bookfig{11.14}{Feigenbaum diagram of the logistic equation over a wide range (1--4) of control parameter $a$ (a). Diagrams (b), (c), and (d) show successively greater enlargements of regions near bifurcations. Note the reversals in order of the ordinate scales on the right side of successive figures. From Peitgen et al. (1992), Fig.~\fr{11.3}.}
+\bookfig{11.14}{Feigenbaum diagram of the logistic equation over a wide range (1--4) of control parameter $a$ (a). Diagrams (b), (c), and (d) show successively greater enlargements of regions near bifurcations. Note the reversals in order of the ordinate scales on the right side of successive figures. From Peitgen et al. (1992), Fig.~11.3.}
 \clearpage
+A Feigenbaum diagram has some other interesting properties. When the region near each bifurcation is enlarged, we find successive bifurcations that are
 % Source PDF 523
 \origpage{514}%
 self-similar to each other, but on successively smaller scales. This is illustrated graphically in the sequence of enlargements, Figs.~11.14(a--d). The ratio of the horizontal spacing between successive bifurcations converges to a limit called the Feigenbaum number $\delta$
@@ -464,10 +471,12 @@ In Section~\sr{11.4}, we discussed how the rate of approach to a normal-state fi
 \end{equation}
 Note that the exponent $n\lambda$ is written as $-n|\lambda|$ for the normal region because $\lambda$ is negative there. In the normal region $x_n \Rightarrow x_\infty$ for large $n$, so the difference $|x_n - x_\infty|$ goes to zero. In the chaotic region, the difference $|x_n - x'_n|$ grows exponentially until it becomes comparable to the overall range of values, namely $0 < x < 1$, which means exponential growth in separation until perhaps $|x_n - x'_n| > 0.2$. Further iterations keep this separation $x_n - x'_n$ in the approximate range $0.2 < x < 1$. These behaviors are clear from the data in the right-hand columns of Table~\tr{11.1}. Figure~\fr{11.13} shows how the Liapunov exponent depends upon the control parameter. We see from the figure that $\lambda$ is negative in the normal range $a < a_\infty$, and rises to zero at bifurcation points, as can be seen by comparing Figs.~11.13(a) and (b). It is positive in the chaotic region where $a > a_\infty$, except where regions of normal behavior that appear white in Fig.~\fr{11.13}(a) are embedded in the chaos. Near control parameter $a = 3.83$, we see three successive minima of $\lambda$ in the region of negative values that correspond to the period doublings visible in Fig.~\fr{11.13}(a), and that appear considerably enlarged in Fig.~\fr{11.15}.
 
-We must remember when studying systems such as the logistic equation that values of $x_n$ obtained from the iterative process of Eq.~\er{11.31} do not correspond
+\clearpage
 % Source PDF 524
 \origpage{515}%
-\bookfig{11.15}{Feigenbaum diagram of the logistic equation showing regions of normal behavior embedded in regions of chaos. Three successive enlargement figures are shown, as indicated by their abscissa and ordinate scales. From Peitgen et al. (1992), Fig.~\fr{11.41}.}
+\bookfig{11.15}{Feigenbaum diagram of the logistic equation showing regions of normal behavior embedded in regions of chaos. Three successive enlargement figures are shown, as indicated by their abscissa and ordinate scales. From Peitgen et al. (1992), Fig.~11.41.}
+\clearpage
+We must remember when studying systems such as the logistic equation that values of $x_n$ obtained from the iterative process of Eq.~\er{11.31} do not correspond
 % Source PDF 525
 \origpage{516}%
 to a particle moving in space. Successive iterations merely illustrate some of the properties of chaos. We must maintain a clear distinction between the chaos that results from simplified models such as that of Hénon--Heiles, and the actual motion of real stars in the galaxy. These simplified models display many of the features that are found in numerical solutions that more closely approximate the real world, but they cannot make reasonable quantitative predictions about the onset of chaos in real physical situations.
@@ -516,11 +525,9 @@ and we see that this relation is satisfied for the Cantor set
 It will be instructive to determine the fractal dimensions of an initially two-dimensional ($d_E = 2$) self-similar figure called the Sierpinski carpet of linear dimension $a_0$ and area $A_0 = a_0^2$ illustrated in Fig.~\fr{11.16}(b). To start, a square is divided into nine squares of length $a = a_0/3$ and area $A = a^2 = (a_0/3)^2$, and the middle square removed. Then each of the remaining eight squares is divided into nine smaller squares, and the middle one of each is removed. The figure shows the fourth step in this iteration process. At the $n$th level of subdivision, the squares are of length $a = a_0 3^{-n}$ and the number of them $N(a)$ is $8^n$. Thus, we have
 % Source PDF 528
 \origpage{519}%
-\begin{equation*}
-a = a_0 3^{-n}
-\end{equation*}
-\begin{equation}
-N(a) = 8^n. \eqn{11.48}
+\begin{equation}\begin{gathered}
+a = a_0 3^{-n}\\
+N(a) = 8^n. \end{gathered}\eqn{11.48}
 \end{equation}
 The appropriate limit is a set of edges of squares delineating intersecting jagged filamentary lines, which become progressively thinner and thinner with successive iterations, appearing to approach $d_T = 1$. The fractal dimension $d_F$ is again given by Eq.~\er{11.44},
 \begin{equation}
@@ -619,7 +626,8 @@ In an attempt to predict weather patterns, Edward N. Lorenz developed a model in
 where $\sigma$, $r$, and $b$ are positive constants and $x$, $y$, and $z$ are real. Lorenz chose, for physical reasons, $\sigma = 10$ and $b = \frac{8}{3}$, and the parameter $r$ is increased from 0. Let $x(0) = 2$, $y(0) = 5$, and $z(0) = 5$. Investigate the behavior for
 
 (a) $r = 0$, 10, and 20, $0 \leq t < 20$ 
-  (b) $r = 28$, $0 \leq t < 20$, where chaotic behavior sets in for $t \approx 7$
+
+(b) $r = 28$, $0 \leq t < 20$, where chaotic behavior sets in for $t \approx 7$
 
 In both cases, investigate the trajectories by using either three-dimensional plots of the coordinates $x(t)$, $y(t)$, $z(t)$ for different time steps or, if your numeric programs do not generate such plots, plot $x(t)$ versus $t$.
 \end{problem}
@@ -632,7 +640,8 @@ A system of equations simpler than the Lorenz equations of Exercise 6 were propo
 with $a$, $b$, and $c$ positive constants and $x(t)$, $y(t)$, and $z(t)$ real.
 
 (a) Take $a = b = 0.2$, and initial conditions $x(0) = -1$, $y(0) = z(0) = 0$. Investigate the effects of changing $c$ around $c = 5.7$, holding $a$ and $b$ fixed. 
-  (b) Take $a = b = 0.2$, $c = 5.7$ and investigate the effects of changing the initial conditions starting with $x(0) = -1$, $y(0) = z(0) = 0$.
+
+(b) Take $a = b = 0.2$, $c = 5.7$ and investigate the effects of changing the initial conditions starting with $x(0) = -1$, $y(0) = z(0) = 0$.
 \end{problem}
 
 \begin{problem}{8}
@@ -641,7 +650,8 @@ The general forced damped oscillator equation studied by F. Duffing in 1918 (\em
 \frac{\dd ^2x}{\dd t^2} + 2\gamma \frac{\dd x}{\dd t} + \alpha x + \beta x^3 = F \cos \omega t
 \end{equation*}
 (a) Take $\alpha = 1$, $\beta = 0.2$, $\gamma = 0$, $F = 4.0$, $[\dd x/\dd t]_{t=0} = 0$ and choose a set of values of $x_{t=0}$ and $\omega$ to show that the amplitude (absolute magnitude of the maximum $x$) of the steady-state oscillation shows hysteresis. This is best done by plotting the behavior for increasing $\omega$ until there is a jump in the amplitude and then continuing the plot for slowly decreasing $\omega$ from a value slightly larger than where the jump occurred. 
-  (b) Having solved part (a), pick a value of $\omega$ in the range of the jump and slightly vary $F$ to determine how the amplitude varies for a fixed $\omega$ as $F$ is changed.
+
+(b) Having solved part (a), pick a value of $\omega$ in the range of the jump and slightly vary $F$ to determine how the amplitude varies for a fixed $\omega$ as $F$ is changed.
 \end{problem}
 
 % Source PDF 533

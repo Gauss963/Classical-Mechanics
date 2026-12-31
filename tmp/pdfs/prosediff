@@ -1,0 +1,205 @@
+15 6 figure the center mass system particles | 
+16 7 figure the vector between the and particles | 
+17 87 figure the vectors involved the shift reference point for the angular momentum two charges are moving uniformly with parallel velocity vecto | 
+23 9 figure double pendulum figure vertical disk rolling horizontal plane | 
+24 33 principle integrating factor can always found for first order differential equation constraint systems involving only two coordinates and su | 
+36 4 figure derivative with respect | 
+44 7 figure path the system point configuration space | 
+45 10 figure varied paths the function the one dimensional extremum problem | 
+49 25 figure minimum surface revolution note that this figure drawn for and having the same sign relative the rotation axis this not assumed the g | 
+50 10 considera figure general catenary solution for minimum surface revolution tions | considerations
+51 4 figure the brachistochrone problem | 
+52 15 figure catenary solution the brachistochrone problem showing positions the curve for the three cases and | 
+58 6 figure hoop rolling down inclined plane | 
+62 10 figure system coupled circuits which the lagrangian formulation can applied | 
+63 16 many problems number first integrals the equations motion can obtained immediately this mean relations the type | 
+65 26 can shown from classical electrodynamics that under these conditions neither nor depending that exactly the component the electromagnetic li | 
+66 8 figure change position vector under translation the system | 
+68 8 figure change position vector under rotation the system | 
+70 42 the energy function identical value with the hamiltonian see chapter given different name and symbol here emphasize that considered function | 
+79 7 figure coordinates for the two body problem | 
+82 9 figure the area swept out the radius vector time | 
+85 19 alternatively the conservation angular momentum furnishes the angular velocity and this together with gives both the magnitude and direction | 
+87 12 figure the equivalent one dimensional potential for attractive inverse square law force | 
+88 33 figure unbounded motion positive energies for inverse square law force figure the orbit for corresponding unbounded motion figure the equiva | 
+89 19 bounded motion figure the equivalent one dimensional potential inverse square law force illustrating the condition for circular orbits accel | then would have negative imaginary
+90 26 the case does not correspond physically possible motion for then would have negative imaginary figure the equivalent one dimensional potenti | 
+91 17 figure effective potential for zero angular momentum figure the equivalent one dimensional potential for linear restoring force | 
+97 10 figure extension the orbit reflection portion about the apsidal vectors | 
+97 28 with this potential becomes this again integrable terms simple functions only certain cases the particular power law exponents for which the | 
+100 12 figure orbit for motion central force deviating slightly from circular orbit for | 
+105 10 figure ellipses with the same major axes and eccentricities from | 
+105 50 figure dependence normalized apsidal distances lower line and upper line the eccentricity table normalized angular speeds and perihelion and | 
+106 8 figure normalized radial velocity versus for three values | 
+106 9 eccentricity figure normalized orbital velocity versus for three values | motion time
+108 76 and defined the relation comparison with the orbit equation clear that also covers the interval goes through complete revolution and that th | 
+110 30 the mass the sun the other hand kepler third law rigorously true for the electron orbits the bohr atom since and are then the same for all o | 
+110 63 kepler three laws planetary motion published around were the result his pioneering analysis planetary observations and laid the groundwork f | 
+113 24 figure the vectors and three positions keplerian orbit perihelion extreme left and aphelion extreme right the vector always points the same  | 
+116 7 figure scattering incident beam particles center force | 
+116 43 this point the formulation that classical and quantum mechanics part company indeed fundamentally characteristic quantum mechanics that cann | 
+118 11 avoid confusion with the electron charge the eccentricity will temporarily denoted | 
+119 44 only the force field cuts off zero beyond certain distance will the scattering cross section finite physically such cut off occurs for the c | 
+120 18 figure repulsive nonsingular scattering potential and double valued curve scattering angle versus impact parameter for sufficiently high ene | 
+121 19 figure combined attractive and repulsive scattering potential and the corresponding equivalent one dimensional potential several values the  | 
+123 12 figure curves deflection angle versus for the potential fig two different energies | 
+123 26 the backward glory familiar airplane travelers the ring light observed encircle the shadow the plane projected clouds underneath figure scat | 
+124 26 the scattering angle must not confused with the angle coordinate the relative vector between the two particles figure scattering two particl | 
+125 12 figure the relations between the velocities the center mass and laboratory coordinates | 
+130 17 figure position vectors for the three body problem adapted from hestenes new foundations for classical mechanics fig | 
+131 49 figure euler collinear solution the three body problem for the mass ratio three the dots show aphelion positions adapted from hestenes new f | 
+133 26 figure contour map equipotential curves two masses plotted reference system rotating with the two masses around each other from hestenes new | 
+144 12 figure the location point rigid body its distances from three reference points | 
+145 16 figure unprimed axes represent external reference set axes the primed axes are fixed the rigid body | 
+145 11 figure direction cosines the body set axes relative external set axes | 
+148 16 equations course are not the most general set transformation equations for example those from the the | 
+150 10 figure rotation the coordinate axes equivalent two dimensional orthogonal transformation | 
+152 12 figure interpretation orthogonal transformation rotation the vector leaving the coordinate system unchanged | 
+157 18 the transpose sign vector matrices will occasionally retained where useful emphasize the distinction between column and row matrices | 
+159 5 figure inversion the coordinate axes | 
+161 7 figure the rotations defining the eulerian angles | 
+161 44 number minor variations will found the literature even within this convention the differences are not very great but they are often sufficie | 
+169 49 there are multiple roots the secular equation then the corresponding eigenvectors cannot found simply sections and indeed not always possibl | 
+170 58 finite rotations the relative orientation two cartesian coordinate systems with common origin has been described various representations inc | 
+171 8 figure vector diagrams for derivation the rotation formula | 
+173 18 figure the effect two rotations performed given order figure the two rotations shown fig but performed reverse order | 
+174 19 since the diagonal elements antisymmetric matrix are necessarily zero there can only three distinct elements any antisymmetric matrix hence | 
+175 47 cannot emphasized too strongly that not the differential vector the combination stands for differential vector that vector differential magn | 
+176 15 figure the clockwise rotation version fig figure change vector produced infinitesimal clockwise rotation the vector | 
+178 66 also known interchangeably the alternating tensor isotropic tensor rank figure transformation from the coordinate system new coordinate syst | 
+181 7 note that not the derivative any vector | 
+184 41 the term coriolis effect used instead the older term coriolis force remind that this effect exists because are using noninertial frame prope | 
+185 45 the acceleration gravity while small this acceleration means negligible however the measured effects gravity represent the combination the g | 
+185 6 less the equator than the poles | 
+185 25 from here the subscript will dropped from all velocities will taken with respect the rotating coordinate axes only figure direction coriolis | 
+187 17 figure deflection wind from the direction the pressure gradient the coriolis effect shown for the northern hemisphere | 
+187 6 figure cyclone pattern the northern hemisphere | 
+188 24 again neglect the frictional effects the atmosphere easy show using that particle projected upward will fall back the ground westward the or | 
+194 23 figure vectorial relation between sets rigid body coordinates with different origins the center gravity course coincides with the center mas | 
+195 4 see also lemos phys | 
+197 40 chapter such system was denoted primes components along spatial axes are rarely used here this convention will dropped from now simplify the | 
+198 87 cartesian space that with orthogonal straight line axes there distinction between covariant and contravariant indices and the terminology wi | 
+199 18 distinguish between matrices which are transformations and tensors which are physical quantities use for matrices and for tensors | 
+201 18 figure the definition the moment inertia figure the vectors involved the relation between moments inertia about parallel axes | 
+204 11 with eye future applications components relative these axes will denoted subscripts | 
+209 20 should obvious that the component vector equation does not involve summation over although summation implied over the repeated indices and | 
+211 10 figure the motion the inertia ellipsoid relative the invariable plane | 
+211 16 hence the jabberwockian sounding statement the polhode rolls without slipping the herpolhode lying the invariable plane | 
+212 12 the herpolhode always concave the origin belying its name which means snakelike | 
+213 22 figure the kinetic energy binet ellipsoid fixed the body axes and some possible paths the vector its surface side view binet ellipsoid | 
+214 39 for symmetrical rigid body the analytical solution for the force free motion not difficult obtain and can directly confirm the precessing mo | 
+215 47 the precession can demonstrated another fashion defining vector lying along the axis with magnitude given equations are then essentially equ | 
+217 65 heavy symmetrical top with one point fixed further and more complicated example the application the methods rigid dynamics let consider the  | free
+218 4 figure euler angles specifying | 
+218 29 rotation the top about its own figure axis precession rotation the figure axis about the vertical axis nutation bobbing and down the figure  | 
+218 30 only the body axes need specific identification here will therefore convenient designate them this section the axes without fear confusing t | 
+223 23 figure illustrating the location the turning angles the motion heavy symmetric top supported horizontal plane point support could allow one  | 
+224 13 figure the possible shapes for the locus the figure axis the unit sphere | 
+227 5 figure appearance for regular precession | 
+229 26 note that this must treated special case since the previous discussions factors were repeatedly divided out the expressions figure plot when | 
+233 11 figure geometry involved gravitational potential between extended body and mass point | 
+235 41 figure figure axis earth relative orbit mass point note that far nothing the argument restricts the potential rigid bodies the constraint ri | 
+238 13 the best values are now obtained from observation just such effects satellite orbits | precession systems charges magnetic field
+248 7 figure shape the potential energy curve equilibrium | 
+250 70 mathematically could even further when the coordinates are cartesian and making the rescaling the coordinates such coordinates are called ma | 
+251 29 hardly need added that there summation over indeed this chapter the summation convention will apply only the components matrices tensors any | 
+253 44 equation may put form that explicitly shows that suffices remove the indeterminacy the suppose the magnitude that evaluated the ratio all th | 
+256 12 figure behavior the eigenvalues and eigenvector components the energy ratio changes from | 
+260 13 the summation over and shown explicitly because there summation over the repeated subscript | 
+261 7 the relative amplitudes being determined the matrix | 
+262 47 figure model linear symmetrical triatomic molecule note for future reference that the same sort picture appears the quantization the electro | 
+265 9 figure longitudinal normal modes the linear symmetric triatomic molecule | 
+269 49 the free vibrations are essentially the transients generated the application the driving forces consider the system initially equilibrium co | 
+271 24 some but not all may zero which simply means there are frictional effects the corresponding normal modes the important point that the cannot | 
+272 6 may easily obtained from cramer rule | 
+274 25 figure pendulum with applied torque with the torque and with the critical torque applied figures and are adapted from poole farach and cresw | 
+277 4 time for applied torque | damping term approaches
+277 20 average value increases linearly with time the absence damping linear region and the overall curve applies the case with damping | 
+278 43 figure relationship between the applied torque and the average angular velocity for see that for and increases with increasing figure oscill | 
+279 7 average angular velocity for there hysteresis for | question arises what
+279 4 when figure relationship between | for intermediate condition such this requires solv
+280 36 average angular velocity the pendulum and the applied torque for low applied torques the pendulum oscillates and the average velocity zero w | general
+289 57 figure the three dimensions the light cone the third spatial dimension has been suppressed the event referenced the text located the light c | 
+291 5 group concepts are discussed appendix | 
+295 22 cartesian spherical and cylindrical coordinate systems among many possible systems can have such basis set the position point the curve can  | 
+296 4 table examples vector fields | cartesian spherical and cylindrical coordinate sys
+296 16 functional function whose arguments are themselves functions use the same notation for tensors space for vectors | 
+297 28 the notation used for the display matrix while for tensors will used was chapter matrices are used for relating different coordinate frames  | 
+298 18 the material sections and not needed for section the section order has been chosen for continuity ideas figure | 
+299 5 table examples vectors and forms | 
+311 23 the square the magnitude for single particle the energy has minimum value the rest frame the frame not the rest frame either particle | 
+313 14 calculating the mass the photon zero here has the opposite sign the convention adopted | 
+315 12 figure momentum vectors for relativistic elastic scattering and laboratory lorentz frames variant | invariant
+322 7 not choose because want the total energy | 
+327 21 covariant lagrangian formulations the lagrangian procedure given above certainly predicts the correct relativistic equations motion yet rela | 
+331 15 general can have the form where any function such that have used the choice corresponds | 
+344 33 unless otherwise specified this and subsequent chapters the symbol will used only for the conjugate canonical momentum when the forces are v | 
+347 82 veloc canonical used here presumably the sense designating simple general set standard equations appears that the term was first introduced  | velocities
+352 34 notation subsequent chapters shall frequently employ this matrix form the equations cyclic coordinates and conservation theorems according t | 
+353 37 this conclusion also follows from the definition for differs from only which does not involve explicitly the relation between conservation l | 
+355 40 put another way the moving cart constitutes time dependent constraint the particle and the force the constraint does work actual not virtual | 
+359 17 this section use for the motion energy plus the rest energy avoid confusing with the total energy | 
+360 14 the remaining momenta are unchanged the shift from can seen evaluating the corresponding derivative | 
+361 34 the legendre transformation process reversible given hamiltonian can obtain the corresponding lagrangian derivation but the difficulties als | 
+364 66 nonetheless there are advantages requiring that the varied paths the modified hamilton principle return the same end points both and for the | 
+366 5 figure the variation configuration space | 
+367 15 hence can rewritten obtain the principle least action restrict our further considerations three important qualifications | 
+368 43 the integral usually referred the older literature the action action integral and the first edition this book followed the same practice now | 
+379 32 has been remarked jocular vein that stands for the hamiltonian must stand for the kamiltonian course every bit much hamiltonian but the desi | 
+382 7 table properties the four basic canonical transformations | 
+392 30 readers section will have recognized that the statement that transforms contravariantly vector under the transformation and says that the pa | 
+399 43 note that for scale transformation extended canonical transformation where the symplectic condition takes the form then poisson brackets not | 
+401 70 course must not mistake the mathematical acceptability this version the correspondence principle with its physical necessity the mitroductio | 
+403 7 suppose that the first the equations transformation | 
+404 21 course the transformation equation not invertable the identity transformation then would invert the equation and led generating function the | 
+407 30 view the correspondence principle between the classical poisson bracket and the quantum commutator seen that this statement corresponds the  | 
+413 23 this can most easily seen from the canonically invariant the change the canonical variable remains the same matter what set canonical variab | 
+421 31 some physicists define lie algebra with the expression instead this makes the structure constants the following discussion real many mathema | 
+423 28 some reduction the length the derivation obtained identifying system vector and first evaluating the poisson brackets and making use the fun | elements
+424 11 the arguments section are independent the sign either the force constant | 
+426 41 equivalent form the condition that the determinant will recalled that similarly the case the kepler problem the components the new vector co | 
+427 14 matrix unitary its inverse its transpose complex conjugate and unimodular matrix one whose determinant | liouville theorem
+429 7 figure motion volume two dimensional phase space | 
+440 52 equation not the only type solution possible for the most general form the solution involves one more arbitrary functions rather than arbitr | 
+441 7 after the differentiation eqs has been performed | 
+463 8 figure phase space orbits for the simple pendulum | 
+465 39 for some applications the action variable defined the literature celestial mechanics times the value given the corresponding angle variable  | 
+466 11 unless otherwise stated the summation convention will not used this section | 
+472 4 figure lissajous figures for | 
+472 5 vinti res nat bur standards | 
+475 7 the summation convention will resumed from here | 
+477 43 evaluating the integral the second term the final integrand has been assumed that positive this always possible since there preferred direct | 
+483 9 figure angular elements the orbit the bound kepler problem | 
+483 29 this terminology appears commonly used even for orbits that are not around the sun the proper term for orbits about stars periastra for eart | 
+484 5 the angular variable therefore determined | 
+485 34 for explanation napier rules for spherical triangles see handbooks such the handbook mathematical tables chemical rubber publishing handbook | 
+498 25 see for example bai lin chaos singapore world science jackson perspectives nonlinear dynamics cambridge england cambridge university press r | 
+500 9 see cambel applied chaos theory new york academic press | 
+504 81 figure precessing elliptic orbits the keplerian problem sketched cartesian coordinate space the figure shows the vector velocity tangent the | 
+506 63 henon numerical exploration hamiltonian systems course chaotic behavior deterministic systems the les houches ecole dete physique theoretiqu | 
+509 12 figure poincare maps the plane showing several henonheiles orbits with regular orbits | 
+510 25 figure with regions regular motion and regions chaos and with chaos dominant the orbit the right side plotted fig enlarged scale from henon  | 
+511 19 fraction the available henonheiles hamiltonian phase space occupied regular nonchaotic orbits plotted function the energy from henon fig fig | 
+512 18 figure trajectories coordinate space for the quadratic mapping system energy near the onset chaos from henon figs and | 
+513 10 figure enlargement the rightmost hyperbolic point showing several orders islands | 
+519 52 succes table examples iterations the logistic equation before bifurcation with control parameter left side after one bifurcation with contro | successively
+520 20 feigenbaum diagram has some other interesting properties when the region near each bifurcation enlarged find successive bifurcations that ar | 
+523 19 must remember when studying systems such the logistic equation that values obtained from the iterative process not correspond figure | 
+528 10 see cambel applied chaos theory new york academic press baker | role the liapunov exponents
+528 9 gollub chaotic dynamics introduction cambridge england cambridge university press | subject the condition the evolution initially squa
+529 31 time figure role the liapunov exponents and subject the condition the evolution initially square area phase space that expands along one coo | 
+541 155 the circumstances are often more complicated than described this paragraph for example the periodic variation orbital parameters can exhibit | 
+549 31 equation can obtained many ways for example matrix rotation the plane the orbit into the plane given most simply perhaps some old fashioned  | 
+554 32 similar phenomena will recalled are found quantum mechanics where degeneracy means that there are several states with the same energy denomi | 
+573 18 unless otherwise noted the summation convention will used the remainder this chapter for all types subscript superscript pairs | 
+575 14 more general attack the conservation properties inherent the lagrangian will found section noethers theorem | 
+585 15 comparison minkowski dimensional spacetime and symplectic structure after misner thorne wheeler gravitation san francisco freeman | 
+592 24 shall seen the next section complex fields lead naturally associated charge and current density and this the main reason for their introduct | 
+596 40 part the difficulty handling the electromagnetic field arises from the fact that the components are not entirely independent unique they mus | 
+604 20 the familiar gauge transformation the electromagnetic field which adds gradient part gauge transformation the second kind and not considered | 
+614 17 and representations properties groups group set objects called elements with product operation and the following defining properties | 
+616 8 table the multiplication table for the dihedral group | enumerate label leftmargin class class class enume
+617 15 mathematicians always mean matrices when they refer representations some field theorists take more general meaning | 
+619 8 table the multiplication table for the quaternion group | 
+620 5 table the character table for | 
+620 12 for manifold lie group there must exist group operation termed multiplication for | 

@@ -1,0 +1,130 @@
+0 1 Kinematics
+1 24   rigid body, 134, 184
+2 24   tools, 184
+3 1 Kinetic energy
+4 24   ellipsoid, 203
+5 24   rigid body, 184
+6 24   rotational, 191
+7 24   total, 9
+8 1 Kinetic theory, 85, 112
+9 1 Kirchhoff junction conditions, 66
+10 1 Klein-Gordon
+11 24   equation, 585
+12 24   field, 585
+13 24   particle, 596
+14 1 Kolmogorov-Arnold-Moser
+15 72       (KAM) theorem, 484, 487–492
+16 1 Korteweg-deVries equation, 596, 600
+17 1 Kronecker delta (\delta_{ij}), 138, 181, 190
+18 0 Laboratory
+19 24   frame, 302
+20 24   system, transformation, 306
+21 24   time, 279
+22 0 Lagrange
+23 24   bracket, 392–394
+24 48     fundamental, 393
+25 23   calculus of variations, 36
+26 24   equations, 16, 21–23
+27 47     derivation from Hamilton’s principle, 44, 45
+28 47     Euler equation derivation, 200
+29 47     Nielsen form, 30
+30 47     perturbation, 533
+31 23   multipliers, 16, 67
+32 23   point, 124
+33 24   solution of three body problem, 123
+34 23   undetermined multiplier, 198
+35 0 Lagrangian
+36 23   applications, 24–29
+37 23   central force, 71
+38 23   conserved quantities, 566
+39 23   covariant, 318, 321, 322, 352
+40 22   definition, 21
+41 26   density, 564, 567, 583
+42 49     continuous system, 561–566
+43 49     discrete system, 558–560
+44 26   electromagnetic field, 350
+45 26   formulation versus Newtonian, 199
+46 26   from Hamilton’s principle, 44
+47 25   heavy symmetrical top, 208
+48 25   precession of Earth, 227
+49 25   relativistic, 312
+50 25   rigid body, 185, 199
+51 26   separable, 185
+52 2 Laplace transform, 264
+53 1 Laplace-Runge-Lenz vector, 102–106, 131, 429
+54 1 Larmor
+55 25   frequency, 231
+56 25   precession, 318
+57 25   theorem, 232
+58 2 LC circuit, 51
+59 1 Least action principle, 356, 362
+60 27   \Delta-variation, 359
+61 25   Jacobi form, 361
+62 25   restrictions, 358
+63 1 Legendre
+64 25   polynomial, 539
+65 25   polynomial generating function, 224
+66 25   transformation, 334, 335, 375, 549
+67 1 Levi-Civita density, (\epsilon_{ijk}) 169, 410
+68 1 Liapunov exponent, 491, 519
+69 25   damped pendulum, 519
+70 25   diagram, 520
+71 25   dimension, 521
+72 25   logistic equation, 514, 519
+73 25   negative, 492
+74 25   Sierpinski carpet, 519
+75 25   solar system, 494
+76 0 Libration, 452, 455, 460
+77 1 Lie
+78 25   algebra, 171, 412–415, 611–613
+79 48     definition, 412
+80 49     Kepler problem, 414
+81 49     Poisson bracket, 392
+82 49     structure constant, 413, 612
+83 25   bracket, 171
+84 48     relations, 415
+85 26   group, 411, 412, 611–613
+86 26   subgroup, 613
+87 1 Light cone, 279, 280
+88 1 Lightlike, 278, 304
+89 1 Limit cycle, 489
+90 26   figure, 491
+91 26   van der Pol equation, 491
+92 1 Line of nodes, 150, 473
+93 1 Linear momentum, 1
+94 25   particle, 1
+95 26   system of particles, 6
+96 26   total, 6
+97 1 Liouville theorem, 418–421, 428, 483
+98 1 Lissajous figure, 83, 258, 439, 458, 462
+99 25   noncommensurate, 464
+100 25   sketch, 440, 463
+101 1 Ljapunov, see Liapunov
+102 1 Logistic equation, 509, 620
+103 25   control parameter, 510
+104 25   Feigenbaum diagram, 510, 513–515
+105 25   fourfold cycle, 510
+106 25   iterations, 510
+107 25   Liapunov exponent, 512, 514
+108 25   self-similarity, 514
+109 25   twofold cycle, 510
+110 0 Longitude of ascending node, 474
+111 0 Lorentz, 282
+112 25   boost, 284
+113 24   condition, 297
+114 25   force, 22, 131, 237, 350
+115 25   frame, 580
+116 25   group, 282, 610
+117 25   invariance, 302, 577
+118 25   ten constraints, 282
+119 25   transformation, 280–265
+120 49     boost, 282
+121 48     equations for ct' and r', 281
+122 49     general matrix, 281
+123 49     homogeneous, 282
+124 49     inhomogeneous, 282, 610
+125 49     invariance, 302
+126 49     pure, 284
+127 49     scattering, 306
+128 0 Lorenz equations, 523
+129 0 Lyapunov, see Liapunov

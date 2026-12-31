@@ -1113,59 +1113,59 @@ language=dflt;-ss05;+tnum;+lnum;+smcp;+pcap;mapping=tex-text;"
 ;language=dflt;-ss05;+tnum;+lnum;+smcp;+pcap;mapping=tex-text;"
 
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
-(Font)              scaled to size 10.95pt on input line 210.
+(Font)              scaled to size 10.95pt on input line 214.
  (part-8.aux)
 \openout1 = `part-8.aux'.
 
-LaTeX Font Info:    Checking defaults for OML/ntxmi/m/it on input line 210.
+LaTeX Font Info:    Checking defaults for OML/ntxmi/m/it on input line 214.
 LaTeX Font Info:    Trying to load font information for OML+ntxmi on input line
- 210.
+ 214.
  (omlntxmi.fd
 File: omlntxmi.fd 2015/08/25 Fontinst v1.933 font definitions for OML/ntxmi.
 )
-LaTeX Font Info:    ... okay on input line 210.
-LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 210.
-LaTeX Font Info:    ... okay on input line 210.
-LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 210.
-LaTeX Font Info:    ... okay on input line 210.
-LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 210.
-LaTeX Font Info:    ... okay on input line 210.
-LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 210.
+LaTeX Font Info:    ... okay on input line 214.
+LaTeX Font Info:    Checking defaults for OMS/cmsy/m/n on input line 214.
+LaTeX Font Info:    ... okay on input line 214.
+LaTeX Font Info:    Checking defaults for OT1/cmr/m/n on input line 214.
+LaTeX Font Info:    ... okay on input line 214.
+LaTeX Font Info:    Checking defaults for T1/cmr/m/n on input line 214.
+LaTeX Font Info:    ... okay on input line 214.
+LaTeX Font Info:    Checking defaults for TS1/cmr/m/n on input line 214.
 LaTeX Font Info:    Trying to load font information for TS1+cmr on input line 2
-10.
+14.
  (ts1cmr.fd
 File: ts1cmr.fd 2019/12/16 v2.5j Standard LaTeX font definitions
 )
-LaTeX Font Info:    ... okay on input line 210.
-LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 210.
-LaTeX Font Info:    ... okay on input line 210.
-LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 210.
-LaTeX Font Info:    ... okay on input line 210.
-LaTeX Font Info:    Checking defaults for U/ntxexa/m/n on input line 210.
+LaTeX Font Info:    ... okay on input line 214.
+LaTeX Font Info:    Checking defaults for TU/lmr/m/n on input line 214.
+LaTeX Font Info:    ... okay on input line 214.
+LaTeX Font Info:    Checking defaults for OMX/cmex/m/n on input line 214.
+LaTeX Font Info:    ... okay on input line 214.
+LaTeX Font Info:    Checking defaults for U/ntxexa/m/n on input line 214.
 LaTeX Font Info:    Trying to load font information for U+ntxexa on input line 
-210.
+214.
  (untxexa.fd
 File: untxexa.fd 2012/04/16 Fontinst v1.933 font definitions for U/ntxexa.
 )
-LaTeX Font Info:    ... okay on input line 210.
-LaTeX Font Info:    Checking defaults for LMS/ntxsy/m/n on input line 210.
+LaTeX Font Info:    ... okay on input line 214.
+LaTeX Font Info:    Checking defaults for LMS/ntxsy/m/n on input line 214.
 LaTeX Font Info:    Trying to load font information for LMS+ntxsy on input line
- 210.
+ 214.
  (lmsntxsy.fd
 File: lmsntxsy.fd 2016/07/02 Fontinst v1.933 font definitions for LMS/ntxsy.
 )
-LaTeX Font Info:    ... okay on input line 210.
-LaTeX Font Info:    Checking defaults for LMX/ntxexx/m/n on input line 210.
+LaTeX Font Info:    ... okay on input line 214.
+LaTeX Font Info:    Checking defaults for LMX/ntxexx/m/n on input line 214.
 LaTeX Font Info:    Trying to load font information for LMX+ntxexx on input lin
-e 210.
+e 214.
  (lmxntxexx.fd
 File: lmxntxexx.fd 2016/07/03 Fontinst v1.933 font definitions for LMX/ntxexx.
 )
-LaTeX Font Info:    ... okay on input line 210.
-LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 210.
-LaTeX Font Info:    ... okay on input line 210.
-LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 210.
-LaTeX Font Info:    ... okay on input line 210.
+LaTeX Font Info:    ... okay on input line 214.
+LaTeX Font Info:    Checking defaults for PD1/pdf/m/n on input line 214.
+LaTeX Font Info:    ... okay on input line 214.
+LaTeX Font Info:    Checking defaults for PU/pdf/m/n on input line 214.
+LaTeX Font Info:    ... okay on input line 214.
 
 *geometry* driver: auto-detecting
 *geometry* detected driver: xetex
@@ -1201,11 +1201,11 @@ LaTeX Font Info:    ... okay on input line 210.
 * \@reversemarginfalse
 * (1in=72.27pt=25.4mm, 1cm=28.453pt)
 
-LaTeX Info: Redefining \microtypecontext on input line 210.
-Package microtype Info: Applying patch `item' on input line 210.
-Package microtype Info: Applying patch `toc' on input line 210.
-Package microtype Info: Applying patch `eqnum' on input line 210.
-Package microtype Info: Applying patch `footnote' on input line 210.
+LaTeX Info: Redefining \microtypecontext on input line 214.
+Package microtype Info: Applying patch `item' on input line 214.
+Package microtype Info: Applying patch `toc' on input line 214.
+Package microtype Info: Applying patch `eqnum' on input line 214.
+Package microtype Info: Applying patch `footnote' on input line 214.
 Package microtype Info: Character protrusion enabled (level 2).
 Package microtype Info: Using default protrusion set `alltext'.
 Package microtype Info: No adjustment of tracking.
@@ -1223,7 +1223,7 @@ Package caption Info: longtable package is loaded.
 Package: ltcaption 2021/01/08 v1.4c longtable captions (AR)
 )
 Package caption Info: End \AtBeginDocument code.
-Package hyperref Info: Link coloring OFF on input line 210.
+Package hyperref Info: Link coloring OFF on input line 214.
  (nameref.sty
 Package: nameref 2021-04-02 v2.47 Cross-referencing by name of section
  (refcount.sty
@@ -1233,9 +1233,9 @@ Package: gettitlestring 2019/12/15 v1.6 Cleanup title references (HO)
 )
 \c@section@level=\count373
 )
-LaTeX Info: Redefining \ref on input line 210.
-LaTeX Info: Redefining \pageref on input line 210.
-LaTeX Info: Redefining \nameref on input line 210.
+LaTeX Info: Redefining \ref on input line 214.
+LaTeX Info: Redefining \pageref on input line 214.
+LaTeX Info: Redefining \nameref on input line 214.
  (part-8.out)
 (part-8.out)
 \@outlinefile=\write4
@@ -1341,7 +1341,7 @@ LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/it' will be
 (Font)              scaled to size 9.0pt on input line 119.
  [3]
 LaTeX Font Info:    Font shape `TU/texgyreheros-bold.otf(0)/m/n' will be
-(Font)              scaled to size 10.18341pt on input line 160.
+(Font)              scaled to size 10.18341pt on input line 161.
 Package microtype Info: Loading generic protrusion settings for font family
 (microtype)             `texgyreheros-bold.otf' (encoding: TU).
 (microtype)             For optimal results, create family-specific settings.
@@ -1352,15 +1352,15 @@ LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/m/n' will be
 (Font)              scaled to size 10.0pt on input line 7.
 )
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/b/n' will be
-(Font)              scaled to size 10.0pt on input line 343.
+(Font)              scaled to size 10.0pt on input line 344.
  [9] (figures/fig8.2) [10] [11] [12] [13] [14]
 [15] [16] (figures/fig8.3) [17] [18] [19] [20]
 LaTeX Font Info:    Font shape `TU/TeXGyreTermesX(0)/b/n' will be
-(Font)              scaled to size 10.95pt on input line 750.
+(Font)              scaled to size 10.95pt on input line 751.
  [21] [22] (figures/fig8.19)
 (figures/fig8.21) [23] (figures/fig8.24) (figures/fig8.26) [24] [25]) [26]
 (part-8.aux)
 Package rerunfilecheck Info: File `part-8.out' has not changed.
 (rerunfilecheck)             Checksum: EE0FE90EC8D06F80837E74B2DAAA8EDA;2166.
  )
-Output written on part-8.xdv (26 pages, 794728 bytes).
+Output written on part-8.xdv (26 pages, 795080 bytes).

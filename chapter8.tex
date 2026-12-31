@@ -516,11 +516,11 @@ H_c = \frac{p_\mu p^\mu}{2m}. \eqn{8.59}
 \end{equation}
 For a single particle in an electromagnetic field, a covariant Lagrangian has been found previously: (cf.~Eq.~\er{7.165})\fn{The Legendre transformation process is reversible: Given a Hamiltonian we can obtain the corresponding Lagrangian (cf Derivation 1). But the difficulties also arise in either direction. If a given Hamiltonian is postulated to be homogeneous in first degree in the momenta, then it is not possible to find an equivalent Lagrangian.}
 \begin{equation}
-\Lambda(x^\mu, u^\mu) = \frac{1}{2}mu_\mu u^\mu + qu^\mu A_\mu(x_\lambda), \tag{7.147}
+\Lambda(x^\mu, u^\mu) = \frac{1}{2}mu_\mu u^\mu + qu^\mu A_\mu(x_\lambda), \tag{7.147}\label{eq:7.147-repeat}
 \end{equation}
 with the canonical momenta (cf.~Eq.~\er{7.167}),
 \begin{equation}
-p_\mu = mu_\mu + qA_\mu. \tag{7.149}
+p_\mu = mu_\mu + qA_\mu. \tag{7.149}\label{eq:7.149-repeat}
 \end{equation}
 In the corresponding Hamiltonian, the term linear in $u_\mu$ does not appear explicitly in the Hamiltonian, and the remaining $L_2$ part in terms of the canonical momenta is
 \begin{equation}
@@ -708,16 +708,16 @@ If, further, there are no external forces on the system, as, for example, a rigi
 \begin{equation}
 \Delta(t_2 - t_1) = 0. \eqn{8.85}
 \end{equation}
-Equation~\er{8.85} states that of all paths possible between two points, consistent with conservation of energy, the system moves along that particular path for which the time of transit is the least (more strictly, an extremum). In this form the principle of least action recalls Fermat's principle in geometrical optics that a light ray travels between two points along such a path that the time taken is the least. We discussed these considerations in Section~\sr{10}--8 of the Second Edition when we considered the connection between the Hamiltonian formulation and geometrical optics.
+Equation~\er{8.85} states that of all paths possible between two points, consistent with conservation of energy, the system moves along that particular path for which the time of transit is the least (more strictly, an extremum). In this form the principle of least action recalls Fermat's principle in geometrical optics that a light ray travels between two points along such a path that the time taken is the least. We discussed these considerations in Section~10--8 of the Second Edition when we considered the connection between the Hamiltonian formulation and geometrical optics.
 
 In Section~\sr{7.4} we discussed the infinitesimal interval in a metric space giving the interval as
 \begin{equation}
-\dd s^2 = g_{\mu\nu} \dd x^\mu \dd x^\nu \tag{7.32'}
+\dd s^2 = g_{\mu\nu} \dd x^\mu \dd x^\nu \tag{7.32'}\label{eq:7.32'-repeat}
 \end{equation}
 where $g_{\mu\nu}$ was the metric of a possibly curvilinear space and $\dd s^2$ was the interval traversed for displacements given by $\dd x^\mu$. We can do something entirely similar here whenever $T$ is of the form of Eq.~\er{8.83}. A configuration space is therefore constructed for which the $M_{jk}$ coefficients form the metric tensor. In general, the
 % Source PDF 370
 \origpage{361}%
-space will be curvilinear and nonorthogonal. The element of path length in the space is then defined by (cf.~Eq.~\er{7.33'})
+space will be curvilinear and nonorthogonal. The element of path length in the space is then defined by (cf.~Eq.~\textup{(\reflink{eq:7.32'}{\numfmt{7.33'}})})
 \begin{equation}
 (\dd \rho)^2 = M_{jk} \dd q_j \dd q_k \eqn{8.86}
 \end{equation}
@@ -879,7 +879,7 @@ Repeat the preceding exercise except this time allow the \emph{pendulum} to move
 
 \begin{problem}{19}
 The point of suspension of a simple pendulum of length $l$ and mass $m$ is constrained to move on a parabola $z = ax^2$ in the vertical plane. Derive a Hamiltonian governing the motion of the pendulum and its point of suspension. Obtain the Hamilton's equations of motion.
-\begin{center}\input{figures/fig8.19}\end{center}
+\begin{center}\hypertarget{exercise.8.19}{}\input{figures/fig8.19}\end{center}
 \end{problem}
 
 \begin{problem}{20}
@@ -890,7 +890,7 @@ Obtain Hamilton's equations of motion for a plane pendulum of length $l$ with ma
 \origpage{365}%
 \begin{problem}{21}
 (a) The point of suspension of a plane simple pendulum of mass $m$ and length $l$ is constrained to move along a horizontal track and is connected to a point on the circumference of a uniform flywheel of mass $M$ and radius $a$ through a massless connecting rod also of length $a$, as shown in the figure. The flywheel rotates about a center fixed on the track. Find a Hamiltonian for the combined system and determine Hamilton's equations of motion.
-\begin{center}\input{figures/fig8.21}\end{center}
+\begin{center}\hypertarget{exercise.8.21}{}\input{figures/fig8.21}\end{center}
 
 (b) Suppose the point of suspension were moved along the track according to some function of time $x = f(t)$, where $x$ reverses at $x = \pm 2a$ (relative to the center of the fly wheel). Again, find a Hamiltonian and Hamilton's equations of motion.
 \end{problem}
@@ -917,7 +917,7 @@ A uniform cylinder of radius $a$ and density $\rho$ is mounted so as to rotate f
 % Source PDF 375
 \origpage{366}%
 at rest at the top of the cylinder and slides down under the influence of gravity. Using any set of coordinates, arrive at a Hamiltonian for the combined system of particle and cylinder, and solve for the motion of the system.
-\begin{center}\input{figures/fig8.24}\end{center}
+\begin{center}\hypertarget{exercise.8.24}{}\input{figures/fig8.24}\end{center}
 \end{problem}
 
 \begin{problem}{25}
@@ -926,7 +926,7 @@ Suppose that in the previous exercise the cylinder is constrained to rotate unif
 
 \begin{problem}{26}
 A particle of mass $m$ can move in one dimension under the influence of two springs connected to fixed points a distance $a$ apart (see figure). The springs obey Hooke's law and have zero unstretched lengths and force constants $k_1$ and $k_2$, respectively.
-\begin{center}\input{figures/fig8.26}\end{center}
+\begin{center}\hypertarget{exercise.8.26}{}\input{figures/fig8.26}\end{center}
 
 (a) Using the position of the particle from one fixed point as the generalized coordinate, find the Lagrangian and the corresponding Hamiltonian. Is the energy conserved? Is the Hamiltonian conserved?
 

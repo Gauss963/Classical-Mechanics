@@ -45,3 +45,34 @@ s=re.sub(r"([pq])'_(\d)\^2",r"\1_\2^{\\prime 2}",s)
 Path('chapter11.tex').write_text(s)
 s=s.replace(r'\figcaption{11.8(b\&c)}',r'\renewcommand{\thefigure}{11.8(b\&c)}\caption')
 Path('chapter11.tex').write_text(s)
+t=['']+s.splitlines()
+for i in [19,23]:t[i]=t[i].replace(r'\eqn',r'\tag')
+t[89]=t[89].replace('K_1(P_1, Q_1)','K_i(P_i, Q_i)').replace('{1+1}','{i+1}')
+t[211]=t[211].replace('p_x','p_r')
+for i in [99,622,635,644]:t[i]='\n'+t[i].lstrip()
+t[444]=t[444].replace(r'\fr{11.3}','11.3')
+t[470]=t[470].replace(r'\fr{11.41}','11.41')
+for i in [129,134]:t[i]=t[i].replace('ergotic','ergodic')
+t[519]=r'\begin{equation}\begin{gathered}'
+t[520]+=r'\\'
+t[521]=t[522]='\x00'
+t[523]=t[523].replace(r'\eqn',r'\end{gathered}\eqn')
+t[438]=r'\clearpage'
+t[441]+='\n\\clearpage'
+t[445]='\\clearpage\nA Feigenbaum diagram has some other interesting properties. When the region near each bifurcation is enlarged, we find successive bifurcations that are'
+for i in [336,339]:
+ assert t[i].startswith(r'\bookfig')
+ t[i-2]='\\clearpage\n'+t[i-2]
+t[340]=r'\clearpage'
+t[393]=t[393].replace(' successively','')
+t[432]='successively '+t[432]
+t[394]='\\clearpage\n'+t[394]
+t[431]+='\n'
+t[470]=t[470].replace(r'\fr{11.41}','11.41')
+s=edited(t,[],{}).lstrip()
+s=s.replace('are\n% Source PDF 523','are\n% Source PDF 523').replace('that are\n% Source PDF 523','that are\n% Source PDF 523')
+s=s.replace(r'Fig.~\fr{11.41}.}',r'Fig.~11.41.}')
+s=s.replace('\nWe must remember when studying systems such as the logistic equation that values of $x_n$ obtained from the iterative process of Eq.~\\er{11.31} do not correspond\n','\n\\clearpage\n').replace('% Source PDF 525',r'''\clearpage
+We must remember when studying systems such as the logistic equation that values of $x_n$ obtained from the iterative process of Eq.~\er{11.31} do not correspond
+% Source PDF 525''')
+Path('chapter11.tex').write_text(s+'\n')

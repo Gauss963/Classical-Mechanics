@@ -1,0 +1,9 @@
+\begin{tikzpicture}[font=\small]
+\foreach \x/\p in {0/{},4.7/{\prime},9/{}}{
+ \draw[thick] (\x,2.7) node[left] {$x^{\p 2}$}--(\x,-.36) (\x-.36,0)--(\x+2.85,0) node[below] {$x^{\p 1}$};}
+\draw[Orbit,thick,fill=Shade] (1.36,1.36) circle (.73) node[below=22pt] {$\Omega$};
+\draw[vector] (3.19,1.36)--(4.13,1.36);
+\foreach \x in {6.25,10.55}
+ \draw[Field,thick,fill=Field!10] (\x,1.36) ellipse (.97 and .46) node[below=15pt] {$\Omega'$};
+\node at (8.14,1.36) {$=$};
+\end{tikzpicture}

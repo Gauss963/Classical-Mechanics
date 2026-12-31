@@ -1,0 +1,130 @@
+Kinematics
+rigid body, 134, 184
+tools, 184
+Kinetic energy
+ellipsoid, 203
+rigid body, 184
+rotational, 191
+total, 9
+Kinetic theory, 85, 112
+Kirchhoff junction conditions, 66
+Klein-Gordon
+equation, 585
+field, 585
+particle, 596
+Kolmogorov-Arnold-Moser
+(KAM) theorem, 484, 487–492
+Korteweg-deVries equation, 596, 600
+Kronecker delta (\delta_{ij}), 138, 181, 190
+Laboratory
+frame, 302
+system, transformation, 306
+time, 279
+Lagrange
+bracket, 392–394
+fundamental, 393
+calculus of variations, 36
+equations, 16, 21–23
+derivation from Hamilton’s principle, 44, 45
+Euler equation derivation, 200
+Nielsen form, 30
+perturbation, 533
+multipliers, 16, 67
+point, 124
+solution of three body problem, 123
+undetermined multiplier, 198
+Lagrangian
+applications, 24–29
+central force, 71
+conserved quantities, 566
+covariant, 318, 321, 322, 352
+definition, 21
+density, 564, 567, 583
+continuous system, 561–566
+discrete system, 558–560
+electromagnetic field, 350
+formulation versus Newtonian, 199
+from Hamilton’s principle, 44
+heavy symmetrical top, 208
+precession of Earth, 227
+relativistic, 312
+rigid body, 185, 199
+separable, 185
+Laplace transform, 264
+Laplace-Runge-Lenz vector, 102–106, 131, 429
+Larmor
+frequency, 231
+precession, 318
+theorem, 232
+LC circuit, 51
+Least action principle, 356, 362
+\Delta-variation, 359
+Jacobi form, 361
+restrictions, 358
+Legendre
+polynomial, 539
+polynomial generating function, 224
+transformation, 334, 335, 375, 549
+Levi-Civita density, (\epsilon_{ijk}) 169, 410
+Liapunov exponent, 491, 519
+damped pendulum, 519
+diagram, 520
+dimension, 521
+logistic equation, 514, 519
+negative, 492
+Sierpinski carpet, 519
+solar system, 494
+Libration, 452, 455, 460
+Lie
+algebra, 171, 412–415, 611–613
+definition, 412
+Kepler problem, 414
+Poisson bracket, 392
+structure constant, 413, 612
+bracket, 171
+relations, 415
+group, 411, 412, 611–613
+subgroup, 613
+Light cone, 279, 280
+Lightlike, 278, 304
+Limit cycle, 489
+figure, 491
+van der Pol equation, 491
+Line of nodes, 150, 473
+Linear momentum, 1
+particle, 1
+system of particles, 6
+total, 6
+Liouville theorem, 418–421, 428, 483
+Lissajous figure, 83, 258, 439, 458, 462
+noncommensurate, 464
+sketch, 440, 463
+Ljapunov, see Liapunov
+Logistic equation, 509, 620
+control parameter, 510
+Feigenbaum diagram, 510, 513–515
+fourfold cycle, 510
+iterations, 510
+Liapunov exponent, 512, 514
+self-similarity, 514
+twofold cycle, 510
+Longitude of ascending node, 474
+Lorentz, 282
+boost, 284
+condition, 297
+force, 22, 131, 237, 350
+frame, 580
+group, 282, 610
+invariance, 302, 577
+ten constraints, 282
+transformation, 280–265
+boost, 282
+equations for ct' and r', 281
+general matrix, 281
+homogeneous, 282
+inhomogeneous, 282, 610
+invariance, 302
+pure, 284
+scattering, 306
+Lorenz equations, 523
+Lyapunov, see Liapunov

@@ -1,0 +1,10 @@
+note: Running TeX ...
+warning: chapter12:394: Overfull \vbox (1.21948pt too high) has occurred while \output is active
+note: Rerunning TeX because "part-12.out" changed ...
+warning: chapter12:394: Overfull \vbox (1.21948pt too high) has occurred while \output is active
+warning: warnings were issued by the TeX engine; use --print and/or --keep-logs for details.
+note: Running xdvipdfmx ...
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-12.pdf` (170.6474609375 KiB)
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-12.log` (51.1455078125 KiB)
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-12.aux` (18.1318359375 KiB)
+note: Writing `/Users/gauss/Documents/University/TextBook/Classical Mechanics/build/part-12.out` (1.3193359375 KiB)

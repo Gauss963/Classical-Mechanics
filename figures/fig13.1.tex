@@ -1,0 +1,17 @@
+\begin{tikzpicture}[x=1.1cm,y=1cm,font=\small,
+ spring/.style={thick,decorate,decoration={coil,aspect=.96,amplitude=5pt,segment length=#1,pre length=8pt,post length=8pt}}]
+\foreach \a/\b/\j in {2/2.5/i-1,5/4.55/i,8/8.4/i+1}{
+ \draw[dashes] (\a,0)--(\a,-2.64);
+ \draw[thin] (\b,-1.85)--(\b,-2.64);
+ \draw[Spin,thick,-{Latex[length=1.7mm]}] (\a,-2.51)--(\b,-2.51)
+  node[midway,below=2pt] {$\eta_{\j}$};}
+\foreach \a/\b/\step in {0/2/10,2/5/13,5/8/13,8/10/10}
+ \draw[Orbit,spring=\step pt] (\a,0)--(\b,0);
+\foreach \a/\b/\step in {.25/2.5/12,2.5/4.55/9,4.55/8.4/18,8.4/10.25/10}
+ \draw[Field,spring=\step pt] (\a,-1.85)--(\b,-1.85);
+\foreach \x in {3.5,6.5}\node at (\x,.48) {$a$};
+\foreach \x/\y in {2/0,5/0,8/0,2.5/-1.85,4.55/-1.85,8.4/-1.85}
+ \fill (\x,\y) circle[radius=2.1pt];
+\node[right,align=left] at (10.35,0){In\\equilibrium};
+\node[right,align=left] at (10.35,-1.85){Displaced\\from\\equilibrium};
+\end{tikzpicture}

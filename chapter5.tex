@@ -115,7 +115,7 @@ In a Cartesian three-dimensional space, a tensor $\mat{T}$ of the $N$th rank may
 \origpage{189}%
 the following scheme:\fn{In a Cartesian space (that is, with orthogonal straight-line axes) there is no distinction between ``covariant'' and ``contravariant'' indices, and the terminology will not be needed. Indeed, strictly speaking the tensors defined here should be denoted as ``Cartesian tensors.'' As this is the only type of tensor that will be used in this book (except in Chapters~\chr{7} and \chr{13}), the adjective will be omitted in subsequent discussions.}
 \begin{equation}
-  T'_{ijk\ldots}(\vect{x}') = a_{il}a_{jm}a_{kn}\ldots T_{lmn\ldots}(\vect{x}). \eqn{5.10}
+  T'_{ijk}(\vect{x}') = a_{il}a_{jm}a_{kn}\ldots T_{lmn}(\vect{x}). \eqn{5.10}
 \end{equation}
 By this definition, a tensor of the zero rank has one component, which is invariant under an orthogonal transformation. Hence, a \emph{scalar is a tensor of zero rank.} A tensor of the first rank has three components transforming as
 \begin{equation*}
@@ -302,7 +302,7 @@ As an example, let us consider a homogeneous cube of density $\rho$, mass $M$, a
     -\tfrac{1}{4}b & -\tfrac{1}{4}b & \tfrac{2}{3}b
   \end{pmatrix*}.
 \end{equation*}
-Thus, both the moment of inertia and the inertia tensor possess a type of revolution, relative to the center of mass, very similar to that found for the linear and angular momentum and the kinetic energy in Section (\sr{1.2}).
+Thus, both the moment of inertia and the inertia tensor possess a type of revolution, relative to the center of mass, very similar to that found for the linear and angular momentum and the kinetic energy in Section~(\sr{1.2}).
 
 % Source PDF 204
 \origpage{195}%
@@ -518,7 +518,7 @@ Poinsot's geometrical discussion is quite adequate to describe completely the fo
 \origpage{203}%
 trace out the polhode and the herpolhode.\fn{The herpolhode is always concave to the origin, belying its name, which means ``snakelike.''} The direction of the angular velocity in space is given by the direction of $\bvec{\rho}$, while the instantaneous orientation of the body is provided by the orientation of the inertia ellipsoid, which is fixed in the body. Many elaborate descriptions of force-free motion obtained in this fashion can be found in the literature.
 
-In the special case of a symmetrical body, the inertia ellipsoid is an ellipsoid of revolution, so that the polhode on the ellipsoid is clearly a circle about the symmetry axis. The herpolhode on the invariable plane is likewise a circle. An observer fixed in the body sees the angular velocity vector $\bvec{\omega}$ move on the surface of a cone---called the \emph{body cone}---whose intersection with the inertia ellipsoid is the polhode. Correspondingly, an observer fixed in the space axes sees $\bvec{\omega}$ move on the surface of a \emph{space cone} whose intersection with the invariable plane is the herpolhode. Thus, the free motion of the symmetrical rigid body is sometimes described as the rolling of the body cone on the space cone. If the moment of inertia about the symmetry axis is less than that about the other two principal axes, then from Eq.~\er{5.35} the inertia ellipsoid is prolate, i.e., football shaped---somewhat as is shown in Fig.~\fr{5.4}. In that case, the body cone is outside the space cone. When the moment of inertia about the symmetry axis is the greater, the ellipsoid is oblate and the body cone rolls around the inside of the space cone.\ednote{For an oblate inertia ellipsoid $\vect{L}$ lies between the symmetry axis and $\bvec{\omega}$, so that the body cone is the wider one and encloses the space cone: it is the inside of the body cone that rolls around the space cone.} In either case, the physical description of the motion is that the direction of $\bvec{\omega}$ \emph{precesses} in time about the axis of symmetry of the body.
+In the special case of a symmetrical body, the inertia ellipsoid is an ellipsoid of revolution, so that the polhode on the ellipsoid is clearly a circle about the symmetry axis. The herpolhode on the invariable plane is likewise a circle. An observer fixed in the body sees the angular velocity vector $\bvec{\omega}$ move on the surface of a cone---called the \emph{body cone}---whose intersection with the inertia ellipsoid is the polhode. Correspondingly, an observer fixed in the space axes sees $\bvec{\omega}$ move on the surface of a \emph{space cone} whose intersection with the invariable plane is the herpolhode. Thus, the free motion of the symmetrical rigid body is sometimes described as the rolling of the body cone on the space cone. If the moment of inertia about the symmetry axis is less than that about the other two principal axes, then from Eq.~\er{5.35} the inertia ellipsoid is prolate, i.e., football shaped---somewhat as is shown in Fig.~\fr{5.4}. In that case, the body cone is outside the space cone. When the moment of inertia about the symmetry axis is the greater, the ellipsoid is oblate and the body cone rolls around the inside of the space cone.\ednote{In the oblate case the body cone encloses the space cone: the inside of the body cone rolls around the space cone.} In either case, the physical description of the motion is that the direction of $\bvec{\omega}$ \emph{precesses} in time about the axis of symmetry of the body.\looseness=-1 % keeps the long footnote at the end of the section on one page
 
 The Poinsot construction shows how $\bvec{\omega}$ moves, but gives no information as to how the $\vect{L}$ vector appears to move in the body system of axes. Another geometrical description is available however to describe the path of the $\vect{L}$ vector as seen by an observer in the principal axes system. Equations~\er{5.25} and \er{5.26} imply that in this system the kinetic energy is related to the components of the angular momentum by the equation
 \begin{equation}
@@ -564,7 +564,7 @@ of such a body is possible only about one of the principal axes. From the Euler 
 \begin{equation*}
   \omega_1\omega_2(I_1 - I_2) = \omega_2\omega_3(I_2 - I_3) = \omega_3\omega_1(I_3 - I_1) = 0,
 \end{equation*}
-which requires that at least two of the components $\omega_i$ be zero; i.e., $\bvec{\omega}$ is along only one of the principal axes. However, not all of these possible motions are stable---that is, not moving far from the principal axis under small perturbation. For example, steady motion about the $L_z$ axis will occur when $L^2 = 2TI_3$. When there are slight deviations from this condition, the radius of the angular momentum sphere is just slightly smaller than this value, and the intersection with the kinetic energy ellipsoid is a small circle about the $L_z$ axis.\ednote{Since $\sqrt{2TI_3}$ is the smallest possible value of $L$, the radius of the sphere is here slightly \emph{larger} than this value. In the next paragraph, conversely, the other extreme is the axis of \emph{largest} $I$, where the radius is slightly \emph{smaller} than the \emph{largest} semimajor axis $\sqrt{2TI_1}$.} The motion is thus stable, the $\vect{L}$ vector never being far from the axis.
+which requires that at least two of the components $\omega_i$ be zero; i.e., $\bvec{\omega}$ is along only one of the principal axes. However, not all of these possible motions are stable---that is, not moving far from the principal axis under small perturbation. For example, steady motion about the $L_z$ axis will occur when $L^2 = 2TI_3$. When there are slight deviations from this condition, the radius of the angular momentum sphere is just slightly smaller than this value, and the intersection with the kinetic energy ellipsoid is a small circle about the $L_z$ axis.\ednote{Since $\sqrt{2TI_3}$ is the smallest possible $L$, the radius is slightly \emph{larger} here; in the next paragraph the axis is that of \emph{largest} $I$, and the radius is slightly \emph{smaller} than the \emph{largest} semimajor axis.} The motion is thus stable, the $\vect{L}$ vector never being far from the axis.
 
 Similarly, at the other extreme, when the motion about the axis of smallest $I$ is perturbed, the radius of the angular momentum sphere is just slightly larger than the smallest semimajor axis. The intersection is again a small closed figure around the principal axis, and the motion is stable. However, the motion about the intermediate axis is \emph{unstable}. This is clearly shown in Fig.~\fr{5.5}. For the intermediate ($L_y$) axis, the kinetic energy has two orbits that encircle the ellipsoid and cross each other where the $\pm L_y$ pass through the ellipsoid. Hence, there are two different orbits with values slightly less than $\sqrt{2TI_2}$ and two other distinctly different orbits with values slightly exceeding $\sqrt{2TI_2}$, all four of which have quite long paths on the surface.
 
@@ -580,7 +580,7 @@ For a symmetrical rigid body, the analytical solution for the force-free motion 
     I_3\dot{\omega}_3 &= 0.
   \end{aligned} \eqn{5.47}
 \end{equation}
-The last of these equations states that $\omega_3$ is a constant, and it can therefore be treated as one of the known initial conditions of the problem.\ednote{The second of Eqs.~\er{5.47} has the wrong sign: by Eqs.~\er{5.40} its right-hand side is $(I_3 - I_1)\omega_3\omega_1$, in agreement with Eqs.~\er{5.48}.} The remaining two equations can now be written
+The last of these equations states that $\omega_3$ is a constant, and it can therefore be treated as one of the known initial conditions of the problem.\ednote{The right-hand side of the second of Eqs.~\er{5.47} should read $(I_3 - I_1)\omega_3\omega_1$.} The remaining two equations can now be written
 \begin{equation}
   \dot{\omega}_1 = -\Omega\omega_2, \qquad \dot{\omega}_2 = \Omega\omega_1, \eqn{5.48}
 \end{equation}
@@ -605,7 +605,7 @@ The solutions for $\omega_1$ and $\omega_2$ show that the vector $\omega_1\vect{
 \begin{equation*}
   \dot{\bvec{\omega}} = \bvec{\omega}\times\bvec{\Omega},
 \end{equation*}
-which immediately reveals the precession of $\bvec{\omega}$ with the frequency $\Omega$.}\ednote{In the footnote, Eqs.~\er{5.48} with $\bvec{\Omega} = \Omega\vect{k}$ and $\Omega$ as in Eq.~\er{5.49} give $\dot{\bvec{\omega}} = \bvec{\Omega}\times\bvec{\omega}$, i.e., the factors in the opposite order.} Recall that the precession described here is relative to the body axes, which are themselves rotating in space with the larger frequency $\bvec{\omega}$. From Eq.~\er{5.49}, it is seen that the closer $I_1$ is to $I_3$, the slower will be the precession frequency $\Omega$ compared to the rotation frequency $\omega$. The constants $A$ (the amplitude of the precession) and $\omega_3$ can be evaluated in terms of the more usual constants of the motion, namely, the kinetic energy and the magnitude of the angular momentum. Both $T$ and $L^2$ can be written as functions of $A$ and $\omega_3$:
+which immediately reveals the precession of $\bvec{\omega}$ with the frequency $\Omega$.}\ednote{In the footnote the vector product should read $\bvec{\Omega}\times\bvec{\omega}$, by Eqs.~\er{5.48}.} Recall that the precession described here is relative to the body axes, which are themselves rotating in space with the larger frequency $\bvec{\omega}$. From Eq.~\er{5.49}, it is seen that the closer $I_1$ is to $I_3$, the slower will be the precession frequency $\Omega$ compared to the rotation frequency $\omega$. The constants $A$ (the amplitude of the precession) and $\omega_3$ can be evaluated in terms of the more usual constants of the motion, namely, the kinetic energy and the magnitude of the angular momentum. Both $T$ and $L^2$ can be written as functions of $A$ and $\omega_3$:
 % Source PDF 216
 \origpage{207}%
 \begin{align*}
@@ -1044,11 +1044,6 @@ providing $r$, the distance from the origin to $M$, is much greater than any $r'
 P_0(x) = 1, \qquad P_1(x) = x, \qquad P_2(x) = \half(3x^2-1). \eqn{5.85}
 \end{equation}
 
-\begin{figure}[htbp]\centering
-\input{figures/fig5-12}
-\figcaption{5.12}{Geometry involved in gravitational potential between an extended body and a mass point.}
-\end{figure}
-
 For a continuous spherical body, with only a radial variation of density, all terms except the first in Eq.~\er{5.84} can easily be shown to vanish. Thus, the $n$th term inside the summation, for a body with spherical symmetry and mass density $\rho(r')$, can be written
 \begin{equation*}
 \iiint \dd V'\rho(r')\left(\frac{r'}{r}\right)^n P_n(\cos\psi).
@@ -1058,6 +1053,11 @@ Using spherical polar coordinates, with the polar axis along $\vect{r}$, this be
 \int r'^2\,\dd r'\,\rho(r')\left(\frac{r'}{r}\right)^n\int_{-1}^{+1}\dd (\cos\psi)P_n(\cos\psi).
 \end{equation*}
 From the orthonormal properties of $P_n$ with respect to $P_0$, the integral over $\cos\psi$ vanishes except for $n=0$, which proves the statement.
+
+\begin{figure}[htbp]\centering
+\input{figures/fig5-12}
+\figcaption{5.12}{Geometry involved in gravitational potential between an extended body and a mass point.}
+\end{figure}
 
 If the body deviates only slightly from spherical symmetry, as is the case with Earth, we would expect the terms in Eq.~\er{5.84} beyond $n=0$ to decrease rapidly
 % Source PDF 234
@@ -1248,7 +1248,7 @@ As a second example, consider a collection of moving charged particles, without 
 \begin{equation}
 L = \frac{1}{2}m_iv_i^2+\frac{q}{m}m_i\vect{v}_i\cdot\vect{A}_i(\vect{r}_i)+V(|\vect{r}_i-\vect{r}_j|), \eqn{5.105}
 \end{equation}
-where the constant magnetic field $\vect{B}$ is generated by a vector potential $\vect{A}$:\ednote{With $V$ the interaction potential energy, its sign in the Lagrangian should be negative: $-V(|\vect{r}_i-\vect{r}_j|)$. The same applies to Eqs.~\er{5.107} and \er{5.110}. The argument is not affected.}
+where the constant magnetic field $\vect{B}$ is generated by a vector potential $\vect{A}$:\ednote{In Eqs.~\er{5.105}, \er{5.107}, and \er{5.110} the potential energy $V$ should have a minus sign.}
 \begin{equation}
 \vect{A} = \half\vect{B}\times\vect{r}. \eqn{5.106}
 \end{equation}
@@ -1326,7 +1326,7 @@ where
 \begin{equation*}
 I_i = \int \dd V\,\rho(\vect{r})\epsilon_{ijk}x_jv'_k
 \end{equation*}
-with $\rho(\vect{r})$ the mass density at point $\vect{r}$, and $\vect{v}'$ the velocity of the system point at $\vect{r}$ relative to the rotating axes.\ednote{As printed, the two displays cannot both hold: the integral is an angular momentum, not a moment of inertia. Calling it $l_i=\int \dd V\,\rho(\vect{r})\epsilon_{ijk}x_jv'_k$, so that the total angular momentum is $L_i=I_i\omega_i+l_i$, Eq.~\er{5.38} gives $\frac{\dd (I_i\omega_i)}{\dd t}+\epsilon_{ijk}\omega_j\omega_kI_k+\frac{\dd l_i}{\dd t}+\epsilon_{ijk}\omega_jl_k=N_i$.} These equations are sometimes known as the \emph{Liouville equations} and have applications for discussing almost-rigid motion, such as that of Earth including the atmosphere and oceans.
+with $\rho(\vect{r})$ the mass density at point $\vect{r}$, and $\vect{v}'$ the velocity of the system point at $\vect{r}$ relative to the rotating axes.\ednote{The integral is an angular momentum, not a moment of inertia. With $l_i=\int \dd V\,\rho(\vect{r})\epsilon_{ijk}x_jv'_k$ and $L_i=I_i\omega_i+l_i$, Eq.~\er{5.38} gives $\frac{\dd (I_i\omega_i)}{\dd t}+\epsilon_{ijk}\omega_j\omega_kI_k+\frac{\dd l_i}{\dd t}+\epsilon_{ijk}\omega_jl_k=N_i$.} These equations are sometimes known as the \emph{Liouville equations} and have applications for discussing almost-rigid motion, such as that of Earth including the atmosphere and oceans.
 \end{problem}
 
 \begin{problem}{6}
@@ -1389,7 +1389,7 @@ Two thin rods each of mass $m$ and length $l$ are connected to an ideal (no fric
 \item Find the time it takes for the hinge to hit the floor.
 \end{parts}
 \begin{center}
-\input{figures/fig5-ex13}
+\hypertarget{exercise.5-ex13}{}\input{figures/fig5-ex13}
 \end{center}
 \end{problem}
 
@@ -1425,7 +1425,7 @@ A uniform bar of mass $M$ and length $2l$ is suspended from one end by a spring 
 \begin{problem}{20}
 A plane pendulum consists of a uniform rod of length $l$ and negligible thickness with mass $m$, suspended in a vertical plane by one end. At the other end a uniform disk of radius $a$ and mass $M$ is attached so it can rotate freely in its own plane, which is the vertical plane. Set up the equations of motion in the Lagrangian formulation.
 \begin{center}
-\input{figures/fig5-ex20}
+\hypertarget{exercise.5-ex20}{}\input{figures/fig5-ex20}
 \end{center}
 \end{problem}
 

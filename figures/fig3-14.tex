@@ -2,10 +2,10 @@
 % Semiminor axis a sqrt(1-e^2) for e = 0, 0.5, 0.75; the ellipse for 0.9 is flatter in the book
 % (33 px instead of 43 px) and is kept so.
 \begin{tikzpicture}[scan]
-  \draw[line width=1.4pt] (637.5,275.8) circle [radius=98.7];
-  \draw[line width=.9pt] (686.9,275.8) ellipse [x radius=98.7,y radius=85.5];
-  \draw[line width=1.4pt] (711.5,275.8) ellipse [x radius=98.7,y radius=65.3];
-  \draw[line width=.9pt] (726.3,275.8) ellipse [x radius=98.7,y radius=33.2];
-  \node[lab] at (684.5,164) {$\varepsilon=0$}; \node[lab] at (757,187) {$\varepsilon=0.5$};
-  \node[lab] at (825,222) {$\varepsilon=0.75$}; \node[lab] at (862.5,272) {$\varepsilon=0.9$};
+  \draw[Orbit,line width=1.4pt] (637.5,275.8) circle [radius=98.7];
+  \draw[Field,line width=.9pt] (686.9,275.8) ellipse [x radius=98.7,y radius=85.5];
+  \draw[Spin,line width=1.4pt] (711.5,275.8) ellipse [x radius=98.7,y radius=65.3];
+  \draw[Energy,line width=.9pt] (726.3,275.8) ellipse [x radius=98.7,y radius=33.2];
+  \node[lab,text=Orbit] at (684.5,164) {$\varepsilon=0$}; \node[lab,text=Field] at (761,180) {$\varepsilon=0.5$};
+  \node[lab,text=Spin] at (831,217) {$\varepsilon=0.75$}; \node[lab,text=Energy] at (862.5,272) {$\varepsilon=0.9$};
 \end{tikzpicture}

@@ -3,8 +3,8 @@
 % the origin O lies on the line of nodes NM, and all radii end exactly on their ellipse.
 \begin{tikzpicture}[scan,
     edge/.style={line width=1.1pt},ray/.style={line width=.6pt},
-    turn/.style={line width=.6pt,-{Latex[length=1.9mm,width=1.3mm]}}]
-  \definecolor{Ground}{gray}{.76}\definecolor{Disc}{gray}{.92}\definecolor{Shadow}{gray}{.48}
+    turn/.style={Spin,line width=.85pt,-{Latex[length=1.9mm,width=1.3mm]}}]
+  \definecolor{Ground}{HTML}{EFF4F7}\definecolor{Disc}{HTML}{B7DEE8}\definecolor{Shadow}{HTML}{7EA7BA}
   \fill[Ground] (325,153) rectangle (1110,811);
   % (a)
   \filldraw[edge,fill=white] [rotate around={0.36:(716.27,303.27)}] (716.27,303.27) ellipse [x radius=156.61,y radius=60.67];
@@ -41,14 +41,14 @@
   \draw[turn] (488.66,683.88) .. controls (500.10,684.72) and (511.55,684.90) .. (523.00,684.40);
   \draw[ray] (509.69,650.83) -- (601.45,528.90);
   \node[lab] at (510,461) {$z$};
-  \node[lab] at (430,516) {$\theta$};
+  \node[lab] at (422,508) {$\theta$};
   \node[lab] at (343,539) {$\zeta'$};
   \node[lab] at (605,517) {$\eta'$};
   \node[lab] at (676,650) {$y$};
   \node[lab] at (462,703) {$x$};
   \node[lab] at (500,698) {$\phi$};
   \node[lab] at (559,736) {$\xi'$};
-  \node[lab] at (526,792) {(b)};
+  \node[lab] at (530,795) {(b)};
   % (c)
   \begin{scope}\clip [rotate around={-124.81:(920.71,659.21)}] (920.71,659.21) ellipse [x radius=158.72,y radius=57.18];
     \fill[Disc] (325,440) rectangle (1110,811);
@@ -70,14 +70,14 @@
   \draw[ray] (919.91,652.43) -- (941.61,551.54); \draw[ray] (919.91,652.43) -- (984.48,665.72);
   \draw[turn] (937.18,692.01) .. controls (945.68,683.01) and (952.57,672.47) .. (956.57,659.97);
   \node[lab] at (921,454) {$z$};
-  \node[lab] at (843,514) {$\theta$};
+  \node[lab] at (836,506) {$\theta$};
   \node[lab] at (752,546) {$z'$};
-  \node[lab] at (932.5,543.5) {$y'$};
+  \node[lab] at (954,535) {$y'$};
   \node[lab] at (1087,645) {$y$};
   \node[lab] at (874,705) {$x$};
   \node[lab] at (914,701) {$\phi$};
-  \node[lab] at (977,652) {$x'$};
-  \node[lab] at (955,686) {$\psi$};
+  \node[lab] at (982,647) {$x'$};
+  \node[lab] at (962,687) {$\psi$};
   \node[lab] at (1028,747) {Line of nodes};
   \node[lab] at (922,795) {(c)};
 \end{tikzpicture}

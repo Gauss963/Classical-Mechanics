@@ -1,0 +1,136 @@
+0 0 O(3) group, 610
+1 0 Oblateness
+2 23   Earth, 229
+3 23   Moon, 229
+4 0 Occupation number, 253
+5 0 One dimensional problem, equivalent, 76
+6 0 One-form, see 1-form
+7 0 Operational calculus, 275
+8 0 Optics
+9 24   geometric, 112
+10 24   meteorological, 114
+11 0 Orbit
+12 24   bounded, 80
+13 24   chaotic, 522
+14 24   circular, 80, 81, 94
+15 24   closed, 452
+16 48     conditions for, 89
+17 24   commensurate, 106
+18 24   degenerate, 106
+19 24   elliptic, 94, 95, 484
+20 24   equation, 99
+21 49     of state, 86
+22 49     integration, 93
+23 25   hyperbolic, 94, 110
+24 25   inclination, 474
+25 25   open, 452
+26 25   osculating, 531
+27 24   parabolic, 94
+28 24   phase space, 452
+29 25   quasi-periodic, 490
+30 24   reflection symmetry, 87
+31 24   regular, 522
+32 25   satellite, 229
+33 25   shape, scale, orientation, 105, 473
+34 26   stable, 90
+35 26   unbounded, 79
+36 26   unstable, 90
+37 2 Orbiting, 113
+38 2 Orthogonal
+39 26   matrix, 147
+40 26   transformation, 139
+41 2 Orthogonality condition, 140
+42 2 Oscillation, 238–265
+43 26   eigenvalue equation, 241–249
+44 26   forced, 259–265
+45 26   free vibration frequencies, 249–253
+46 23   Josephson junction, 271
+47 23   normal coordinates, 249–253
+48 23   pendulum, damped and driven, 265–271
+49 23   potential expansion, 238–241
+50 23   principal axis transformation, 241–249
+51 24   triatomic molecule, 253–259
+52 0 Oscillator
+53 24   anharmonic, 545
+54 23   double, 486
+55 23   parametric, 508
+56 0 Parabola, 81, 94, 128
+57 0 Parametric resonance, 505, 508, 509
+58 0 Parity, 590
+59 0 Past, 279
+60 1 Pauli matrices, 412, 612, 614
+61 1 Pendulum
+62 24   damped driven, 265
+63 24   double, 14
+64 25   equation, 267
+65 24   hysteresis, 270
+66 24   periodicity, 453
+67 25   perturbation, 533
+68 25   phase angle, 533
+69 24   plane, 234
+70 25   spherical, 83, 428
+71 1 Pentatomic molecule, 272
+72 1 Periapsis, 99, 108, 540, 541
+73 1 Periastra, 474
+74 1 Pericynthion, 99
+75 1 Perigee, 474
+76 2 Perihelion, 99, 100, 474, 477, 484
+77 26   Mercury, 332, 538, 539
+78 2 Period doubling, 516
+79 2 Periodic
+80 26   frequency, 455
+81 26   motion, 452, 484
+82 50     libration, 452
+83 50     rotation, 452
+84 26   multiply, 458
+85 26   orbits of pendulum, 454
+86 26   quasi, 461
+87 2 Permutation
+88 26   group, 609
+89 27   symbol (\epsilon_{ijk}), 169, 173, 181
+90 0 Perturbation, 487
+91 25   action-angle variables, 541
+92 25   adiabatic invariance, 549–555
+93 25   degeneracy, 547, 548
+94 25   fast variable, 547
+95 25   first order, 530, 534, 537
+96 25   Hamilton-Jacobi equation, 543
+97 25   Hamiltonian, 526
+98 25   harmonic oscillator, 529
+99 25   Kepler problem, 536
+100 25   n-th order, 530
+101 25   pendulum, 533
+102 25   precession
+103 49     equinoxes, 539
+104 49     Mercury, 538, 539
+105 49     satellite orbits, 539
+106 26   second order, 534, 544
+107 26   secular, 532, 535
+108 26   slow variable, 547
+109 26   solar system, 532
+110 26   theory, 229, 338, 483, 526–555
+111 49     quantum, 527
+112 50     time dependent, 527–533
+113 74       examples, 533–541
+114 50     time independent, 541–549
+115 2 Phase space, 335, 370, 453, 573
+116 26   ellipse, 98
+117 26   harmonic oscillator, 380
+118 50     damped driven, plot of, 507
+119 51     uncoupled, 486, 487
+120 27   Kepler problem, 98
+121 27   orbits, 454
+122 26   point transformation, 370
+123 26   regular orbits, Hénon-Heiles, 502
+124 27   trajectory, 354
+125 3 Photomeson production, 304
+126 2 Photon, 253
+127 3 Pitch angle, 154, 603
+128 3 Planck's constant, 380
+129 3 Poincaré
+130 27   integral invariants, 394
+131 27   map, (or section), 494, 495
+132 51     Hénon-Heiles, 499–501
+133 52     Kepler problem, 495
+134 27   transformation, 282
+135 3 Poinsot's construction, 201, 202, 206, 234

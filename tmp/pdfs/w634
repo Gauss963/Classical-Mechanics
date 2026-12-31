@@ -1,0 +1,107 @@
+0 3 1-form, 289
+1 25   charge, current, 295
+2 25   covariant vector, 290
+3 25   definition, 290
+4 25   energy, momentum, 295
+5 25   figure, 290
+6 26   table, 290
+7 0 4-vector
+8 25   energy, momentum, 295, 300, 301
+9 25   photon momentum, 304
+10 26   table, 287
+11 26   velocity, 286–288
+12 0 4-velocity, 286–288
+13 2 Abbreviated action, 354, 434
+14 1 Abelian group, 606
+15 2 Acceleration, centripetal, 29, 80
+16 2 Acoustics, 53, 237, 239
+17 2 Action, 356
+18 25   abbreviated, 359, 434
+19 26   and reaction, 7
+20 50     strong law, 7, 10
+21 50     weak law, 5
+22 26   at a distance, 323, 583
+23 26   integral, 359, 596
+24 26   variable, 452
+25 50     integral over orbit, 458
+26 1 Action-angle variable, 430, 452–478, 619
+27 25   celestial mechanics, 456
+28 25   chaos, 485
+29 25   completely separable, 457–466
+30 25   degeneracy, 73, 464, 468
+31 25   harmonic oscillator, 456
+32 26   Kepler problem, 466–478
+33 25   one degree of freedom, 452–457
+34 25   periodic motion, 452
+35 24   perturbation, 541
+36 24   proper variables, 481
+37 1 Adiabatic invariance, 549–555
+38 1 Algebra, 611
+39 24   Clifford, 614, 621
+40 24   geometric, 617
+41 24   Heisenberg, 613
+42 24   Lie, 611, 612. See also Lie algebra
+43 1 Analogy, structural, 54
+44 1 Analytical mechanics, 1
+45 1 Angle variable, 455
+46 24   Fourier expansion, 460
+47 25   libration, 460
+48 24   multiply periodic, 460
+49 24   quasi-periodic, 461
+50 24   rotation, 461
+51 25   time dependence, 454, 458, 460
+52 0 Angular momentum
+53 24   4-vector, 310
+54 25   areal velocity, 73
+55 24   canonical, 405
+56 24   central force problem, 72
+57 24   conservation, 3, 72, 73, 571
+58 49     total, 7
+59 24   definition, 2
+60 24   density, total, 571
+61 24   eigenvalue, 411
+62 24   electromagnetic, 8
+63 24   ellipsoid, 203
+64 25   mechanical, 8, 405
+65 25   Poisson bracket, 408, 411
+66 25   relativistic, 309
+67 25   rigid body, 188
+68 25   spherical symmetry, 72
+69 25   spin, 10
+70 25   total, 8
+71 1 Angular velocity in Euler angles, 602, 615
+72 1 Anharmonic oscillator, 545
+73 2 Anomalistic year, 131
+74 1 Anomaly
+75 25   eccentric, 100
+76 25   mean, 102
+77 25   true, 540
+78 1 Antiproton, 304
+79 1 Antiquark, 616
+80 1 Aphelion, 484
+81 2 Approximation, semiclassical, 115
+82 1 Apsidal
+83 25   distance, 78, 95, 96
+84 26   vector, 86
+85 0 Areal velocity, 73
+86 1 Ascending node, 472
+87 1 Astronomy, medieval, 100
+88 1 Attitude angle, 154
+89 1 Attractor, 489, 516, 620
+90 25   regular, 493
+91 25   strange, 489, 492, 500
+92 25   strange, Hénon-Heiles 500
+93 1 Atwood's machine, 27, 28
+94 2 Axis
+95 25   rigid body, 135
+96 25   screw, 161
+97 25   semimajor, 95, 475
+98 25   semiminor, 101
+99 25   symmetry, 161
+100 1 Azimuth, 209
+101 1 Backward glory, 114
+102 1 Bank angle, 154, 603
+103 1 Barrier, centrifugal, 112
+104 1 Baryon, 615, 616
+105 1 Basis vector, 286
+106 1 Bertrand's theorem, 89, 92

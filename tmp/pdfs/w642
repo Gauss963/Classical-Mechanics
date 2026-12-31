@@ -1,0 +1,134 @@
+0 2 M-matrix, 382–389, 394
+1 0 MacCullagh formula, 225
+2 1 Mach's principle, 324
+3 1 Magnetic
+4 25   field
+5 48     charge particle motion, 23, 317
+6 50     uniform, 409
+7 24   moment, 230
+8 25   rigidity, 318
+9 1 Manifold, 576, 611, 618
+10 0 Mapping, 287
+11 25   quadratic, 503
+12 1 Mass
+13 25   center of, 312
+14 24   reduced, 71
+15 25   weighted coordinates, 241
+16 1 Matrix
+17 25   addition, 145
+18 25   antisymmetric, 148, 165
+19 24   cofactor, 340
+20 25   determinant, 159
+21 24   hermitean, 412
+22 25   infinitesimal element, 164
+23 25   inverse, 147
+24 26   J-, 342, 383–389
+25 26   M-, 382–389, 394
+26 25   multiplication, 144
+27 25   orthogonal, 147
+28 25   reciprocal, 147
+29 24   rectangular, 147
+30 25   skew symmetric, 148
+31 26   transpose, 147
+32 26   unitary, 412
+33 1 Maxwell's equations, 54, 276, 297, 350
+34 25   covariant form, 298
+35 1 Mean anomaly, 102
+36 1 Mechanics, see Classical mechanics
+37 2 Merry-go-round, 183
+38 1 Meson, 331, 616
+39 26   scalar, 571, 599
+40 1 Metric
+41 25   Minkowski space, 287, 580
+42 50     matrix, 287
+43 26   tensor, 327
+44 2 MeV, definition, 32
+45 1 Microcanonical ensemble, 421
+46 0 Million electron volt, definition, 32
+47 0 Minimum
+48 24   gravitational coupling principle, 325
+49 25   surface of revolution, 40
+50 0 Minkowski
+51 24   coordinate, 288
+52 24   force, 299, 322
+53 25   space, 278, 580
+54 49     two dimensional, 287
+55 0 Mixing, 516
+56 24   property of chaos, 491
+57 1 Mode, normal, 252
+58 1 Moderator, 120
+59 0 Molecule
+60 25   internal coordinates, 272
+61 25   linear triatomic, 272
+62 24   pentatomic, 272
+63 24   polyatomic, 258, 259
+64 49     rotation and vibration, 180
+65 25   triatomic, 275
+66 25   vibrating, 253, 258
+67 49     linear polyatomic, 558
+68 1 Moment
+69 25   of force, definition, 2
+70 25   of inertia, 191
+71 49     about axis of rotation, 192
+72 49     choice of origin, 193
+73 49     coefficients, 187
+74 50     ellipsoid, 197
+75 50     integral, 194
+76 50     operator, 188
+77 49     parallel axes, 193, 194
+78 1 Momentum
+79 26   angular, 187, 344
+80 25   canonical, 55, 314
+81 25   center of, 312
+82 25   conjugate, 55, 335, 351
+83 25   conservation, 403
+84 25   density, 569, 573, 579
+85 25   electromagnetic, 55
+86 26   generalized, 55
+87 26   linear, 1, 6, 24, 344
+88 26   representation, 576, 598
+89 1 Monochromatic light, 259
+90 2 Monogenic, 34
+91 2 Monopole, magnetic, 131, 427
+92 0 Motion
+93 24   bounded, 80, 484
+94 24   chaotic, 491–493
+95 24   equation, 74
+96 25   hyperbolic, 315
+97 24   periodic, 484
+98 0 Multiplet, 615, 616
+99 1 Multiply periodic, 458, 461
+100 0 Multivector, 614
+101 0 Napier's rules, 476
+102 0 Network, electrical, 264
+103 0 Neutron scattering, 120
+104 0 Newtonian
+105 25   equations of motion, 199
+106 25   formulation versus Lagrangian, 199
+107 25   mechanical corpuscles, 132
+108 25   second law, 1, 299
+109 25   third law, 5
+110 0 Nielsen form of Lagrange's equations, 30
+111 1 No-interaction theorem, 324, 353
+112 1 Node
+113 25   ascending, 472
+114 26   line of, 150, 473
+115 1 Noether's theorem, 344, 566, 589, 594
+116 25   conditions, 590
+117 25   conserved current, 594
+118 25   conserved quantities, 418
+119 25   discrete, 596, 597
+120 26   statement of, 594, 595, 597
+121 26   symmetry properties, 598
+122 2 Non-Euclidean, 278
+123 2 Nonabelian group, 606
+124 2 Noncommensurate, 464
+125 1 Nonholonomic system, 45
+126 1 Noninertial system, 175
+127 1 Normal
+128 26   behavior in chaos, 515
+129 26   coordinates, 250, 251
+130 26   modes, 252, 256
+131 2 Number theory theorem, 463
+132 2 Nutation, 215
+133 26   heavy symmetrical top, 209, 214

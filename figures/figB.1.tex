@@ -1,0 +1,6 @@
+\begin{tikzpicture}[scale=1.13]
+\draw[Orbit,thick,fill=Shade] (210:2.1) node[below left] {1}--(90:2.1) node[above] {2}--(-30:2.1) node[below right] {3}--cycle;
+\foreach \a/\k in {30/1,-90/2,150/3}{
+ \draw[Spin] (\a:-2.1)--(\a:1.33);
+ \node[Spin] at (\a:1.64) {$m_\k$};}
+\end{tikzpicture}
