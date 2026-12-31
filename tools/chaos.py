@@ -1,5 +1,5 @@
 """Rebuild the numerical illustrations of chapter 11 (optional).
-Run with Python, numpy, scipy, matplotlib and a C compiler. Compiled
+Run with Python, numpy, matplotlib and a C compiler. Compiled
 results are supplied under figures/plots. No scan data are needed.
 """
 from pathlib import Path

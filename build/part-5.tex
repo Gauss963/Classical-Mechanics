@@ -97,15 +97,16 @@
 % ---------- Headings ----------
 % "C H A P T E R" with a large numeral below it at the left, the title at the right.
 % \chap{Title for contents and running heads}{Title as broken\\ in the book}
-\newcommand{\openlabel}{\begin{tabular}[t]{@{}c@{}}%
-  {\addfontfeature{LetterSpace=22}\fontsize{19}{19}\selectfont\MakeUppercase{\chaptertitlename}}\\[3.2ex]
-  {\fontsize{54}{54}\selectfont\thechapter}\end{tabular}}
+% Fix both baselines independently of tabular struts and current font metrics.
+\newcommand{\openlabel}{%
+  \makebox[0pt][l]{\makebox[115pt][c]{\addfontfeature{LetterSpace=22}\fontsize{19}{19}\selectfont\MakeUppercase{\chaptertitlename}}}%
+  \raisebox{-60pt}[12.6pt][60pt]{\makebox[115pt][c]{\fontsize{54}{54}\selectfont\thechapter}}}
 \titleformat{\chapter}[block]
   {\headfont\bfseries}{\makebox[.3\linewidth][l]{\openlabel}}{0pt}{\chaptitle}
-\newcommand{\chaptitle}[1]{\raisebox{-7.6ex}[0pt][0pt]{\parbox[t]{.7\linewidth}{\centering\fontsize{25}{30}\selectfont #1}}}
+\newcommand{\chaptitle}[1]{\raisebox{-41.5pt}[0pt][0pt]{\parbox[t]{.7\linewidth}{\centering\fontsize{25}{30}\selectfont #1}}}
 \titleformat{name=\chapter,numberless}[block]
   {\headfont\bfseries\centering}{}{0pt}{\fontsize{25}{30}\selectfont}
-\titlespacing*{\chapter}{0pt}{0pt}{12ex}
+\titlespacing*{\chapter}{0pt}{0pt}{62.8pt}
 \titlespacing*{name=\chapter,numberless}{0pt}{0pt}{8ex}
 \newcommand{\chap}[2]{\chapter[#1]{#2}\label{ch:\thechapter}}
 % "1.1 [black square] MECHANICS OF A PARTICLE"

@@ -1,0 +1,218 @@
+% Herbert Goldstein, Charles Poole & John Safko
+% CLASSICAL MECHANICS (Third edition)
+% LaTeX transcription, re-set on A4. Compile with: tectonic main.tex
+\documentclass[11pt,a4paper,twoside,openany]{book}
+
+\PassOptionsToPackage{no-math}{fontspec}
+\usepackage[T1]{fontenc}
+\usepackage[margin=2.5cm]{geometry} % the printed page is much smaller; this one is A4
+\usepackage{amsmath,mathtools}
+\usepackage{newtxtext}              % Times text and mathematics, as in the book
+\XeTeXtracingfonts=0                % otherwise every font that is loaded is reported as a "warning"
+\usepackage[varvw]{newtxmath}       % round v, so that it cannot be mistaken for nu
+\usepackage{bm}
+\usepackage{fontspec}
+\newfontfamily\headfont{Cabin-Regular.otf}[ % humanist sans serif of the headings
+  BoldFont=Cabin-Bold.otf,ItalicFont=Cabin-Italic.otf,BoldItalicFont=Cabin-BoldItalic.otf]
+\usepackage{microtype}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,calc,decorations.pathmorphing,decorations.markings,patterns}
+\usepackage{caption}
+\usepackage{array,booktabs,tabularx,longtable,adjustbox}
+\usepackage{float}
+\usetikzlibrary{intersections,positioning,angles,quotes,backgrounds,patterns.meta}
+\definecolor{Orbit}{HTML}{135C87}
+\definecolor{Spin}{HTML}{A73C1E}
+\definecolor{Field}{HTML}{007268}
+\definecolor{RefLine}{HTML}{485666}
+\definecolor{Energy}{HTML}{70438F}
+\usepackage{enumitem}
+\usepackage{needspace,multicol}
+\usepackage{titlesec}
+\usepackage{fancyhdr}
+\usepackage[perpage,symbol*]{footmisc}
+\DefineFNsymbols{book}{{\textup{*}}{\textdagger}{\textdaggerdbl}}\setfnsymbol{book}
+% Raise every footnote mark (the superior figures of newtxtext have no dagger).
+\makeatletter\renewcommand\@makefnmark{\hbox{$^{\hbox{\normalfont\fontsize{8}{8}\selectfont\@thefnmark}}$}}\makeatother
+\usepackage[hidelinks,hypertexnames=false]{hyperref} % unique anchors for \tag-ged equations
+
+% ---------- Figures ----------
+\definecolor{Shade}{HTML}{DCEAF1}      % shaded bodies and regions
+\definecolor{Dark}{HTML}{87B5C2}
+\tikzset{
+  every picture/.style={line cap=round,line join=round},
+  % Coordinates are pixels measured on the scanned page, scaled to a width of 1150
+  % (y downwards); 753 px is the printed text width.
+  scan/.style={x=.5pt,y=-.5pt,font=\fontsize{10}{12}\selectfont,line width=.7pt},
+  axis/.style={line width=.7pt,-{Latex[length=2.3mm,width=1.7mm]}},
+  vector/.style={draw=Spin,line width=1pt,-{Latex[length=2.6mm,width=2mm]}},
+  curve/.style={draw=Orbit,line width=1.2pt},
+  thinline/.style={line width=.45pt},
+  dashes/.style={draw=RefLine,line width=.6pt,dash pattern=on 4pt off 2.6pt},
+  pointer/.style={line width=.5pt,-{Latex[length=1.9mm,width=1.4mm]}},
+  dot/.style={circle,fill,inner sep=0pt,minimum size=1.4mm},
+  lab/.style={inner sep=0pt,align=center},
+  % an arrowhead in the middle of a path: mid arrow or mid arrow=.3
+  mid arrow/.style={postaction={decorate},decoration={markings,
+    mark=at position #1 with {\arrow{Latex[length=2.3mm,width=1.7mm]}}}},
+  mid arrow/.default=.55,
+}
+
+% Captions as in the book: "FIGURE 1.2  text", "TABLE 3.1  text".
+\DeclareCaptionLabelFormat{upper}{\MakeUppercase{#1}\nobreakspace#2}
+\captionsetup{font=small,labelfont=bf,labelformat=upper,labelsep=quad}
+\captionsetup*[table]{position=top,skip=5pt}
+% \figcaption{1.2}{text}, \tabcaption{3.1}{text}: captions with the numbers of the book.
+\newcommand{\figcaption}[2]{\renewcommand{\thefigure}{#1}\caption{#2}\label{fig:#1}}
+\newcommand{\tabcaption}[2]{\renewcommand{\thetable}{#1}\caption{#2}\label{tab:#1}}
+
+% ---------- Layout ----------
+\setlength{\parskip}{0pt}
+\setlength{\parindent}{1.5em}
+\setlength{\emergencystretch}{2em}
+\tolerance=600
+\let\cleardoublepage\clearpage
+\raggedbottom
+\setlength{\headheight}{14pt}
+\allowdisplaybreaks[1]
+\renewcommand{\topfraction}{.9}
+\renewcommand{\bottomfraction}{.7}
+\renewcommand{\textfraction}{.1}
+\renewcommand{\floatpagefraction}{.8}
+
+% Running heads as in the book: "4  Chapter 1  Survey of the Elementary Principles" on
+% the left-hand page, "1.2  Mechanics of a System of Particles  5" on the right-hand page.
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[LE,RO]{\headfont\small\bfseries\thepage}
+\fancyhead[RE]{\headfont\small\leftmark}
+\fancyhead[LO]{\headfont\small\rightmark}
+\renewcommand{\headrulewidth}{0pt}
+\fancypagestyle{plain}{\fancyhf{}\fancyfoot[RO,LE]{\headfont\small\bfseries\thepage}\renewcommand{\headrulewidth}{0pt}}
+\renewcommand{\chaptermark}[1]{\markboth{\chaptertitlename~\thechapter\quad #1}{\chaptertitlename~\thechapter\quad #1}}
+\renewcommand{\sectionmark}[1]{\markright{\thesection\quad \sectrun}} % set by \sect
+
+% ---------- Headings ----------
+% "C H A P T E R" with a large numeral below it at the left, the title at the right.
+% \chap{Title for contents and running heads}{Title as broken\\ in the book}
+\newcommand{\openlabel}{\begin{tabular}[t]{@{}c@{}}%
+  {\addfontfeature{LetterSpace=22}\fontsize{19}{19}\selectfont\MakeUppercase{\chaptertitlename}}\\[3.2ex]
+  {\fontsize{54}{54}\selectfont\thechapter}\end{tabular}}
+\titleformat{\chapter}[block]
+  {\headfont\bfseries}{\makebox[.3\linewidth][l]{\openlabel}}{0pt}{\chaptitle}
+\newcommand{\chaptitle}[1]{\raisebox{-7.6ex}[0pt][0pt]{\parbox[t]{.7\linewidth}{\centering\fontsize{25}{30}\selectfont #1}}}
+\titleformat{name=\chapter,numberless}[block]
+  {\headfont\bfseries\centering}{}{0pt}{\fontsize{25}{30}\selectfont}
+\titlespacing*{\chapter}{0pt}{0pt}{12ex}
+\titlespacing*{name=\chapter,numberless}{0pt}{0pt}{8ex}
+\newcommand{\chap}[2]{\chapter[#1]{#2}\label{ch:\thechapter}}
+% "1.1 [black square] MECHANICS OF A PARTICLE"
+\newcommand{\headsquare}{\enspace\rule[.05ex]{1.25ex}{1.25ex}\enspace}
+\titleformat{\section}[hang]
+  {\headfont\bfseries\raggedright}{\thesection\headsquare}{0pt}{}
+\titlespacing*{\section}{0pt}{5ex plus 1.2ex minus .5ex}{2.2ex plus .3ex}
+\setcounter{secnumdepth}{1}
+\setcounter{tocdepth}{1}
+\makeatletter
+\renewcommand*\l@section{\@dottedtocline{1}{1.5em}{2.6em}}
+\makeatother
+% \sect{Title}{TITLE}: a section; the first form goes to the contents and running heads,
+% the second is the heading as printed. The printed number becomes the label.
+% \sect[Running head]{Title}{TITLE} if the running head is shorter than the title in the contents.
+\newcommand{\sectrun}{}
+\NewDocumentCommand{\sect}{o m m}{\renewcommand{\sectrun}{\IfValueTF{#1}{#1}{#2}}%
+  \section[#2]{#3}\label{sec:\thesection}}
+
+% ---------- Numbered equations and references ----------
+% All numbers are given as printed.
+%   \eqn{1.2}      tags and labels an equation;  \er{1.2} prints "(1.2)", linked
+%   \fr{1.1} \tr{3.1} \sr{1.1} \chr{2} \probr{1.4}  figure, table, section, chapter,
+%                  problem 4 of Chapter 1 (prints "4")
+% A number becomes a link as soon as its target has been transcribed.
+\makeatletter
+\newcommand{\reflink}[2]{\@ifundefined{r@#1}{#2}{\hyperref[#1]{#2}}}
+\makeatother
+\newcommand{\numfmt}[1]{\ensuremath{\mathrm{#1}}}   % so that 1.57' gets a proper prime
+\newcommand{\eqn}[1]{\tag{\numfmt{#1}}\label{eq:#1}}
+% A citation of the whole group, e.g. (9.14), points to its first part.
+\makeatletter
+\newcommand{\er}[1]{\textup{(\@ifundefined{r@eq:#1}%
+  {\reflink{eq:#1a}{\numfmt{#1}}}{\reflink{eq:#1}{\numfmt{#1}}})}}
+\makeatother
+\newcommand{\fr}[1]{\reflink{fig:#1}{#1}}
+\newcommand{\tr}[1]{\reflink{tab:#1}{#1}}
+\newcommand{\sr}[1]{\reflink{sec:#1}{#1}}
+\newcommand{\chr}[1]{\reflink{ch:#1}{#1}}
+\newcommand{\probr}[1]{\probrsplit#1\relax}
+\def\probrsplit#1.#2\relax{\reflink{prob:#1.#2}{#2}}
+% \pageref for "cf. p. 4": \pgr{4} prints the page of the book, linked to its place here.
+\makeatletter
+\newcommand{\pgr}[1]{\@ifundefined{origpage@#1}{#1}{\hyperlink{original.#1}{#1}}}
+\makeatother
+
+% ---------- Lists, statements and problems ----------
+\setlist[enumerate,1]{label=\arabic*.,leftmargin=2.6em,labelsep=.6em,itemsep=.5ex,topsep=1.2ex,parsep=0pt}
+\newlist{parts}{enumerate}{1}      % (a), (b), ... in the problems
+\setlist[parts]{label=\textbf{(\alph*)},leftmargin=2em,labelsep=.5em,labelwidth=1.5em,align=left,itemsep=.2ex,topsep=.3ex,parsep=0pt}
+% An indented statement in italics, such as a conservation theorem.
+\newenvironment{statement}{\par\addvspace{1.6ex plus .4ex}\noindent\begingroup\itshape\ignorespaces}
+  {\par\endgroup\addvspace{1.6ex plus .4ex}\noindent\ignorespacesafterend}
+% \derivations and \exercises open the two lists at the end of a chapter; the numbers run on.
+\newcommand{\problemhead}[2]{\par\Needspace{7\baselineskip}\vspace{4.5ex plus 1ex}%
+  \noindent{\headfont\bfseries #2}\par\nobreak\vspace{1.2ex}\phantomsection
+  \addcontentsline{toc}{section}{\protect\numberline{}#1}\markright{#1}}
+\newcommand{\derivations}{\problemhead{Derivations}{DERIVATIONS}}
+\newcommand{\exercises}{\problemhead{Exercises}{EXERCISES}}
+% \begin{problem}{4} ... \end{problem}
+\newenvironment{problem}[1]
+  {\begin{list}{}{\setlength{\leftmargin}{2.4em}\setlength{\labelwidth}{2em}\setlength{\labelsep}{.4em}%
+     \setlength{\topsep}{1ex plus .3ex}\setlength{\partopsep}{0pt}\setlength{\parsep}{0pt}%
+     \setlength{\listparindent}{1.2em}\renewcommand{\makelabel}[1]{\hfil\textbf{##1}}}%
+   \item[#1.]\phantomsection\label{prob:\thechapter.#1}\ignorespaces}
+  {\end{list}}
+
+% ---------- Notation ----------
+\newcommand{\dd}{\mathrm{d}}
+\providecommand{\ii}{\mathrm{i}}
+\providecommand{\ee}{\mathrm{e}}
+\newfontfamily\greekfont{LibertinusSerif-Italic.otf}
+\newcommand{\bookfig}[2]{\begin{figure}[htbp]\centering
+  \begin{adjustbox}{max width=\linewidth}\input{figures/fig#1}\end{adjustbox}
+  \figcaption{#1}{#2}\end{figure}}
+\newcommand{\unchapter}[1]{\chapter*{#1}\markboth{#1}{#1}\addcontentsline{toc}{chapter}{#1}}
+
+\newcommand{\vect}[1]{\mathbf{#1}}                  % vectors, bold roman
+\newfontfamily\matfont{texgyreheros-bold.otf}[Scale=.93]
+\newcommand{\mat}[1]{\text{\normalfont\matfont #1}} % matrices and tensors, bold sans serif
+\newcommand{\bvec}[1]{\bm{#1}}                      % bold Greek: \bvec{\omega}
+\newcommand{\pd}[2]{\frac{\partial #1}{\partial #2}}
+\newcommand{\pdd}[2]{\frac{\partial^2 #1}{\partial #2^2}}
+\newcommand{\pdm}[3]{\frac{\partial^2 #1}{\partial #2\,\partial #3}}
+\newcommand{\od}[2]{\frac{\dd #1}{\dd #2}}
+\newcommand{\odd}[2]{\frac{\dd^2 #1}{\dd #2^2}}
+\newcommand{\half}{\tfrac{1}{2}}
+% The d with a bar of an improper differential: \dbar W
+\DeclareRobustCommand{\dbar}{\mathord{\mathpalette\dbaraux\relax}}
+\newcommand{\dbaraux}[2]{\ooalign{$#1\dd$\cr\hidewidth\raisebox{1.12ex}{\kern.2em\rule{.36em}{.055em}}\hidewidth\cr}}
+
+% ---------- Notes and page anchors ----------
+% The book marks its footnotes *, dagger, ... afresh on every page.
+\newcommand{\fn}[1]{\footnote{#1}}
+% Editorial notes carry a section mark, distinct from the book's own footnotes.
+\newcommand{\ednote}[1]{%
+  \begingroup\renewcommand{\thefootnote}{\S}%
+  \footnote[0]{\emph{Transcription note.} #1}\endgroup}
+% Anchors at the folios of the printed edition (for page references and the index).
+\makeatletter
+\newcommand{\origpage}[1]{\hypertarget{original.#1}{}\write\@auxout{\string\global\string\@namedef{origpage@#1}{}}}
+\makeatother
+
+\hypersetup{pdftitle={Classical Mechanics},pdfauthor={Herbert Goldstein, Charles Poole, John Safko}}
+
+\begin{document}
+\mainmatter
+\setcounter{chapter}{3}
+\input{chapter4}
+\end{document}
